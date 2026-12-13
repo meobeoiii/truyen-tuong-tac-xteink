@@ -1,9 +1,9 @@
 title: Bí Mật Trạm Gác Rừng Tràm
-version: 1.0
+version: 0.1.0
 genre: Phiêu lưu - Sinh thái kỳ bí
 author: meobeoiii
-disclaimer: Tác phẩm hoàn toàn hư cấu. Mọi nhân vật, khu bảo tồn, loài thực vật, địa danh và sự kiện đều là sáng tạo giả tưởng; mọi sự trùng hợp (nếu có) chỉ là ngẫu nhiên.
-about: Trạm Nghiên cứu Sinh thái số 4 nằm sâu giữa khu rừng tràm ngập nước giả tưởng Đồng Lâm bất ngờ mất liên lạc trước đêm triều cường. Bạn chèo xuồng máy xuyên qua luồng sương đom đóm để giải cứu đội khảo sát và khám phá bí mật loài sen dạ quang.
+disclaimer: Lấy bối cảnh mùa nước nổi vùng Đồng Tháp Mười (miền Tây Nam Bộ), nhưng khu dự trữ Đồng Lâm, Trạm số 4, loài hoa Dạ Liên và toàn bộ nhân vật đều hoàn toàn hư cấu.
+about: Mùa nước nổi trên vùng Đồng Tháp Mười, Trạm Nghiên cứu số 4 nằm sâu giữa cánh rừng tràm giả tưởng Đồng Lâm bất ngờ mất liên lạc trước đêm lũ lớn. Bạn chèo xuồng vỏ lãi xuyên màn đêm đom đóm để giải cứu đội khảo sát.
 start: ben_xuong
 stat: pin_den | Pin Đèn Pha (%) | 70
 item: la_ban_dong | La bàn từ tính chống nước | Giúp định hướng chính xác giữa mê cung kênh rạch rừng tràm bị nhiễm từ nhẹ.
@@ -13,7 +13,7 @@ clue: ban_do_luong_nuoc | Sơ đồ luồng lạch mùa nước nổi | Chỉ r�
 clue: so_tay_thuc_vat | Sổ tay của Nhà thực vật học Thảo | Ghi lại việc cả nhóm leo lên Tháp Quan Sát Chòi Cao tránh đàn ong rừng bị kích động bởi sóng vô tuyến!
 
 == ben_xuong
-Hoàng hôn buông xuống nhuộm tím mặt nước mênh mông của Khu dự trữ sinh thái giả tưởng Đồng Lâm. Những hàng tràm cổ thụ vươn gốc xoắn xuýt trên mặt đầm lấp loáng bèo tấm, tiếng chim ăn đêm gọi đàn vọng lại từ vùng lõi sương giăng.
+Hoàng hôn buông xuống nhuộm tím mặt nước mênh mông mùa nước nổi vùng Đồng Tháp Mười. Sâu trong phân khu rừng tràm giả tưởng Đồng Lâm, những hàng tràm cổ thụ vươn gốc xoắn xuýt trên mặt đầm lấp loáng bèo tấm, tiếng chim ăn đêm gọi đàn vọng lại từ vùng lõi sương giăng.
 
 Bạn — kiểm lâm viên kỳ cựu Nam — đứng bên chiếc xuồng vỏ lãi tại Bến Trạm Ngoài. Suốt sáu tiếng qua, Trạm Nghiên cứu số 4 của hai nhà thực vật học Thảo và Minh ở vùng lõi hoàn toàn im bặt trên bộ đàm, trong khi mực nước triều cường đêm nay dự báo sẽ dâng cao thêm gần hai mét!
 

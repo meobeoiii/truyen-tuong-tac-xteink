@@ -1,9 +1,9 @@
-title: Kỳ Án Đêm Sương Hải Vân Cảng
-version: 1.0
+title: Kỳ Án Đêm Sương Phố Cảng
+version: 0.1.0
 genre: Trinh thám - Hàng hải cổ điển
 author: meobeoiii
-disclaimer: Tác phẩm hoàn toàn hư cấu. Mọi nhân vật, con tàu, bến cảng, địa danh và tình tiết đều là giả tưởng nghệ thuật; mọi sự trùng hợp (nếu có) chỉ là ngẫu nhiên.
-about: Giữa đêm sương mù dày đặc tại thương cảng giả tưởng Hải Vân, tấm hải đồ dẫn tới quần đảo Ngọc Bích biến mất khỏi két sắt khóa kín trên tàu buôn Hải Âu. Bạn phải tìm ra kẻ đánh cắp trước khi tiếng còi nhổ neo vang lên lúc bình minh.
+disclaimer: Lấy bối cảnh không gian phố cảng Hải Phòng mờ sương, nhưng bến neo Bạch Vân, tàu buôn Hải Âu cùng toàn bộ nhân vật và tình tiết trong truyện đều hoàn toàn hư cấu.
+about: Giữa đêm sương mù dày đặc ngoài vùng vịnh Hải Phòng, tấm hải đồ dẫn tới quần đảo Ngọc Bích biến mất khỏi két sắt khóa kín trên con tàu buôn giả tưởng Hải Âu. Bạn phải tìm ra kẻ đánh cắp trước khi tiếng còi nhổ neo vang lên lúc bình minh.
 start: boong_tau
 stat: suy_luan | Điểm Suy Luận | 1
 item: chia_khoa_dong_thau | Chìa khóa khoang hàng số 3 | Chiếc chìa khóa dính dầu máy tìm thấy dưới gầm xuồng cứu sinh.
@@ -14,7 +14,7 @@ clue: ong_nhom_hai_khau | Ống đồng giấu bản đồ giả | Trong rương
 clue: tin_hieu_den_chop | Mật mã đèn chớp ngoài cầu cảng | Hoa tiêu Tùng lén nháy đèn báo hiệu cho chiếc xuồng máy đợi sẵn ngoài phao số 0.
 
 == boong_tau
-Sương muối lạnh buốt giăng kín mặt nước thương cảng giả tưởng Hải Vân. Con tàu buôn gỗ sồi ba cột buồm mang tên Hải Âu khẽ chao nghiêng theo từng nhịp sóng vỗ mạn tàu.
+Sương muối lạnh buốt giăng kín mặt nước bến neo Bạch Vân ngoài khơi phố cảng Hải Phòng. Con tàu buôn gỗ sồi ba cột buồm mang tên Hải Âu khẽ chao nghiêng theo từng nhịp sóng vỗ mạn tàu.
 
 Bạn — điều tra viên hàng hải Đặng Vũ — vừa được Thuyền trưởng già Bách đánh thức lúc 3 giờ sáng. Két sắt thép trong phòng chỉ huy vẫn nguyên vẹn không một vết cạy phá, nhưng ống trụ sơn mài chứa "Hải Đồ Quần Đảo Ngọc Bích" bên trong đã không cánh mà bay!
 
@@ -164,6 +164,6 @@ Bạn giơ cao ống trụ sơn mài còn nguyên niêm phong sáp đỏ vừa t
 
 Hoa tiêu Tùng sững người nhìn ống sơn mài nguyên vẹn trên tay bạn, biết mọi đường lui đã bị chặn đứng nên cúi đầu nhận tội. Thuyền trưởng Bách siết chặt tay bạn đầy cảm kích khi trao lại báu vật hàng hải vào két sắt.
 
-Đúng 5 giờ sáng, tiếng còi tàu Hải Âu trầm hùng vang vọng xé tan màn sương sớm Hải Vân Cảng, căng buồm vươn ra biển lớn dưới ánh bình minh rực rỡ.
+Đúng 5 giờ sáng, tiếng còi tàu Hải Âu trầm hùng vang vọng xé tan màn sương sớm Hải Phòng, căng buồm vươn ra biển lớn dưới ánh bình minh rực rỡ.
 
-@ending: ket_hai_au_vuon_bien | Bình Minh Trên Thương Cảng Hải Vân (Phá án Hoàn hảo)
+@ending: ket_hai_au_vuon_bien | Bình Minh Trên Vịnh Phố Cảng (Phá án Hoàn hảo)
