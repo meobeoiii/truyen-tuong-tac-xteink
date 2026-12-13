@@ -1,5 +1,11 @@
 # KHO TRUYEN TUONG TAC TIENG VIET - GITHUB: meobeoiii/truyen-tuong-tac-xteink
-# Tuyen bo phap ly: Toan bo tac pham, nhan vat, dia danh va su kien deu la hu cau 100% vi muc dich giai tri phi thuong mai.
+# Tuyen bo phap ly: Cot truyen, nhan vat, cong trinh cu the va to chuc deu la hu cau 100% vi muc dich giai tri phi thuong mai.
+
+[app]
+version: 0.1.0
+file: truyenviet.xtapp
+release_url: https://github.com/meobeoiii/truyen-tuong-tac-xteink/releases/latest
+notes: Bản phát hành chính thức đầu tiên (v0.1.0) của ứng dụng Truyện Chữ Tương Tác Tiếng Việt (`truyenviet.xtapp`) dành cho máy đọc sách Xteink X4 Pro (chạy firmware gốc XTOS Licorice, không cần can thiệp firmware).
 
 [story]
 id: bi-mat-tram-rung-tram
@@ -8,9 +14,9 @@ version: 0.1.0
 title: Bí Mật Trạm Gác Rừng Tràm
 genre: Phiêu lưu - Sinh thái kỳ bí
 author: meobeoiii
-scenes: 14
-endings: 4
-about: Mùa nước nổi trên vùng Đồng Tháp Mười, Trạm Nghiên cứu số 4 nằm sâu giữa cánh rừng tràm giả tưởng Đồng Lâm bất ngờ mất liên lạc trước đêm lũ lớn. Bạn chèo xuồng vỏ lãi xuyên màn đêm đom đóm để giải cứu đội khảo sát.
+scenes: 42
+endings: 6
+about: Giữa đỉnh lũ mùa nước nổi trên vùng Đồng Tháp Mười, Trạm gác Lâm Sinh Số 4 nằm biệt lập trong vùng lõi rừng tràm giả tưởng Đồng Lâm đột ngột đứt liên lạc trước cơn giông nửa đêm. Một mình cầm lái chiếc vỏ lãi xuyên qua mê cung kênh rạch đom đóm, bạn vừa phải giải cứu hai nhà khảo sát mắc kẹt, vừa lần ra âm mưu của toán săn trộm đang rình rập báu vật sinh thái chỉ nở một đêm duy nhất trong năm.
 
 [story]
 id: ky-an-hai-van-cang
@@ -19,6 +25,6 @@ version: 0.1.0
 title: Kỳ Án Đêm Sương Phố Cảng
 genre: Trinh thám - Hàng hải cổ điển
 author: meobeoiii
-scenes: 19
-endings: 4
-about: Giữa đêm sương mù dày đặc ngoài vùng vịnh Hải Phòng, tấm hải đồ dẫn tới quần đảo Ngọc Bích biến mất khỏi két sắt khóa kín trên con tàu buôn giả tưởng Hải Âu. Bạn phải tìm ra kẻ đánh cắp trước khi tiếng còi nhổ neo vang lên lúc bình minh.
+scenes: 42
+endings: 6
+about: Ba giờ sáng giữa màn sương muối dày đặc ngoài vịnh Hải Phòng, tấm Hải Đồ Quần Đảo Ngọc Bích biến mất khỏi chiếc két sắt không một vết cạy trên con tàu buôn giả tưởng Hải Âu. Chỉ còn chưa đầy hai tiếng trước khi tiếng còi nhổ neo vang lên lúc bình minh, bạn phải lật mở từng lời khai ngoại phạm, giám định bản đồ mồi nhử và vạch trần kẻ chủ mưu.

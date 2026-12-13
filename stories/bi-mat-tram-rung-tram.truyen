@@ -2,114 +2,415 @@ title: Bí Mật Trạm Gác Rừng Tràm
 version: 0.1.0
 genre: Phiêu lưu - Sinh thái kỳ bí
 author: meobeoiii
-disclaimer: Lấy bối cảnh mùa nước nổi vùng Đồng Tháp Mười (miền Tây Nam Bộ), nhưng khu dự trữ Đồng Lâm, Trạm số 4, loài hoa Dạ Liên và toàn bộ nhân vật đều hoàn toàn hư cấu.
-about: Mùa nước nổi trên vùng Đồng Tháp Mười, Trạm Nghiên cứu số 4 nằm sâu giữa cánh rừng tràm giả tưởng Đồng Lâm bất ngờ mất liên lạc trước đêm lũ lớn. Bạn chèo xuồng vỏ lãi xuyên màn đêm đom đóm để giải cứu đội khảo sát.
+disclaimer: Tác phẩm lấy cảm hứng từ không gian mùa nước nổi vùng Đồng Tháp Mười (miền Tây Nam Bộ), nhưng khu bảo tồn Đồng Lâm, Trạm gác Lâm Sinh Số 4, kênh Mù U, loài hoa Dạ Liên cùng toàn bộ tổ chức, phương tiện và nhân vật trong truyện đều hoàn toàn hư cấu.
+about: Giữa đỉnh lũ mùa nước nổi trên vùng Đồng Tháp Mười, Trạm gác Lâm Sinh Số 4 nằm biệt lập trong vùng lõi rừng tràm giả tưởng Đồng Lâm đột ngột đứt liên lạc trước cơn giông nửa đêm. Một mình cầm lái chiếc vỏ lãi xuyên qua mê cung kênh rạch đom đóm, bạn vừa phải giải cứu hai nhà khảo sát mắc kẹt, vừa lần ra âm mưu của toán săn trộm đang rình rập báu vật sinh thái chỉ nở một đêm duy nhất trong năm.
 start: ben_xuong
-stat: pin_den | Pin Đèn Pha (%) | 70
-item: la_ban_dong | La bàn từ tính chống nước | Giúp định hướng chính xác giữa mê cung kênh rạch rừng tràm bị nhiễm từ nhẹ.
-item: day_thung_gai | Cuộn dây thừng gai chắc chắn | Dùng để kéo xuồng mắc cạn hoặc bắc cầu qua trạm gác gỗ bị gãy nhịp.
-item: mau_phan_hoa | Ống nghiệm phấn hoa Dạ Liên | Mẫu bào tử phát sáng xanh ngọc giúp xua đàn ong rừng khổng lồ quanh tháp quan sát.
-clue: ban_do_luong_nuoc | Sơ đồ luồng lạch mùa nước nổi | Chỉ rõ lối rẽ qua Cổng Tràm Đôi là đường an toàn duy nhất không bị bèo lục bình khóa kín.
-clue: so_tay_thuc_vat | Sổ tay của Nhà thực vật học Thảo | Ghi lại việc cả nhóm leo lên Tháp Quan Sát Chòi Cao tránh đàn ong rừng bị kích động bởi sóng vô tuyến!
+stat: pin_den | Pin Đèn Pha (%) | 65
+stat: tinh_than | Bản Lĩnh Đi Rừng | 3
+var: da_mo_luong_tram = false
+var: da_sac_tram_bom = false
+var: da_noi_cap_ngam = false
+var: da_bat_song_vhf = false
+var: da_bac_cau_day = false
+var: da_xua_dan_ong = false
+item: la_ban_dong | La bàn từ tính chống nước | Chiếc la bàn đồng gắn dây da của kiểm lâm, giúp định hướng chuẩn xác giữa rừng tràm ngập nước nhiễm từ nhẹ.
+item: day_thung_gai | Cuộn dây thừng gai bện đôi | Hai mươi sải dây gai tẩm nhựa tràm dẻo dai, dùng neo xuồng giữa dòng lũ xiết hoặc giăng cáp vượt cầu gãy.
+item: kim_cach_dien | Kìm cắt cáp bọc cao su cách điện | Dụng cụ kỹ thuật thu được ở Trạm bơm cũ, dùng cắt bẫy cáp thép ngầm và đấu nối hộp cáp thông tin ngập nước.
+item: ac_quy_kho | Bình ắc-quy khô dự phòng | Bình tích điện kín khí thu hồi từ thùng chống ẩm trên chiếc xuồng tuần tra bị đánh chìm ở kênh Mù U.
+item: ong_phan_da_lien | Ống tinh phấn hoa Dạ Liên | Bào tử phát lân tinh xanh ngọc tỏa hương dịu tự nhiên khiến đàn ong mật rừng hung dữ lập tức hiền hòa tản ra.
+item: hop_du_lieu_sinh_thai | Hộp đen mẫu gen và thẻ bẫy ảnh | Hộp chống nước chứa củ giống gốc Dạ Liên cùng thẻ nhớ ghi hình toán săn trộm xâm nhập vùng lõi.
+clue: ban_do_luong_nuoc | Hải đồ luồng lạch kênh Mù U | Bản vẽ tay trên giấy dầu chỉ rõ lối lách qua Cổng Tràm Đôi để tránh bãi lục bình tử địa khi nước triều dâng.
+clue: tan_so_kiem_lam | Mã tần số bộ đàm khẩn (164.5 MHz) | Mảnh tin dán trên vách Chòi canh bỏ hoang ghi kênh sóng dự phòng xuyên giông của đội tàu kiểm lâm cơ động.
+clue: dau_vet_nhom_trom | Vỏ thùng xung âm nhóm Hắc Giang | Tang vật chứng minh toán săn trộm Hắc Giang đã dùng máy phát xung âm phá trạm để vơ vét giống hoa quý.
+clue: so_tay_thuc_vat | Sổ tay thực vật của Thảo | Ghi chép vội trước lúc chạy nạn: xung âm làm đàn ong khổng lồ nổi giận vây kín chân Tháp Quan Sát!
+clue: so_do_re_ngam | Bản phác thảo Hốc Rễ Gò Bạch Hạc | Bản vẽ tay của Minh đánh dấu hốc rễ tràm cổ thụ ngập nước — nơi cậu kịp giấu hộp mẫu vật trước khi rút lên tháp.
+clue: bang_ghi_am_vhf | Tín hiệu cầu cứu qua cáp ngầm | Lời nhắn đứt quãng từ đỉnh tháp: Minh bị trật cổ chân không thể bơi, còn đỉnh lũ hai mét sẽ tràn về lúc nửa đêm!
 
 == ben_xuong
-Hoàng hôn buông xuống nhuộm tím mặt nước mênh mông mùa nước nổi vùng Đồng Tháp Mười. Sâu trong phân khu rừng tràm giả tưởng Đồng Lâm, những hàng tràm cổ thụ vươn gốc xoắn xuýt trên mặt đầm lấp loáng bèo tấm, tiếng chim ăn đêm gọi đàn vọng lại từ vùng lõi sương giăng.
+HỒI I: HOÀNG HÔN TRÊN KÊNH MÙ U & CHÒI CANH BỎ HOANG
 
-Bạn — kiểm lâm viên kỳ cựu Nam — đứng bên chiếc xuồng vỏ lãi tại Bến Trạm Ngoài. Suốt sáu tiếng qua, Trạm Nghiên cứu số 4 của hai nhà thực vật học Thảo và Minh ở vùng lõi hoàn toàn im bặt trên bộ đàm, trong khi mực nước triều cường đêm nay dự báo sẽ dâng cao thêm gần hai mét!
+Ráng chiều cuối thu nhuộm đỏ bầm mặt nước mênh mông mùa nước nổi vùng Đồng Tháp Mười, rồi nhanh chóng chìm vào sắc tím thẫm của sương đêm. Từ bến ván gỗ sao nhìn vào phân khu rừng tràm giả tưởng Đồng Lâm, hàng vạn thân tràm vỏ trắng xốp đứng ngâm chân trong làn nước phù sa lấp loáng bèo tấm, vòm lá dày đặc nối nhau bất tận như một bức tường xanh đen thẳm. Gió chướng thổi là là mặt đầm mang theo hương lá tràm ngai ngái quyện mùi bùn non và tiếng chim quốc gọi bầy khắc khoải từ phía gò sâu.
 
-Đèn pha gắn mũi xuồng hiện còn {pin_den}% pin. Ngay tại chòi gác bến xuồng có một tủ đồ cứu hộ bằng gỗ.
+Bạn — kiểm lâm viên kỳ cựu Nam — đứng kiểm tra lại dây giật chiếc máy đuôi tôm gắn sau lái con xuồng vỏ lãi thon dài. Suốt sáu tiếng qua kể từ cơn dông chiều, Trạm gác Lâm Sinh Số 4 ở vùng lõi — nơi nhà thực vật học Thảo và kỹ thuật viên Minh đang trực canh mùa hoa nở — bỗng mất bặt liên lạc vô tuyến, trong khi bản tin thủy văn cảnh báo đỉnh lũ cộng hưởng triều cường đêm nay sẽ dâng cao thêm gần hai thước đúng lúc nửa đêm!
 
-* [1 lần] Mở tủ đồ cứu hộ lấy La bàn chống nước và xem Sơ đồ luồng lạch ~ +la_ban_dong; +ban_do_luong_nuoc -> mo_tu_ben_xuong
-* Nổ máy xuồng tiến vào Ngã Ba Rạch Cỏ ~ pin_den -= 10 -> nga_ba_rach_co
+Trên mũi vỏ lãi, chiếc đèn pha sương mù hiện còn {pin_den}% điện; Bản Lĩnh Đi Rừng của bạn đang ở mức {tinh_than}. Sát vách chòi trực Bến Trạm Ngoài có tủ gỗ đựng đồ tuần tra đêm vẫn khép chốt đồng, còn trước mũi xuồng là mặt nước tối thẫm dẫn vào cửa Kênh Mù U.
+
+* [1 lần] Mở tủ gỗ tuần tra tại bến lấy La bàn chống nước và xem Hải đồ luồng lạch ~ +la_ban_dong; +ban_do_luong_nuoc; tinh_than = min(10, tinh_than + 1) -> mo_tu_ben_xuong
+* Giật nổ máy đuôi tôm, cho vỏ lãi rẽ sóng tiến vào cửa Kênh Mù U -> kenh_mu_u
 
 == mo_tu_ben_xuong
-Bạn đeo chiếc La bàn từ tính chống nước vào cổ tay và trải tấm Sơ đồ luồng lạch mùa nước nổi ra xem nhanh:
-"Lưu ý khẩn: Vào đêm nước lên, nhánh Rạch Sâu phía Tây sẽ bị thảm lục bình trôi dạt khóa cứng lối ra. Muốn vào vùng lõi Trạm số 4 nhanh nhất phải rẽ qua khe Cổng Tràm Đôi ở hướng Đông Bắc!"
+Bạn bật chốt đồng mở cánh tủ gỗ sực mùi dầu rái chống mối. Ngăn trên đặt chiếc La bàn từ tính chống nước bọc vỏ đồng dày — vật bất ly thân khi đi đêm giữa vùng đầm lầy có tầng phèn sắt dễ làm người đi rừng lạc hướng.
+
+Dưới đáy ngăn kéo là tấm Hải đồ luồng lạch kênh Mù U vẽ tay bằng mực tàu trên giấy dầu của trạm trưởng tiền nhiệm, góc phải ghi dòng lưu ý đỏ:
+"Mùa nước nổi tháng Mười, tuyệt đối không ham luồng rộng Rạch Sâu phía Tây vì gió chướng sẽ lùa hàng mẫu lục bình khóa kín lối ra như gọng kìm. Muốn vào Đầm Dạ Liên và Trạm Số 4 an toàn, phải canh đúng hướng Đông Bắc trên la bàn để lách qua khe Cổng Tràm Đôi!"
+
+Bạn buộc chặt dây la bàn vào cổ tay trái, gấp tấm hải đồ bỏ vào túi ngực áo kiểm lâm rồi bước xuống sạp xuồng vững dạ hơn hẳn.
 
 -> ben_xuong
 
+== kenh_mu_u
+Tiếng máy đuôi tôm giòn giã vang vọng rồi hạ xuống nhịp nổ trầm đều khi bạn giảm ga cho vỏ lãi luồn sâu vào lòng Kênh Mù U. Hai bên bờ không còn đất khô, chỉ thấy những bụi mù u, bình bát và điên điển trổ bông vàng rực rủ sát mặt nước đen nhánh. Từng bầy cá linh non giật mình trước ánh đèn mũi xuồng, quẫy lên lấp lánh như vảy bạc giữa đám rong đuôi chó.
+
+Đi chừng một cây số đường nước, dòng kênh mở ra một vùng trũng sương giăng mờ mịt. Bên rìa trái hiện lên bóng Chòi canh lửa rừng bỏ hoang nghiêng mình bên lùm sậy cao. Phía bờ phải thấp thoáng mái tôn gỉ của Trạm bơm thủy lợi cũ, và cách đó không xa dưới tán cây gáo cổ thụ có mũi một chiếc xuồng tuần tra màu xanh rêu đang chìm lập lờ đầy bất thường! Xa hơn về phía trước là Ngã ba Rạch Cỏ dẫn vào vùng lõi.
+
+Pin Đèn Pha: {pin_den}% | Bản Lĩnh Đi Rừng: {tinh_than}.
+
+* Cặp xuồng vào thang gỗ leo lên kiểm tra Chòi canh bỏ hoang -> choi_canh_bo_hoang
+* Lái vỏ lãi ghé sang bậc xi-măng của Trạm bơm cũ bên bờ phải -> tram_bom_cu
+* Cho xuồng áp sát tán cây gáo xem xét chiếc vỏ lãi tuần tra bị chìm -> vo_lai_chim
+* Tiến thẳng tới Ngã ba Rạch Cỏ hướng vào vùng lõi rừng tràm -> nga_ba_rach_co
+* Quay mũi xuồng trở ra Bến Trạm Ngoài -> ben_xuong
+
+== choi_canh_bo_hoang
+Bạn buộc dây mũi xuồng vào gốc gáo nước rồi dẫm lên những bậc thang gỗ sao trơn rêu leo lên sàn Chòi canh bỏ hoang cao sáu thước. Một con cú lợn trắng đậu trên xà ngang giật mình vỗ cánh bay vút ra màn sương đêm với tiếng kêu khàn lạnh gáy.
+
+Sàn chòi cũ cọt kẹt dưới gót ủng cao su nhưng khung kèo gỗ tràm bên trên vẫn còn vững chãi. Giữa chòi, một cuộn dây thừng lớn dùng kéo vật tư năm xưa vẫn treo trên cọc vách tránh ẩm, ngay bên cạnh chiếc hộp sắt đựng sổ trực tần số vô tuyến của hạt kiểm lâm cũ.
+
+* [1 lần] Thu hồi cuộn dây thừng gai và đọc mảnh tin tần số trong hộp sắt ~ +day_thung_gai; +tan_so_kiem_lam -> luc_choi_canh
+* Leo thang gỗ xuống lại vỏ lãi trên Kênh Mù U -> kenh_mu_u
+
+== luc_choi_canh
+Bạn nhấc Cuộn dây thừng gai bện đôi nặng trịch khỏi cọc gỗ: sợi dây dài hai mươi sải từng ngâm kỹ trong nhựa vỏ tràm nên không hề mục nát, xoắn thử trên tay vẫn căng đét và dẻo dai lạ thường.
+
+Cạy nắp chiếc hộp sắt gắn vách chòi, bạn thấy tờ thông báo kỹ thuật bọc nhựa ép kín vẫn còn đọc rõ từng chữ:
+"Quy ước liên lạc mùa mưa bão vùng Đồng Lâm: Khi rơ-le chính bị sét đánh hoặc nhiễu âm tần, các trạm vùng lõi có thể đấu qua đường cáp đồng trục ngầm để phát gọi tàu cơ động của Hạt Kiểm Lâm trên tần số khẩn cấp 164.5 MHz!"
+
+Một đầu mối sống còn nếu bộ đàm chính ở Trạm Số 4 đã gặp sự cố! Bạn ghi nhớ tần số 164.5 MHz rồi quẩy cuộn dây thừng xuống xuồng.
+
+-> choi_canh_bo_hoang
+
+== tram_bom_cu
+Ngôi nhà gạch nhỏ của Trạm bơm cũ được xây trên nền cừ tràm từ thuở khai hoang dẫn nước rửa phèn, nay đã ngừng chạy máy dầu nhưng vẫn được đội bảo vệ rừng tận dụng đặt tấm quang năng nạp điện trung chuyển. Nước lũ mấp mé bậc thềm xi-măng, tiếng ếch nhái uôm uôm vang rền dưới gầm cống đóng rêu.
+
+{da_sac_tram_bom: Bộ tụ nạp năng lượng mặt trời trên vách gạch đã san hết lượng điện tích trữ ban chiều sang đèn pha của bạn, chỉ còn đèn báo đỏ nhấp nháy yếu ớt.|Trên vách tường khô ráo bên trong cửa sắt khép hờ, đèn báo của bộ lưu điện tấm pin mặt trời vẫn sáng xanh — báo hiệu còn dư nguồn điện tích trữ từ nắng chiều chưa ai dùng tới, bên cạnh kệ sắt có bỏ sót một chiếc kìm kỹ thuật lớn!}
+
+* [1 lần] Lấy chiếc kìm cách điện và cắm dây nạp bổ sung điện cho đèn pha mũi xuồng! ~ +kim_cach_dien; da_sac_tram_bom = true; pin_den = min(100, pin_den + 15) -> thu_do_tram_bom
+* Rời bậc thềm Trạm bơm cũ quay ra luồng Kênh Mù U -> kenh_mu_u
+
+== thu_do_tram_bom
+Bạn cầm chiếc Kìm cắt cáp bọc cao su cách điện dày cộp bỏ vào túi đồ nghề: lưỡi thép hợp kim sắc bén vừa cắt được cáp cứng vừa cách điện an toàn nơi ẩm ướt.
+
+Ngay sau đó, bạn kéo dây dẫn từ bộ lưu điện quang năng trên vách kẹp vào cực bình đèn pha mũi xuồng. Kim đồng hồ dòng nạp nhích đều suốt mười phút, nâng dung lượng Pin Đèn Pha của bạn lên mức {pin_den}%! Giữa đêm đen sắp nổi giông lớn, từng phần trăm ánh sáng đều quý như vàng.
+
+-> tram_bom_cu
+
+== vo_lai_chim
+Bạn giảm hết ga, dùng dầm gỗ bơi xuồng áp sát gốc cây gáo cổ thụ rủ rễ chùm xuống mặt kênh. Nằm nghiêng ngửa giữa đám bèo tai tượng là chiếc vỏ lãi composite mang số hiệu tuần tra của kỹ thuật viên Minh — thân xuồng ngập ba phần tư dưới nước vì chân vịt quấn chặt vào một sợi dây cáp thép bẫy luồng giăng ngầm ngang lạch hẹp!
+
+Sợi cáp thép nham nhở gai sắt vẫn đang căng như dây đàn sát dưới mặt nước vài phân; nếu thò tay trần kéo bừa mà không cắt bỏ cáp trước, vỏ xuồng của bạn cũng sẽ bị xé rách ngay tức khắc! Trong khoang mũi chiếc xuồng chìm vẫn nổi lập lờ một hộp nhựa cam khóa kín khí.
+
+* [1 lần] {kim_cach_dien ? Cần vật phẩm: Kìm cắt cáp bọc cao su cách điện} Dùng kìm cắt đứt sợi cáp thép bẫy ngầm, trục vớt hộp chống ẩm trên chiếc xuồng chìm! ~ +ac_quy_kho; +dau_vet_nhom_trom; tinh_than = min(10, tinh_than + 1) -> truc_vot_vo_lai
+* Lùi xuồng cẩn thận trở ra giữa lòng Kênh Mù U -> kenh_mu_u
+
+== truc_vot_vo_lai
+Bạn tì chắc đầu gối lên be xuồng, luồn mũi Kìm cắt cáp bọc cao su cách điện xuống làn nước lạnh và bóp mạnh hết lực tay! Một tiếng phựt khô khốc vang lên — sợi cáp thép bẫy luồng đứt đôi, chìm nghỉm xuống bùn sâu không còn gây hại cho bất kỳ con xuồng nào nữa.
+
+Mở chiếc hộp nhựa cam vớt từ khoang mũi xuồng Minh, bạn mừng rỡ thấy bên trong vẫn khô ráo một chiếc Bình ắc-quy khô dự phòng 12V còn nguyên niêm chì! Và mắc ngay kẽ rễ gáo cạnh đó là một vỏ thùng nhựa đen in ký hiệu tia chớp của nhóm khai thác lậu Hắc Giang, nồng mùi khét của mạch phát xung âm công suất lớn!
+
+Tim bạn đập dồn: Trạm Số 4 mất liên lạc không phải vì tai nạn thời tiết! Toán săn trộm dược liệu quý Hắc Giang đã lẻn vào vùng lõi chiều nay, giăng cáp đánh chìm xuồng tuần tra phụ của Minh để cắt đứt đường cầu cứu!
+
+-> vo_lai_chim
+
 == nga_ba_rach_co
-Chiếc xuồng rẽ sóng lướt vào vùng rừng tràm rậm rạp, vòm lá đan kín trên đầu che khuất ánh trăng non. Trước mũi xuồng hiện ra ba nhánh kênh đan chéo nhau giữa màn sương ẩm và hàng ngàn đốm đom đóm lập lòe.
+Vượt qua khúc quanh cuối Kênh Mù U, chiếc vỏ lãi trôi vào Ngã ba Rạch Cỏ — nơi ba nhánh lạch đen thẫm đan chéo nhau dưới tán tràm cổ thụ ken dày che khuất ánh sao. Hàng ngàn con đom đóm mùa nước nổi đậu kín các bụi trâm bầu hai bên bờ, chớp tắt đồng loạt theo từng nhịp thở của rừng già vừa huyền hoặc vừa rợn ngợp.
 
-Gần một gốc tràm nghiêng bên bờ phải có chiếc xuồng gỗ cũ của trạm tuần tra bị bỏ lại, trên mũi xuồng còn vắt một cuộn dây thừng gai lớn. Pin đèn pha hiện tại: {pin_den}%.
+Nhánh bên trái là luồng Rạch Sâu thoáng rộng nhưng phảng phất mùi bèo lục bình tích tụ nồng đặc. Phía Đông Bắc chếch bên phải là vách sậy rậm rạp tưởng chừng bít lối, chỉ thấp thoáng hai thân tràm đại thụ vươn cao như hai cột cổng tự nhiên giữa màn sương trắng.
 
-* [1 lần] Ghé sát gốc tràm thu hồi cuộn dây thừng gai lên xuồng ~ +day_thung_gai -> lay_day_thung
-* {la_ban_dong and ban_do_luong_nuoc ? Cần: La bàn chống nước + Sơ đồ luồng lạch} Định vị đúng hướng Đông Bắc trên la bàn, lách xuồng qua khe Cổng Tràm Đôi! ~ pin_den -= 10 -> dam_da_lien
-* Chèo đại theo nhánh Rạch Sâu rộng rãi bên tay trái ~ pin_den -= 25 -> mac_ket_luc_binh
-* Quay ngược về Bến Trạm Ngoài kiểm tra lại tủ đồ cứu hộ ~ pin_den -= 5 -> ben_xuong
+Pin Đèn Pha: {pin_den}% | Bản Lĩnh Đi Rừng: {tinh_than}.
 
-== lay_day_thung
-Bạn quấn gọn cuộn dây thừng gai dài hai mươi thước đặt lên sạp xuồng. Giữa vùng đầm lầy mùa nước nổi, một sợi dây chắc chắn đôi khi quý hơn cả mái chèo.
-
--> nga_ba_rach_co
+* [1 lần] {not da_mo_luong_tram and la_ban_dong and ban_do_luong_nuoc ? Cần: La bàn chống nước + Hải đồ luồng lạch kênh Mù U} So kim la bàn đúng góc Đông Bắc theo hải đồ, bật đèn rẽ sậy mở luồng qua Cổng Tràm Đôi! ~ da_mo_luong_tram = true; pin_den = max(0, pin_den - 10) -> cong_tram_doi
+* {da_mo_luong_tram} Theo dấu rẽ sậy đã mở sẵn, cho vỏ lãi lướt êm qua khe Cổng Tràm Đôi -> cong_tram_doi
+* [1 lần] {not da_mo_luong_tram} Không cần bản đồ, phóng đại theo nhánh Rạch Sâu rộng rãi bên trái để tìm đường vào vùng lõi! ~ da_mo_luong_tram = true; pin_den = max(0, pin_den - 35) -> mac_ket_luc_binh
+* Quay mũi xuồng lùi về đoạn giữa Kênh Mù U -> kenh_mu_u
+* {pin_den <= 0} Đèn pha mũi xuồng tắt phụt giữa màn đêm đặc quánh... -> het_pin_giua_rung
 
 == mac_ket_luc_binh
-Xuồng lao sâu vào nhánh Rạch Sâu được chừng nửa cây số thì hàng vạn khóm lục bình dày đặc theo con nước triều dồn ứ lại, quấn chặt chân vịt máy! Bạn phải vất vả bật đèn pha công suất cao và dùng sào chống mở lối vòng suốt gần một giờ mới thoát sang được vùng đầm lõi.
+Thấy mặt nước Rạch Sâu rộng thênh thang, bạn vặn ga lao sâu vào chừng nửa cây số thì con nước xoáy bỗng đổi chiều! Từ các lung Bàu Sậy hai bên, hàng vạn khóm lục bình bị gió chướng dồn ép ập ra khóa cứng trước mũi lẫn sau lái như một tấm thảm xanh khổng lồ!
+
+Rễ lục bình quấn cứng chân vịt làm máy đuôi tôm tắt lịm. Giữa bầy muỗi rừng đặc kịt, bạn buộc phải bật đèn pha công suất cao nhất suốt hơn một giờ, dùng dầm băm từng mảng bèo và chống sào rã rời hai vai mới lách qua một con lạch ngách sang được phía bên kia khe Cổng Tràm Đôi! Pin Đèn Pha sụt mạnh chỉ còn {pin_den}%!
+
+-> {pin_den <= 0} het_pin_giua_rung
+-> dam_da_lien
+
+== cong_tram_doi
+HỒI II: CỔNG TRÀM ĐÔI, ĐẦM DẠ LIÊN & DẤU VẾT BĂNG SĂN TRỘM
+
+Kim dạ quang của La bàn từ tính chống nước chỉ chuẩn xác góc 42 độ Đông Bắc bất chấp nhiễu từ dưới tầng bùn phèn. Bạn gạt rèm cỏ năng rủ kín, nghiêng be vỏ lãi lách vừa khít qua khe nước hẹp giữa hai gốc tràm cổ thụ ba người ôm — Cổng Tràm Đôi huyền thoại của rừng Đồng Lâm!
+
+Không một cọng lục bình nào lọt nổi qua hàng rễ chắn tự nhiên ấy; mặt nước dưới lườn xuồng êm ả và trong vắt lạ thường. Phía trước mũi xuồng, sương mù bỗng bừng lên ánh sáng xanh ngọc bích dịu dàng như cả dải ngân hà vừa rơi xuống lòng rừng ngập nước...
 
 -> {pin_den <= 0} het_pin_giua_rung
 -> dam_da_lien
 
 == dam_da_lien
-Thoát khỏi khe Cổng Tràm Đôi, một khung cảnh kỳ ảo hiện ra trước mắt bạn: giữa đầm nước tĩnh lặng như gương, hàng trăm đóa hoa sen rừng cánh tím viền ánh lân tinh xanh ngọc đang từ từ bung nở trong bóng đêm — loài "Dạ Liên" hiếm gặp chỉ nở mỗi năm một đêm khi nước đầu nguồn đổ về!
+Thoát khỏi vòm lá Cổng Tràm Đôi, bạn nín thở trước cảnh tượng kỳ vĩ hiếm thấy trong đời kiểm lâm: giữa đầm nước rộng hàng mẫu phẳng lặng như gương đen, hàng trăm đóa sen rừng cánh tím thẫm viền gân lân tinh xanh ngọc đang từ từ bung nở trong sương đêm — loài Dạ Liên cực hiếm của vùng trũng Đồng Tháp Mười chỉ nở đúng một đêm duy nhất trong năm khi đỉnh lũ tràn về!
 
-Bên rìa đầm là nhà sàn gỗ của Trạm Nghiên cứu số 4, cửa khép hờ không bóng người, nhịp cầu ván nối từ nhà sàn sang Tháp Quan Sát Chòi Cao cách đó ba mươi thước đã bị một thân cây đổ đánh gãy đôi!
+Quanh rìa Đầm Dạ Liên hiện ra năm điểm trọng yếu: giữa đầm là chiếc Bè thực vật nổi neo phao tre; sát mép nước bên trái là cột gỗ gắn Hộp cáp thông tin ngập nước; trên rặng cừ tràm phía Bắc là nhà sàn Trạm gác Lâm Sinh Số 4 nối với Lán tiêu bản; nhô lên ở góc Tây là mô đất cao Gò Bạch Hạc rậm rạp rễ cổ thụ; và bắc từ trạm sang chân Tháp Quan Sát Chòi Cao là cây Cầu treo dây văng đã gãy sập nhịp giữa!
 
-* Cập xuồng lên sàn gỗ Trạm Nghiên cứu số 4 kiểm tra bên trong ~ pin_den -= 5 -> tram_so_bon
-* [1 lần] Lái xuồng áp sát khóm hoa Dạ Liên thu một ống phấn hoa phát sáng đặt sẵn trên phao tiêu khảo sát ~ +mau_phan_hoa -> thu_phan_hoa
-* Tiến thẳng lại chân Tháp Quan Sát Chòi Cao bên kia nhịp cầu gãy ~ pin_den -= 5 -> chan_thap_cao
+Pin Đèn Pha: {pin_den}% | Bản Lĩnh Đi Rừng: {tinh_than}.
 
-== thu_phan_hoa
-Trên chiếc phao khảo sát neo cạnh khóm Dạ Liên lớn nhất đã gắn sẵn ống thủy tinh thu phấn hoa phát sáng kèm nhãn ghi chú: "Tinh dầu phấn Dạ Liên tỏa mùi hương tự nhiên khiến loài ong bầu rừng tránh xa mà không làm hại chúng!"
+* Chèo xuồng ra giữa đầm kiểm tra chiếc Bè thực vật nổi -> be_thuc_vat_noi
+* Áp mạn xuồng vào cột gỗ kiểm tra Hộp cáp thông tin ngập nước -> hop_cap_ngap_nuoc
+* Cập cầu thang gỗ bước lên nhà sàn Trạm gác Lâm Sinh Số 4 -> tram_lam_sinh_so_bon
+* Lái xuồng vòng sang mô đất cao Gò Bạch Hạc phía Tây đầm -> go_bach_hac
+* Tiến tới nhịp Cầu treo dây văng bị gãy dẫn sang Tháp Quan Sát -> cau_treo_gay_nhip
+* Lùi xuồng qua khe Cổng Tràm Đôi trở về Ngã ba Rạch Cỏ -> nga_ba_rach_co
+* {pin_den <= 0} Đèn pha chớp tắt lần cuối giữa mặt đầm tối thẫm... -> het_pin_giua_rung
 
-Bạn cất cẩn thận ống nghiệm phát ánh xanh dịu vào túi áo ngực.
+== be_thuc_vat_noi
+Bạn khua nhẹ mái dầm để không làm rách những tán lá tròn phát sáng trên mặt nước, đưa mũi xuồng cặp sát chiếc Bè thực vật nổi kết bằng lồ ô khô. Trên mặt bè, máy đo sóng âm sinh học của đoàn khảo sát đã bị kẻ nào dùng vật cứng đập nát màn hình, nhưng chiếc lồng kính thu mẫu tự động đặt khuất sau khóm Dạ Liên chúa giữa đầm may mắn vẫn còn nguyên vẹn!
 
--> dam_da_lien
+Bên trong lồng kính là một ống thủy tinh chứa làn bụi phấn lấp lánh như đom đóm biển đang tỏa hương thanh khiết dịu mát.
 
-== tram_so_bon
-Bên trong nhà sàn Trạm số 4 đồ đạc vẫn ngăn nắp, nước lũ đã bắt đầu mấp mé chạm mặt ván sàn! Trên bàn làm việc là cuốn Sổ tay Thực vật học của Thảo mở sẵn bên cạnh chiếc máy phát bộ đàm bị chập mạch cháy khét, cùng một bình ắc-quy sạc dự phòng còn điện.
+* [1 lần] Mở lồng kính thu hồi Ống tinh phấn hoa Dạ Liên và đọc thẻ ghi chú sinh học ~ +ong_phan_da_lien; pin_den = max(0, pin_den - 5) -> thu_ong_phan_hoa
+* Đẩy xuồng rời bè nổi trở lại trung tâm Đầm Dạ Liên -> dam_da_lien
 
-* [1 lần] Đọc cuốn sổ tay của Thảo và cắm sạc bổ sung pin cho đèn pha xuồng! ~ +so_tay_thuc_vat; pin_den = min(100, pin_den + 30) -> doc_so_va_sac_pin
-* Trở ra xuồng trên Đầm Dạ Liên -> dam_da_lien
+== thu_ong_phan_hoa
+Dưới ánh đèn rọi gần, bạn khóa chặt nút bần của Ống tinh phấn hoa Dạ Liên rồi đọc mảnh nhãn nhựa chống nước do Thảo viết tay buộc ở cổ ống:
 
-== doc_so_va_sac_pin
-Trong lúc nạp thêm điện cho đèn pha xuồng lên mức {pin_den}%, bạn đọc nhanh những dòng chữ viết vội lúc chiều tối của Thảo:
+"Ghi chú khảo sát 17h30: Phấn hoa Dạ Liên đêm đầu mùa tiết ra hợp chất hương tự nhiên có tác dụng trấn tĩnh thần kinh loài ong mật rừng khổng lồ sống trên ngọn tràm cổ. Khi ngửi thấy làn phấn sáng này, đàn ong hung dữ nhất cũng dịu lại và bay tản lên vòm lá cao mà tuyệt đối không bị tổn hại!"
 
-"Bộ đàm chập điện phát xung âm tần làm đàn ong rừng khổng lồ trên tán tràm bị kích động vây quanh cầu thang dưới chân Tháp Quan Sát! Mình và Minh đã rút lên cabin đỉnh Tháp Chòi Cao an toàn nhưng cầu gỗ nối sang nhà trạm vừa bị cây khô gãy đè sập. Ai tới cứu xin nhớ dùng hương phấn hoa Dạ Liên để làm dịu đàn ong dưới chân tháp trước khi leo lên!"
+Bạn cất ống nghiệm phát ánh xanh dịu vào ngăn áo ngực có lót bông mềm.
 
-Hai nhà nghiên cứu vẫn bình an trên đỉnh tháp cao ngay phía bên kia đầm!
+-> {pin_den <= 0} het_pin_giua_rung
+-> be_thuc_vat_noi
 
--> tram_so_bon
+== hop_cap_ngap_nuoc
+Bên rìa trái mặt đầm, trụ gỗ sao treo Hộp cáp thông tin ngập nước — điểm trung chuyển đường dây đồng trục nối ăng-ten Trạm Số 4 với tháp phát rìa rừng — nay đã bị nước lũ dâng mấp mé sát đáy hộp sắt!
 
-== chan_thap_cao
-Bạn đưa xuồng tới dưới chân Tháp Quan Sát Chòi Cao bằng khung gỗ sao cao mười lăm thước. Từ cabin kính trên đỉnh tháp, hai ánh đèn nhỏ vẫy rối rít báo hiệu Thảo và Minh đang ở trên đó!
+{da_noi_cap_ngam: Hộp chuyển tiếp cáp đồng trục đã được bạn nâng cao lên chạc cây khô ráo, đấu nối kín điện với Bình ắc-quy khô dự phòng và sáng đèn xanh đều đặn.|Cửa hộp sắt bị cạy bung; lõi dây cáp đồng trục bên trong bị cắt đứt nham nhở đang rỉ tia lửa điện lách tách khi sóng nước táp lên, còn bộ nguồn nuôi rơ-le đã bị tháo vứt xuống bùn!}
 
-Tuy nhiên, nước lũ dâng nhanh chảy xiết quanh chân cột tháp khiến xuồng không thể neo đậu vững nếu không có dây chằng, còn ngay tầng thang sắt đầu tiên là một tổ ong rừng lớn đang bay vần vũ cảnh giác. Pin đèn pha của bạn còn {pin_den}%.
+* [1 lần] {kim_cach_dien and ac_quy_kho ? Cần: Kìm cắt cáp cách điện + Bình ắc-quy khô dự phòng} Dùng kìm cách điện đấu nối lại cáp đồng trục, lắp Bình ắc-quy khô khôi phục mạch tin và sạc bù đèn xuồng! ~ da_noi_cap_ngam = true; +bang_ghi_am_vhf; pin_den = min(100, pin_den + 25); tinh_than = min(10, tinh_than + 1) -> dau_noi_cap_ngam
+* Rời trụ cáp quay ra mặt nước Đầm Dạ Liên -> dam_da_lien
 
-* {day_thung_gai and mau_phan_hoa and so_tay_thuc_vat ? Cần: Cuộn dây thừng gai + Ống phấn hoa Dạ Liên + Sổ tay của Thảo} Buộc dây thừng neo xuồng, mở ống hương Dạ Liên làm dịu đàn ong rồi đón hai nhà nghiên cứu xuống xuồng an toàn! -> giai_cuu_tron_ven
-* {day_thung_gai} Dùng dây thừng neo chặt xuồng vào cột tháp rồi bật đèn pha hết cỡ xông thẳng qua đàn ong leo lên giải cứu! -> giai_cuu_mao_hiem
-* Chưa đủ dụng cụ an toàn, quay lại Đầm Dạ Liên và Trạm số 4 tìm thêm đồ -> dam_da_lien
-* Nước dâng quá nhanh, đành buộc xuồng ngoài xa phát pháo sáng chờ trực thăng cứu hộ sáng mai -> cho_truc_thang
+== dau_noi_cap_ngam
+Nhờ lớp cán cao su dày của Kìm cắt cáp cách điện, bạn cắt bỏ đầu dây chập nước, tuốt lõi đồng đấu khớp lại qua cầu nối chống ẩm rồi treo cao hộp sắt lên chạc tràm cách mặt lũ hơn một thước. Tiếp đó, bạn lắp Bình ắc-quy khô dự phòng cấp nguồn nuôi bộ khuếch đại cáp ngầm đồng thời trích nhánh nạp nhanh sang đèn pha vỏ lãi — đẩy Pin Đèn Pha vọt lên {pin_den}%!
+
+Vừa đóng mạch, chiếc loa kiểm tra nhỏ trong hộp cáp rè lên rồi phát ra vòng lặp tín hiệu cầu cứu mà Thảo đã ghi vào đường dây nội bộ từ đỉnh tháp:
+"Alo... Trạm Số 4 gọi đất liền! Nhóm người lạ đi tắc ráng sắt đã phá bộ đàm chính... Minh bị trật cổ chân nặng lúc rút lên Tháp Quan Sát không thể tự bơi! Đỉnh triều hai mét lúc 0 giờ đêm sắp cuốn trôi lán trạm rồi... Xin hãy cứu chúng tôi!"
+
+Hai người họ vẫn còn sống trên đỉnh Tháp Quan Sát, nhưng Minh đang chấn thương chân và thời gian trước cơn giông đỉnh lũ nửa đêm đang đếm ngược từng phút!
+
+-> hop_cap_ngap_nuoc
+
+== tram_lam_sinh_so_bon
+Bạn buộc mũi xuồng vào lan can cầu thang, bước lên sàn gỗ Trạm gác Lâm Sinh Số 4. Nước lũ phù sa đã dâng sát dưới khe ván sàn chỉ còn cách vài đốt ngón tay, mỗi bước đi đều nghe tiếng nước óc ách lạnh toát.
+
+Phòng trực chính bị lục lọi tung tóe: ngăn tủ hồ sơ phân bố quần thể Dạ Liên gốc bị cạy khóa nhưng trống không, chứng tỏ Thảo và Minh đã kịp giấu dữ liệu trước khi bọn trộm ập lên! Trên bàn thông tin, máy bộ đàm sóng ngắn đã bị đập vỡ đèn công suất, nhưng dưới gầm bàn vẫn còn tay cầm phát sóng VHF dự phòng nối thẳng ra đường cáp đồng trục ngoài đầm! Phía sau phòng trực là hành lang ván dẫn sang Lán tiêu bản thực vật.
+
+{da_bat_song_vhf: Đèn xanh trên tay cầm VHF dự phòng nhấp nháy báo đội tàu cơ động Hạt Kiểm Lâm đã nhận rõ tọa độ ứng cứu trên kênh 164.5 MHz!|Tay cầm VHF dự phòng hiện tối đèn vì cần đường cáp ngoài đầm thông mạch và phải chỉnh đúng tần số trực chiến khẩn cấp.}
+
+* [1 lần] {tan_so_kiem_lam and da_noi_cap_ngam ? Cần: Mã tần số 164.5 MHz + Đã đấu nối Hộp cáp ngập nước} Xoay tay cầm VHF về tần số 164.5 MHz, báo động khẩn cấp cho biên đội tàu kiểm lâm cơ động! ~ da_bat_song_vhf = true; tinh_than = min(10, tinh_than + 2) -> kiem_tra_bo_dam_tram
+* Đi dọc hành lang ván sau nhà trạm sang Lán tiêu bản thực vật -> lan_tieu_ban
+* Bước xuống cầu thang trở ra xuồng trên Đầm Dạ Liên -> dam_da_lien
+
+== kiem_tra_bo_dam_tram
+Bạn gạt công tắc sang đường cáp đồng trục vừa khôi phục ngoài đầm, xoay núm tinh chỉnh trên tay cầm VHF khớp vạch 164.5 MHz rồi bóp cò báo cáo tọa độ Đầm Dạ Liên cùng hành tung nhóm săn trộm Hắc Giang!
+
+Ba giây nghẹt thở trôi qua... rồi loa tay cầm bật vang giọng nói rắn rỏi của Hạt trưởng Kiểm lâm Đồng Lâm:
+"Biên đội tàu tuần tra cao tốc nghe rõ đồng chí Nam! Chúng tôi đang xuất phát từ cống Gò Tháp, sẽ khóa chặt cửa xả vòng ngoài đón lõng bọn Hắc Giang ngay trong đêm! Cậu ráng tiếp cận Tháp Quan Sát đưa Thảo và Minh rời vùng xoáy đỉnh lũ trước 0 giờ nhé!"
+
+Bản Lĩnh Đi Rừng của bạn tăng lên mức {tinh_than} — bạn không còn đơn độc giữa đại ngàn ngập nước nữa!
+
+-> tram_lam_sinh_so_bon
+
+== lan_tieu_ban
+Qua cầu ván hẹp sau lưng nhà trạm, bạn bước vào Lán tiêu bản thực vật — nơi hong khô và phân loại hàng trăm mẫu lá tràm gió, hoàng đầu ấn, nhĩ cán vàng của khu dự trữ Đồng Lâm. Mùi thảo mộc khô thơm dịu quyện với mùi dầu máy từ chiếc máy phát điện quay tay đặt góc bàn.
+
+Dưới khung cửa sổ chớp, cuốn sổ bìa vải xanh của Thảo mở toang trang cuối, kẹp bên trong là tờ giấy can vẽ chì chi tiết của Minh!
+
+* [1 lần] Đọc sổ tay của Thảo, thu tờ phác thảo của Minh và quay máy phát tay nạp thêm điện cho đèn pha! ~ +so_tay_thuc_vat; +so_do_re_ngam; pin_den = min(100, pin_den + 15) -> doc_so_tay_thao
+* Quay trở lại phòng trực Trạm gác Lâm Sinh Số 4 -> tram_lam_sinh_so_bon
+
+== doc_so_tay_thao
+Vừa quay củ phát tay nạp bổ sung Pin Đèn Pha lên {pin_den}%, bạn vừa đọc nhanh những dòng chữ viết vội lúc chạng vạng trong Sổ tay thực vật của Thảo:
+
+"18h10: Toán săn trộm đi tắc ráng sắt dùng máy phát xung âm tần cao phá cảm biến đầm sen, vô tình làm tổ ong mật rừng khổng lồ trên ngọn tràm đại thụ nổi giận bay vây kín chân cầu thang Tháp Quan Sát! Bọn trộm sợ ong đốt đã phải lùi tạm ra rìa đầm chờ mưa xuống..."
+
+"Minh đã nhanh trí lặn giấu Hộp đen chứa củ giống gốc Dạ Liên và thẻ nhớ bẫy ảnh chụp rõ mặt bọn Hắc Giang vào hốc rễ ngầm dưới Gò Bạch Hạc trước khi trật chân lúc leo cùng mình lên cabin Tháp Quan Sát! Ai tới cứu xin nhớ lấy ống tinh phấn hoa Dạ Liên ngoài bè nổi mở ra để làm dịu đàn ong dưới chân tháp!"
+
+Kẹp sau trang sổ là Bản phác thảo Hốc Rễ Gò Bạch Hạc của Minh vẽ rõ lối luồn xuồng qua ba vòm rễ tràm hình chữ V tới hốc đá khô giấu hộp dữ liệu!
+
+-> lan_tieu_ban
+
+== go_bach_hac
+Bạn chèo vỏ lãi sang phía Tây đầm, nơi mô đất phù sa cổ mang tên Gò Bạch Hạc nhô khỏi mặt nước lũ như lưng một con rùa khổng lồ. Trên đỉnh vòm tràm trăm tuổi, hàng chục cánh cò trắng và vạc sương đậu co ro tránh gió đêm, cất tiếng kêu khàn đục mỗi khi chớp giông lóe sáng phía chân trời.
+
+Ngay dưới chân gò bị nước lũ xói hàm ếch, bộ rễ tràm cổ thụ to như những thân trăn lớn đan quấn vào nhau tạo thành miệng một vòm hang nước nửa nổi nửa chìm sâu hun hút dẫn vào lòng gò — Hốc Rễ Cổ Thụ Ngầm!
+
+* Lách mũi vỏ lãi tiến vào cửa Hốc Rễ Cổ Thụ Ngầm dưới chân gò -> hang_re_ngam
+* Chèo xuồng quay trở lại mặt nước rộng Đầm Dạ Liên -> dam_da_lien
+
+== hang_re_ngam
+HỒI III: HANG RỄ CỔ THỤ, NHỊP CẦU GÃY & ĐÀN ONG RỪNG
+
+Chiếc vỏ lãi trôi lọt qua vòm rễ khổng lồ vào lòng Hốc Rễ Cổ Thụ Ngầm. Không gian bên trong đặc quánh hơi ẩm mát lạnh và mùi rêu cổ kính; hàng ngàn chùm rễ tơ màu đỏ đồng rủ chạm mặt nước đen thẫm, phản chiếu ánh đèn thành một mê cung vòm cột kỳ bí dưới đáy gò.
+
+{hop_du_lieu_sinh_thai: Bạn đã thu hồi an toàn chiếc Hộp đen mẫu gen và thẻ nhớ bẫy ảnh từ hốc rễ chữ V sâu trong lòng gò!|Trước mắt bạn là ba ngách rễ ngầm tối om giống hệt nhau với gai trinh nữ nước mọc chằng chịt — rẽ sai hướng trong bóng tối rất dễ mắc kẹt và hao kiệt pin đèn pha!}
+
+Pin Đèn Pha: {pin_den}% | Bản Lĩnh Đi Rừng: {tinh_than}.
+
+* [1 lần] {so_do_re_ngam and pin_den >= 30 ? Cần: Bản phác thảo Hốc Rễ Gò Bạch Hạc + Pin Đèn Pha >= 30%} Đối chiếu sơ đồ ba vòm rễ chữ V của Minh, rọi đèn luồn tới hốc khô thu hồi Hộp dữ liệu sinh thái! ~ +hop_du_lieu_sinh_thai; pin_den = max(0, pin_den - 15); tinh_than = min(10, tinh_than + 2) -> tham_hiem_hang_re
+* [1 lần] {not so_do_re_ngam and not hop_du_lieu_sinh_thai} Chưa có sơ đồ nhưng liều bật đèn mò mẫm từng ngách rễ tối để tìm kiếm thử! ~ pin_den = max(0, pin_den - 25) -> bay_den_trong_hang
+* Đẩy sào lùi xuồng ra lại bờ Gò Bạch Hạc -> go_bach_hac
+* {pin_den <= 0} Ánh đèn pha tắt lịm giữa vòm rễ ngầm tối đen... -> het_pin_giua_rung
+
+== tham_hiem_hang_re
+Chiếu đèn pha theo đúng ký hiệu "Rẽ trái ở chùm rễ đôi — cúi đầu qua vòm chữ V thứ ba" trên bản phác thảo của Minh, bạn nằm rạp xuống sạp xuồng để vỏ lãi trôi êm qua khe rễ hẹp chưa đầy một thước hai!
+
+Trên bệ đất sét cao ráo ở cuối vòm hang, chiếc Hộp đen mẫu gen và thẻ bẫy ảnh sơn cam phản quang nằm nguyên vẹn! Mở chốt kiểm tra nhanh: ba củ giống gốc Dạ Liên vẫn tươi nguyên trong lớp rêu ẩm cùng chiếc thẻ nhớ ghi rõ mặt và biển số chiếc tắc ráng sắt của băng Hắc Giang! Bạn đeo chéo hộp ngang vai rồi lùi xuồng trở ra.
+
+-> {pin_den <= 0} het_pin_giua_rung
+-> hang_re_ngam
+
+== bay_den_trong_hang
+Không nắm rõ nhánh rễ ngầm trăm tuổi, bạn rẽ bừa vào ngách phải và lập tức vướng vào bụi gai trinh nữ nước đan kín như lưới! Đàn dơi quạ trên vòm đất giật mình túa ra vỗ cánh loạn xạ trước đèn pha khiến bạn phải bật sáng tối đa và chống sào lùi từng tấc suốt nửa giờ mới thoát ra cửa hang tay trắng, Pin Đèn Pha tụt còn {pin_den}%!
+
+-> {pin_den <= 0} het_pin_giua_rung
+-> hang_re_ngam
+
+== cau_treo_gay_nhip
+Bạn đưa vỏ lãi tới eo nước hẹp ngăn cách nhà sàn Trạm Số 4 với gò cọc của Tháp Quan Sát. Phía trên đầu, cây Cầu treo dây văng bằng ván sao dài ba mươi thước đã bị một thân tràm khô gãy đổ đánh sập đôi nhịp giữa!
+
+Thân cây đổ chắn nửa lòng lạch khiến nước lũ dồn qua eo cầu cuộn xoáy sủi bọt trắng xóa chảy xiết như thác nhỏ! Nếu không giăng dây thừng cố định ngang hai trụ cầu để ghì mũi xuồng giữ thăng bằng, việc vượt thẳng qua xoáy nước này trong đêm tối sẽ cực kỳ nguy hiểm và hao tổn pin đèn!
+
+{da_bac_cau_day: Cuộn dây thừng gai bện đôi đã được khóa căng nối hai trụ cầu gãy, tạo thành đường dây vịn tay vững chắc vượt qua dòng nước xiết!|Hai đầu cáp cũ của nhịp cầu gãy đung đưa trơ trọi trên mặt dòng xoáy đục ngầu.}
+
+Pin Đèn Pha: {pin_den}%.
+
+* [1 lần] {day_thung_gai ? Cần vật phẩm: Cuộn dây thừng gai bện đôi} Tung thòng lọng dây thừng gai khóa hai đầu trụ cầu, giăng dây dẫn hướng an toàn qua eo nước xoáy! ~ da_bac_cau_day = true; tinh_than = min(10, tinh_than + 1) -> bac_day_vuot_cau
+* {da_bac_cau_day} Nắm dọc sợi dây thừng gai dẫn hướng, đưa vỏ lãi lướt êm sang Chân Tháp Quan Sát -> chan_thap_quan_sat
+* [1 lần] {not da_bac_cau_day} Không có dây giăng trụ, rú hết ga máy đuôi tôm và bật pha tối đa xông thẳng qua xoáy nước cầu gãy! ~ da_bac_cau_day = true; pin_den = max(0, pin_den - 20) -> luong_nuoc_xoay
+* Quay mũi xuồng trở lại vùng nước tĩnh Đầm Dạ Liên -> dam_da_lien
+* {pin_den <= 0} Đèn pha tắt phụt trước dòng nước xoáy gầm réo... -> het_pin_giua_rung
+
+== bac_day_vuot_cau
+Đứng vững trên mũi vỏ lãi như tay chèo lão luyện miền sông nước, bạn quăng vòng thòng lọng Cuộn dây thừng gai bện đôi bay vút qua eo nước, ngoắc chuẩn vào thanh dầm trụ cầu bên kia rồi siết nút thợ thuyền căng đét vào cọc trụ bên này!
+
+Sợi dây gai tẩm nhựa tràm vắt ngang trên mặt dòng xoáy như một đường tời cứu sinh kiên cố — giúp bạn đưa xuồng qua lại chân Tháp Quan Sát đón người bị thương mà không sợ lũ cuốn!
+
+-> cau_treo_gay_nhip
+
+== luong_nuoc_xoay
+Bạn nghiến răng vặn hết ga đẩy mũi vỏ lãi lao thẳng vào tâm xoáy dưới gầm cầu gãy! Sóng lũ quật ngang mạn làm nước tạt ướt sũng khoang xuồng; đèn pha va vào cành cây đổ chập chờn hao sụt điện năng xuống còn {pin_den}% trước khi bạn gượng giữ được tay lái vọt sang chân tháp!
+
+-> {pin_den <= 0} het_pin_giua_rung
+-> chan_thap_quan_sat
+
+== chan_thap_quan_sat
+Chiếc vỏ lãi cập dưới bốn trụ gỗ sao của Tháp Quan Sát Chòi Cao vươn thẳng mười tám thước lên trời đêm mưa bụi. Từ khung kính cabin trên đỉnh tháp, hai bóng người vẫy rối rít ánh đèn báo hiệu đỏ xuống phía bạn — Thảo và Minh vẫn bình an trên đó!
+
+Thế nhưng ngay ở lồng thang sắt tầng thấp cách mặt lũ ba thước, một đàn ong mật rừng khổng lồ hàng vạn con — vẫn còn kích động bởi dư âm xung âm của bọn săn trộm — đang bu đặc quanh khung thang với tiếng vo ve rền rĩ đáng sợ!
+
+{da_xua_dan_ong: Nhờ làn hương lân tinh từ Ống tinh phấn hoa Dạ Liên, cả đàn ong rừng khổng lồ đã hiền hòa bay tản lên ngọn tràm cao, trả lại cầu thang sắt thông thoáng!|Nếu liều trèo qua tầng thang này mà không làm dịu đàn ong theo tập tính sinh thái, cả người leo lên lẫn người bị thương cõng xuống sẽ hứng chịu hàng chục mũi đốt nguy hiểm!}
+
+Pin Đèn Pha: {pin_den}% | Bản Lĩnh Đi Rừng: {tinh_than}.
+
+* [1 lần] {ong_phan_da_lien and so_tay_thuc_vat ? Cần: Ống tinh phấn hoa Dạ Liên + Sổ tay thực vật của Thảo} Mở nắp Ống tinh phấn hoa Dạ Liên đầu gió để hương hoa làm dịu đàn ong tản lên tán cây cao! ~ da_xua_dan_ong = true; tinh_than = min(10, tinh_than + 1) -> hoa_giai_dan_ong
+* {da_xua_dan_ong} Leo nhanh theo cầu thang sắt thông thoáng lên Cabin Đỉnh Tháp Quan Sát! -> dinh_thap_quan_sat
+* {not da_xua_dan_ong} Chưa có cách làm dịu đàn ong — trùm kín áo mưa kiểm lâm, liều mình xông thẳng qua bầy ong leo lên cứu người ngay! -> vuot_ong_mao_hiem
+* Lùi xuồng qua eo cầu về lại Đầm Dạ Liên tìm thêm dụng cụ và manh mối -> cau_treo_gay_nhip
+* Lũ dâng quá xiết — giữ khoảng cách an toàn dưới đầm, bắn pháo sáng trấn an hai người chờ tàu lớn tới sáng mai -> cho_cuu_ho_sang_mai
+
+== hoa_giai_dan_ong
+Theo đúng chỉ dẫn sinh thái trong sổ tay của Thảo, bạn hạ bớt độ chói đèn pha rồi đứng đầu chiều gió dưới chân tháp nhẹ nhàng mở nút bần Ống tinh phấn hoa Dạ Liên.
+
+Làn bụi phấn phát lân tinh xanh ngọc bay theo gió ấm lên khung thang sắt, tỏa hương thanh mát dịu hiền của đầm sen đêm mùa nước nổi. Tiếng vo ve giận dữ của hàng vạn con ong rừng hạ thấp dần rồi êm hẳn; chưa đầy hai phút sau, cả đàn ong trật tự bay vút lên tổ ấm trên ngọn tràm đại thụ mà không một con nào bị hại, nhường lại cầu thang sắt quang đãng cho bạn!
+
+-> chan_thap_quan_sat
+
+== dinh_thap_quan_sat
+Bạn leo hết năm tầng thang sắt và đẩy cửa sập bước vào Cabin Đỉnh Tháp Quan Sát. Nhà thực vật học Thảo mừng trào nước mắt nắm chặt tay áo kiểm lâm ướt sương của bạn, còn Minh đang ngồi tựa vách gỗ với cổ chân phải sưng tấy bó tạm bằng khăn rằn Nam Bộ.
+
+"Anh Nam! Biết ngay thế nào anh cũng tìm ra đường qua Cổng Tràm Đôi vào cứu tụi em mà!" Thảo nghẹn giọng nói nhanh khi ngoài khung kính, một tia chớp trắng xé đôi bầu trời đen kịt phía thượng nguồn Đồng Tháp Mười.
+
+* [1 lần] Dùng băng nẹp sơ cứu cố định cổ chân cho Minh và nghe Thảo chỉ hướng rình rập của bọn săn trộm ~ tinh_than = min(10, tinh_than + 1) -> so_cuu_tren_thap
+* Quan sát cơn giông đỉnh lũ vừa ập tới và triển khai kế hoạch rút khỏi tháp ngay lập tức! -> con_giong_nua_dem
+
+== so_cuu_tren_thap
+Bạn lấy cuộn băng thun trong túi y tế nẹp chắc khớp cổ chân bị trật cho Minh để cậu tì vai bạn leo thang xuống xuồng. Vừa phụ thắt nút băng, Thảo vừa chỉ qua ống nhòm đêm về rìa Đông Nam mặt đầm:
+
+"Anh nhìn kìa — chiếc tắc ráng vỏ sắt hai máy của bọn Hắc Giang vẫn phục ngoài rìa sậy! Chúng đợi đúng mưa giông nửa đêm dâng nước ngập hàng cọc bảo vệ để lao vào nhổ sạch quần thể Dạ Liên chúa. Nếu mình rút khéo qua luồng cạn Cổng Tràm Đôi, chiếc xuồng sắt nặng nề của chúng đuổi theo chắc chắn sẽ sa lầy!"
+
+-> dinh_thap_quan_sat
+
+== con_giong_nua_dem
+HỒI IV: CƠN GIÔNG ĐỈNH TRIỀU LÚC NỬA ĐÊM & SÁU NGẢ ĐỊNH MỆNH
+
+Đúng 23 giờ 45 phút, sấm nổ rền vang làm rung chuyển khung kính Tháp Quan Sát! Màn mưa trắng xóa từ thượng nguồn ập xuống rừng tràm Đồng Lâm ào ào như thác đổ, kéo theo đỉnh lũ hai thước nhấn chìm toàn bộ mặt sàn gỗ của Trạm gác Lâm Sinh Số 4 phía đối diện!
+
+Giữa màn mưa xối xả, từ rìa Đông Nam Đầm Dạ Liên bỗng quét tới luồng đèn cao áp trắng lóa cùng tiếng động cơ gầm rú: chiếc tắc ráng sắt của băng săn trộm Hắc Giang đã lao thẳng vào trung tâm đầm hoa phát sáng!
+
+Bạn điểm lại toàn bộ thế trận trước giờ phút đưa Thảo và Minh rời tháp:
+- Pin Đèn Pha mũi vỏ lãi: {pin_den}% | Bản Lĩnh Đi Rừng: {tinh_than}
+- Hộp đen mẫu gen Dạ Liên & Thẻ bẫy ảnh: {hop_du_lieu_sinh_thai: ĐÃ ĐEO CHẮC TRÊN VAI|CÒN NẰM TRONG HỐC RỄ}
+- Biên đội tàu Kiểm lâm cơ động (164.5 MHz): {da_bat_song_vhf: ĐANG ĐÓN LÕNG NGOÀI CỬA KÊNH|CHƯA BẮT ĐƯỢC LIÊN LẠC}
+
+* Dìu Minh và Thảo tụt xuống chiếc vỏ lãi dưới chân tháp, mở cuộc rút lui xuyên tâm bão đêm! -> duong_rut_trong_mua
+* Ngại mưa bão và xuồng bọn săn trộm đang áp sát — khóa chặt cabin đỉnh tháp cố thủ chờ trời sáng -> cho_cuu_ho_sang_mai
+
+== duong_rut_trong_mua
+Nhờ cầu thang đã sạch bóng ong dữ và sợi dây dẫn hướng giữ xuồng vững chãi, chỉ bốn phút sau bạn đã cõng Minh cùng Thảo đáp xuống sạp vỏ lãi an toàn! Tiếng máy tắc ráng sắt của nhóm Hắc Giang đã gầm rú cách sau lưng chưa đầy trăm thước; gã cầm lái phát hiện xuồng kiểm lâm liền rồ ga lao tới hòng ép chìm vỏ lãi bịt đầu mối!
+
+Mưa táp rát mặt giữa ngàn đóa Dạ Liên vẫn kiên cường phát sáng xanh ngọc trên sóng dữ. Tay bạn nắm chặt cần ga máy đuôi tôm trước ngả rẽ quyết định:
+
+* {hop_du_lieu_sinh_thai and da_bat_song_vhf and la_ban_dong and pin_den >= 50 ? Cần: Hộp dữ liệu gen + Đã gọi tàu Kiểm lâm 164.5 MHz + La bàn + Pin >= 50%} Quét đèn pha nhử chiếc tắc ráng sắt của bọn Hắc Giang lao vào bãi lục bình Rạch Sâu cho tàu Kiểm lâm khóa lưới bắt sống! -> cuoc_ruot_duoi_dam_sen
+* {la_ban_dong and pin_den >= 35} Hạ thấp đèn ngụy trang, nhìn kim la bàn lách vỏ lãi êm qua Cổng Tràm Đôi đưa Thảo và Minh thoát thẳng về bến an toàn! -> giai_cuu_an_toan
+* {hop_du_lieu_sinh_thai and not da_bat_song_vhf} Chưa gọi được tàu tiếp viện khi xuồng chở ba quá nặng — tung thùng phao vỏ hộp làm mồi nhử đánh lạc hướng bọn trộm để cứu người! -> thuong_luong_giua_dong
+* {pin_den < 35 or not la_ban_dong} Đèn pha đã yếu hoặc thiếu la bàn giữa mưa giông mù mịt — cố vắt kiệt chút điện cuối cùng tìm lối chạy trong bóng tối! -> het_pin_giua_rung
+
+== cuoc_ruot_duoi_dam_sen
+Với {pin_den}% điện đèn pha dồi dào và Bản Lĩnh Đi Rừng vững vàng, bạn bảo Thảo và Minh bám chắc be xuồng rồi quét ngược luồng đèn pha thẳng vào cabin chiếc tắc ráng sắt của nhóm Hắc Giang, giả vờ phóng về phía cửa Rạch Sâu rộng lớn!
+
+Đám săn trộm thấy chiếc vỏ lãi kiểm lâm lẻ loi liền hăng máu rồ hết tốc lực lao theo! Ngay sát rìa bãi bèo tử địa, bạn ngoặt gắt cần lái 90 độ theo kim la bàn đồng, cho vỏ lãi thon nhẹ lướt vọt qua khe cạn Cổng Tràm Đôi! Chiếc tắc ráng vỏ sắt nặng hàng tấn phía sau không kịp bẻ lái đã đâm sầm vào thảm lục bình dày đặc của Rạch Sâu, chân vịt kép quấn cứng bèo chết máy ngay giữa tiếng còi hụ vang trời của biên đội tàu Kiểm lâm cơ động vừa nhận sóng 164.5 MHz ập tới vây bắt trọn ổ!
+
+-> ket_hoan_hao_dong_lam
+
+== thuong_luong_giua_dong
+Chiếc vỏ lãi chở ba người khấm lườn giữa sóng lũ trong khi chiếc tắc ráng sắt hai máy ngày càng áp sát mà không có tàu kiểm lâm đón lõng ngoài kênh! Để bảo vệ mạng sống cho Thảo và cậu Minh chấn thương, bạn nhanh trí rút riêng chiếc thẻ nhớ bẫy ảnh giấu vào cổ tay áo, rồi quăng chiếc thùng phao nổi ra hướng luồng nước trống phía Đông!
+
+Thấy thùng sơn cam phản quang trôi trên sóng, bọn săn trộm lập tức phanh gấp quay mũi vớt mồi, mở khoảng trống quý giá cho vỏ lãi của bạn lẩn vào màn mưa Cổng Tràm Đôi thoát hiểm!
+
+-> danh_doi_mau_vat
 
 == het_pin_giua_rung
-Ánh đèn pha trên mũi xuồng chớp tắt rồi tối hẳn giữa mê cung rừng tràm đen kịt. Không dám mạo hiểm chạy máy trong bóng tối đầy gốc cây ngầm, bạn đành neo xuồng vào một thân tràm lớn, đốt pháo hiệu báo vị trí rồi chờ đến rạng sáng khi đội xuồng tiếp viện thứ hai vào ứng cứu cả bạn lẫn Trạm số 4.
+Ánh đèn pha trên mũi chiếc vỏ lãi chớp lên hai nhịp vàng vọt rồi tắt phụt giữa mê cung rừng tràm đen đặc như mực! Tiếng mưa gió gào rít hòa lẫn tiếng lũ dâng xóa nhòa mọi lối rạch; chạy máy mù quáng thêm vài thước nữa chắc chắn sẽ va gốc tràm ngầm lật xuồng.
 
-@ending: ket_dem_trang_rung_tram | Đêm Trắng Giữa Mê Cung Nước (Kết thúc Chậm trễ)
+Bạn đành buộc chặt mũi xuồng vào thân một cây tràm cổ thụ cao ráo, bắn pháo sáng cứu hộ lên vòm lá báo tọa độ rồi trùm áo mưa chịu lạnh suốt đêm trắng. Mãi tới tám giờ sáng hôm sau khi giông tan, đội xuồng tìm kiếm tuyến hai mới lần theo tín hiệu vào đón bạn cùng hai nhà nghiên cứu mệt lả trở về.
 
-== cho_truc_thang
-Không có dây neo và cách vượt qua đàn ong rừng an toàn trong đêm lũ, bạn giữ khoảng cách an toàn, bắn pháo sáng trấn an Thảo và Minh trên cabin tháp cao rồi canh trực dưới xuồng suốt đêm cho đến khi đội cứu hộ chuyên nghiệp tới vào sáng hôm sau. Hai nhà nghiên cứu an toàn, nhưng toàn bộ mẫu vật và tư liệu trong nhà sàn Trạm số 4 đã bị nước triều cường cuốn trôi.
+@ending: ket_dem_trang_rung_tram | Đêm Trắng Giữa Mê Cung Nước (Kết thúc Mắc kẹt)
 
-@ending: ket_cho_binh_minh | Ngọn Pháo Sáng Đợi Bình Minh (Kết thúc An toàn)
+== cho_cuu_ho_sang_mai
+Đánh giá việc vượt lũ trong đêm giông quá rủi ro khi chưa hội đủ điều kiện an toàn, bạn quyết định khóa chặt cabin đỉnh Tháp Quan Sát, bắn hai phát pháo hiệu đỏ báo tin bình an về đất liền rồi cùng Thảo và Minh thức trắng đêm canh chừng trên đỉnh tháp gỗ sao.
 
-== giai_cuu_mao_hiem
-Bạn quăng dây thừng buộc chặt mũi xuồng vào chân cột gỗ sao, rồi bất chấp tiếng vo ve dữ dội, lao nhanh lên thang sắt mở chốt cửa cabin đón Thảo và Minh tụt dây xuống xuồng!
+Sáng hôm sau khi mây giông tan dần, ca-nô cứu hộ của Hạt Kiểm Lâm tiến vào đưa cả ba về trạm xá bình an. Tuy nhiên, đỉnh lũ đêm qua đã cuốn trôi toàn bộ tư liệu tại nhà sàn Trạm Số 4, còn toán săn trộm Hắc Giang đã thừa cơ vơ vét nhiều khóm hoa Dạ Liên quý hiếm rồi tẩu thoát trước lúc bình minh.
 
-Cả ba thoát ra khỏi vùng lõi kịp lúc con nước tràn ngập sàn trạm, dù bạn và Minh bị ong rừng đốt sưng vù mấy nốt phải nằm trạm xá nghỉ dưỡng ba ngày, còn ống mẫu phấn hoa Dạ Liên quý hiếm đành hẹn mùa nước nổi năm sau mới thu thập lại được.
+@ending: ket_phao_sang_doi_binh_minh | Ngọn Pháo Sáng Trên Đỉnh Tháp Gỗ (Kết thúc Cầm cự)
 
-@ending: ket_vuot_lu_gay_can | Cuộc Mở Đường Xuyên Đàn Ong Rừng (Kết thúc Kịch tính)
+== vuot_ong_mao_hiem
+Không có tinh phấn hoa Dạ Liên để hóa giải đàn ong rừng hung hãn trong khi nước lũ mỗi lúc một dâng cao, bạn kéo sụp mũ vải bạt kiểm lâm, buộc chặt mũi xuồng vào trụ tháp rồi xông thẳng lên thang sắt giữa tiếng vo ve dày đặc như bão táp!
 
-== giai_cuu_tron_ven
-Bạn tung thòng lọng dây thừng gai khóa chặt mũi xuồng vào trụ tháp bất chấp dòng nước lũ chảy xiết, rồi nhẹ nhàng mở nắp ống nghiệm phấn hoa Dạ Liên. Một làn hương thanh mát kèm bụi sáng xanh ngọc lan tỏa khiến đàn ong rừng lập tức dịu lại, bay tản lên vòm lá cao trả lại cầu thang thông thoáng!
+Dù đã lấy thân mình che chắn dìu Minh và Thảo tụt dây xuống vỏ lãi phóng thoát qua Cổng Tràm Đôi trước khi lũ nhấn chìm cầu ván, cả bạn và Minh đều bị ong rừng đốt sưng tấy nhiều nốt phải nằm trạm y tế huyện điều trị giải độc ba ngày. Hai mạng người được cứu sống ngoạn mục, còn hộp mẫu gen sinh thái đành hẹn mùa nước nổi năm sau mới quay lại phục hồi.
 
-Chỉ năm phút sau, Thảo và Minh đã mang theo trọn vẹn hộp dữ liệu sinh thái leo xuống xuồng an toàn. Dưới ánh đèn pha sáng rõ ({pin_den}% pin) và chiếc la bàn trên cổ tay bạn, con xuồng vỏ lãi êm ái lướt qua Cổng Tràm Đôi giữa đôi bờ hoa Dạ Liên tỏa sáng lấp lánh như dải ngân hà trên mặt nước Đồng Lâm.
+@ending: ket_mo_duong_xuyen_mua_lu | Cuộc Mở Đường Xuyên Đàn Ong Rừng (Kết thúc Kịch tính)
 
-@ending: ket_dong_lam_toa_sang | Dải Ngân Hà Trên Đầm Dạ Liên (Giải cứu Hoàn hảo)
+== danh_doi_mau_vat
+Nhờ mưu trí tung thùng phao đánh lạc hướng chiếc tắc ráng sắt giữa mưa tầm tã, chiếc vỏ lãi của bạn đã đưa Thảo và Minh vượt Kênh Mù U cập Bến Trạm Ngoài an toàn lúc một giờ sáng!
+
+Dẫu củ giống gốc Dạ Liên bị sóng lũ cuốn mất khiến công trình nhân giống phải chậm lại một mùa hoa, chiếc thẻ nhớ bẫy ảnh bạn giấu trong cổ tay áo vẫn giúp lực lượng chức năng lập chuyên án truy quét nhóm Hắc Giang sau đó. Nhìn Minh được băng bó ấm áp, Thảo mỉm cười cảm kích: "Giữ được mạng người bình an qua đêm lũ dữ này đã là phép màu lớn nhất rồi, anh Nam ạ!"
+
+@ending: ket_nguoi_con_rung_con | Giữ Trọn Mạng Người Giữa Cơn Lũ Dữ (Kết thúc Đánh đổi)
+
+== giai_cuu_an_toan
+Dưới ánh đèn pha ổn định và chiếc la bàn đồng chuẩn xác trên cổ tay bạn, con xuồng vỏ lãi chở ba người mượn bóng tối rặng tràm cổ thụ lướt êm qua khe Cổng Tràm Đôi, bỏ lại tiếng động cơ sục sạo vô vọng của đám săn trộm phía sau màn mưa trắng xóa!
+
+Không một vết ong đốt, không vướng một sợi cáp ngầm, bạn đưa Thảo và Minh cập Bến Trạm Ngoài bình an vô sự trước niềm vui vỡ òa của anh em kiểm lâm trực bến. Dẫu chưa kịp giăng lưới bắt nóng toán săn trộm ngay trên đầm hay mang về đầy đủ hộp mẫu gen dưới gò sâu, chuyến vượt lũ một mình giải cứu hai nhà khoa học giữa đêm đỉnh triều vẫn trở thành huyền thoại đẹp quanh bếp lửa mùa nước nổi Đồng Lâm.
+
+@ending: ket_anh_den_qua_cong_tram | Ánh Đèn Vượt Cổng Tràm Đôi (Giải cứu Thành công)
+
+== ket_hoan_hao_dong_lam
+Toàn bộ băng săn trộm Hắc Giang cùng chiếc tắc ráng sắt mắc kẹt cứng giữa thảm lục bình Rạch Sâu bị biên đội tàu Kiểm lâm cơ động còng tay thu giữ tại trận! Khi chiếc thẻ nhớ bẫy ảnh và củ giống từ Hộp đen dữ liệu sinh thái trên vai bạn được trao tận tay Hạt trưởng làm vật chứng thép, cả khu bảo tồn Đồng Lâm chính thức sạch bóng kẻ xâm hại.
+
+Mười lăm phút sau nửa đêm, cơn mưa giông nhiệt đới tạnh hẳn, trả lại bầu trời Đồng Tháp Mười trong vắt đầy sao. Trên đường đưa Thảo và Minh lướt vỏ lãi trở về dưới ánh đèn pha sáng rực ({pin_den}% pin), cả ba cùng lặng người ngắm hàng ngàn đóa Dạ Liên mãn khai sau mưa đang tỏa ánh lân tinh xanh ngọc trải dài tận chân trời — lung linh huyền diệu như một dải ngân hà sống động đang thở cùng nhịp đập bình yên của đại ngàn phương Nam.
+
+@ending: ket_dai_ngan_ha_da_lien | Dải Ngân Hà Trên Đầm Dạ Liên (Kết thúc Đích thực)
