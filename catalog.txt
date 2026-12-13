@@ -1,0 +1,24 @@
+# KHO TRUYEN TUONG TAC TIENG VIET - GITHUB: meobeoiii/truyen-tuong-tac-xteink
+# Tuyen bo phap ly: Toan bo tac pham, nhan vat, dia danh va su kien deu la hu cau 100% vi muc dich giai tri phi thuong mai.
+
+[story]
+id: bi-mat-tram-rung-tram
+file: stories/bi-mat-tram-rung-tram.truyen
+version: 1.0
+title: Bí Mật Trạm Gác Rừng Tràm
+genre: Phiêu lưu - Sinh thái kỳ bí
+author: meobeoiii
+scenes: 14
+endings: 4
+about: Trạm Nghiên cứu Sinh thái số 4 nằm sâu giữa khu rừng tràm ngập nước giả tưởng Đồng Lâm bất ngờ mất liên lạc trước đêm triều cường. Bạn chèo xuồng máy xuyên qua luồng sương đom đóm để giải cứu đội khảo sát và khám phá bí mật loài sen dạ quang.
+
+[story]
+id: ky-an-hai-van-cang
+file: stories/ky-an-hai-van-cang.truyen
+version: 1.0
+title: Kỳ Án Đêm Sương Hải Vân Cảng
+genre: Trinh thám - Hàng hải cổ điển
+author: meobeoiii
+scenes: 19
+endings: 4
+about: Giữa đêm sương mù dày đặc tại thương cảng giả tưởng Hải Vân, tấm hải đồ dẫn tới quần đảo Ngọc Bích biến mất khỏi két sắt khóa kín trên tàu buôn Hải Âu. Bạn phải tìm ra kẻ đánh cắp trước khi tiếng còi nhổ neo vang lên lúc bình minh.
