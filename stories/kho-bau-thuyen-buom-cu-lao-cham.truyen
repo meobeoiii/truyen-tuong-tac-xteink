@@ -1,0 +1,330 @@
+title: Hải Trình Trầm Hương: Mật Ước Thương Cảng
+version: 0.1.0
+genre: Cổ phong - Phiêu lưu hàng hải
+author: meobeoiii
+disclaimer: Truyện lấy cảm hứng không gian thương cảng xứ Quảng Đàng Trong thế kỷ 17, nhưng thương hội, tàu buồm, đảo đá và mọi nhân vật trong truyện hoàn toàn là hư cấu 100%.
+about: Xứ Đàng Trong thế kỷ 17 bên cửa biển sông Thu Bồn rực sáng đèn lồng mùa thương thuyền cập bến, bạn là hoa tiêu trẻ giữ nửa chiếc la bàn gốm men lam hai tầng do cha để lại. Một vụ đánh cắp hải đồ trong kho tơ lụa của Thương hội Nam Hải Bạch Phụng cuốn bạn vào cuộc rượt đuổi xuyên đêm từ bến thuyền cổ, hầm tàu Thuận Phong Hào ra tận hang rạn san hô dưới đảo Ngọa Long để giải mã tọa độ kho kỳ nam chìm dưới biển.
+start: ben_thuong_cang
+stat: the_luc | Thể lực | 85
+stat: uy_tin | Uy tín | 60
+item: la_ban_men_lam | Nửa la bàn men lam | Nửa đĩa la bàn gốm Chu Đậu vẽ mây nước do cha để lại, cất trong túi gấm.
+item: chia_khoa_dong_tau | Chìa khóa khoang tàu | Chiếc chìa khóa đồng nặng trịch khắc hình chim phụng lấy từ bàn thuyền trưởng.
+item: den_dau_ca | Đèn bão dầu cá | Chiếc đèn đồng kín gió thắp bằng dầu cá mập, cháy bền ngay giữa sương muối biển.
+item: manh_hai_do_lua | Mảnh hải đồ vẽ trên lụa | Nửa tấm hải đồ vẽ mực chu sa chỉ hướng dòng hải lưu quanh đảo Ngọa Long.
+item: ong_tre_gio | Ống trúc mật khẩu | Ống trúc khắc hai mươi bốn tiết khí dùng để đối chiếu tọa độ trên la bàn cổ.
+item: dao_gam_thuy_thu | Dao găm thủy thủ | Con dao thép rèn sắc bén dùng để cắt dây thừng buồm khi gặp bão.
+clue: dau_sap_niem_phong | Vết sáp niêm phong vỡ | Mảnh sáp đỏ in dấu ấn thương hội bị bẻ gãy từ bên trong kho tơ lụa.
+clue: so_tay_hang_hoa | Sổ ghi chép hàng hóa đêm | Dòng ghi vội về ba hòm gỗ trắc nặng bất thường vừa được bốc lên thuyền Thuận Phong Hào.
+clue: loi_khai_phu_ben | Lời khai của ông lão gác bến | Nhân chứng thấy một bóng áo tơi đen chèo thuyền nan rời cầu gỗ lúc chuông chùa điểm canh hai.
+clue: manh_vo_san_ho | Mảnh san hô đỏ mắc lưới | Mẫu san hô hiếm chỉ mọc ở rạn đá ngầm phía Đông đảo Ngọa Long.
+clue: mat_hieu_tiet_khi | Mật hiệu tiết khí Bạch Lộ | Câu thơ bốn chữ khắc sau mặt đồng của đĩa la bàn giúp xác định mực thủy triều rút.
+clue: bang_chung_ke_phan_boi | Bức mật thư gửi băng Hải Sa | Thư hẹn giao nộp lô kỳ nam chìm tại vũng đá ngầm trước khi bình minh lên.
+
+== ben_thuong_cang
+Đêm mùa thu thế kỷ 17 bên cửa sông Thu Bồn rực sáng hàng trăm ngọn đèn lồng giấy dầu treo dọc các dãy nhà ngói âm dương của thương cảng sầm uất. Gió nồm thổi nhẹ mang theo vị mặn của biển khơi hòa lẫn mùi trầm hương, quế chi và gỗ sưa tỏa ra từ những dãy kho hàng san sát mép nước.
+
+Bạn đứng trên cầu gỗ bến tàu của Thương hội Nam Hải Bạch Phụng, bàn tay siết nhẹ chiếc túi gấm đựng kỷ vật cha để lại trước lúc đi xa. Bất ngờ, tiếng kẻng đồng báo động vang lên dồn dập từ phía kho tơ lụa lớn nhất thương hội, tiếp theo là tiếng bước chân rầm rập của đám gia nhân cầm đuốc chạy ra bến thuyền!
+
+Quản sự Triệu mặt mày tái mét chạy tới nắm lấy tay áo bạn: "Hải đồ dẫn đường ra vũng kỳ nam cổ đã bị đánh cắp ngay trong đêm nay! Cửa kho khóa trong mà kẻ trộm vẫn biến mất như ma!"
+
+~ {not la_ban_men_lam} +la_ban_men_lam
+
+* Theo quản sự Triệu chạy vào kiểm tra hiện trường kho tơ lụa -> kho_to_lua
+* [1 lần] Nán lại đầu cầu gỗ hỏi chuyện ông lão gác bến vừa chèo thuyền qua ~ +loi_khai_phu_ben -> hoi_phu_ben
+* Ghé qua dãy phố đèn lồng ven sông xem có kẻ lạ mặt vừa chạy thoát -> pho_den_long_ben_song
+* Phóng tầm mắt ra dãy thuyền buồm đang neo đậu ngoài vũng nước sâu -> ben_thuyen_buom
+
+== hoi_phu_ben
+Bạn bước vội xuống bậc đá rêu phong sát mép sông, ghé sát tai ông lão chèo đò đêm đang buộc lại dây mây vào cọc gỗ. Dưới ánh đèn dầu leo lét trên mũi thuyền nan, ông lão chỉ tay về phía chiếc thương thuyền ba cột buồm neo ở rìa vũng nước:
+
+"Lúc chuông canh hai vừa điểm, lão thấy một người mặc áo tơi đen ôm chiếc ống đồng dài bước rất nhanh từ cửa sau kho tơ lụa xuống chiếc thuyền mộc không đèn, chèo thẳng ra mạn phải tàu Thuận Phong Hào. Hắn đi quen lối lắm, chẳng hề vấp một bậc đá nào giữa bóng tối."
+
+Ông lão còn cho biết thêm trước đó chừng một khắc, một tên thư lại trẻ của Phó hội chủ Lâm có chạy qua dãy quán nước đèn lồng hỏi mua dầu cá thắp đèn bão rồi mới ra cầu gỗ. Bạn cảm ơn ông lão, lòng dấy lên nhiều nghi vấn chồng chất.
+
+* Quay trở lên kiểm tra bên trong kho tơ lụa bị trộm -> kho_to_lua
+* Lần theo dấu chân sang dãy phố đèn lồng ven sông -> pho_den_long_ben_song
+* Tìm cách sang bến thuyền buồm tiếp cận tàu Thuận Phong Hào -> ben_thuyen_buom
+
+== pho_den_long_ben_song
+Dãy phố ven sông về đêm vẫn sáng ánh đèn lồng đỏ, mùi bánh ít lá gai hòa cùng mùi hắc ín trét thuyền thoang thoảng trong gió biển. Trước sạp hàng dầu thắp và ngư cụ sắp đóng cửa, bà chủ tiệm đang lau chiếc cân đồng cũ kỹ dưới mái hiên thấp.
+
+Khi nghe bạn hỏi về vị khách vừa mua dầu cá lúc nửa đêm, bà chủ tiệm chỉ ngay về phía bến thuyền: "Phải, có một gã thư lại áo gấm xanh tới lấy hai bầu dầu cá loại cháy lâu ngoài khơi, trả bằng đồng tiền cổ sáng choang rồi chạy vội ra cầu gỗ phía tàu Thuận Phong Hào. Lúc trả tiền hắn còn đánh rơi mẩu giấy ghi mật số gió biển, tôi định mai trả lại thương hội."
+
+* [1 lần] Xin bà chủ tiệm xem lại mẩu giấy tính gió biển bị rơi ~ uy_tin = min(100, uy_tin + 5) -> xem_mau_giay_gio
+* Vào trong kho tơ lụa xem hiện trường vụ trộm cùng quản sự Triệu -> kho_to_lua
+* Chạy thẳng ra bến thuyền buồm tiếp cận tàu Thuận Phong Hào -> ben_thuyen_buom
+
+== xem_mau_giay_gio
+Bạn cầm mẩu giấy bản nhàu nát lên soi dưới ngọn đèn lồng đỏ. Nét chữ nhỏ xíu ghi ba dòng ký hiệu thiên văn hàng hải: *"Canh tư gió chuyển Đông Bắc, nước ròng tiết Bạch Lộ rút sâu nhất bốn thước ta. Thuyền nhẹ lách mỏm đá ngầm phía Đông Ngọa Long vừa đúng nửa canh giờ."*
+
+Bà chủ tiệm gật đầu bán luôn chiếc mẩu giấy kèm lời nhắc: "Nghe đồn tối nay tàu của thương hội nhổ neo trái lệ ngày thường, cậu đi theo tàu nhớ giữ chặt đèn kín gió kẻo sương muối làm tắt lửa."
+
+* Ghé kho tơ lụa kiểm tra dấu vết tráp hải đồ trước khi ra tàu -> kho_to_lua
+* Chạy thẳng ra bến thuyền buồm -> ben_thuyen_buom
+
+== kho_to_lua
+Bên trong kho tơ lụa rộng lớn nồng mùi gỗ long não và lụa sống, hàng chục hòm gỗ sơn son xếp ngay ngắn tới tận xà ngang. Ở gian chính giữa, chiếc tráp gỗ mun đựng hải đồ cổ đã bị mở tung, để lại một mảnh sáp niêm phong màu đỏ vỡ làm đôi trên mặt bàn gỗ gụ.
+
+Quản sự Triệu chỉ vào thanh gỗ cài cửa sổ hẹp hướng ra con rạch nhỏ sau kho: "Cửa chính không hề bị cạy, nhưng chốt cửa sổ hậu lại rút từ bên trong. Kẻ trộm đã nấp sẵn trong kho từ chiều tối chờ lúc đổi ca gác."
+
+Dưới khe bàn gỗ nơi đặt chiếc tráp, ánh đuốc hắt vào một ống trúc nhỏ khắc chữ triện bị rơi khuất sau chân bàn.
+
+~ {not dau_sap_niem_phong} +dau_sap_niem_phong
+
+* [1 lần] Cúi xuống nhặt ống trúc khắc chữ ở khe bàn ~ +ong_tre_gio -> nhat_ong_truc
+* [1 lần] Kiểm tra cuốn sổ ghi hàng hóa nằm mở trên bàn quản sự ~ +so_tay_hang_hoa -> xem_so_hang_hoa
+* Ra phía cửa sổ hậu bên con rạch nhỏ xem hướng tẩu thoát -> cua_so_hau_rach
+* Rời kho hàng chạy ngay ra bến thuyền buồm trước khi tàu nhổ neo -> ben_thuyen_buom
+
+== cua_so_hau_rach
+Bạn trèo lên bệ gỗ dưới khung cửa sổ hậu nhỏ hẹp nhìn xuống con rạch nước đen ngòm chảy thông ra cửa sông Thu Bồn. Trên mép bậu cửa gỗ còn vướng lại mấy sợi tơ lụa vàng xé rách từ tay áo gấm và dấu bùn sông mới tinh vừa rỏ nước xuống bệ.
+
+Phía dưới bậc đá ven rạch, một chiếc cọc tre mới buộc dây dừa vừa bị tháo vội, đầu sợi dây cắt bằng dao sắc bén rơi lơ lửng chạm mặt nước thủy triều lên. Rõ ràng kẻ đánh cắp hải đồ đã có thuyền nan chờ sẵn bên ngoài từ trước giờ canh hai, phối hợp ăn ý với nội ứng ngay trong thương hội.
+
+* Quay lại bàn trong kho xem cuốn sổ giao nhận hàng hóa -> xem_so_hang_hoa
+* Chạy nhanh ra bến thuyền buồm chính ngoài cửa sông -> ben_thuyen_buom
+
+== nhat_ong_truc
+Bạn nhặt chiếc ống trúc dài chừng một gang tay lên soi dưới ánh đuốc. Thân trúc vàng óng được tiện khéo léo thành nhiều khớp xoay, trên từng vòng khắc hai mươi bốn tiết khí trong năm bằng chữ Hán cổ, vừa khít để làm thước ngắm định góc khi đặt lên đĩa la bàn gốm men lam!
+
+"Ơ, màu men chiếc la bàn cha cậu để lại khớp hệt hoa văn khắc trên ống trúc này!" Quản sự Triệu kinh ngạc thốt lên. Bạn khẽ gật đầu — cha bạn năm xưa từng là hoa tiêu trưởng tài hoa nhất của thương hội trước khi mất tích trong chuyến đi biển cuối cùng cách đây mười năm.
+
+* Kiểm tra thêm cuốn sổ ghi hàng hóa trên bàn quản sự -> xem_so_hang_hoa
+* Ra ngay bến thuyền buồm tìm manh mối về tàu Thuận Phong Hào -> ben_thuyen_buom
+
+== xem_so_hang_hoa
+Lật nhanh từng trang giấy bản viết bằng bút lông còn ướt mực trong sổ giao nhận, bạn phát hiện một mục ghi chép lạ vào lúc chập tối: *"Bốc ba hòm gỗ trắc nặng, niêm phong kín, chuyển xuống khoang giữa tàu Thuận Phong Hào theo lệnh riêng của Phó hội chủ Lâm. Thủy thủ thường không được tới gần."*
+
+Bên lề trang sổ còn kẹp một mảnh giấy nhỏ ghi dòng chữ vội của viên thư lại: *"Thuyền trưởng Tấn giữ chìa khóa phòng hải đồ và rương phụ tùng ở buồng lái."*
+
+* Chạy ngay ra bến thuyền buồm để lên tàu Thuận Phong Hào -> ben_thuyen_buom
+
+== ben_thuyen_buom
+Bến thuyền ngoài cửa sông tấp nập bóng người khuân vác dưới ánh đuốc bập bùng. Nổi bật giữa hàng chục chiếc ghe bầu là con tàu buồm ba cột *Thuận Phong Hào* thân gỗ lim đen bóng, mũi tàu chạm đầu rồng ngậm ngọc đang dập dềnh theo con nước triều lên.
+
+Thuyền trưởng Tấn — người đàn ông râu quai nón da sạm nắng biển — đang đứng trên cầu ván hối thúc thủy thủ kéo dây neo. Thấy bạn tiến tới, ông ta nhíu mày giơ tay chặn lại:
+
+"Giờ Tý sắp hết rồi, tàu chúng tôi phải đón gió nồm sớm để kịp vượt cửa biển trước sương mù. Thương hội có việc gì thì để quản sự Triệu nói chuyện lúc sáng mai."
+
+* [1 lần] Đưa nửa chiếc la bàn men lam ra hỏi khéo thuyền trưởng Tấn về hải trình đêm nay ~ uy_tin = min(100, uy_tin + 10) -> doi_thoai_thuyen_truong
+* Lặng lẽ vòng ra mạn tàu phía tối, bám dây thừng leo lên boong sau -> leo_man_tau
+* {so_tay_hang_hoa ? Cần manh mối: Sổ ghi chép hàng hóa đêm} Chất vấn thẳng thuyền trưởng Tấn về ba hòm gỗ trắc chuyển xuống khoang giữa -> chat_van_thuyen_truong
+
+== doi_thoai_thuyen_truong
+Nhìn thấy nửa đĩa la bàn gốm men lam trên tay bạn, ánh mắt sắc lạnh của thuyền trưởng Tấn bỗng dịu xuống đôi phần. Ông hạ giọng ra hiệu cho hai thủy thủ lùi ra xa cầu ván rồi nhìn sâu vào mắt bạn:
+
+"Cậu là con trai của lão hoa tiêu Bình năm xưa phải không? Thật ra ta cũng chỉ làm theo lệnh đóng tàu của ban quản trị. Phó hội chủ Lâm đã xuống tàu từ canh hai mang theo một chiếc rương sắt khóa kín cùng hai gã cận vệ lạ mặt, ra lệnh nhổ neo thẳng ra đảo Ngọa Long ngay trong đêm. Nếu cậu muốn biết chân tướng trước khi quá muộn, hãy lên boong tìm đường vào phòng hải đồ."
+
+* Bước theo thuyền trưởng Tấn lên boong tàu chính -> boong_tau_chinh
+
+== chat_van_thuyen_truong
+Nghe bạn đọc vanh vách ghi chép về ba hòm gỗ trắc chuyển xuống khoang giữa theo lệnh Phó hội chủ Lâm, thuyền trưởng Tấn thoáng biến sắc rồi khẽ gật đầu thừa nhận:
+
+"Cậu nắm được cả sổ kho của thương hội thì ta không giấu nữa. Phó hội chủ Lâm đang có mặt trong khoang khách mạn sau cùng hai gã cận vệ lạ mặt đeo mã tấu. Hắn ép ta chạy tàu ra đảo Ngọa Long giữa đêm nay bất chấp trời sắp chuyển gió chướng ngoài khơi!"
+
+Thuyền trưởng Tấn lặng lẽ nhường lối trên cầu ván và ra hiệu cho bạn đi nhanh vào hành lang giữa thân tàu.
+
+* Lên boong tàu chính bắt đầu lục soát và điều tra -> boong_tau_chinh
+
+== leo_man_tau
+Không muốn đánh động thủy thủ đoàn trên cầu ván, bạn men theo bóng tối dưới gầm cầu gỗ, dùng hai tay bám chắc sợi dây thừng thả dọc mạn phải con tàu và đu mình lên boong sau giữa tiếng sóng vỗ rì rầm.
+
+Cú leo mạn tàu trong gió lạnh khiến hai cánh tay bạn mỏi nhừ, nhưng đổi lại bạn đã lọt lên boong *Thuận Phong Hào* hoàn toàn bí mật ngay cạnh cửa hầm hàng và cầu thang dẫn lên buồng lái.
+
+* Lẻn vào buồng lái phía trên boong sau -> buong_lai_tau
+* Trượt cầu thang gỗ xuống kiểm tra khoang hàng giữa tàu -> khoang_hang_giua
+
+== boong_tau_chinh
+Trên mặt boong gỗ tếch rộng lớn, thủy thủ đang tất bật cuộn dây neo chuẩn bị căng buồm. Con tàu khẽ chao nghiêng khi dòng nước triều bắt đầu kéo mạnh ra cửa biển. Phía trước là bậc thang dẫn lên buồng lái cao ráo, còn ở giữa boong là cửa sập lớn dẫn xuống hầm chứa hàng tối om.
+
+Bất ngờ, cửa buồng khách phía đuôi tàu bật mở! Một bóng người mặc áo gấm sẫm màu bước ra lan can — chính là Phó hội chủ Lâm! Đứng cạnh ông ta là hai gã thủy thủ lực lưỡng lăm lăm mã tấu bên hông.
+
+"Thuyền trưởng Tấn! Sao vẫn chưa kéo neo rời bến?" — Phó hội chủ Lâm quát lớn át tiếng sóng.
+
+* Nhanh chân lẩn vào cửa buồng lái ngay bên trái boong tàu -> buong_lai_tau
+* Tụt nhanh xuống cửa sập hầm hàng trước khi ánh đèn lồng quét tới -> khoang_hang_giua
+
+== buong_lai_tau
+Buồng lái tàu *Thuận Phong Hào* chật hẹp nhưng ấm áp mùi gỗ thông và dầu cá cháy. Trên chiếc bàn bản đồ đóng chặt xuống sàn gỗ đặt một cây đèn bão bằng đồng sáng rực và vài cuộn hải đồ vẽ thủy lộ vùng biển xứ Quảng.
+
+Trong ngăn kéo mở hé bên cạnh bánh lái gỗ lớn, một chùm chìa khóa đồng khắc hình chim phụng lấp lánh dưới ánh đèn vàng.
+
+* [1 lần] Lấy chiếc đèn bão dầu cá và chìa khóa khoang tàu trên bàn ~ +den_dau_ca; +chia_khoa_dong_tau -> lay_do_buong_lai
+* {ong_tre_gio ? Cần vật phẩm: Ống trúc mật khẩu} Đặt ống trúc hai mươi bốn tiết khí lên bản hải đồ thủy lộ trên bàn để đối chiếu góc ngắm -> giai_ma_buong_lai
+* Tụt xuống khoang hàng giữa tàu tìm hiểu ba hòm gỗ trắc -> khoang_hang_giua
+
+== lay_do_buong_lai
+Bạn nhanh tay thu chiếc đèn bão dầu cá kín gió cùng chiếc chìa khóa đồng khắc chim phụng vào thắt lưng. Ngay lúc chạm vào đáy ngăn kéo gỗ, đầu ngón tay bạn sờ thấy một rãnh khắc chìm giấu dưới lớp nỉ lót: bốn chữ thơ cổ *"Bạch Lộ thủy hạ, kỳ nam hiện hình"*!
+
+~ {not mat_hieu_tiet_khi} +mat_hieu_tiet_khi
+
+Đúng lúc đó, tiếng bước chân nặng nề của Phó hội chủ Lâm vang lên dọc cầu thang gỗ bên ngoài cửa buồng lái!
+
+* Đẩy cửa bên kia buồng lái trượt thẳng xuống khoang hàng giữa tàu -> khoang_hang_giua
+* {ong_tre_gio ? Cần vật phẩm: Ống trúc mật khẩu} Nhanh tay đối chiếu ống trúc lên bản hải đồ rồi rút nhanh sang lối cầu thang mạn trái -> giai_ma_buong_lai
+
+== giai_ma_buong_lai
+Bạn đặt khớp ống trúc tiết khí lên đĩa la bàn men lam và rọi thẳng vào tấm hải đồ thủy lộ chung của thương hội. Đường ngắm cắt ngang bãi cạn phía Đông đảo Ngọa Long — nơi có một vũng đá ngầm hình vành khuyên chỉ lộ ra đúng một canh giờ khi thủy triều xuống thấp nhất vào tiết Bạch Lộ!
+
+Bên cạnh hải đồ, một mẫu san hô đỏ hiếm gặp được kẹp làm vật chặn giấy, chắc hẳn được tàu đánh cá hoặc thợ lặn vớt lên từ chính vùng rạn đá ngầm ấy để thăm dò trước.
+
+~ {not manh_vo_san_ho} +manh_vo_san_ho
+
+* Trượt xuống khoang hàng giữa tàu kiểm tra ba hòm gỗ bí ẩn -> khoang_hang_giua
+
+== khoang_hang_giua
+Không gian hầm tàu giữa tối đặc và nồng nặc mùi nhựa thông trét ván. Ánh sáng duy nhất lọt qua khe cửa sập trên trần chỉ đủ soi rõ những bao tải hồ tiêu, quế thanh chất cao ngất tới sát xà ngang. Ở góc sâu nhất sát vách gỗ ngăn khoang mũi là một cánh cửa sắt nhỏ khóa chặt bằng ổ khóa đồng khắc chim phụng.
+
+Bên cạnh cánh cửa khóa kín nằm chỏng chơ một bộ đồ lặn bằng da dê cổ sơ và một con dao găm thủy thủ cắm ngập lưỡi trên nắp thùng gỗ. Ở vách gỗ bên phải còn có một ô cửa nhỏ dẫn sang khoang chứa thủy thủ bị bỏ trống.
+
+* [1 lần] Rút con dao găm thủy thủ giắt vào thắt lưng phòng thân ~ +dao_gam_thuy_thu -> lay_dao_gam
+* [1 lần] Lục soát góc khoang thủy thủ kế bên tìm thêm nước uống và thức ăn khô ~ the_luc = min(100, the_luc + 10) -> khoang_thuy_thu_phu
+* {chia_khoa_dong_tau ? Cần vật phẩm: Chìa khóa khoang tàu} Dùng chìa khóa đồng mở cánh cửa sắt vào khoang bí mật -> khoang_bi_mat
+* Trở lên boong tàu xem tàu đã nhổ neo ra khỏi cửa sông chưa -> boong_ngoai_bien
+
+== khoang_thuy_thu_phu
+Bạn chui qua khe vách gỗ bước sang khoang chứa đồ dự phòng của thủy thủ đoàn. Trên chiếc rương gỗ dài đặt sẵn mấy bi-đông nước ngọt và gói bánh tráng nướng muối mè dành cho ca trực đêm. Uống ngụm nước mát làm cơn mệt sau khi leo tàu dịu hẳn lại.
+
+Nằm khuất sau bó dây buồm cuộn tròn là một cuốn sổ tay nhỏ bọc da cá đuối ghi tên hai con tàu: *Thuận Phong Hào* và tàu buôn vũ trang *Hắc Sa Thuyền* thuộc băng cướp biển Hải Sa — kèm dòng ghi lịch hẹn giao hàng lúc giờ Dần tại bãi cạn phía Đông đảo Ngọa Long!
+
+* Quay lại khoang hàng giữa để tìm lối mở cánh cửa sắt bí mật -> khoang_hang_giua
+
+== lay_dao_gam
+Bạn rút phắt con dao găm thép rèn sắc lẹm từ nắp thùng gỗ. Cán dao quấn dây gai chắc chắn cho thấy đây là vũ khí quen dùng của dân đi biển. Cùng lúc đó, thân tàu *Thuận Phong Hào* rung lên bần bật — bánh lái đã quay, hai lá buồm lớn đang phồng gió đưa con tàu lao ra khỏi cửa sông Thu Bồn tiến thẳng về phía đảo Ngọa Long giữa màn đêm mù mịt!
+
+* {chia_khoa_dong_tau ? Cần vật phẩm: Chìa khóa khoang tàu} Mở nhanh cánh cửa sắt bước vào khoang bí mật -> khoang_bi_mat
+* Leo ngược lên boong tàu tìm thuyền trưởng Tấn -> boong_ngoai_bien
+
+== khoang_bi_mat
+Ổ khóa đồng xoay nhẹ nhàng rồi bật mở. Bên trong khoang hẹp không hề chứa tơ lụa hay gốm sứ, mà xếp đầy ba hòm gỗ trắc bọc sắt cùng hàng chục bó dây thừng buộc đá dìm và móc câu sắt lớn!
+
+Trên chiếc bàn gỗ nhỏ giữa khoang đặt trải rộng tấm Hải Đồ Vẽ Trên Lụa bị đánh cắp từ kho thương hội đêm nay! Nằm đè lên góc tấm lụa là một bức mật thư đóng dấu sáp hình con rết biển — ký hiệu khét tiếng của băng cướp biển Hải Sa đang hoành hành ngoài khơi!
+
+~ {not manh_hai_do_lua} +manh_hai_do_lua; {not bang_chung_ke_phan_boi} +bang_chung_ke_phan_boi
+
+* [1 lần] Đọc nhanh bức mật thư để biết kế hoạch của Phó hội chủ Lâm ~ uy_tin = min(100, uy_tin + 5) -> doc_mat_thu_hai_sa
+* Cuộn tròn mảnh hải đồ lụa vào túi áo rồi quay lên boong tàu -> boong_ngoai_bien
+
+== doc_mat_thu_hai_sa
+Ánh đèn rọi rõ từng dòng chữ viết vội bằng mực đen: *"Giờ Dần tại vũng đá ngầm Đông đảo Ngọa Long, khi thủy triều rút lộ cửa hang san hô, ta sẽ đưa tàu tới chuyển toàn bộ số kỳ nam cổ cho tàu Hải Sa để chia đôi lợi nhuận, rồi đánh đắm Thuận Phong Hào xóa sạch nhân chứng!"*
+
+Bạn bàng hoàng nhận ra Phó hội chủ Lâm không chỉ ăn cắp hải đồ — ông ta định hiến mạng toàn bộ thủy thủ đoàn trên con tàu này cho lũ cướp biển ngay trong đêm nay!
+
+* Giấu kỹ hải đồ lụa và mật thư rồi leo lên boong ngoài biển -> boong_ngoai_bien
+
+== boong_ngoai_bien
+Khi bạn vừa trồi lên khỏi cửa sập hầm tàu, *Thuận Phong Hào* đã ra tới vùng biển ngoài khơi, nơi bóng núi đá sừng sững của đảo Ngọa Long hiện lên đen thẫm dưới ánh trăng khuyết mờ sương. Gió biển thổi lồng lộng làm hai lá buồm lớn căng phồng kêu phần phật.
+
+Thuyền trưởng Tấn đang đứng bên tay lái, sắc mặt căng thẳng tột độ vì từ phía mũi tàu bên kia, một ánh đèn tín hiệu màu đỏ chớp nháy ba lần từ mặt biển tối đen — ám hiệu tàu của băng cướp biển Hải Sa đã tới điểm hẹn!
+
+Phó hội chủ Lâm bước lên bậc thang boong lái, tay rút thanh đoản đao sáng loáng chĩa về phía thuyền trưởng Tấn: "Lão Tấn, hạ buồm thả neo ngay tại bãi cạn phía Đông!"
+
+* {bang_chung_ke_phan_boi and mat_hieu_tiet_khi ? Cần đủ: Mật thư băng Hải Sa + Mật hiệu tiết khí} Hô lớn vạch trần âm mưu đánh đắm tàu của Phó hội chủ Lâm trước toàn bộ thủy thủ đoàn -> binh_bien_tren_tau
+* {not bang_chung_ke_phan_boi} Hô hoán báo động suông trước thủy thủ đoàn mà chưa có mật thư làm bằng chứng -> ket_tau_chim_giua_dem
+* {dao_gam_thuy_thu ? Cần vật phẩm: Dao găm thủy thủ} Nhảy lên vách gỗ dùng dao găm cắt dây kéo buồm phụ để bẻ lái con tàu tránh điểm hẹn -> cat_day_buom
+* Lén trèo xuống chiếc thuyền nan buộc ở đuôi tàu, một mình chèo thẳng vào hang san hô đảo Ngọa Long -> cheo_thuyen_vao_hang
+* Thả xuồng nhỏ trốn chạy về phía bờ cát đất liền giữa đêm bão để thoát thân -> ket_tron_khoi_tau_giua_bao
+
+== binh_bien_tren_tau
+Bạn bước ra giữa ánh đèn bão sáng rực trên boong tàu, giơ cao bức mật thư đóng dấu con rết biển và đọc lớn lời thề bán đứng mạng sống thủy thủ đoàn của Phó hội chủ Lâm!
+
+Cả hai chục thủy thủ trên boong sững sờ trong giây lát rồi đồng loạt bùng nổ phẫn nộ. Không cần đợi lệnh, thuyền trưởng Tấn hất tung thanh đoản đao trên tay Phó hội chủ Lâm bằng một cú gạt tay lái điêu luyện, còn đám thủy thủ ùa tới trói gô tên phản bội cùng hai gã tay sai vào cột buồm chính!
+
+"Giờ thì tàu cướp biển Hải Sa đang áp mạn rồi! Chỉ có cậu giữ hải đồ và biết đường vào hang rạn san hô đảo Ngọa Long!" Thuyền trưởng Tấn hét lớn át tiếng sóng.
+
+* [1 lần] Cầm la bàn đứng cạnh bánh lái dẫn tàu lách qua rạn đá ngầm vào hang bí mật ~ uy_tin = min(100, uy_tin + 15) -> dan_tau_qua_ran_da_check
+* Chuyển sang thuyền nan cùng hai thủy thủ dũng cảm vào trước hang san hô tìm kho kỳ nam -> cheo_thuyen_vao_hang
+
+== dan_tau_qua_ran_da_check
+* {manh_hai_do_lua and la_ban_men_lam ? Cần đủ: Mảnh hải đồ lụa + Nửa la bàn men lam} Giở mảnh hải đồ lụa đối chiếu đĩa la bàn men lam chỉ đường vượt bãi đá ngầm -> dan_tau_qua_ran_da
+* {not manh_hai_do_lua} Không có hải đồ lụa, đành chuyển sang thuyền nan tìm lối vào hang san hô -> cheo_thuyen_vao_hang
+
+== cat_day_buom
+Không kịp giải thích dài dòng khi tàu cướp biển đang lao tới từ màn sương biển, bạn vung dao găm chém đứt phăng sợi dây thừng giữ lá buồm phụ!
+
+Lá buồm chao nghiêng đột ngột làm mũi tàu *Thuận Phong Hào* xoay ngang nửa vòng, hất ngã Phó hội chủ Lâm và hai tên hộ vệ lăn lông lốc trên sàn gỗ ướt đẫm nước biển. Thuyền trưởng Tấn chớp ngay thời cơ bẻ ngoặt bánh lái về hướng vách đá dựng đứng của đảo Ngọa Long!
+
+* [1 lần] {manh_hai_do_lua and la_ban_men_lam ? Cần đủ: Mảnh hải đồ lụa + Nửa la bàn men lam} Dùng la bàn men lam định hướng cho con tàu vượt qua bãi đá ngầm ~ the_luc = max(0, the_luc - 10) -> dan_tau_qua_ran_da
+* Trượt xuống thuyền nan ở đuôi tàu tách riêng vào hang san hô trước khi tàu Hải Sa đuổi kịp -> cheo_thuyen_vao_hang
+
+== cheo_thuyen_vao_hang
+Bạn thả nhanh chiếc thuyền nan nhỏ xuống mặt nước tối thẫm và dốc sức khua mái chèo gỗ tiến thẳng về phía chân vách đá vôi đen sẫm của đảo Ngọa Long. Thủy triều tiết Bạch Lộ đang rút xuống rất nhanh, để lộ một vòm cửa hang đá thấp lè tè ngập nửa trong làn sóng trắng xóa.
+
+Gió biển quất rát mặt, những ngọn sóng bạc đầu chực chờ hất tung chiếc thuyền mỏng manh vào bờ đá sắc lẹm như răng cá mập.
+
+* [1 lần] {den_dau_ca ? Cần vật phẩm: Đèn bão dầu cá} Thắp sáng chiếc đèn bão kín gió ở mũi thuyền để soi rõ lối lách qua rặng san hô ~ the_luc = max(0, the_luc - 10) -> cua_hang_san_ho
+* Cố gắng chèo mò trong bóng tối mịt mùng qua vòm cửa đá -> ket_thuyen_vo_da
+
+== dan_tau_qua_ran_da
+Bạn đứng sát bên bánh lái gỗ lim, ghép khớp ống trúc tiết khí lên nửa đĩa la bàn men lam dưới ánh đèn bão rực sáng. Từng nhịp sóng dâng lên rút xuống đều nằm trong tính toán chuẩn xác đến kinh ngạc của bức hải đồ lụa cổ!
+
+"Hết lái sang trái ba phân! Giữ thẳng mũi hướng sao Bắc!" — bạn hô vang giữa tiếng gió rít. Con tàu *Thuận Phong Hào* lách gọn qua khe hẹp giữa hai dãy đá ngầm sắc nhọn đang nhô lên khỏi mặt biển, bỏ lại phía sau tiếng va chạm chát chúa và tiếng hò hét tuyệt vọng khi chiếc tàu nặng nề của băng Hải Sa bị mắc cạn ngay ngoài bãi đá ngầm!
+
+Thuyền trưởng Tấn thả neo ngoài cửa vịnh nhỏ êm sóng, rồi cùng bạn chèo thuyền nan tiến vào vòm hang san hô lộ thiên trước mắt.
+
+* Tiến vào sâu trong lòng hang đá ngầm đảo Ngọa Long -> cua_hang_san_ho
+
+== cua_hang_san_ho
+Vượt qua vòm cửa hang hẹp, trước mắt bạn mở ra một động đá vôi rộng lớn và tĩnh lặng lạ kỳ, ánh lân tinh từ tảo biển phản chiếu lung linh lên những chùm nhũ đá rủ xuống sát mặt nước xanh thẳm.
+
+Ở chính giữa lòng hang, trên một bệ đá san hô cao khỏi mực triều, nằm sừng sững thân xác mục rữa một nửa của chiếc thuyền cổ bị đắm từ nhiều thập kỷ trước — trên mũi thuyền còn khắc hình đĩa la bàn men lam giống hệt kỷ vật cha bạn để lại! Bên cạnh khoang thuyền cổ đặt một chiếc rương đồng xanh rêu khóa chặt bằng ổ khóa cơ khí hai tầng.
+
+* Tiến tới kiểm tra chiếc rương đồng cổ trên bệ đá san hô -> truoc_ruong_ky_nam
+* [1 lần] Quan sát những dòng chữ khắc trên vách đá bên cạnh xác thuyền cổ ~ uy_tin = min(100, uy_tin + 5) -> doc_bia_vach_hang
+
+== doc_bia_vach_hang
+Bạn giơ cao đèn bão rọi vào những nét chữ khắc sâu trên vách đá ẩm ướt. Đó là dòng di bút của chính cha bạn — hoa tiêu trưởng năm xưa — để lại trước khi ông hy sinh thân mình đánh lạc hướng hải tặc bảo vệ thương hội: *"Kho kỳ nam tiến cống không thuộc về lòng tham của riêng ai. Người ghép đủ đôi la bàn và hiểu tiết Bạch Lộ mới xứng đáng mở rương mang về cho bến cũ."*
+
+Lòng bạn trào dâng niềm xúc động và tự hào. Mọi mảnh ghép về sự mất tích của cha suốt mười năm qua cuối cùng đã vẹn tròn.
+
+* Bước tới đối diện với chiếc rương đồng cổ -> truoc_ruong_ky_nam
+
+== truoc_ruong_ky_nam
+Bạn quỳ xuống bên chiếc rương đồng phủ đầy vỏ hàu trắng muốt. Chính giữa nắp rương là một hốc tròn lõm xuống — một nửa bên phải đã gắn sẵn nửa đĩa gốm men lam đồng bộ với nửa đĩa bạn đang giữ trong tay!
+
+Khi không khí trong hang bắt đầu chuyển lạnh báo hiệu thủy triều sắp dâng trở lại lấp kín cửa hang, tiếng gầm rú từ xa vọng lại cho thấy vài tên cướp biển liều lĩnh từ tàu Hải Sa đang bơi thuyền nhỏ tìm lối vào hang!
+
+* {la_ban_men_lam and ong_tre_gio and mat_hieu_tiet_khi ? Cần đủ: Đĩa la bàn men lam + Ống trúc mật khẩu + Mật hiệu tiết khí} Ghép trọn vẹn đĩa la bàn lên nắp rương và mở khóa trước khi nước dâng -> mo_ruong_ky_nam
+* Dùng dao găm cố gắng nạy ổ khóa đồng cổ bằng sức -> ket_sap_hang_nuoc
+
+== mo_ruong_ky_nam
+Bạn đặt nửa chiếc la bàn men lam của cha vào phần khuyết trên nắp rương đồng, rồi xoay ống trúc tiết khí đúng cung Bạch Lộ. Hai nửa đĩa gốm Chu Đậu ghép liền thành một vầng trăng tròn hoàn chỉnh, phát ra tiếng lẫy đồng chuyển động êm ái từ sâu trong lòng rương!
+
+Nắp rương bật mở: bên trong lớp dầu bảo quản kín khí là những khối kỳ nam đen nhánh tỏa hương thơm ngát kỳ diệu xua tan cả mùi ẩm mặn của hang biển, nằm cạnh cuốn sổ mật ước cổ của thương hội khẳng định quyền tự chủ hàng hải của bến sông Thu Bồn!
+
+Vừa lúc đó, tiếng hò reo của thủy thủ đoàn *Thuận Phong Hào* vang rền ngoài cửa hang — thuyền trưởng Tấn đã dẫn anh em vào tiếp ứng và đẩy lùi hoàn toàn đám cướp biển ngoài vũng nước!
+
+* Cùng thuyền trưởng Tấn đưa kho báu và chứng cứ trở về thương cảng trước lúc bình minh -> ket_khai_hoan_ben_cang
+* Dành một phút thả chiếc đèn bão xuống mặt nước tri ân cha rồi mới quay về tàu -> ket_huyen_thoai_hoa_tieu
+
+== ket_khai_hoan_ben_cang
+Khi vầng thái dương đỏ rực nhô lên trên mặt biển Đông ngoài cửa sông Thu Bồn, con tàu *Thuận Phong Hào* giương cao lá cờ phượng trắng tiến vào thương cảng trong tiếng trống chào mừng vang dậy cả một khúc sông.
+
+Phó hội chủ Lâm bị áp giải bàn giao cho quan phủ cùng toàn bộ mật thư cấu kết băng cướp biển Hải Sa, còn kho kỳ nam cổ và bản mật ước thương hội được trao trả nguyên vẹn trước sự chứng kiến của hàng trăm thương nhân bến cũ. Đứng trên mũi tàu lộng gió, bạn được tôn vinh làm hoa tiêu trưởng trẻ tuổi nhất của thương cảng, mở ra một trang hải trình bình yên và rạng rỡ mới.
+
+@ending: ket_1 | Hoa Tiêu Trưởng Bến Thu Bồn (Kết thúc Đích thực)
+
+== ket_huyen_thoai_hoa_tieu
+Bạn khẽ đặt ngọn đèn bão nhỏ lên mũi chiếc thuyền cổ của cha như một nén tâm hương tri ân trước khi cùng thủy thủ đoàn chuyển rương kỳ nam lên tàu *Thuận Phong Hào*. Khi mặt trời lên cao chiếu rọi từng vệt nắng vàng xuống làn nước trong vắt của đảo Ngọa Long, bạn quyết định giao lại quyền quản lý kho hàng cho thương hội, còn bản thân giữ trọn bộ la bàn men lam hai tầng để tiếp tục những chuyến hải trình khám phá đại dương bao la như ước nguyện thuở thiếu thời của người cha anh dũng.
+
+@ending: ket_2 | Cánh Buồm Tự Do Phương Nam
+
+== ket_sap_hang_nuoc
+Vì thiếu mật hiệu hoặc không ghép đúng cơ quan la bàn cổ, mũi dao găm trượt trên lớp đồng dày đặc khiến chốt khóa phụ bên trong gãy kẹt cứng. Thủy triều ngoài cửa hang dâng lên cuồn cuộn nhanh hơn dự tính, tiếng sóng gầm vang đập mạnh vào vòm đá thấp chặn kín lối ra. Dù bạn thoát được ra ngoài ở phút chót bằng khe nứt trên cao, chiếc rương đồng cổ cùng toàn bộ bí mật của cha một lần nữa bị dòng nước biển sâu nuốt chửng vào bóng tối.
+
+@ending: ket_3 | Kho Báu Ngủ Yên Đáy Biển
+
+== ket_thuyen_vo_da
+Không có ánh đèn bão dẫn đường giữa đêm sương muối dày đặc, chiếc thuyền nan nhỏ bé bị con sóng ngầm hất mạnh vào dãy san hô sắc như dao găm ngay cửa hang đảo Ngọa Long. Mạn thuyền vỡ toác trong tiếng nước réo ầm ầm; bạn chỉ kịp bám vào một mỏm đá cao chờ trời sáng để tàu đánh cá ngang qua cứu hộ, đành nhìn con tàu *Thuận Phong Hào* mất hút ngoài khơi xa cùng âm mưu của Phó hội chủ Lâm.
+
+@ending: ket_4 | Sóng Đánh Tan Mộng Hải Trình
+
+== ket_tau_chim_giua_dem
+Trong lúc bạn còn hô hoán trên boong tàu mà không đủ chứng cứ vạch trần Phó hội chủ Lâm, đám hải tặc Hải Sa đã áp sát mạn tàu và tràn lên boong trong đêm tối. Giữa tiếng gươm đao loảng xoảng và ánh lửa bùng cháy trên cánh buồm chính, con tàu *Thuận Phong Hào* dần nghiêng mình chìm xuống vũng đá ngầm mang theo bao sinh mạng thủy thủ vô tội.
+
+@ending: ket_5 | Đêm Định Mệnh Ngoài Vũng Đá Ngầm
+
+== ket_tron_khoi_tau_giua_bao
+Không thể ngăn cản cuộc giao dịch đen tối trên tàu, bạn đành thả thuyền nhỏ thoát ra giữa đêm khơi mù sương để bảo toàn tính mạng. Sáng hôm sau khi dạt vào bờ cát thương cảng, nghe tin tàu *Thuận Phong Hào* đã mất tích ngoài khơi, bạn lặng lẽ cất nửa chiếc la bàn men lam vào rương gỗ — tự hứa một ngày nào đó sẽ trở lại vùng biển Ngọa Long tìm công lý cho những người đã khuất.
+
+@ending: ket_6 | Lời Thề Trên Bến Cũ

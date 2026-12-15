@@ -1,0 +1,379 @@
+title: Tiếng Khèn Đỉnh Mù Sương
+version: 0.1.0
+genre: Kỳ bí - Phiêu lưu vùng cao
+author: meobeoiii
+disclaimer: Tác phẩm lấy cảm hứng từ cảnh sắc thiên nhiên và không gian văn hóa mùa sương muối trên cao nguyên đá Hà Giang, nhưng bản Mây Trắng, đèo Vân Thạch, phế tích dinh thự Vân Dinh, đoàn thương nhân Ngân Mã, nhóm buôn cổ vật Hắc Ngọc, trạm Vân Sơn cùng toàn bộ khúc nhạc, địa đạo, hiện vật và nhân vật trong truyện đều hoàn toàn hư cấu.
+about: Giữa mùa sương muối đặc quánh trên cao nguyên đá Hà Giang, bạn — nhà nghiên cứu âm nhạc dân gian Lâm — tìm đến bản Mây Trắng để sưu tầm khúc khèn cổ thất truyền. Cứ đúng nửa đêm trên đỉnh đèo Vân Thạch, tiếng khèn bạc sáu ống lại ngân vang từ phế tích dinh thự đá bỏ hoang bên vách vực, dẫn lối xuống mê cung địa đạo đá tai mèo và phơi bày bí ẩn đoàn thương nhân mất tích ba mươi năm trước cùng âm mưu giả danh ma khèn để buôn lậu cổ vật.
+start: ban_may_trang
+stat: hoi_am | Hơi Ấm Cơ Thể (%) | 70
+stat: tham_am | Nhạy Bén Thẩm Âm | 3
+var: da_suoi_bep_pao = false
+var: da_mo_cong_dinh = false
+var: da_mo_ham_ruou = false
+var: da_vuot_vach_tai_meo = false
+var: da_giai_co_quan_da = false
+var: da_bao_tin_bien_phong = false
+item: may_ghi_am_ong | Máy ghi âm băng từ chống ẩm | Máy thu âm điền dã vỏ hợp kim có đồng hồ đo tần số chuẩn xác, hoạt động bền bỉ giữa sương muối vùng cao.
+item: den_dau_lac | Đèn bão dầu lạc chắn gió | Ngọn đèn đồng thau chụp thủy tinh dày của cụ Giàng Páo, giữ ngọn lửa vàng ấm không tắt trước gió lùa khe đá.
+item: luoi_ga_bac | Lưỡi gà bạc khắc vân mây | Lá bạc rèn thủ công theo tỷ lệ cổ truyền dòng họ Thào, lắp vừa khít ống khèn tổ để kích hoạt âm cộng hưởng.
+item: moc_leo_sat | Bộ móc sắt và dây gai leo đá | Cuộn dây gai tẩm sáp ong gắn móc thép bốn chấu của thợ săn mật đá, dùng vượt tường cao và vách đá tai mèo.
+item: chia_dong_van_dinh | Chìa khóa đồng hình khèn đôi | Chiếc chìa đồng đen giấu sau bức bình phong cẩm thạch, dùng mở chốt âm nắp hầm rượu dưới nền Vân Dinh.
+item: an_bac_ngan_ma | Ấn bạc và sổ vận chuyển Ngân Mã | Hộp gỗ pơ-mu niêm sáp ong chứa ấn tín đoàn thương nhân mất tích cùng tang chứng nhóm Hắc Ngọc trộm cổ vật.
+clue: ky_am_sau_ong | Bản ký âm sáu nốt Gọi Hồn Đá | Bí quyết âm giai Trầm - Thanh - Vọng cụ Páo khẩu truyền để mở cơ quan cộng hưởng dưới lòng núi đá vôi.
+clue: nhat_ky_phu_tho | Mảnh sổ bìa da của ông nội Châu Mẩy | Ký ức đêm bão tuyết ba mươi năm trước: đoàn Ngân Mã rút xuống hầm đá dưới Vân Dinh để tránh thổ phỉ và gió tuyết.
+clue: vet_banh_xe_moi | Dấu lốp xe tải và vỏ thùng xốp mới | Vết lốp xe chuyên dụng cùng hóa chất tẩy rỉ đồng sau quán trọ tố cáo có kẻ đang lén vận chuyển cổ vật.
+clue: ban_do_dia_dao | Sơ đồ mạch gió hang Đá Tai Mèo | Bản khắc cổ trên Gác Vọng Nguyệt chỉ rõ đường hầm tránh hố gió lạnh và cơ cấu sáu ống đồng giả tiếng ma khèn.
+clue: mat_ma_dien_bao | Tần số trực chiến Trạm Biên Phòng Vân Sơn | Bảng quy ước liên lạc khẩn cấp giúp kết nối điện thoại dã chiến với tổ tuần tra đêm quanh đèo Vân Thạch.
+clue: danh_sach_hac_ngoc | Sổ giao dịch ngầm của Trần Bách | Cuốn sổ đen ghi kế hoạch dùng tiếng ma khèn dọa dân bản để bốc dỡ kho cổ vật Vân Dinh đúng 1 giờ sáng nay!
+
+== ban_may_trang
+HỒI I: SƯƠNG MUỐI BẢN MÂY TRẮNG & KHÚC KHÈN THẤT TRUYỀN
+
+Hoàng hôn tháng Chạp tắt nhanh sau những dãy núi đá tai mèo xám bạc nhọn hoắt như rừng giáo dựng giữa trời cao nguyên đá Hà Giang. Chưa tới bảy giờ tối, sương muối từ các hẻm vực đã tràn qua bờ rào đá xếp khan rêu xanh của bản Mây Trắng, kết thành hạt băng li ti trên cành đào rừng và mái ngói âm dương nâu sẫm. Trong cái rét ngọt như dao cạo, mùi khói củi nghiến quyện hương rượu ngô men lá thoảng ra ấm nồng từ những ô cửa gỗ thông.
+
+Bạn — nhà nghiên cứu âm nhạc dân gian Lâm — kéo cao cổ áo dạ, lắng nghe gió bấc luồn qua thung lũng đá. Ba tuần nay, cả vùng đèo Vân Thạch xôn xao vì cứ đúng nửa đêm, từ phế tích dinh thự cổ Vân Dinh bên vách vực lại vọng về tiếng khèn sáu ống u uẩn như hồn đoàn thương nhân Ngân Mã mất tích ba mươi năm trước, khiến dân bản chẳng ai dám lên đèo khi trời tối.
+
+Hơi Ấm Cơ Thể của bạn hiện ở mức {hoi_am}%, Nhạy Bén Thẩm Âm đạt {tham_am} điểm. Trước mặt bạn là túi thiết bị điền dã cùng các lối đá dẫn về nhà trình tường của nghệ nhân khèn mù Giàng Páo, điểm trường của cô giáo Châu Mẩy, quán trọ Lữ Khách dưới chân đèo và con dốc leo lên đỉnh đèo Vân Thạch.
+
+* [1 lần] Mở túi điền dã kiểm tra và hiệu chỉnh Máy ghi âm băng từ chống ẩm giữa trời sương ~ +may_ghi_am_ong; tham_am = min(10, tham_am + 1) -> chuan_bi_may_ghi
+* Rẽ theo lối rào đá cuối bản tới thăm nhà nghệ nhân khèn mù Giàng Páo -> nha_cu_giang_pao
+* Ghé lên bậc đá điểm trường gỗ gặp cô giáo trẻ Châu Mẩy -> diem_truong_chau_may
+* Xuống ngã ba chân dốc quan sát quán trọ Lữ Khách của Trần Bách -> quan_tro_chan_deo
+* Khoác ba-lô ngược dốc đá tiến lên đỉnh đèo Vân Thạch trong đêm sương -> deo_van_thach
+
+== chuan_bi_may_ghi
+Bạn ngồi xuống thềm đá, mở bao da chống ẩm lấy chiếc Máy ghi âm băng từ chuyên dụng ra cân chỉnh. Giữa tiết trời sương muối vùng cao dễ làm pin điện tử sụt áp, cỗ máy cơ điện vỏ hợp kim với cặp trục băng từ và hai đồng hồ kim dạ quang đo tần số vẫn quay êm ru không một gợn nhiễu.
+
+Đeo tai nghe hướng đầu thu về phía sườn đá tai mèo đón gió Bắc, đôi tai nhà nghề của bạn nhanh chóng tách bạch được âm bội tự nhiên của gió luồn kẽ đá vôi — chuẩn đối chiếu quan trọng để phân biệt tiếng gió rừng với hơi khèn thật. Bạn đeo gọn máy ngang hông rồi đứng dậy nhìn quanh con đường mờ sương.
+
+-> ban_may_trang
+
+== nha_cu_giang_pao
+Ngõ đá cuối bản dẫn tới ngôi nhà trình tường đất nện vàng sẫm dày hai gang tay của cụ Giàng Páo — người thợ chế tác khèn mù cuối cùng vùng Vân Thạch. Trên hiên gỗ pơ-mu treo hàng chục ống trúc già hun bồ hóng bóng nhẫy và bầu khèn gỗ kim giao thơm mùi sáp ong rừng.
+
+Bên bếp củi nghiến đỏ rực giữa nhà, cụ Páo ngồi xếp bằng lướt ngón tay gân guốc trên chiếc ống khèn mẫu. Nghe tiếng bước chân bạn dừng ngoài cửa, lão nghệ nhân mù trầm giọng mời khách vào hơ lửa cho tan lớp băng giá trên vai áo. {da_suoi_bep_pao: Hơi lửa hồng vẫn tỏa ấm khắp gian nhà đậm mùi nhựa trúc.|Ngọn lửa reo tí tách hứa hẹn xua đi cái lạnh tê cóng trên đôi tay bạn.}
+
+* [1 lần] Ngồi bên bếp lửa sưởi ấm, nghe cụ Páo kể chuyện cây khèn tổ và chép Bản ký âm sáu nốt ~ +ky_am_sau_ong; da_suoi_bep_pao = true; hoi_am = min(100, hoi_am + 15); tham_am = min(10, tham_am + 1) -> nghe_cu_pao_ke
+* [1 lần] {ky_am_sau_ong ? Cần: Nghe cụ Páo truyền đạt Bản ký âm sáu nốt Gọi Hồn Đá} Xin cụ Páo cho mượn Lưỡi gà bạc khắc vân mây và Đèn bão dầu lạc để lên đèo thẩm âm ~ +luoi_ga_bac; +den_dau_lac -> nhan_ky_vat_pao
+* Cúi chào cụ Giàng Páo, bước ra đường đá bản Mây Trắng -> ban_may_trang
+
+== nghe_cu_pao_ke
+Cụ Giàng Páo rót chén trà tuyết san nóng hổi trao cho bạn; vị trà ngọt hậu lan tỏa ấm sực lồng ngực giúp Hơi Ấm Cơ Thể tăng lên {hoi_am}%. Bên ánh than hồng, cụ kể rằng khúc khèn cổ Gọi Hồn Đá Trắng vốn là chìa khóa âm thanh mở cửa mật thất dưới nền dinh thự Vân Dinh, rồi gõ tay truyền cho bạn đúng sáu bậc âm cổ: hai nốt Trầm rung như sấm đất, hai nốt Thanh vút tựa chim ưng và hai nốt Vọng giao thoa cùng vòm đá.
+
+Gương mặt lão nghệ nhân chợt đanh lại: "Nhưng tiếng khèn hú trên đèo nửa tháng nay không phải ma khèn đâu! Âm ấy cứng đờ, lệch nửa cung thứ tư và chẳng hề có nhịp lấy hơi của phổi người. Có kẻ gian đang dựng bẫy âm thanh trên phế tích để hù dọa bà con đấy, chú Lâm ạ!"
+
+-> nha_cu_giang_pao
+
+== nhan_ky_vat_pao
+Biết bạn quyết tâm lên Vân Dinh ngay đêm nay để tìm chân tướng, cụ Giàng Páo mở tráp gỗ óc chó trên gác bếp lấy ra mảnh Lưỡi gà bạc khắc vân mây mỏng sắc như cánh ve, rèn từ bạc nguyên chất theo đúng tỷ lệ thất truyền của dòng họ Thào để lắp vào ổ cơ quan dưới hầm cổ.
+
+Cụ trao thêm cho bạn chiếc Đèn bão dầu lạc chắn gió bằng đồng thau dày cộp: "Dưới địa đạo đá tai mèo gió hút dữ lắm, ngọn đèn dầu lạc chụp kính này vừa giữ ấm tay vừa giúp cháu nhận biết nơi còn dưỡng khí." Bạn cất kỹ lá bạc vào hộp nhung, xách đèn bão và hứa sẽ mang thanh âm chân chính trở về trước bình minh.
+
+-> nha_cu_giang_pao
+
+== diem_truong_chau_may
+Men theo bậc đá bên đồi sa mộc, bạn tới điểm trường gỗ pơ-mu của bản Mây Trắng. Sau khung cửa kính mờ hơi ấm của phòng giáo viên cuối dãy, cô giáo trẻ Châu Mẩy đang chong đèn khâu khăn len cho học trò nghèo bên lò than nhỏ.
+
+Khi biết bạn đang khảo cứu khúc khèn cổ gắn với biến cố đoàn thương nhân mất tích, ánh mắt Châu Mẩy thoáng xúc động. Trên kệ sách của cô đặt một mảnh sổ bìa da dê sờn cũ của ông nội để lại, còn sát vách gỗ treo bộ dây móc sắt leo vách đá của nghề săn mật ong rừng.
+
+* [1 lần] Trò chuyện cùng Châu Mẩy về đoàn Ngân Mã và đọc Mảnh sổ bìa da của ông nội cô ~ +nhat_ky_phu_tho; tham_am = min(10, tham_am + 1) -> doc_so_phu_tho
+* [1 lần] {nhat_ky_phu_tho ? Cần: Đọc Mảnh sổ bìa da của ông nội Châu Mẩy} Nhờ Châu Mẩy cho mượn Bộ móc sắt và dây gai leo đá để khảo sát tường cổ Vân Dinh ~ +moc_leo_sat -> muon_do_leo_da
+* Chào cô giáo Châu Mẩy, quay xuống trung tâm bản Mây Trắng -> ban_may_trang
+
+== doc_so_phu_tho
+Châu Mẩy mở mảnh sổ da dê ố vàng của ông nội — người phu dẫn đường thông thuộc địa hình nhất đoàn thương nhân Ngân Mã ba mươi năm trước. Trang cuối viết vội trước trận bão tuyết lịch sử năm 1994 ghi rõ:
+
+"Băng tuyết khóa kín dốc Bắc, toán thổ phỉ lại phục ngoài Cổng Trời rình cướp lô đồ đồng và khèn bạc họ Thào. Trưởng đoàn quyết định đưa cả mười hai thớt ngựa rút vào Hầm Rượu Ngầm dưới Vân Dinh, dùng khúc khèn sáu nốt mở mật thất cất toàn bộ kiện hàng rồi men theo mạch suối cạn sang sườn Tây lánh nạn..." Châu Mẩy rưng rưng hiểu rằng năm xưa đoàn người đã chủ động niêm phong cổ vật dưới lòng núi đá tai mèo!
+
+-> diem_truong_chau_may
+
+== muon_do_leo_da
+Nghe bạn phân tích nghi vấn có kẻ mượn danh ma khèn để đào bới di vật đoàn Ngân Mã, Châu Mẩy lập tức lấy Bộ móc sắt và dây gai leo đá của cha cô trao cho bạn. Cuộn dây bện ba lớp sợi gai tẩm sáp ong chống băng giá, đầu buộc chùm móc thép bốn chấu rèn thủ công cực kỳ chắc chắn.
+
+"Cổng chính Vân Dinh mấy hôm nay bị ai đó khóa xích trộm từ bên trong," Châu Mẩy dặn kỹ. "Anh quăng móc sắt bám lên đầu đao tường phụ phía Đông sẽ leo vào êm thấm, không phải trườn qua rãnh thoát nước đóng băng buốt giá dưới chân móng đá."
+
+-> diem_truong_chau_may
+
+== quan_tro_chan_deo
+Ngay ngã ba nối đường bản vào chân đèo Vân Thạch là quán trọ Lữ Khách lợp tôn giả ngói mới dựng nửa năm nay. Giữa đêm đông vắng khách, ánh đèn huỳnh quang nhấp nháy trong sương muối khiến ngôi quán trông lạc lõng hẳn với bản làng cổ kính.
+
+Sau quầy gỗ, gã chủ quán Trần Bách khoác áo lông cừu nhìn bạn đầy cảnh giác. Hễ nghe nhắc tới phế tích Vân Dinh, gã liền xua tay thêu dệt chuyện "ma khèn rút hồn" thái quá để khuyên bạn quay về, rồi vội xách ấm đồng lui xuống bếp sau đun nước. Phía sau hồi quán tối mờ có rãnh đất ẩm mới lún, còn dưới mặt quầy gỗ là ngăn kéo đang cắm hờ chìa sắt.
+
+* [1 lần] Lách ra sau hồi quán trọ soi xét rãnh bùn mới và đống thùng bạt khuất dưới hiên ~ +vet_banh_xe_moi -> soi_vet_xe_sau_quan
+* [1 lần] {vet_banh_xe_moi ? Cần: Phát hiện Dấu lốp xe tải và vỏ thùng xốp mới sau quán} Nhân lúc Trần Bách còn dưới bếp, mở ngăn kéo quầy gỗ kiểm tra Sổ giao dịch ngầm! ~ +danh_sach_hac_ngoc; tham_am = min(10, tham_am + 1) -> luc_quay_tran_bach
+* Giữ vẻ thản nhiên rời quán trọ quay lại đường đá bản Mây Trắng -> ban_may_trang
+
+== soi_vet_xe_sau_quan
+Bạn vòng nhẹ ra sân đất sau hồi quán trọ. Dưới ánh đèn bếp hắt qua khe ván, hai vệt lốp xe tải địa hình trọng tải nặng còn hằn sâu mới tinh trên đất sét xám — khác hẳn loại xe chở nông sản thường thấy ở bản vùng cao!
+
+Vén mép bạt nhựa sát chân vách, bạn phát hiện hàng chục thùng xốp lót mút đóng gói cổ vật nằm lẫn vỏ chai hóa chất tẩy rỉ đồng xanh và mạt đá thạch anh khét mùi mũi khoan máy. Rõ ràng Trần Bách không hề sợ ma khèn mà đang làm trạm hậu cần cho một toán đào trộm cổ vật trên đỉnh đèo!
+
+-> quan_tro_chan_deo
+
+== luc_quay_tran_bach
+Nghe tiếng Trần Bách còn chặt củi dưới bếp, bạn xoay nhanh chiếc chìa gài hờ mở ngăn kéo quầy gỗ. Dưới xấp hóa đơn giả là cuốn sổ đen mang ký hiệu đường dây buôn cổ vật xuyên biên giới Hắc Ngọc! Trang viết tay đề ngày hôm nay ghi rõ:
+
+"Giàn sáu ống đồng hàn trên Gác Vọng Nguyệt đón gió vực giả tiếng ma khèn rất hiệu quả, dân bản tối đến không ai dám lên đèo. Nhưng cửa đá mật thất dưới hầm rượu quá cứng làm gãy mũi khoan! Đúng 1 giờ 00 sáng đêm nay, đội Hắc Ngọc sẽ mang kích thủy lực phá cửa kho Ngân Mã, bốc toàn bộ đồ bạc và trống đồng lên xe tải vượt đèo trước 3 giờ sáng!" Bạn ghi nhớ từng chữ rồi khép êm ngăn kéo vừa kịp lúc bước chân gã chủ quán vang lên.
+
+-> quan_tro_chan_deo
+
+== deo_van_thach
+HỒI II: TIẾNG KHÈN NỬA ĐÊM TRÊN ĐÈO VÂN THẠCH & PHẾ TÍCH VÂN DINH
+
+Con dốc đá uốn lượn đưa bạn xuyên vào biển sương muối đặc quánh trên đỉnh đèo Vân Thạch ở độ cao hơn ngàn sáu trăm thước. Hơi thở vừa thoát khỏi môi đã hóa khói trắng đặc; hai bên rìa đường, rừng đá tai mèo dựng đứng lô xô hiện ra lờ mờ như vạn bóng người khổng lồ hóa đá canh giữ cõi biên viễn.
+
+Đúng lúc gió bấc từ khe vực Sương Trắng thốc ngược lên đỉnh đèo, một tràng âm thanh rợn ngợp bỗng xé toạc màn đêm! Tiếng khèn sáu ống trầm đục rồi vút lên thê lương vọng ra từ khối phế tích Vân Dinh sát mép vực sâu, dội qua vách đá vôi thành hàng chục tiếng vọng chồng chéo lạnh toát sống lưng.
+
+Hơi Ấm Cơ Thể: {hoi_am}% | Nhạy Bén Thẩm Âm: {tham_am}. Bên trái khúc cua có ánh đèn dầu le lói trong chòi đá Trạm gác Vân Sơn, còn bên phải là lối đá cổ dẫn tới Cổng phế tích Vân Dinh.
+
+* Ghé vào hiên đá Trạm gác Vân Sơn bên khúc cua đèo tìm thông tin tuần tra -> tram_gac_van_son
+* [1 lần] {may_ghi_am_ong ? Cần vật phẩm: Máy ghi âm băng từ chống ẩm} Bật máy ghi âm thu phân tích dải tần tiếng khèn đêm vọng từ phế tích bờ vực! ~ tham_am = min(10, tham_am + 1); hoi_am = max(0, hoi_am - 5) -> phan_tich_am_khen
+* Men theo đường đá rêu phong tiến thẳng tới Cổng phế tích Vân Dinh -> cong_phe_tich_van_dinh
+* Xuống dốc đèo quay trở về bản Mây Trắng -> ban_may_trang
+
+== tram_gac_van_son
+Trạm gác Vân Sơn là căn chòi đá chắn gió của bộ đội biên phòng ngay đỉnh đèo. Lúc này cửa khép hờ không khóa vì tổ tuần tra đang đi kiểm mốc tuyến Bắc, giữa nền gạch vẫn để lại chậu than củi nghiến ủ tro hồng sưởi máy thông tin khỏi đóng băng.
+
+Trên bàn trực đặt máy điện thoại dã chiến quay tay nối cáp đồng về chỉ huy sở Đồn Biên Phòng Vân Sơn, sát bên tấm bảng mica ghi mật hiệu liên lạc khẩn cấp và lộ trình tuần tra đêm quanh đèo Vân Thạch.
+
+* [1 lần] Hơ ấm bàn tay bên chậu than ủ tro và ghi nhớ Tần số trực chiến Trạm Biên Phòng Vân Sơn ~ +mat_ma_dien_bao; hoi_am = min(100, hoi_am + 10) -> ghi_tan_so_bien_phong
+* [1 lần] {mat_ma_dien_bao and danh_sach_hac_ngoc ? Cần: Tần số trực chiến Biên Phòng + Sổ giao dịch ngầm của Trần Bách} Quay máy điện thoại dã chiến báo tin mật về vụ trộm cổ vật lúc 1 giờ sáng cho kíp tuần tra Vân Sơn! ~ da_bao_tin_bien_phong = true -> bao_tin_kip_tuan_tra
+* Khép gọn cửa trạm gác, bước trở ra mặt đèo Vân Thạch -> deo_van_thach
+
+== ghi_tan_so_bien_phong
+Bạn hơ đôi tay tê giá trên chậu than củi nghiến ủ tro mịn; luồng nhiệt ấm áp thấm nhanh vào mạch máu giúp Hơi Ấm Cơ Thể phục hồi lên {hoi_am}%.
+
+Đọc kỹ bảng trực ban trên vách đá, bạn nắm rõ quy ước gọi khẩn cấp qua điện thoại hữu tuyến cùng lịch cơ động của Tổ tuần tra số 2: từ 0 giờ 45 đến 1 giờ 15 sáng, tổ tuần tra vũ trang sẽ đi ngang gần ngã ba Vân Thạch và sẵn sàng ập vào ứng cứu ngay khi có tin báo xác thực!
+
+-> tram_gac_van_son
+
+== bao_tin_kip_tuan_tra
+Nắm chắc cả quy ước liên lạc lẫn chứng cứ từ sổ đen của Trần Bách, bạn nhấc tổ hợp điện thoại quay mạnh ba hồi dài một hồi ngắn! Qua đường cáp đồng xuyên núi, giọng trực ban trưởng Đồn Biên Phòng Vân Sơn lập tức vang lên đanh gọn.
+
+Bạn báo cáo ngắn gọn thủ đoạn lắp ống gió giả ma khèn tại Vân Dinh và lịch bốc dỡ cổ vật Ngân Mã lúc 1 giờ 00 sáng của nhóm Hắc Ngọc. Trực ban trưởng xác nhận: "Tổ tuần tra số 2 sẽ khóa chặt xe tải dưới chân đèo và áp sát vòng ngoài sân Vân Dinh trước 1 giờ sáng! Anh Lâm hãy giữ bí mật hành tung, tìm ấn tín gốc làm vật chứng và phát hiệu lệnh âm thanh dẫn hướng khi chúng lộ diện!"
+
+-> tram_gac_van_son
+
+== phan_tich_am_khen
+Nép sau mỏm đá chắn gió, bạn bật Máy ghi âm băng từ chĩa micro định hướng về phía phế tích. Hai kim đồng hồ dạ quang nhích lên rồi... đứng im ở biên độ cứng nhắc đến kỳ lạ!
+
+Lọc tiếng gió qua tai nghe, bạn khẳng định lời cụ Páo hoàn toàn chính xác: âm thanh chỉ lặp lại bốn tần số cố định 438 Hz theo luồng gió vực, không hề có độ rung lưỡi gà bạc hay nhịp ngắt hơi của người thổi. Hướng thu cực nhạy cũng chỉ rõ nguồn âm phát ra từ cửa sổ tầng cao nhất của Gác Vọng Nguyệt bên trong Vân Dinh!
+
+-> deo_van_thach
+
+== cong_phe_tich_van_dinh
+Cổng vòm đá xanh của dinh thự cổ Vân Dinh sừng sững bên mép vực Sương Trắng với đôi trụ chạm búp sen phủ băng giá. Thế nhưng cánh cổng gỗ nghiến dày cả tấc lại bị ai đó quấn xích thép mạ kẽm khóa chặt từ bên trong để ngăn người ngoài tiếp cận!
+
+Vòng sang bức tường đá xếp cao ba thước phía Đông, bạn thấy hai lối vượt vào: bên trên đầu tường có những đầu đao đá xanh nhô ra vững chãi, còn dưới chân móng là khe cống thoát nước cổ lách vừa thân người nhưng đọng đầy bùn băng lạnh buốt. Hơi Ấm Cơ Thể: {hoi_am}% | Nhạy Bén Thẩm Âm: {tham_am}.
+
+* [1 lần] {not da_mo_cong_dinh and moc_leo_sat} Quăng móc sắt bốn chấu bám đầu đao đá xanh, đu dây vượt tường mở chốt cổng phụ từ bên trong! ~ da_mo_cong_dinh = true; hoi_am = max(0, hoi_am - 5) -> leo_tuong_vao_dinh
+* [1 lần] {not da_mo_cong_dinh} Chưa có móc dây leo đá — liều trườn qua khe rãnh thoát nước đóng băng dưới chân tường cổ! ~ da_mo_cong_dinh = true; hoi_am = max(0, hoi_am - 25) -> chui_ranh_nuoc_lanh
+* {da_mo_cong_dinh} Lách qua cánh cửa nách gỗ thông đã tháo then vào Sân trong Vân Dinh -> san_trong_van_dinh
+* Lùi bước theo đường lát đá quay ra mặt đèo Vân Thạch -> deo_van_thach
+* {hoi_am <= 0} Cơ thể tê cóng không còn đứng vững giữa gió tuyết đỉnh đèo... -> kiet_suc_suong_muoi
+
+== leo_tuong_vao_dinh
+Bạn xoay cổ tay quăng chùm móc bốn chấu bay vút qua màn sương, ngoạm khít vào khe đá đầu đao trên đỉnh tường. Kiểm tra sức căng của sợi dây gai tẩm sáp ong, bạn tì mũi giày lên vách đá tai mèo thoăn thoắt đu người vượt tường cao đáp êm xuống hiên gỗ bên trong!
+
+Thu gọn dây móc vào ba-lô, bạn tiến lại tháo then gỗ cánh cửa nách bên hông cổng chính để mở sẵn lối ra vào thông thoáng mà lớp áo dạ trên người vẫn khô ráo ấm áp.
+
+-> san_trong_van_dinh
+
+== chui_ranh_nuoc_lanh
+Không có dây móc vượt tường cao, bạn đành nghiến răng gập người trườn qua cống thoát nước bằng đá xẻ sát móng dinh thự. Lớp bùn trộn băng sương muối vỡ lạo xạo dưới khuỷu tay, thấm lạnh buốt qua vải áo như hàng trăm mũi kim băng châm vào xương tủy!
+
+Vật lộn gần mười phút mới lách qua miệng cống trong sân và tháo chốt cửa nách mở thông lối ra đèo, cơn rét run lập cập đã làm Hơi Ấm Cơ Thể của bạn tụt mạnh xuống còn {hoi_am}%!
+
+-> {hoi_am <= 0} kiet_suc_suong_muoi
+-> san_trong_van_dinh
+
+== san_trong_van_dinh
+Khoảng sân lát đá xanh rộng lớn của Vân Dinh nằm trầm mặc giữa bốn dãy nhà trình tường hai tầng khung gỗ lim đen bóng, chân cột chạm hoa đào rừng phủ sương muối lấp lánh dưới trăng mờ. Tiếng khèn giả rền rĩ dội xuống ngay từ tầng thượng Gác Vọng Nguyệt ở góc Đông Bắc.
+
+Chính diện phía Bắc là Gian Chính Đường khép hờ cửa bức bàn, còn sát vách núi phía Tây là Khu Nhà Kho Đá Cổ in hằn nhiều vết giày đinh mới tinh trên cỏ dại. Hơi Ấm Cơ Thể: {hoi_am}% | Nhạy Bén Thẩm Âm: {tham_am}. Không gian vắng bóng người cho thấy bọn Hắc Ngọc đang tạm rút chờ mang kích phá đá tới lúc 1 giờ sáng!
+
+* Bước nhẹ lên cầu thang gỗ lim dẫn tới Gác Vọng Nguyệt trên lầu cao -> gac_vong_nguyet
+* Đẩy cánh cửa bức bàn tiến vào khảo sát Gian Chính Đường cổ kính -> gian_chinh_duong
+* Lần theo dấu giày đinh mới sang Khu Nhà Kho Đá Cổ sát chân vách núi -> nha_kho_da_co
+* Rời khỏi sân dinh thự bước ra ngoài Cổng phế tích Vân Dinh -> cong_phe_tich_van_dinh
+
+== gac_vong_nguyet
+Leo hết cầu thang gỗ lim lên đài quan sát Gác Vọng Nguyệt nhìn xuống vực Sương Trắng, chân tướng "ma khèn đèo Vân Thạch" lập tức lộ diện trần trụi! Gắn ngay ô cửa đón gió vực là một giá sắt hàn sáu ống đồng công nghiệp kèm phễu thu gió — trò bịp âm thanh thô bạo của nhóm Hắc Ngọc nhằm đuổi dân bản tránh xa phế tích!
+
+Đáng kinh ngạc hơn, ngay trên bệ đá cổ sát vách trong của lầu gác vẫn còn nguyên một bức phù điêu đá xanh khắc chìm sơ đồ mạch hang gió tự nhiên dưới nền dinh thự của tiền nhân họ Thào.
+
+* [1 lần] Chép lại Sơ đồ mạch gió hang Đá Tai Mèo và vặn lệch phễu ống đồng xóa sổ tiếng ma khèn giả! ~ +ban_do_dia_dao; tham_am = min(10, tham_am + 1) -> thu_so_do_mach_gio
+* Theo cầu thang gỗ lim đi xuống lại Sân trong Vân Dinh -> san_trong_van_dinh
+
+== thu_so_do_mach_gio
+Bạn đồ nhanh từng nét khắc trên phù điêu vào sổ tay: Sơ đồ mạch gió hang Đá Tai Mèo chỉ rõ dưới Hầm Rượu Ngầm có ngách trái là hố hút gió băng nguy hiểm, còn ngách phải men rèm thạch nhũ khô dẫn tới Hốc Đá Tạm Trú và thông ra mạch suối cạn về chân bản Mây Trắng!
+
+Cất kỹ sơ đồ, bạn dùng sức bẻ nghiêng chiếc phễu thu gió trên giàn ống đồng hàn sắt. Tiếng khèn giả rền rĩ suốt ba tuần qua lập tức tắt phụt — vừa trả lại sự thanh bình cho đêm cao nguyên, vừa phá hỏng tiếng ồn ngụy trang tiếng máy phá đá của bọn Trần Bách!
+
+-> gac_vong_nguyet
+
+== gian_chinh_duong
+HỒI III: MÊ CUNG ĐỊA ĐẠO ĐÁ TAI MÈO & KHÚC KHÈN MỞ ĐÁ
+
+Bạn đẩy cửa bức bàn bước vào Gian Chính Đường thoảng mùi gỗ pơ-mu và trầm hương cũ. Giữa sảnh là bức bình phong lớn ghép từ ba phiến cẩm thạch vân mây, chạm nổi hình nghệ nhân vùng cao múa khèn bên đoàn ngựa thồ vượt núi.
+
+Đám trộm Hắc Ngọc đã cạy lật nhiều viên gạch nền tìm hầm nhưng bỏ qua bức bình phong nặng hàng tấn. Nhìn kỹ bằng con mắt nhà nghiên cứu, bạn nhận thấy phần bầu khèn đá trên tay người nghệ nhân có rãnh lõm bóng nhẵn khác thường như một ổ lẫy cơ khí cổ.
+
+* [1 lần] Dò cơ cấu ẩn phía sau bức bình phong đá cẩm thạch lấy Chìa khóa đồng hình khèn đôi ~ +chia_dong_van_dinh -> lay_chia_dong_co
+* Bước qua thềm đá quay trở ra Sân trong Vân Dinh -> san_trong_van_dinh
+
+== lay_chia_dong_co
+Bạn vòng ra sau bức bình phong, đặt ngón tay vào rãnh lõm sau bầu khèn đá rồi ấn nhẹ theo chiều kim đồng hồ. Tiếng lẫy đồng bật "tách" êm ái, mở hé một ngăn đá ghép kín như bưng!
+
+Bên trong đặt chiếc Chìa khóa đồng hình khèn đôi đúc từ đồng đen pha bạc với sáu nấc răng khóa tượng trưng cho sáu ống trúc gia truyền họ Thào. Nắm chiếc chìa khóa lạnh đầm tay, bạn biết lối xuống tầng hầm dưới Nhà Kho Đá Cổ đã sẵn sàng mở ra.
+
+-> gian_chinh_duong
+
+== nha_kho_da_co
+Giữa nền Nhà Kho Đá Cổ sát vách núi lộ ra nắp hầm gỗ nghiến bọc đai sắt dẫn xuống lòng đất, xung quanh vương đầu lọc thuốc lá mới và vết xà beng cạy nham nhở. Bọn Trần Bách đã cắt khóa phụ bên ngoài nhưng còn kẹt chốt đồng âm trong bệ đá nên mới chỉ nạy hé được một khe tối phả hơi lạnh buốt và mùi rượu ngô cổ.
+
+{da_mo_ham_ruou: Chốt âm nắp hầm đã được bạn mở khít, lộ rõ cầu thang đá xoắn ốc dẫn xuống Hầm Rượu Ngầm dưới ánh đèn bão.|Nếu không có chìa khóa đồng mở êm chốt âm và ngọn đèn chắn gió tin cậy, bạn không thể xuống tầng hầm tối đen đầy gió hút bên dưới.}
+
+* [1 lần] {chia_dong_van_dinh and den_dau_lac ? Cần: Chìa khóa đồng hình khèn đôi + Đèn bão dầu lạc chắn gió} Tra chìa khóa đồng mở êm chốt nắp hầm, châm đèn bão dầu lạc bước xuống Hầm Rượu Ngầm! ~ da_mo_ham_ruou = true; hoi_am = max(0, hoi_am - 5) -> ham_ruou_ngam
+* {da_mo_ham_ruou} Cầm đèn bão bước theo cầu thang đá xoắn ốc xuống Hầm Rượu Ngầm -> ham_ruou_ngam
+* Trở ra khoảng Sân trong Vân Dinh -> san_trong_van_dinh
+
+== ham_ruou_ngam
+Ánh lửa vàng của Đèn bão dầu lạc soi rạng ba mươi bậc đá dẫn xuống Hầm Rượu Ngầm sâu tám thước dưới nền dinh thự, nơi hàng chục chum sành đại cổ nứt sáp niêm tỏa hương men rượu ngô ba thập kỷ nồng đượm. Cuối hầm mở toang vào cửa Địa Đạo Đá Tai Mèo ăn sâu vào lòng núi đá vôi với muôn vàn nhũ đá xám sắc nhọn.
+
+Hành lang chính diện dẫn thẳng tới Vách Đá Sáu Ống chạm phù điêu ngựa bạc; còn bên phải là ngách hang xuyên rừng đá tai mèo dẫn về Hốc Đá Tạm Trú của đoàn phu thồ xưa. Hơi Ấm Cơ Thể: {hoi_am}% | Nhạy Bén Thẩm Âm: {tham_am}.
+
+* Tiến thẳng theo hành lang chính diện tới khảo sát Vách Đá Sáu Ống -> vach_da_sau_ong
+* [1 lần] {not da_vuot_vach_tai_meo and ban_do_dia_dao} Đối chiếu Sơ đồ mạch gió hang Đá Tai Mèo, chọn đúng ngách thạch nhũ khô tiến sang Hốc Đá Tạm Trú ~ da_vuot_vach_tai_meo = true; hoi_am = max(0, hoi_am - 5) -> hoc_da_phu_tho
+* {da_vuot_vach_tai_meo} Theo lối ngách thạch nhũ khô đã thông thuộc sang Hốc Đá Tạm Trú -> hoc_da_phu_tho
+* [1 lần] {not da_vuot_vach_tai_meo} Chưa có sơ đồ mạch gió — cầm đèn mò mẫm dò đường qua ngách hang gió hú tìm sang hốc đá bên kia! ~ da_vuot_vach_tai_meo = true; hoi_am = max(0, hoi_am - 25) -> lac_giua_khe_gio
+* Leo bậc thang đá ngược lên Nhà Kho Đá Cổ -> nha_kho_da_co
+* {hoi_am <= 0} Cái lạnh âm độ dưới hầm đá sâu rút cạn chút sức lực cuối cùng... -> kiet_suc_suong_muoi
+
+== lac_giua_khe_gio
+Thiếu sơ đồ mạch gió chỉ đường, bạn rẽ nhầm vào ống hút gió thông thẳng ra vách vực Sương Trắng! Luồng gió băng từ khe sâu thốc ngược lên làm ngọn lửa đèn bão chao đảo dữ dội, gai đá tai mèo cứa rát tay áo và rút lạnh tận buồng phổi.
+
+Mất gần hai mươi phút lần vách đá lùi lại rồi rẽ sang ngách thạch nhũ phía Đông, bạn mới sang được Hốc Đá Tạm Trú nhưng Hơi Ấm Cơ Thể đã sụt xuống chỉ còn {hoi_am}%!
+
+-> {hoi_am <= 0} kiet_suc_suong_muoi
+-> hoc_da_phu_tho
+
+== hoc_da_phu_tho
+Sau bức rèm thạch nhũ là một buồng hang khô ráo kín gió vẫn còn vòng bếp đá phủ tro xám, vài thanh củi pơ-mu giàu nhựa chưa cháy hết và chiếc bi-đông nhôm khắc hiệu đoàn Ngân Mã năm 1994!
+
+Bên miệng một khe suối ngầm khô cạn cuối hốc đá có dòng chữ khắc mũi dao rõ nét: "Bão tuyết phong đèo, thổ phỉ rình ải; mười hai anh em Ngân Mã gửi kiện bạc và khèn quý vào mật thất họ Thào, theo suối cạn xuất sơn bình an!" Hóa ra ba mươi năm trước không hề có ai bỏ mạng oan khuất — cả đoàn phu thồ cùng ông nội Châu Mẩy đều đã thoát nạn qua mạch suối ngầm này!
+
+* [1 lần] Nhóm đốm lửa nhỏ bằng những thanh dăm gỗ pơ-mu kín gió để sưởi ấm lại cơ thể dưới lòng núi ~ hoi_am = min(100, hoi_am + 20) -> suoi_am_go_po_mu
+* Quay trở lại ngã ba trung tâm Hầm Rượu Ngầm -> ham_ruou_ngam
+
+== suoi_am_go_po_mu
+Bạn châm lửa đèn bão vào mấy thanh dăm gỗ pơ-mu cổ thụ đẫm tinh dầu. Gỗ quý bén lửa cháy đượm không khói, tỏa hương trầm ấm áp xua tan cơn tê cóng ở mười đầu ngón tay và nâng Hơi Ấm Cơ Thể phục hồi lên {hoi_am}%!
+
+Trước khi đứng dậy, bạn cẩn thận phủ cát đá dập sạch tàn than để không một làn hơi nào đánh động toán người của Trần Bách sắp kéo xuống hầm.
+
+-> hoc_da_phu_tho
+
+== vach_da_sau_ong
+Cuối hành lang địa đạo sừng sững Vách Đá Sáu Ống — cánh cửa đá vôi pha thạch anh chạm hình tuấn mã bạc cùng sáu ống trúc hóa thạch hội tụ về bầu đồng cộng hưởng chính giữa! Dưới chân vách vương hai mũi khoan hợp kim gãy cháy đen của bọn Hắc Ngọc bỏ lại trước khi quay lên chờ máy kích thủy lực lúc 1 giờ sáng.
+
+{da_giai_co_quan_da: Phiến cửa đá nặng hàng tấn đã trượt gọn sang hốc tường nhờ đối trọng cát, mở thông lối vào Mật Thất Ngân Mã.|Khe chủ âm giữa bầu đồng trên cửa đá đang bỏ trống — chờ đúng mảnh Lưỡi gà bạc nguyên bản và sáu nốt nhạc Gọi Hồn Đá Trắng để mở bộ lẫy cát đối trọng!}
+
+* [1 lần] {luoi_ga_bac and ky_am_sau_ong ? Cần: Lưỡi gà bạc khắc vân mây + Bản ký âm sáu nốt Gọi Hồn Đá} Lắp lưỡi gà bạc vào bầu đồng trên vách đá, thổi trọn sáu nốt Trầm - Thanh - Vọng mở cơ quan mật thất! ~ da_giai_co_quan_da = true; tham_am = min(10, tham_am + 2) -> khoi_am_mo_cua_da
+* {da_giai_co_quan_da} Bước qua khuôn cửa đá đã trượt mở để tiến vào Mật Thất Ngân Mã -> mat_that_ngan_ma
+* {not da_giai_co_quan_da} Chưa mở được cơ quan đá khi đồng hồ đã sát 0 giờ 50 sáng — nép sau cột thạch nhũ chờ đối phó nhóm Trần Bách kéo xuống! -> tieng_giay_dinh_ap_sat
+* Lùi bước quay lại ngã ba Hầm Rượu Ngầm -> ham_ruou_ngam
+
+== khoi_am_mo_cua_da
+Bạn trượt khít mảnh Lưỡi gà bạc khắc vân mây vào khe đồng giữa bầu khèn đá, hít sâu luồng khí lạnh rồi áp môi thổi vang giai điệu cụ Giàng Páo truyền dạy! Hai nốt Trầm rung bụi đá trên vòm cao, hai nốt Thanh xoáy dọc sáu ống trúc hóa thạch, và hai nốt Vọng cuối cùng ngân dài đánh thức hợp âm đồng vọng trầm hùng khắp lòng núi!
+
+Tiếng cát thạch anh trong bình đối trọng cổ trút rào rào sau vách núi, kéo phiến cửa đá nặng hàng tấn êm ái trượt mở căn mật thất ngủ yên suốt ba mươi năm!
+
+-> mat_that_ngan_ma
+
+== mat_that_ngan_ma
+Vòm hang thạch anh trắng muốt của Mật Thất Ngân Mã lấp lánh dưới ánh đèn bão! Trên các bệ đá khô ráo là sáu rương gỗ pơ-mu niêm sáp ong hình ngựa bạc chứa đôi trống đồng cổ, bạc thoi thương đoàn và cây Khèn Bạc Tổ Sáu Ống chạm mây núi tuyệt mỹ của dòng họ Thào!
+
+Trên nắp rương đầu đặt hộp Ấn bạc trưởng đoàn Ngân Mã, sổ vận chuyển năm 1994 cùng một mảnh thẻ nhựa có dấu tay Trần Bách rơi lại khi chúng luồn camera nội soi qua khe thông khí tuần trước. Cả báu vật di sản âm nhạc lẫn vật chứng phá án đều nằm ngay trước mắt bạn!
+
+* [1 lần] Cất giữ hộp Ấn bạc Ngân Mã làm vật chứng và nâng cây Khèn Bạc Tổ thổi thu âm khúc nhạc cổ vào băng từ! ~ +an_bac_ngan_ma; tham_am = min(10, tham_am + 1) -> thu_chung_cu_mat_that
+* Nghe tiếng giày đinh và tiếng sắt thép dội xuống từ đầu Hầm Rượu Ngầm — bước ra nghênh đón giờ khắc quyết định! -> tieng_giay_dinh_ap_sat
+
+== thu_chung_cu_mat_that
+Bạn cất gọn hộp Ấn bạc, cuốn sổ vận chuyển năm 1994 và mảnh thẻ in dấu tay Trần Bách vào túi ngực chống sốc, rồi bật Máy ghi âm băng từ và nâng cây Khèn Bạc Tổ Sáu Ống lên ngang môi.
+
+Làn hơi ấm vừa lướt qua sáu lá bạc trăm năm tuổi đã dệt nên giai điệu Gọi Hồn Đá Trắng trong vắt, dày dặn như suối xuân chảy dưới băng tuyết — khác một trời một vực với tiếng ống gió giả tạo trên lầu cao! Thu trọn bản nhạc vô giá vào băng từ, bạn đặt cây khèn về chỗ cũ và khép hờ cửa đá đúng lúc ánh đèn pin của bọn trộm quét xuống cầu thang hầm rượu!
+
+-> mat_that_ngan_ma
+
+== tieng_giay_dinh_ap_sat
+HỒI IV: ĐÊM ĐỊNH MỆNH TRÊN ĐỈNH VÂN THẠCH & SÁU NGẢ KẾT CỤC
+
+Đúng 0 giờ 50 phút sáng, tiếng giày đinh nện thình thịch xuống bậc đá hầm rượu cùng tiếng quát khàn đặc của Trần Bách: "Khẩn trương lên! Giàn ống gió trên lầu tắt ngấm rồi, phải ép kích thủy lực phá vách đá kho Ngân Mã trong mười lăm phút trước khi sương muối tan!" Ba gã tay chân Hắc Ngọc vác kích phá đá và xà beng sắt sầm sập kéo vào hầm, đèn pha quét sát qua cột thạch nhũ nơi bạn đang ẩn mình!
+
+Bạn điểm nhanh toàn bộ thế trận sinh tử đang nắm trong tay:
+- Hơi Ấm Cơ Thể: {hoi_am}% | Nhạy Bén Thẩm Âm: {tham_am}
+- Ấn bạc Ngân Mã & Bản thu âm Khèn Bạc Tổ: {an_bac_ngan_ma: ĐÃ GIỮ CHẮC TRONG NGƯỜI|CHƯA THU HỒI ĐƯỢC}
+- Tổ tuần tra Đồn Biên Phòng Vân Sơn: {da_bao_tin_bien_phong: ĐANG KHÉP VÒNG VÂY NGOÀI SÂN DINH THỰ|CHƯA ĐƯỢC BÁO TIN ỨNG CỨU}
+
+* Giữ bình tĩnh sau cột thạch nhũ, tung nước cờ quyết định đối phó với nhóm Trần Bách! -> quyet_dinh_dinh_mu_suong
+* Thấy đối phương đông và mang hung khí sắt thép — lặng lẽ rút qua khe thông gió phụ ra sườn đèo chờ trời sáng -> rut_lui_khe_gio_hep
+
+== quyet_dinh_dinh_mu_suong
+Nhóm Trần Bách đã tiến sát đầu hành lang địa đạo cách chỗ bạn nấp chưa đầy mười bước chân, tiếng lắp ống dầu vào máy kích phá đá vang lên chát chúa đe dọa nghiền nát Vách Đá Sáu Ống trăm năm tuổi!
+
+Giữa hơi đá lạnh buốt dưới lòng cao nguyên Hà Giang, bàn tay bạn siết chặt quai túi điền dã, đưa ra lựa chọn cuối cùng của đêm sương muối:
+
+* {an_bac_ngan_ma and da_bao_tin_bien_phong and may_ghi_am_ong and tham_am >= 6 and hoi_am >= 45 ? Cần: Ấn bạc Ngân Mã + Đã báo Biên Phòng Vân Sơn + Máy ghi âm + Thẩm Âm >= 6 + Hơi Ấm >= 45%} Phát vang tiếng khèn cộng hưởng giả làm hiệu lệnh vây ráp dưới hang, dụ cả toán Trần Bách tháo chạy thẳng lên sân Vân Dinh lọt vào lưới Tổ tuần tra Biên Phòng! -> vang_vong_khuc_khen_bac
+* {an_bac_ngan_ma and hoi_am >= 30} Ôm chặt hộp Ấn bạc Ngân Mã cùng băng ghi âm khúc khèn tổ, lặng lẽ lùi qua Hốc Đá Tạm Trú rồi theo mạch suối cạn thoát ngầm về bản Mây Trắng báo động! -> ket_bau_vat_ve_ban
+* {may_ghi_am_ong and not an_bac_ngan_ma and hoi_am >= 30} Chưa lấy được Ấn bạc trong mật thất — bật máy ghi âm phát dội tiếng khèn ma vào vòm thạch nhũ dọa bọn trộm hoảng hồn tháo chạy, tranh thủ rút êm lên đèo! -> ket_du_am_gio_bac
+* {hoi_am >= 30} Bất ngờ xô đổ dãy chum sành đại cổ chắn hẹp cửa hầm làm nhóm Trần Bách ngã nhào rồi phóng vọt lên khóa trái nắp hầm, chạy về bản gọi dân quân! -> ket_chan_dong_van_dinh
+* {hoi_am < 30} Hơi ấm cơ thể đã suy kiệt dưới mức chịu đựng trong lòng hang băng giá — cố lê đôi chân tê cứng mò mẫm tìm đường thoát ra ngoài... -> kiet_suc_suong_muoi
+
+== vang_vong_khuc_khen_bac
+Với độ nhạy thẩm âm bậc thầy ({tham_am} điểm) và thể lực sung mãn ({hoi_am}% hơi ấm), bạn đặt Máy ghi âm băng từ vào đúng tiêu điểm khuếch đại của hốc vòm thạch nhũ, bấm phát bản thu âm vang dội kết hợp thổi mảnh Lưỡi gà bạc tạo âm trầm dội ngược từ sâu trong lòng núi ra cửa hầm!
+
+Cả địa đạo rền vang như tiếng vạn vó ngựa sắt cùng hiệu còi vây ráp bọc hậu từ lòng đất! Trần Bách cùng ba tên đồng bọn Hắc Ngọc cắt không còn giọt máu, vứt cả máy kích thủy lực quáng quàng xô nhau leo thốc lên nắp hầm lao ra Sân trong Vân Dinh tìm đường chạy ra xe tải — đúng ngay khoảnh khắc đèn pha chiến thuật của Tổ tuần tra cơ động Đồn Biên Phòng Vân Sơn bật sáng bốn phía bắt sống trọn ổ!
+
+-> ket_hoan_hao_mu_suong
+
+== kiet_suc_suong_muoi
+Cái lạnh âm độ của đêm sương muối vùng cao cộng với những giờ dầm mình dưới tầng địa đạo hút gió đã rút cạn chút hơi ấm cuối cùng trong cơ thể bạn! Đôi chân tê cứng như hóa đá khiến bạn khuỵu ngã bên sườn đèo Vân Thạch ngay khi vừa lết thoát khỏi bờ tường phế tích.
+
+Trong cơn lịm đi giữa màn sương trắng đục, tiếng còi cứu hộ bạn gắng sức thổi đã được hai chiến sĩ tuần tra đêm Đồn Vân Sơn nghe thấy và cõng kịp về trạm quân y sưởi ấm cứu sống. Tuy giữ được mạng sống, toàn bộ dấu vết của nhóm Trần Bách tại Vân Dinh đã bị xóa sạch trong đêm, để lại nỗi tiếc nuối khôn nguôi về khúc khèn cổ chưa trọn lời giải.
+
+@ending: ket_suong_muoi_phu_trang | Lạc Giữa Biển Sương Muối Vân Thạch (Kết thúc Kiệt sức)
+
+== rut_lui_khe_gio_hep
+Trước bốn gã tội phạm mang kích sắt và xà beng hung hãn, bạn chọn tắt nhỏ bấc đèn, lách qua một khe nứt thông gió hẹp bên sườn Tây nhà kho thoát ra triền cỏ ngoài tường dinh thự ẩn nấp chờ trời sáng.
+
+Sáng hôm sau khi bạn dẫn dân quân bản Mây Trắng quay lại thì chiếc xe tải quán trọ Lữ Khách đã biến mất. Dù phiến cửa thạch anh quá dày khiến bọn Trần Bách chưa phá sập được mật thất bên trong, bộ cơ quan sáu ống trúc cổ truyền ngoài vách đá đã bị kích thủy lực ép vỡ nát không thể phục hồi, để tiếng khèn xưa vĩnh viễn khép lại trong tiếc nuối.
+
+@ending: ket_binh_minh_muon_mang | Bình Minh Muộn Trên Đèo Đá (Kết thúc Bỏ lỡ)
+
+== ket_chan_dong_van_dinh
+Cú xô đổ liên hoàn năm chiếc chum sành đại cổ ngay cửa hẹp địa đạo khiến cả toán Trần Bách trượt ngã nhào giữa bụi gốm mù mịt! Chớp lấy vài giây hỗn loạn vàng ngọc, bạn lao vút lên cầu thang đá, sập nắp hầm gỗ nghiến gài ngang thanh xà lim giam chân bọn chúng dưới hầm suốt nửa giờ rồi chạy thẳng về bản Mây Trắng gọi đội dân quân!
+
+Khi tiếng đuốc và tiếng hô vang dội kéo lên đèo Vân Thạch, nhóm Hắc Ngọc vừa cạy bung nắp hầm liền hoảng sợ bỏ lại toàn bộ máy phá đá tháo chạy tán loạn vào rừng sâu. Kho cổ vật Vân Dinh được bảo vệ nguyên vẹn, còn lòng quả cảm của chàng trai nghiên cứu miền xuôi được bà con bản Mây Trắng nhắc mãi bên bếp lửa mùa đông.
+
+@ending: ket_vach_da_chan_loi | Chấn Động Dưới Nền Dinh Thự Cổ (Kết thúc Mạo hiểm)
+
+== ket_du_am_gio_bac
+Bạn ép mặt loa Máy ghi âm băng từ vào cột thạch nhũ rỗng lòng như chiếc chuông đá, phát vang âm thanh cộng hưởng rền rĩ khắp bốn bề địa đạo! Nghe đá vụn rơi lộp bộp cùng tiếng khèn dội về ma quái, đám tay chân mê tín của Trần Bách hoảng loạn la thất thanh bỏ cả đồ nghề tháo chạy khỏi đỉnh đèo ngay trước rạng đông!
+
+Sáng hôm sau, khi bạn mở băng thu âm cho cụ Giàng Páo nghe và dẫn các bô lão lên Gác Vọng Nguyệt chỉ rõ bộ sáu ống đồng giả ma khèn, nỗi ám ảnh đè nặng bản Mây Trắng suốt ba tuần đã tan biến như sương gặp nắng. Phế tích Vân Dinh được chính quyền lập rào bảo vệ nghiêm ngặt, còn công trình điền dã âm thanh vùng cao của bạn ghi dấu ấn đầy tự hào.
+
+@ending: ket_du_am_trong_gio_bac | Dư Âm Khúc Khèn Giữa Gió Bấc (Kết thúc Dang dở)
+
+== ket_bau_vat_ve_ban
+Ôm chặt hộp Ấn bạc Ngân Mã và băng thu âm khúc khèn tổ trước ngực, bạn lặng lẽ luồn qua mạch suối ngầm khô cạn dưới lòng núi đá tai mèo theo đúng bút tích ba mươi năm trước để trồi ra đầu bản Mây Trắng lúc hai giờ sáng! Nhận tin báo khẩn, lực lượng Biên Phòng lập tức phong tỏa đèo Vân Thạch khiến nhóm Trần Bách phải bỏ lại dụng cụ tháo chạy tay không, bảo toàn nguyên vẹn sáu rương cổ vật!
+
+Khoảnh khắc cô giáo Châu Mẩy run run đón cuốn sổ chứng nhận ông nội cô cùng đoàn phu thồ năm xưa đã thoát nạn bão tuyết bình an chứ không hề bỏ mạng nơi vực lạnh, giọt nước mắt hạnh phúc ba thế hệ đã rơi bên bếp lửa nhà cụ Giàng Páo. Dẫu Trần Bách còn lẩn trốn chờ truy nã, bạn đã trả lại cho cao nguyên đá cả danh dự người xưa lẫn khúc nhạc di sản vô giá.
+
+@ending: ket_bau_vat_tro_ve_ban | Báu Vật Trở Về Bản Mây Trắng (Giải mã Thành công)
+
+== ket_hoan_hao_mu_suong
+Toàn bộ bốn đối tượng cốt cán nhóm Hắc Ngọc do Trần Bách cầm đầu bị Tổ tuần tra Đồn Biên Phòng Vân Sơn còng tay ngay trên sân đá Vân Dinh cùng đầy đủ tang vật máy phá đá, cuốn sổ đen và chiếc xe tải ngụy trang dưới chân đèo! Sáu rương di vật lịch sử của đoàn Ngân Mã cùng cây Khèn Bạc Tổ dòng họ Thào được kiểm kê bảo vệ nguyên vẹn trước sự chứng kiến xúc động của các bậc cao niên bản Mây Trắng.
+
+Khi nắng sớm xuyên thủng biển mây trên đỉnh đèo Vân Thạch làm hàng triệu tinh thể sương muối trên rừng đá tai mèo Hà Giang bừng sáng như kim cương, bạn ngồi bên hiên nhà trình tường ấm khói bếp cùng cụ Giàng Páo và cô giáo Châu Mẩy. Từ chiếc máy băng từ, khúc Gọi Hồn Đá Trắng cất lên trong trẻo, kiêu hãnh và ấm áp vô ngần — ngân vang khắp thung lũng mây trắng nhịp thở trường tồn của văn hóa đại ngàn biên viễn.
+
+@ending: ket_khuc_khen_dinh_mu_suong | Khúc Khèn Bạc Trên Đỉnh Mù Sương (Kết thúc Đích thực)

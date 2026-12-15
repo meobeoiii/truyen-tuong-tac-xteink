@@ -1,0 +1,413 @@
+title: Mật Mã Hoàng Thành Đêm Vũ
+version: 0.1.0
+genre: Cổ trang - Trinh thám cung đình
+author: meobeoiii
+disclaimer: Tác phẩm lấy cảm hứng từ không gian văn hóa, mưa đêm cố đô Huế, dòng sông Hương và vùng đầm phá Tam Giang để tạo bầu không khí văn học. Toàn bộ cung điện, lầu các (Tàng Thư Các Vân Lâu, Đông Các Văn Viện, Thủy Tạ Bích Liên, Ám Đạo Ngự Hà Cổ), cơ quan (Viện Biên Tu, Ty Công Tào, Ty Thượng Hương, Đội Vũ Lâm, Hắc Hải Thương Hội), bảo vật (Ấn Đồng Cửu Khúc) cùng mọi nhân vật và sự kiện trong truyện đều hoàn toàn hư cấu.
+about: Đêm mưa bão dữ dội bên dòng sông Hương ngay trước đại lễ Tế Giao Xuân Phân, chiếc Ấn Đồng Cửu Khúc cùng bức Bản Đồ Thủy Đạo biến mất khỏi Tàng Thư Các Vân Lâu ngay sau khi vị Chưởng ấn ngã gục bên lư trầm hương. Trong vai Hiệu thư trẻ tuổi Lê Đình Khôi bị kẹt giữa lệnh phong tỏa nội thành đến hồi trống canh năm, bạn phải khám nghiệm lư trầm độc, giải mật mã chữ Triện trên thẻ ngà, dò đường hầm thoát nước cổ và vạch mặt kẻ chủ mưu quyền thế trước khi bình minh ló rạng.
+start: tang_thu_cac
+stat: dau_den | Dầu Đèn Lưu Ly (%) | 70
+stat: minh_man | Minh Mẫn Suy Luận | 3
+var: da_cuu_chuong_an = false
+var: da_mo_cua_ham = false
+var: da_vuot_vuc_nuoc = false
+item: kinh_thuy_tinh | Kính lúp thủy tinh mài | Thấu kính pha lê bọc đồng của Viện Biên Tu, dùng soi nét khắc chữ Triện li ti và cặn sáp lạ dưới chân giá nến.
+item: the_nga_chu_trien | Thẻ ngà khắc mật mã chữ Triện | Thẻ bài ngà voi Chưởng ấn Trần Văn Hạc giấu trong tay áo, mặt sau vạch bốn cổ tự Triện thư chỉ hướng cơ quan ngầm.
+item: chia_khoa_dong_cac | Chìa khóa đồng hình chim nhạn | Chìa khóa rãnh kép bằng đồng thau dùng mở ngăn tủ mật tịch Đông Các và ổ khóa cửa sắt dẫn xuống Ám Đạo Ngự Hà Cổ.
+item: thuoc_giai_tram | Bình thuốc giải Tử Điệp Thảo | Dược dịch thanh tâm pha từ cam thảo bắc, bạc hà và liên tâm tại Ty Thượng Hương, chuyên hóa giải khói mê hồn.
+item: moc_sat_leo_tuong | Dây móc sắt bọc vải thâm | Chùm móc bốn ngạnh nối dây gai tẩm dầu của lính tuần thành, dùng quăng neo vượt dòng nước xiết dưới hầm cống cổ.
+item: an_dong_cuu_khuc | Ấn Đồng Cửu Khúc | Bảo ấn đồng xanh đúc chín khúc giao long uốn lượn dùng đóng lên biểu văn đại lễ Tế Giao, được giấu trong cơ quan đá ngầm.
+clue: can_sap_bach_lap | Cặn sáp nến Bạch Lạp pha độc | Bằng chứng trầm hương trong lư vốn tinh khiết, chỉ hóa khói mê hồn khi gặp hơi nhựa trúc đào tẩm trong đôi nến Bạch Lạp mới thay.
+clue: dich_nghia_chu_trien | Bản dịch mật mã Triện thư | Bốn chữ cổ "Thủy Để Huyền Quy - Tả Tam Hữu Nhất" tra từ Kim Thạch Lục, chỉ cách mở cơ quan rùa đá dưới hầm thoát nước.
+clue: so_cong_tao_gia | Sổ tu bổ cống ngầm tẩy xóa | Chứng từ mật tại Đông Các phơi bày việc Thị lang Phan Thế Bách biển thủ ngân lượng gia cố cống và tự giữ khóa cửa xả số 3.
+clue: vet_bun_phan_trang | Vết bùn đá vôi trắng ở Thủy Tạ | Vệt bùn pha vôi củ đặc trưng của vách cống ngầm Ám Đạo dính mới tinh trên bậc đá cẩm thạch Thủy Tạ Bích Liên.
+clue: loi_khai_tuyet_cam | Lời chứng của Nữ quan Tuyết Cầm | Tuyết Cầm xác nhận chính Thị lang Phan Thế Bách đã đích thân mang đôi nến Bạch Lạp "trừ ẩm" vào Tàng Thư Các lúc chiều muộn.
+clue: mat_uoc_hac_hai | Mật ước Hắc Hải Thương Hội | Mật thư niêm sáp ong dưới cửa xả số 3 vạch trần âm mưu mượn nước lũ sông Hương đêm canh tư để tuồn hàng cấm và tẩu tán bản đồ.
+
+== tang_thu_cac
+HỒI I: ĐÊM MƯA BÃO TẠI TÀNG THƯ CÁC VÂN LÂU
+
+Mưa đầu xuân trên đất kinh thành Huế trút xuống dữ dội suốt từ lúc chạng vạng. Từ bên kia dòng sông Hương, gió bấc quật qua rặng thông núi Ngự gào rít từng hồi, quất màn nước trắng xóa vào mái ngói lưu ly vàng của Tàng Thư Các Vân Lâu. Mỗi khi chớp xanh rạch ngang trời đêm, bóng những đầu đao chạm phượng lại đổ dài xuống nền gạch Bát Tràng lạnh buốt, quyện mùi gỗ lim cổ thụ với hương mực tàu lâu năm.
+
+Chưa đầy nửa canh giờ trước, chuông đồng báo biến phá tan đêm tĩnh mịch trước đại lễ Tế Giao Xuân Phân. Chưởng ấn Trần Văn Hạc ngã gục bất tỉnh bên chiếu gấm; hộp đựng chiếc Ấn Đồng Cửu Khúc trên bệ đã trống không, còn ống Bản Đồ Thủy Đạo Kinh Kỳ cũng biến mất. Đô thống Vũ Đình Trác lập tức khóa chặt bốn cổng nội viện, tuyên bố nếu trước trống canh năm không tìm ra bảo ấn tế trời, toàn bộ quan viên trực đêm — gồm cả bạn, Hiệu thư Lê Đình Khôi — sẽ bị khép tội đồng lõa!
+
+Đèn lồng lưu ly chống gió trên tay bạn hiện còn {dau_den}% dầu; độ Minh Mẫn Suy Luận ở mức {minh_man}. Quanh đại sảnh vẫn vương mùi hương ngọt lịm kỳ dị: góc đông là Án thư Hiệu thư của bạn, chính giữa là Lư trầm hương cửu long, sau bình phong là Hậu phòng nơi Chưởng ấn hôn mê, cầu thang xoắn dẫn lên Tầng gác Mật Tịch, còn cửa đại hồng môn mở ra Hành lang Chu Tước ngập mưa.
+
+* Bước tới kiểm tra Án thư Hiệu thư lấy đồ nghề khảo cứu và dầu thắp -> an_thu_hieu_thu
+* Tiếp cận chiếu gấm giữa sảnh khám nghiệm Lư trầm hương cửu long -> lu_tram_cuu_long
+* Vòng qua bình phong vào Hậu phòng thăm mạch tượng Chưởng ấn Trần Văn Hạc -> hau_phong_chuong_an
+* Theo cầu thang gỗ lim leo lên Tầng gác Mật Tịch tra cứu cổ thư -> gac_mat_tich
+* Xách đèn lưu ly đẩy cửa bước ra Hành lang Chu Tước ngoài sân viện -> hanh_lang_chu_tuoc
+
+== an_thu_hieu_thu
+Chiếc án thư gỗ lim đen bóng đặt sát cửa sổ chấn song con tiện là nơi bạn ngồi hiệu đính châu bản suốt ba năm qua. Hơi mưa tạt qua khe chớp làm mép giấy dó hơi quăn lại, bên cạnh nghiên mực Đoan Khê vẫn đọng vệt mực đen chưa kịp khô từ chiều muộn.
+
+Ánh đèn rọi sáng ngăn kéo đồng bên phải án thư — nơi cất bộ dụng cụ giám định văn bản cổ của riêng bạn — cùng bình gốm men lam đựng dầu trẩu tinh luyện dự phòng cho những ca trực đêm sang canh tư. Giữa lúc nội viện bị bóng tối và mưa bão bủa vây, sự chuẩn bị tỉ mỉ của một Hiệu thư là điểm tựa đầu tiên để bạn giữ trí óc tỉnh táo.
+
+* [1 lần] Mở ngăn kéo lấy Kính lúp thủy tinh mài và châm thêm dầu trẩu vào đèn lưu ly ~ +kinh_thuy_tinh; dau_den = min(100, dau_den + 15) -> thu_kinh_thuy_tinh
+* Rời án thư quay trở lại đại sảnh Tàng Thư Các -> tang_thu_cac
+
+== thu_kinh_thuy_tinh
+Bạn xoay chốt mở ngăn kéo, nhấc ra chiếc Kính lúp thủy tinh mài gọt từ đá pha lê trong vắt có viền đồng chạm hoa văn dây lá. Dưới thấu kính hội tụ sắc nét này, ngay cả một vết khắc mảnh như tơ tằm hay hạt bụi phấn ẩn trong thớ gỗ cũng không thể che giấu.
+
+Tiếp đó, bạn nghiêng bình gốm men lam rót dầu trẩu vào bầu đèn lưu ly, khêu lại tim bấc cho ngọn lửa bừng lên ấm áp ({dau_den}% dầu). Mùi dầu trẩu thanh nhẹ xua bớt thứ hương ngọt ngấy trong sảnh, nhắc bạn rằng từng giọt ánh sáng đêm nay sẽ quyết định sinh mạng của cả Viện Biên Tu.
+
+-> an_thu_hieu_thu
+
+== lu_tram_cuu_long
+Giữa bệ gạch men ngọc đặt chiếc Lư trầm hương cửu long đúc bằng đồng thau cao ngang ngực, chín đầu rồng nhả những sợi khói trắng mảnh mai cuối cùng. Sát hai bên lư trầm là đôi giá nến hạc đồng; cả hai cây nến Bạch Lạp to bằng cổ tay mới thắp hồi chiều đã cháy vơi quá nửa rồi tắt ngấm vì gió lùa, để lại những giọt sáp trắng đục chảy tràn xuống mâm đồng.
+
+Đám lính Vũ Lâm thấy Chưởng ấn ngã gục cạnh lư trầm liền vội nghi ngờ lô trầm hương ngự dụng của Ty Thượng Hương có độc. Tuy nhiên với khứu giác quen thuộc hương phòng, bạn nhận ra mùi kỳ nam trong lư vốn thanh tao thuần khiết, chỉ phảng phất một dư vị đăng đắng rất lạ quanh chân giá nến.
+
+* [1 lần] {kinh_thuy_tinh ? Cần: Kính lúp thủy tinh mài} Đưa kính lúp soi sát chân giá nến đồng và vành lư trầm cửu long ~ +can_sap_bach_lap; minh_man = min(10, minh_man + 1) -> soi_can_sap_nen
+* [1 lần] Ghé sát mũi hít thử làn khói tàn trong lư trầm bằng cảm quan thường ~ dau_den = max(0, dau_den - 5); minh_man = max(0, minh_man - 1) -> ngui_khoi_tram_tran
+* Lùi khỏi bệ lư trầm, quay lại đại sảnh Tàng Thư Các -> tang_thu_cac
+
+== ngui_khoi_tram_tran
+Nóng lòng muốn thử độc tính mà chưa dùng thấu kính soi xét từ xa, bạn mở hé nắp đồng chạm rồng rồi cúi thấp đầu hít nhẹ một hơi tàn khói còn quẩn dưới lớp tro ấm.
+
+Một luồng khí ngọt lịm như mật hoa mục lập tức xộc thẳng lên sống mũi khiến thái dương bạn choáng váng, mí mắt nặng trĩu suốt mấy nhịp thở! Bạn vội nín thở lùi lại, bấm mạnh huyệt Nhân Trung cho tỉnh táo; tay cầm đèn chao đảo làm sánh mất một ít dầu ({dau_den}% dầu). Độc chất quả thực vương quanh bệ thờ, nhưng phải đến từ một nguồn xúc tác tinh vi hơn viên trầm nguyên bản!
+
+-> lu_tram_cuu_long
+
+== soi_can_sap_nen
+Qua thấu kính của Kính lúp thủy tinh mài, lớp tro kỳ nam bên trong lòng lư hiện ra với màu xám bạc đồng nhất, tuyệt nhiên không lẫn bột thuốc lạ — chứng tỏ viên trầm ngự dụng tự thân nó hoàn toàn vô hại!
+
+Thế nhưng khi dịch kính lúp sang mâm đồng dưới chân đôi giá nến hạc, tim bạn đập thót: xen lẫn trong lớp sáp ong Bạch Lạp trắng muốt là hàng trăm tinh thể nhựa cây vàng lục kết tủa quanh sợi bấc! Sách *Bản Thảo Cương Yếu* từng chép về thủ pháp "Song Sinh Mê Hương": nhựa trúc đào trắng cô đặc khi đốt riêng thì không mùi, nhưng gặp khói trầm kỳ nam trong phòng kín sẽ hóa thành khói Tử Điệp Thảo làm tê liệt thần trí trong một khắc! Hung thủ đã tẩm độc vào đôi nến Bạch Lạp để vừa hạ gục Chưởng ấn, vừa đổ vấy tội danh cho Ty Thượng Hương!
+
+-> lu_tram_cuu_long
+
+== hau_phong_chuong_an
+Sau bức bình phong gỗ sưa chạm tùng hạc là Hậu phòng tĩnh dưỡng của Tàng Thư Các. Trên sập gụ trải chiếu cói, Chưởng ấn Trần Văn Hạc nằm bất động dưới chăn gấm mỏng, gương mặt già nua tái nhợt dưới ánh đèn vàng, hơi thở nông nhưng mạch cổ tay vẫn còn đập dẻo dai nhờ nội lực dưỡng sinh.
+
+Lính canh ngoài cửa cho biết thái y đang kẹt bên sân chầu ngập nước chưa thể sang ngay. Quan sát kỹ người thầy khả kính, bạn chợt thấy bàn tay phải của lão đại nhân không buông thõng tự nhiên mà năm ngón tay vẫn co cứng bấm chặt lấy lớp vải lót bên trong ống tay áo rộng màu thanh thiên!
+
+{da_cuu_chuong_an: Nhờ dược dịch thanh tâm giải độc kịp thời, sắc mặt Chưởng ấn Trần Văn Hạc đã hồng hào trở lại; ông đang tựa gối dưỡng sức chờ giờ làm nhân chứng.|Đôi môi vị lão thần tím tái nhẹ vì dư độc Tử Điệp Thảo vẫn ức chế tâm mạch; nếu không có thuốc giải chuyên biệt từ Ty Thượng Hương, ông khó lòng tỉnh lại trước canh năm.}
+
+* [1 lần] Khéo léo gỡ các ngón tay đang nắm chặt của Chưởng ấn kiểm tra vật giấu trong tay áo ~ +the_nga_chu_trien; minh_man = min(10, minh_man + 1) -> thu_the_nga
+* [1 lần] {thuoc_giai_tram ? Cần: Bình thuốc giải Tử Điệp Thảo} Đút từng thìa dược dịch thanh tâm cứu tỉnh Chưởng ấn Trần Văn Hạc ~ da_cuu_chuong_an = true; +chia_khoa_dong_cac; minh_man = min(10, minh_man + 2) -> cuu_tinh_chuong_an
+* Khép nhẹ rèm châu, bước trở ra đại sảnh Tàng Thư Các -> tang_thu_cac
+
+== thu_the_nga
+Bạn quỳ bên mép sập, khẽ luồn tay vào nếp gấp ống tay áo triều phục của thầy mình. Ngay cả khi cơn mê man ập tới, ý chí sắt đá của vị Chưởng ấn già vẫn giúp ông dốc sức tàn giữ chặt một mảnh thẻ bài ngà voi ấm nóng!
+
+Đó là chiếc Thẻ ngà Hiệu thư dùng kẹp sách quý của riêng ông, nhưng mặt sau nhẵn bóng vừa được vạch gấp gáp bằng mũi trâm bạc bốn chữ Triện cổ ngoằn ngoèo như giao long uốn khúc. Nét cuối hơi trượt dài chứng tỏ ông đã khắc mật ngữ này chỉ vài giây trước khi ngã xuống chiếu — chắc chắn là manh mối sống còn chỉ chỗ giấu chiếc Ấn Đồng Cửu Khúc, cần đem lên kho cổ tự học để giải mã ngay!
+
+-> hau_phong_chuong_an
+
+== cuu_tinh_chuong_an
+Bạn đỡ vai Chưởng ấn Trần Văn Hạc tựa lên gối mây, mở nút Bình thuốc giải Tử Điệp Thảo tỏa hương bạc hà thanh lạnh rồi đút từng thìa nhỏ vào miệng thầy. Chỉ sau ba nhịp thở, lồng ngực vị lão thần phập phồng mạnh lên; ông ho nhẹ một tiếng rồi từ từ mở đôi mắt tinh anh dưới ánh đèn lưu ly!
+
+Nhận ra học trò tâm phúc, Trần đại nhân rút từ sợi dây lụa trước ngực ra chiếc Chìa khóa đồng hình chim nhạn đặt vào tay bạn rồi thì thào:
+"Đình Khôi... chiều nay lão phu phát hiện sổ tu bổ cống ngầm ở Đông Các bị làm giả... Biết đêm mưa có biến, ta đã đem Ấn Đồng Cửu Khúc thật cất xuống cơ quan đá dưới Ám Đạo Ngự Hà trước khi trúng độc! Kẻ gian mới chỉ lấy được hộp rỗng và ống Bản Đồ Thủy Đạo... Con hãy dùng chìa khóa này mở tủ mật Đông Các lấy chứng từ, rồi xuống hầm Thủy Tạ thu hồi bảo ấn trước canh tư!"
+
+Lời căn dặn của thầy xé toạc màn sương nghi hoặc! Bạn cất kỹ chiếc chìa khóa đồng vào ngực áo, độ Minh Mẫn Suy Luận tăng lên {minh_man}.
+
+-> hau_phong_chuong_an
+
+== gac_mat_tich
+Cầu thang gỗ lim hai mươi tư bậc đưa bạn lên Tầng gác Mật Tịch sát dưới vòm mái Vân Lâu. Tiếng mưa đập trên ngói âm dương rền vang như trống trận, đối lập với không gian tĩnh mịch xếp hàng trăm giá mộc bản khắc kinh sử và những hòm sách sơn mài khóa đồng phân theo tứ khố.
+
+Trên bàn đọc sách cạnh lan can chạm mây, bộ đại tự điển *Kim Thạch Lục* chuyên đối chiếu chữ Chung Đỉnh và Đại Triện vẫn mở sẵn ở quyển thứ bảy. Tuy nhiên các nét chữ Triện cổ trên giấy bản vàng sậm mảnh như tơ nhện; nếu nhìn mắt thường dưới ánh đèn lay động sẽ rất dễ nhầm giữa các bộ thủ và số đếm Tả - Hữu.
+
+* [1 lần] {the_nga_chu_trien and kinh_thuy_tinh ? Cần: Thẻ ngà chữ Triện + Kính lúp thủy tinh mài} Dùng kính lúp đối chiếu bốn cổ tự trên Thẻ ngà với bộ Kim Thạch Lục ~ +dich_nghia_chu_trien; minh_man = min(10, minh_man + 2) -> giai_ma_kim_thach
+* Theo cầu thang gỗ xoắn bước xuống đại sảnh Tàng Thư Các -> tang_thu_cac
+
+== giai_ma_kim_thach
+Bạn đặt chiếc Thẻ ngà khắc mật mã chữ Triện cạnh trang giấy dó của bộ *Kim Thạch Lục*, nâng Kính lúp thủy tinh mài rọi sát từng đường cong mà thầy Trần Văn Hạc đã vạch lại. Dưới độ phóng đại trong trẻo, bốn chữ Đại Triện cổ hiện rõ từng nét móc khớp hoàn toàn với bản chú giải bia đá tiền triều!
+
+Cụm cổ tự dịch ra tám chữ khẩu quyết thâm nghiêm:
+"THỦY ĐỂ HUYỀN QUY — TẢ TAM HỮU NHẤT" (Rùa đen dưới đáy nước — Xoay trái ba nấc, xoay phải một nấc)!
+
+Bạn lập tức nhớ ra khi xây Tàng Thư Các Vân Lâu trăm năm trước, tiền nhân từng đào hệ thống thoát nước ngầm Ám Đạo Ngự Hà Cổ thông ra sông Hương chống ngập mộc bản, đồng thời đặt bệ bia rùa đá trấn thủy ngay dưới nền tòa lầu! Thì ra Chưởng ấn đã cất Ấn Đồng Cửu Khúc vào hộp cơ quan trên lưng rùa đá Huyền Quy dưới lòng hầm nước ấy!
+
+-> gac_mat_tich
+
+== hanh_lang_chu_tuoc
+HỒI II: BA NGHI PHẠM DƯỚI HIÊN CUNG ĐÌNH
+
+Đẩy cửa đại hồng môn, bạn che đèn lưu ly bước ra Hành lang Chu Tước chạy quanh quần thể nội viện Vân Lâu. Gió bão từ sông Hương thổi thốc qua hàng cột lim sơn son làm dải đèn lồng lụa chao nghiêng dữ dội; nước mưa trút xuống sân gạch Thanh đá cuồn cuộn đổ về các miệng cống chạm hoa chanh sát chân tường.
+
+Trong khu nội viện bị phong tỏa đêm nay, dãy hành lang mái che nối liền bốn địa điểm trọng yếu: phía nam sát cổng Ngọ Vân là Chốt canh Đội Vũ Lâm của Đô thống Vũ Đình Trác; phía tây thoảng mùi thảo dược là Ty Thượng Hương của Nữ quan Đặng Tuyết Cầm; phía đông sáng đèn sách là Đông Các Văn Viện nơi Thị lang Phan Thế Bách trú mưa; và nhô ra giữa hồ sen phía bắc là Thủy Tạ Bích Liên. Ngay cột hiên cạnh bạn có treo túi da trâu tuần thành để quên bên bình dầu gác mái.
+
+Dầu Đèn Lưu Ly: {dau_den}% | Minh Mẫn Suy Luận: {minh_man}.
+
+* [1 lần] Kiểm tra túi đồ tuần thành góc hiên lấy Dây móc sắt và châm bù dầu đèn ~ +moc_sat_leo_tuong; dau_den = min(100, dau_den + 15) -> thu_moc_sat
+* Đi về cổng Ngọ Vân gặp Đô thống Vũ Đình Trác tại Chốt canh Vũ Lâm -> chot_canh_vu_lam
+* Rẽ sang dãy nhà phía tây thẩm vấn Nữ quan Tuyết Cầm tại Ty Thượng Hương -> ty_thuong_huong
+* Tiến sang Đông Các Văn Viện phía đông dò xét Thị lang Phan Thế Bách -> dong_cac_van_vien
+* Men theo cầu đá uốn khúc ra Thủy Tạ Bích Liên giữa mặt hồ mưa -> thuy_ta_bich_lien
+* Quay vào bên trong đại sảnh Tàng Thư Các Vân Lâu -> tang_thu_cac
+
+== thu_moc_sat
+Bạn mở túi da trâu chống mưa treo trên móc đồng góc cột: bên trong là cuộn Dây móc sắt bọc vải thâm dài mười sải của lính tuần thành đêm. Bốn ngạnh thép rèn chắc nịch được quấn vải cẩn thận để khi quăng bám vào xà đá không phát ra tiếng kim khí đánh động kẻ gian.
+
+Sẵn bình đồng đựng dầu đèn hành lang đặt trong hốc tường chắn gió bên cạnh, bạn châm bổ sung vào bầu đèn trên tay, nâng Dầu Đèn Lưu Ly lên {dau_den}%. Có thêm sợi dây móc vững chắc và bầu đèn đầy dầu, bạn tự tin hơn hẳn trước mọi hiểm nguy nơi cung sâu.
+
+-> hanh_lang_chu_tuoc
+
+== chot_canh_vu_lam
+Dưới mái vòm đá cổng Ngọ Vân — lối thông duy nhất ra hoàng thành bên ngoài — hai hàng vệ binh Vũ Lâm mặc giáp da cầm trường thương đứng nghiêm như tượng sắt bất chấp mưa tạt. Cánh cổng gỗ lim đóng đinh đồng đã hạ then sắt nặng hàng tạ, khóa chặt mọi lối thoát trên mặt đất.
+
+Đô thống Vũ Đình Trác — vị võ quan ngoài bốn mươi tuổi nổi tiếng thiết diện vô tư với vết sẹo kiếm ngang mày — đứng chắp tay nhìn màn mưa xối xả. Trên lầu canh ngay phía trên, chiếc trống cái báo canh năm đã được lính điểm giờ căng mặt da sẵn sàng; chỉ cần hồi trống ấy vang lên mà bảo ấn chưa thấy, lệnh bắt giam toàn bộ Tàng Thư Các sẽ lập tức thi hành!
+
+* [1 lần] Chắp tay hành lễ, khéo léo thăm dò thái độ và mật lệnh của Đô thống Vũ Đình Trác ~ minh_man = min(10, minh_man + 1) -> tham_van_vu_dinh_trac
+* Báo cáo kết quả điều tra và yêu cầu mở phiên đối chất trước sân Lầu Trống Canh Năm! -> doi_chat_canh_nam
+* Rời cổng Ngọ Vân quay trở lại Hành lang Chu Tước -> hanh_lang_chu_tuoc
+
+== tham_van_vu_dinh_trac
+Thấy bạn điềm tĩnh cầm đèn tới bàn việc tra án, Đô thống Vũ Đình Trác khẽ nheo mắt chim ưng, giọng trầm đục át tiếng sấm ngoài sông Hương:
+"Lê Hiệu thư gan dạ lắm! Ba hôm trước, tuần giang ngoài phá Tam Giang bắt được tin nhóm buôn lậu Hắc Hải Thương Hội khoe đã mua chuộc một quan viên trong kinh, hẹn đêm mưa trước lễ Tế Giao mở đường nước ngầm tuồn Bản Đồ Thủy Đạo và bảo ấn ra thuyền ngoài sông!"
+
+Vị Đô thống vỗ chuôi đao đồng, nhìn thẳng vào bạn:
+"Ta khóa cổng Ngọ Vân là để nhốt con chuột chũi ấy trong bốn bức tường này! Nhưng võ quan không thể lục soát đại thần văn giai nếu thiếu tang chứng. Trước canh năm, chỉ cần ngươi mang Ấn Đồng Cửu Khúc cùng bằng chứng thép tới đây, Vũ mỗ thề đòi lại công đạo cho Tàng Thư Các!"
+
+-> chot_canh_vu_lam
+
+== ty_thuong_huong
+Men theo hành lang phía tây thơm ngát quế chi và trầm tốc kiến, bạn bước vào hiên Ty Thượng Hương — nơi bào chế hương phẩm phục vụ đại lễ cung đình. Hai lính Vũ Lâm canh cửa cho phép Hiệu thư trực đêm vào tra xét nhưng nghiêm cấm người bên trong bước ra ngoài.
+
+Giữa phòng treo đầy túi gấm thảo mộc, Nữ quan Thượng nghi Đặng Tuyết Cầm trong bộ cung trang màu tím sẫm đang ngồi thẳng lưng bên bàn pha chế, đôi tay thon dài khẽ run trên chén trà nguội. Nếu vụ đầu độc Chưởng ấn bị quy cho lô trầm ngự dụng, chính bà cùng cả ty sẽ phải gánh án tru di đầu tiên!
+
+* [1 lần] Trực tiếp chất vấn Nữ quan Tuyết Cầm về nguồn gốc viên trầm đốt tại đại sảnh ~ minh_man = min(10, minh_man + 1) -> chat_van_tuyet_cam
+* [1 lần] {can_sap_bach_lap ? Cần: Manh mối Cặn sáp nến Bạch Lạp pha độc} Đưa mẫu cặn sáp nến trúc đào để minh oan và thuyết phục Nữ quan Tuyết Cầm hợp tác ~ +loi_khai_tuyet_cam; +thuoc_giai_tram; minh_man = min(10, minh_man + 1) -> thuyet_phuc_tuyet_cam
+* Rời Ty Thượng Hương quay lại Hành lang Chu Tước -> hanh_lang_chu_tuoc
+
+== chat_van_tuyet_cam
+Nghe hỏi thẳng về viên trầm kỳ nam trong lư cửu long, Nữ quan Đặng Tuyết Cầm ngẩng cao đầu với ánh mắt vừa uất ức vừa kiêu hãnh của người giữ nghề hương đạo ba đời:
+"Lê Hiệu thư cũng nghĩ Tuyết Cầm dám bỏ độc vào ngự hương trước lễ Tế Giao sao? Viên kỳ nam ấy chính tay ta cắt từ khối trầm tiến cung, đã đốt thử mẫu đối chứng lúc giờ Dậu trước mặt hai cung nữ mà chẳng hề có nửa phần độc khí!"
+
+Bà mím môi nhìn màn mưa ngoài song cửa, hạ giọng đầy trăn trở:
+"Chỉ có điều lạ là chiều muộn nay khi ta bưng tráp trầm sang Tàng Thư Các, sảnh đường vốn thắp đèn dầu trẩu bỗng dưng được ai đó thay bằng đôi nến Bạch Lạp lớn khác thường... Nhưng chưa thấy vật chứng tận mắt, ta đâu dám nói càn kẻo mang tội vu khống đại thần!"
+
+-> ty_thuong_huong
+
+== thuyet_phuc_tuyet_cam
+Bạn mở giấy dó gói mẫu Cặn sáp nến Bạch Lạp pha độc cho Nữ quan Tuyết Cầm xem những tinh thể nhựa trúc đào vàng lục bám quanh bấc nến. Vừa đưa lên ngửi nhẹ, vị nữ quan am tường thảo mộc lập tức trào nước mắt thở phào vì được rửa sạch nỗi oan tày đình!
+
+"Đúng là nhựa trúc đào trắng luyện thuật Song Sinh Mê Hương! Giờ Dậu ba khắc chiều nay, chính mắt tôi thấy Thị lang Công Tào Phan Thế Bách tự tay bưng hộp nến Bạch Lạp này vào Tàng Thư Các, nói tặng Chưởng ấn đôi nến trừ ẩm mùa mưa!"
+
+Nói đoạn, bà mở tủ gỗ bách hương trao cho bạn một bình sứ trắng nhỏ:
+"Đây là Bình thuốc giải Tử Điệp Thảo tôi bào chế sẵn! Xin đại nhân mau đem về đút cho Chưởng ấn Trần đại nhân uống để người sớm tỉnh lại!"
+
+-> ty_thuong_huong
+
+== dong_cac_van_vien
+Phía đông Hành lang Chu Tước là Đông Các Văn Viện — tòa nhà năm gian lưu trữ bản sao công văn các bộ khi làm việc với Tàng Thư Các. Khác với vẻ căng thẳng khắp nội viện, gian trà thất Đông Các lại tĩnh lặng lạ thường dưới ánh đèn lồng giấy mờ ảo.
+
+Thị lang Công Tào Phan Thế Bách — vị quan tứ phẩm trạc ngũ tuần để râu dê trong bộ quan phục màu chàm — đang ung dung ngồi uống trà sen, tay phe phẩy quạt xương ngà dù đêm lạnh buốt. Trong góc khuất sau lưng ông ta là chiếc tủ mật tịch gỗ trắc khóa ổ đồng rãnh chim nhạn, nơi cất hồ sơ tu bổ thủy đạo và công trình ngầm nội thành năm qua.
+
+* [1 lần] Bước vào vờ hỏi chuyện ngập nước để quan sát sơ hở của Thị lang Phan Thế Bách ~ minh_man = min(10, minh_man + 1) -> doi_thoai_phan_the_bach
+* [1 lần] {chia_khoa_dong_cac ? Cần: Chìa khóa đồng hình chim nhạn} Nhân lúc Phan Thế Bách ra hiên nghe báo cáo, mở ngăn tủ gỗ trắc kiểm tra sổ mật ~ +so_cong_tao_gia; minh_man = min(10, minh_man + 1) -> mo_tu_dong_cac
+* Rời Đông Các Văn Viện quay ra Hành lang Chu Tước -> hanh_lang_chu_tuoc
+
+== doi_thoai_phan_the_bach
+Bạn chắp tay bước vào trà thất, mượn cớ hỏi xem rãnh thoát nước quanh Vân Lâu có chịu nổi mưa lớn đêm nay không. Thị lang Phan Thế Bách thoáng giật mình nơi khóe mắt rồi cười xòa rót trà mời bạn:
+"Lê Hiệu thư lo xa quá! Cống ngầm Ám Đạo Ngự Hà dưới chân ta đã bị bùn cát lấp kín mấy mươi năm rồi, cửa sắt rỉ chết không ai xuống nổi đâu. Kẻ trộm ấn đêm nay ắt chỉ là nội tặc trên gác sách hoặc đám cung nhân Ty Thượng Hương làm phản thôi!"
+
+Thế nhưng khi ông ta vươn tay nâng ấm trà, ánh đèn của bạn đã bắt gặp hai chi tiết đắt giá: chiếc đồng hồ cát cạnh khay trà đang được canh sát mốc canh tư, và dưới gấu quần lụa ẩn sau vạt quan phục chàm thấp thoáng một vệt bùn ẩm màu trắng phấn chưa kịp khô! Cớ sao vị quan khẳng định chưa rời Đông Các suốt tối lại dính thứ bùn vôi lạ lùng ấy?
+
+-> dong_cac_van_vien
+
+== mo_tu_dong_cac
+Đúng lúc toán lính tuần đi ngang hiên tây hô báo mái ngói chái phụ bị gió tốc khiến Phan Thế Bách chột dạ cầm ô bước ra hiên ngó chừng, bạn lập tức lách sau bức trướng thêu và tra Chìa khóa đồng hình chim nhạn vào ổ khóa tủ gỗ trắc!
+
+Ngăn tủ bật mở êm ru, để lộ tập *Sổ Quyết Toán Tu Bổ Thủy Đạo Kinh Kỳ* của Ty Công Tào có bút tích đánh dấu son đỏ của thầy Trần Văn Hạc! Thì ra mùa thu qua, Phan Thế Bách đã khai khống ba ngàn lạng bạc lấp cống nhưng thực chất lại bí mật rèn bộ bánh răng mở riêng cửa xả số 3 thông thẳng ra sông Hương!
+
+Chính vì Chưởng ấn đối chiếu *Bản Đồ Thủy Đạo* gốc và phát hiện lỗ hổng này nên Bách mới hạ độc cướp bản đồ ngay trong đêm mưa! Bạn thu quyển sổ tẩy xóa giấu vào áo ngực rồi khóa trả tủ gỗ nguyên vẹn trước khi hắn quay vào.
+
+-> dong_cac_van_vien
+
+== thuy_ta_bich_lien
+Từ phía bắc hành lang, cây cầu đá chín nhịp chữ chi đưa bạn băng qua mặt hồ sen mênh mông lên Thủy Tạ Bích Liên. Hàng vạn hạt mưa quất xuống mặt hồ tối thẫm bắn bọt trắng xóa dưới ánh chớp; gió lạnh từ sông Hương bên ngoài tường thành thổi tràn qua mặt nước buốt thấu xương.
+
+Ngôi thủy tạ tám mái cong bốn bề để thoáng gió. Nhìn xuống sàn đá cẩm thạch xám phía sau tấm bia thơ ngự chế giữa đình, bạn phát hiện một nắp hầm đá dẫn xuống chân kè hồ — chính là lối kiểm tra thượng nguồn của hệ thống thoát nước cổ!
+
+* [1 lần] Rọi thấp đèn lưu ly khám xét vệt dấu chân lạ trên bậc đá cẩm thạch sau tấm bia ~ +vet_bun_phan_trang; minh_man = min(10, minh_man + 1) -> soi_vet_bun_thuy_ta
+* Bước xuống bậc đá ngầm dưới chân Thủy Tạ tiếp cận Cửa hầm Ám Đạo Ngự Hà -> cua_ham_ngu_ha
+* Băng qua cầu đá chín nhịp quay về Hành lang Chu Tước -> hanh_lang_chu_tuoc
+
+== soi_vet_bun_thuy_ta
+Bạn che gió rọi đèn sát mặt đá cẩm thạch khuất mưa sau tấm bia ngự chế. In rõ trên nền đá xám là ba dấu đế hài quan viên còn ướt vừa bước từ cầu thang kè hồ lên chưa đầy một canh giờ trước!
+
+Khác hẳn bùn phù sa nâu sẫm dưới đáy hồ sen, lớp bùn theo dấu hài này có màu trắng ngà như phấn và thoảng mùi vôi củ trộn mật mía — thứ vữa tam hợp cổ truyền chỉ dùng trát vách hầm Ám Đạo Ngự Hà thuở xây Vân Lâu! Khớp với vệt bùn trắng nơi gấu quần Phan Thế Bách, lời nói dối rằng "hầm cống đã lấp kín" hoàn toàn sụp đổ!
+
+-> thuy_ta_bich_lien
+
+== cua_ham_ngu_ha
+Men theo bảy bậc đá trơn rêu dưới gầm sàn Thủy Tạ, bạn đứng trước vòm đá thanh của Cửa hầm Ám Đạo Ngự Hà Cổ. Tiếng nước mưa từ khắp các sân chầu đổ xuống lòng cống sau cửa vọng ra ầm ầm như thác đổ trong lòng núi.
+
+Chắn ngang lối chính là cánh cửa song sắt dày cộp; ổ khóa đồng chính giữa vừa được tra mỡ trơn bóng với rãnh khóa kép hình chim nhạn! Cạnh đó có một ô song sắt thoát nước mưa phụ sát mặt hồ bị xói hở một khe hẹp vừa đủ lách người qua, nhưng nước mưa đang xối thẳng xuống khe ấy lạnh như băng.
+
+{da_mo_cua_ham: Cánh cửa song sắt dẫn xuống lòng Ám Đạo Ngự Hà Cổ đã mở thông lối.|Cánh cửa sắt vẫn đang khóa chốt đồng; bạn cần chìa khóa chim nhạn hoặc phải liều lách qua khe thoát nước phụ.}
+
+* [1 lần] {not da_mo_cua_ham and chia_khoa_dong_cac ? Cần: Chìa khóa đồng hình chim nhạn} Tra chìa khóa đồng chim nhạn mở êm ổ khóa cửa sắt dẫn xuống Ám Đạo! ~ da_mo_cua_ham = true -> am_dao_ngu_ha
+* {da_mo_cua_ham} Bước qua cánh cửa sắt đã mở tiến xuống lòng Ám Đạo Ngự Hà Cổ -> am_dao_ngu_ha
+* [1 lần] {not da_mo_cua_ham} Chưa có chìa khóa — che đèn lách người qua khe song thoát nước mưa để vào hầm! ~ da_mo_cua_ham = true; dau_den = max(0, dau_den - 25) -> lach_song_thoat_nuoc
+* Leo bậc đá ngược lên sàn Thủy Tạ Bích Liên -> thuy_ta_bich_lien
+
+== lach_song_thoat_nuoc
+Không thể chần chừ khi canh năm sắp điểm, bạn ôm đèn lưu ly vào ngực áo rồi nghiêng vai lách mạnh qua khe song sắt thoát nước sát mép hồ! Dòng nước mưa lạnh buốt xối thẳng lên vai lưng bạn tê cóng, thanh sắt gỉ cào rách ống tay áo Hiệu thư.
+
+Nước tạt tràn qua khe gió chụp lấy bầu đèn làm ngọn lửa xèo xèo suýt tắt! Bạn phải nép vào hốc đá bên trong, vặn cao bấc đèn hong khô chụp kính hồi lâu mới giữ được lửa — khiến Dầu Đèn Lưu Ly sụt xuống còn {dau_den}%! Trước khi đi sâu, bạn gạt chốt trong mở sẵn cánh cửa sắt để lát nữa có đường rút lên.
+
+-> {dau_den <= 0} ket_tat_den_duoi_ham
+-> am_dao_ngu_ha
+
+== am_dao_ngu_ha
+HỒI III: ÁM ĐẠO NGỰ HÀ CỔ & CƠ QUAN HUYỀN QUY
+
+Lòng Ám Đạo Ngự Hà Cổ hiện ra dưới ánh đèn lưu ly như một hành lang ngầm đồ sộ dưới chân hoàng cung. Vòm trần cao hai trượng ghép từ đá thanh xám xanh khít khao, hai vách gạch vồ trát vôi tam hợp trắng ngà vẫn in rõ ký tự đánh số của đội công binh trăm năm trước.
+
+Đi sâu năm mươi bước, hành lang đá bị cắt ngang bởi hố thu nước hội lưu rộng hơn ba thước đang cuồn cuộn xả lũ ra hướng sông Hương! Mưa bão làm nước ngầm dâng ngập bậc cầu đá trũng ở giữa, xoáy đen ngòm chực cuốn phăng người trượt chân. Rọi đèn lên đỉnh vòm đá ngay trên hố xoáy, bạn thấy một khoen đồng lớn dùng treo ròng rọc vét cống thuở xưa vẫn gắn chặt trên trần!
+
+Dầu Đèn Lưu Ly: {dau_den}% | Minh Mẫn Suy Luận: {minh_man}.
+
+* [1 lần] {not da_vuot_vuc_nuoc and moc_sat_leo_tuong ? Cần: Dây móc sắt bọc vải thâm} Quăng móc sắt ngoắc chặt khoen đồng vòm đá, đu người vượt êm qua hố nước lũ! ~ da_vuot_vuc_nuoc = true; dau_den = max(0, dau_den - 5) -> vuot_nuoc_bang_moc_sat
+* {da_vuot_vuc_nuoc} Men theo dây gai đã giăng cố định vượt qua hố nước sang Ngách đá Huyền Quy -> ngach_da_huyen_quy
+* [1 lần] {not da_vuot_vuc_nuoc} Không có dây móc — bám gờ gạch vách hầm lội mạo hiểm qua bậc cầu ngập lũ! ~ da_vuot_vuc_nuoc = true; dau_den = max(0, dau_den - 30) -> loi_nuoc_mao_hiem
+* Quay ngược ra bậc thang Cửa hầm dưới chân Thủy Tạ Bích Liên -> cua_ham_ngu_ha
+* {dau_den <= 0} Ngọn lửa đèn lưu ly chớp yếu ớt lần cuối giữa lòng hầm tối đen... -> ket_tat_den_duoi_ham
+
+== vuot_nuoc_bang_moc_sat
+Bạn cài quai đèn vào thắt lưng cho rảnh tay rồi vung mạnh chùm Dây móc sắt bọc vải thâm lên đỉnh vòm trần! Bốn ngạnh thép bọc vải lướt đi êm ru, ngoắc khít vào khoen đồng cổ trên đá thanh; bạn giật thử ba lần thấy dây căng vững như bàn thạch.
+
+Hít sâu một hơi, bạn nắm chắc dây gai đạp gờ tường đu mình bay vọt qua mặt nước xoáy đen ngòm, đáp gọn xuống thềm đá khô ráo bờ bên kia! Bạn buộc cố định hai đầu dây làm tay vịn cho lượt về; đèn lưu ly chỉ hao chút ít dầu ({dau_den}% còn lại).
+
+-> {dau_den <= 0} ket_tat_den_duoi_ham
+-> ngach_da_huyen_quy
+
+== loi_nuoc_mao_hiem
+Thiếu dây móc hỗ trợ giữa tiếng nước gầm réo, bạn giơ cao đèn lưu ly quá đầu bằng tay trái, tay phải bấm vào khe gạch trơn rêu rồi dò dẫm lội xuống bậc cầu đá ngập ngang lưng!
+
+Nước lũ ngầm lạnh cắt da quật mạnh vào ống chân khiến bạn hai lần suýt ngã xuống vực xoáy. Bọt nước bắn ướt đẫm chụp kính buộc bạn phải dừng giữa dòng che chắn khêu bấc liên tục mới sang được bờ kia với đôi tay tê cóng và Dầu Đèn Lưu Ly sụt xuống chỉ còn {dau_den}%! May sao bờ bên này có tấm ván kê cống cũ để bạn bắc tạm qua khe hẹp làm lối về.
+
+-> {dau_den <= 0} ket_tat_den_duoi_ham
+-> ngach_da_huyen_quy
+
+== ngach_da_huyen_quy
+Qua khỏi hố nước hội lưu, bạn bước vào vòm sảnh đá cao ráo nằm thẳng dưới nền móng trung tâm Tàng Thư Các Vân Lâu — Ngách đá Huyền Quy. Không khí nơi đây khô ấm hơn nhờ các ống thông hơi chạy ngầm theo chân cột lim bên trên, thoảng mùi rêu cổ lẫn mùi mỡ bôi trơn bánh răng rất mới.
+
+Dưới ánh đèn lưu ly hiện ra hai mục tiêu trọng yếu: giữa bệ đá hoa sen vách bắc là tượng Bia Rùa Đá Ngầm (Huyền Quy) bằng đá xanh nguyên khối; còn ở vách nam thông ra nhánh sông Hương là Cửa xả sắt số 3 gắn guồng bánh răng đồng lớn, sát sau tấm phên gỗ cạnh cửa xả có giấu một hộp gỗ sơn đen phủ vải dầu rất khả nghi!
+
+Dầu Đèn Lưu Ly: {dau_den}% | Minh Mẫn Suy Luận: {minh_man}.
+
+* [1 lần] Lật tấm phên gỗ cạnh cửa xả số 3 khám xét chiếc hộp sơn đen phủ vải dầu ~ +mat_uoc_hac_hai; minh_man = min(10, minh_man + 1) -> kham_ruong_cua_xa
+* Tiến tới bệ hoa sen khảo sát cơ quan Bia Rùa Đá Ngầm (Huyền Quy) -> bia_rua_da_ngam
+* Nghe tiếng xích sắt rục rịch phía cửa xả — nép vào bóng tối đón đầu kẻ chủ mưu! -> chan_cua_xa_canh_tu
+* Quay lại bờ hố nước hội lưu Ám Đạo Ngự Hà Cổ -> am_dao_ngu_ha
+* {dau_den <= 0} Tim bấc đèn lưu ly cạn kiệt tắt phụt giữa vòm hầm sâu thẳm... -> ket_tat_den_duoi_ham
+
+== kham_ruong_cua_xa
+Bạn kéo chiếc hộp gỗ bọc vải dầu chống thấm từ sau phên gỗ ra dưới ánh đèn. Nắp hộp chỉ cài chốt tạm — dấu hiệu kẻ gian vừa mang tang vật xuống giấu đầu hôm chờ đúng canh tư mở cửa xả chuyển ra sông Hương!
+
+Trong hộp là ống đồng đựng *Bản Đồ Thủy Đạo Kinh Kỳ* vừa mất cắp, chiếc hộp ấn gấm rỗng bị cạy tung và bức mật thư niêm sáp hình cá kình của Hắc Hải Thương Hội:
+"Gửi Phan Thị lang: Ba ngàn lạng vàng đã chờ trên thuyền ngoài cống Ngự Hà lúc canh tư trước lễ Tế Giao. Ngài hãy mở cửa xả số 3 giao Bản Đồ Thủy Đạo, đồng thời đóng Ấn Đồng Cửu Khúc lên mười lệnh bài thông hành khống như đã hẹn!"
+
+Mọi mảnh ghép đã khớp: Phan Thế Bách trộm hộp ấn đem xuống đây mới biết hộp rỗng nên ắt sẽ quay lại hầm trước canh tư! Bạn thu giữ tờ Mật ước Hắc Hải và ống bản đồ làm chứng cứ thép.
+
+-> ngach_da_huyen_quy
+
+== bia_rua_da_ngam
+Bạn bước lên bệ tam cấp tiến sát pho tượng Bia Rùa Đá Ngầm (Huyền Quy) đúc từ đá thanh nguyên khối. Mai rùa chạm nổi chín khúc giao long trùng khớp hoa văn Ấn Đồng Cửu Khúc, còn chiếc đầu rùa vươn cao được gắn trên trục đồng ngầm có thể xoay sang hai bên Tả (trái) và Hữu (phải) theo từng khấc nhỏ!
+
+Sát dưới cổ rùa là miệng ống phun đồng nối mạch nước ngầm áp lực cao sau vách đá — cạm bẫy của thợ khéo cung đình nhằm dập tắt đèn đuốc bất kỳ kẻ xâm nhập nào xoay bừa cơ quan mà không biết mật ngữ Triện thư!
+
+{an_dong_cuu_khuc: Nắp mai đá trên lưng Huyền Quy đã mở, và chiếc Ấn Đồng Cửu Khúc đã nằm an toàn trong bọc gấm của bạn!|Nắp mai đá trên lưng rùa vẫn khép khít; từng khấc xoay đầu rùa đòi hỏi đúng khẩu quyết Tả - Hữu.}
+
+* [1 lần] {dich_nghia_chu_trien ? Cần: Bản dịch mật mã Triện thư} Xoay đầu rùa đá đúng khẩu quyết "Tả tam, Hữu nhất" mở hộp cơ quan Huyền Quy ~ +an_dong_cuu_khuc; minh_man = min(10, minh_man + 2) -> xoay_dung_huyen_quy
+* [1 lần] {not an_dong_cuu_khuc} Chưa giải được chữ Triện — liều xoay thử đầu rùa đá theo phán đoán may rủi! ~ dau_den = max(0, dau_den - 30) -> xoay_mo_huyen_quy
+* Lùi khỏi bệ đá Huyền Quy quay lại trung tâm Ngách đá -> ngach_da_huyen_quy
+
+== xoay_dung_huyen_quy
+Nhớ rõ khẩu quyết *Thủy Để Huyền Quy — Tả Tam Hữu Nhất* từ thẻ ngà của thầy, bạn đặt hai tay lên đầu rùa đá mát lạnh. Lắng nghe tiếng lẫy đồng trong cổ tượng, bạn điềm tĩnh xoay sang trái đúng ba khấc: "cạch... cạch... cạch...", dừng một nhịp rồi xoay ngược sang phải dứt khoát một khấc cuối!
+
+Một tiếng ngân trầm hùng vang lên từ lòng bệ đá! Áp lực nước bẫy ngầm lập tức xả xuống rãnh đáy, đồng thời phiến mai đá chạm chín khúc rồng êm ái trượt lùi ba tấc, để lộ ngăn hộp đồng lót lụa vàng khô ráo. Nằm uy nghi bên trong chính là chiếc Ấn Đồng Cửu Khúc xanh biếc ánh đồng cổ với mặt ấn khắc bốn chữ Triện quốc bảo sắc lẹm nguyên vẹn! Bạn nâng bảo ấn gói kỹ vào khăn gấm cất sát ngực áo đầy xúc động.
+
+-> ngach_da_huyen_quy
+
+== xoay_mo_huyen_quy
+Sốt ruột khi chưa dịch được chữ Triện cổ, bạn đánh liều nắm đầu rùa đá vặn thử sang phải hai khấc liên tiếp hy vọng mở được chốt ngầm!
+
+Vừa trượt qua khấc thứ hai, một tiếng lẫy bật sắc lạnh vang lên! Từ ống đồng dưới cổ rùa, luồng nước ngầm áp lực mạnh phun thẳng ra quật trúng ngực bạn và tạt nghiêng đèn lưu ly! Dù bạn kịp xoay người che chụp kính, hơi nước tràn vào bầu đèn vẫn làm tim bấc suýt tắt lịm, ngốn mất lượng lớn dầu để sấy sáng trở lại ({dau_den}% dầu còn lại), còn mai rùa đá càng khóa chặt hơn!
+
+-> {dau_den <= 0} ket_tat_den_duoi_ham
+-> bia_rua_da_ngam
+
+== chan_cua_xa_canh_tu
+HỒI IV: TRỐNG CANH NĂM & ĐỐI CHẤT TRƯỚC LẦU VÂN LÂU
+
+Vừa lúc bạn chuẩn bị rời Ngách đá Huyền Quy, đầu hành lang Ám Đạo bỗng vang tiếng bước chân vội vã giẫm nước cùng ánh đèn che vải đen! Bạn vặn nhỏ đèn nép sau trụ đá cửa xả. Chớp mắt sau, bóng người khoác áo tơi đen lột mũ trùm hiện ra — chính là Thị lang Phan Thế Bách!
+
+Thấy hộp gỗ giấu bản đồ đã bị cạy mở, gã quan tứ phẩm biến sắc rút chiếc tay quay sắt lắp thẳng vào trục bánh răng cửa xả số 3 để mở đập thông ra chiếc thuyền Hắc Hải Thương Hội đang nháy đèn xanh ngoài vòm cống sông Hương! Nước sông bắt đầu rỉ qua khe sắt gầm gào trong khi trên mặt đất, tiếng chiêng báo cuối canh tư vừa ngân vang!
+
+Dầu Đèn Lưu Ly: {dau_den}% | Minh Mẫn Suy Luận: {minh_man}.
+
+* {moc_sat_leo_tuong and an_dong_cuu_khuc and dau_den >= 20} Tung dây móc sắt khóa chết bánh răng đồng ngay dưới hầm, trực tiếp quật ngã bắt sống Phan Thế Bách tại cửa xả! -> giang_co_cua_cong
+* {dau_den >= 20} Mượn lối tắt vượt nhanh lên mặt đất trước một bước, triệu tập Đô thống Vũ Đình Trác mở phiên đối chất trước Lầu Trống Canh Năm! -> doi_chat_canh_nam
+* {dau_den < 20} Bầu đèn lưu ly đã cạn dưới 20% dầu giữa hơi nước mù mịt — cố mò mẫm tìm đường thoát lên mặt đất trong bóng tối! -> ket_tat_den_duoi_ham
+
+== giang_co_cua_cong
+Không cho kẻ phản bội kịp mở cống thoát ra dòng nước lũ sông Hương, bạn vặn sáng rực đèn lưu ly bước ra quát lớn tên hắn, đồng thời vung chùm Dây móc sắt bọc vải thâm quăng thẳng vào guồng bánh răng đồng đang quay!
+
+Bốn ngạnh thép ngoắc chặt nan hoa bánh răng rồi neo cứng vào trụ đá làm trục cửa xả khựng đứng tóe lửa đỏ! Phan Thế Bách hoảng hốt rút đoản đao lao tới định chém đứt dây, nhưng bạn đã giật căng dây gai quấn ngang cổ chân quật gã ngã sấp xuống nền đá. Ngay lúc đó, nghe tiếng còi báo động bạn thổi vang qua ống thông hơi Thủy Tạ, Đô thống Vũ Đình Trác cùng mười tay đao Vũ Lâm đã ập xuống hầm tóm gọn cả Phan Thế Bách lẫn thuyền buôn lậu ngoài vòm cống!
+
+-> ket_chan_dung_am_dao
+
+== doi_chat_canh_nam
+Mưa bão ngoài trời ngớt dần thành bụi mưa xuân lành lạnh khi bạn bước lên sân gạch Thanh đá trước Lầu Trống Canh Năm sát cổng Ngọ Vân. Hàng chục ngọn đuốc nhựa thông của Đội Vũ Lâm cháy rực, soi rõ gương mặt căng thẳng của bá quan nội viện tập hợp trước giờ điểm trống mở cổng Hoàng thành.
+
+Trên thềm cao, Đô thống Vũ Đình Trác đặt tay lên chuôi đao nhìn giọt nước cuối cùng trong đồng hồ khắc lâu; bên trái là Nữ quan Đặng Tuyết Cầm thẳng lưng kiêu hãnh, còn bên phải là Thị lang Phan Thế Bách vừa hớt hải chạy từ vườn bắc về với vạt áo chàm ẩm ướt nhưng vẫn lớn tiếng giục Đô thống khép tội Tàng Thư Các! Mọi ánh mắt dưới ánh đuốc đều đổ dồn vào phán quyết trên tay bạn.
+
+* {an_dong_cuu_khuc and so_cong_tao_gia and mat_uoc_hac_hai and loi_khai_tuyet_cam ? Cần: Ấn Đồng Cửu Khúc + Sổ Công Tào giả + Mật ước Hắc Hải + Lời chứng Tuyết Cầm} Dâng Bảo ấn Cửu Khúc cùng trọn bộ tứ chứng cứ vạch trần toàn bộ âm mưu phản quốc của Phan Thế Bách! -> vach_tran_hoan_hao
+* {an_dong_cuu_khuc} Mở khăn gấm dâng cao chiếc Ấn Đồng Cửu Khúc kịp giờ đại lễ Tế Giao, lấy uy tín quốc bảo cứu nguy Tàng Thư Các! -> ket_giu_tron_bao_an
+* {not can_sap_bach_lap or not loi_khai_tuyet_cam} Chưa nắm được đầu mối nến độc và cống ngầm — đành trình báo nghi vấn khói mê từ lư hương của Ty Thượng Hương -> ket_an_oan_thuong_huong
+* Đứng lặng nhìn giọt nước cuối cùng điểm giờ trên đồng hồ khắc khi chưa tìm lại được Ấn Đồng Cửu Khúc... -> ket_tieng_trong_canh_nam
+
+== vach_tran_hoan_hao
+Giữa gió sớm xào xạc qua mái cổ lầu, bạn bước lên thềm đá mở khăn gấm vàng nâng cao chiếc Ấn Đồng Cửu Khúc nguyên vẹn sáng ngời dưới ánh đuốc khiến cả sân viện vỡ òa, còn Phan Thế Bách lùi phắt nửa bước trắng bệch mặt mày!
+
+Ngay sau đó, với {minh_man} điểm Minh Mẫn, bạn đệ trình lên Đô thống Vũ Đình Trác chuỗi bằng chứng thép: mẫu Cặn sáp nến Bạch Lạp pha nhựa trúc đào cùng lời chứng của Tuyết Cầm, vết bùn vôi trắng từ Thủy Tạ dính tới gấu quan phục chàm, quyển Sổ Công Tào biển thủ ba ngàn lạng bạc, và bức Mật ước Hắc Hải thu dưới cửa xả số 3! Khi Chưởng ấn Trần Văn Hạc bước ra chỉ thẳng mặt kẻ phản đồ, Phan Thế Bách sụp gối nhận tội ngay trước khi quân Vũ Lâm phóng xuống cống vây bắt trọn thuyền giặc!
+
+-> ket_binh_minh_van_lau
+
+== ket_binh_minh_van_lau
+Khi gông gỗ lim khóa cổ Thị lang Phan Thế Bách cùng bè đảng Hắc Hải Thương Hội vừa sa lưới ngoài cống Ngự Hà, mây đen trên bầu trời kinh thành Huế cũng tan biến. Từ bờ đông sông Hương phẳng lặng, nắng bình minh tiết Xuân Phân rọi xuyên sương mỏng, dát vàng rực rỡ lên chín đầu rồng trên mái lưu ly Tàng Thư Các Vân Lâu.
+
+Đúng giờ Mão, trống đại lễ vang rền khi Ấn Đồng Cửu Khúc cùng Bản Đồ Thủy Đạo nguyên vẹn được thầy Trần Văn Hạc và bạn hộ tống lên đàn Tế Giao giữa sự kính phục của bá quan. Đứng trên gác cao nhìn nắng bừng đỉnh núi Ngự ({dau_den}% dầu đèn vẫn ấm trên tay), tên tuổi Hiệu thư Lê Đình Khôi chính thức lưu danh sử sách Viện Biên Tu.
+
+@ending: ket_binh_minh_van_lau | Bình Minh Trên Đỉnh Vân Lâu (Kết thúc Đích thực)
+
+== ket_chan_dung_am_dao
+Cuộc vây bắt ngay dưới lòng Ám Đạo Ngự Hà Cổ đã toàn thắng trước khi trống canh năm kịp điểm trên cổng Ngọ Vân! Nhờ dây móc sắt của bạn khóa cứng bánh răng cửa xả số 3, Thị lang Phan Thế Bách bị bắt sống tại trận cùng ống Bản Đồ Thủy Đạo, còn thuyền buôn lậu Hắc Hải Thương Hội ngoài vòm cống cũng bị đội tuần giang quăng lưới tóm gọn.
+
+Khi bạn bước từ bậc đá Thủy Tạ Bích Liên lên sân viện với vạt áo đẫm mưa nhưng hai tay nâng cao chiếc Ấn Đồng Cửu Khúc sáng loáng dưới nắng mai, vệ binh Vũ Lâm đồng loạt nghiêng mình cảm phục khí phách quả cảm của vị văn nhân trẻ. Đại lễ Tế Giao Xuân Phân diễn ra trọn vẹn huy hoàng nhờ quyết định dứt khoát của bạn giữa lòng hầm lũ.
+
+@ending: ket_chan_dung_am_dao | Khóa Chặt Cửa Xả Ngự Hà (Phá án Quả cảm)
+
+== ket_giu_tron_bao_an
+Khoảnh khắc bạn mở khăn gấm dâng Ấn Đồng Cửu Khúc nguyên vẹn trước mặt Đô thống Vũ Đình Trác ngay khi dùi trống canh năm vung lên, tiếng thở phào vang khắp sân Tàng Thư Các Vân Lâu! Có lại quốc bảo đúng giờ, đoàn nghi trượng lập tức rước ấn sang đàn Tế Giao, giúp toàn bộ quan viên Viện Biên Tu và Ty Thượng Hương thoát tai họa.
+
+Tuy nhiên, vì chưa thu đủ mật ước dưới cửa xả và sổ sách tẩy xóa tại Đông Các để buộc tội kẻ chủ mưu tại chỗ, Thị lang Phan Thế Bách đã mượn lúc mở cổng cáo bệnh từ quan rồi xóa sạch dấu vết cấu kết với Hắc Hải Thương Hội. Giữ được bảo ấn và cứu thầy đã là kỳ công, song bóng lưng họ Phan khuất sau cổng thành vẫn để lại nỗi trăn trở khó nguôi.
+
+@ending: ket_giu_tron_bao_an | Bảo Ấn Trở Về Trước Trống Canh Năm (Hoàn thành Sứ mệnh)
+
+== ket_an_oan_thuong_huong
+Trước sức ép canh năm mà chưa hóa giải được bí mật đôi nến Bạch Lạp cũng như chưa tìm ra hầm Thủy Tạ, lời trình báo vội vã của bạn về khói độc lư trầm đã hướng mũi dùi Đội Vũ Lâm sang Ty Thượng Hương! Đô thống Vũ Đình Trác lập tức giải Nữ quan Đặng Tuyết Cầm về Hình Bộ thẩm vấn bất chấp ánh mắt uất nghẹn của bà giữa sương sớm.
+
+Nhờ đẩy nghi vấn sang khâu ngự hương, Tàng Thư Các tạm thoát tội đồng lõa, nhưng Ấn Đồng Cửu Khúc vẫn mất tích khiến đại lễ phải dùng ấn phó nặng nề. Nhìn Thị lang Phan Thế Bách ung dung rời cổng Ngọ Vân lúc trời sáng với nụ cười nhạt, bạn lạnh sống lưng hiểu rằng mình đã để kẻ thủ ác thật sự cao chạy xa bay.
+
+@ending: ket_an_oan_thuong_huong | Án Lệch Nơi Cung Viện (Kết thúc Đáng tiếc)
+
+== ket_tat_den_duoi_ham
+Giọt dầu trẩu cuối cùng trong đèn lưu ly bùng lên tia sáng xanh yếu ớt rồi tắt phụt, nhấn chìm hành lang đá Ám Đạo Ngự Hà Cổ vào bóng tối đen đặc! Giữa tiếng nước lũ dội vang bốn vách đá lạnh buốt, mọi phương hướng đều đảo lộn; mỗi bước dò dẫm trên nền gạch trơn rêu đều chực chờ hố xoáy tử thần dưới chân.
+
+Không thể mạo hiểm bước tiếp, bạn đành bám vào gờ đá cao sát vòm trần chịu rét suốt hai canh giờ trong bóng tối mịt mùng. Mãi tới sáng hôm sau khi nước rút, đội tuần thành mở nắp cống mới kéo được bạn lên sân Thủy Tạ trong cảnh kiệt sức — nhưng trống canh năm đã qua từ lâu, còn kẻ gian cùng bức Bản Đồ Thủy Đạo đã mượn con nước đêm qua trốn thoát ra ngoài cửa biển.
+
+@ending: ket_tat_den_duoi_ham | Ngọn Đèn Tắt Giữa Ám Đạo Ngự Hà (Kết thúc Thất bại)
+
+== ket_tieng_trong_canh_nam
+"Thùng... thùng... thùng!" — Ba hồi trống canh năm vang rền từ đỉnh Lầu Trống Ngọ Vân xé toạc sương trắng trên sông Hương, báo hiệu thời hạn cuối đã hết mà Ấn Đồng Cửu Khúc vẫn biệt tăm! Đô thống Vũ Đình Trác thở dài tra đao vào vỏ rồi phất tay cho vệ binh Vũ Lâm giải toàn bộ quan viên trực đêm tại Tàng Thư Các về Hình Bộ chờ phán xét.
+
+Bước đi giữa hàng giáo lạnh qua cổng thành khi ánh ban mai nhợt nhạt hắt lên mái điện ướt mưa, bạn ngoái nhìn cổ lầu Vân Lâu chìm trong im lặng thê lương mà day dứt khôn nguôi. Bóng chữ Triện bí ẩn và mùi khói trầm đêm ấy mãi mãi khép lại thành kỳ án chưa lời giải nơi cố đô.
+
+@ending: ket_tieng_trong_canh_nam | Hồi Trống Canh Năm Khép Án (Kết thúc Bi kịch)

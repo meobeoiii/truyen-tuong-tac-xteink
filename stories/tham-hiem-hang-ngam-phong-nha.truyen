@@ -1,0 +1,366 @@
+title: Vực Ngầm Đá Vôi: Dòng Sông Lửa Lạnh
+version: 0.1.0
+genre: Sinh tồn - Thám hiểm địa chất
+author: meobeoiii
+disclaimer: Tác phẩm lấy cảm hứng từ địa hình karst kỳ vĩ vùng núi đá vôi Quảng Bình, nhưng hố sụt Thiên Uyên, hệ hang ngầm Huyền Thạch, dòng sông ngầm Lửa Lạnh, loài vi sinh Lam Khuẩn, đội khảo sát Địa Tâm Việt, Đoàn Khảo Sát 74B, Trạm Cứu Hộ Đá Dựng cùng toàn bộ tư liệu, thiết bị và nhân vật trong truyện đều hoàn toàn hư cấu.
+about: Giữa vùng núi đá vôi trùng điệp Quảng Bình, trận mưa lũ bất ngờ đầu nguồn dâng nước bịt kín cửa hang chính khi đội khảo sát Địa Tâm Việt đang ở độ sâu 380m dưới lòng hố sụt Thiên Uyên. Trong bóng tối vĩnh cửu chỉ được soi sáng bởi thảm vi sinh phát quang màu lam lạnh bên dòng sông ngầm, bạn phải quản lý lượng khí nén bình lặn và thể lực, giải mã nhật ký chống ẩm của đoàn trắc địa thập niên 1970, vượt vòm thạch nhũ sụp đổ và cứu đồng đội tìm đường lên giếng trời đỉnh núi.
+start: them_da_thien_uyen
+stat: khi_nen | Khí Nén Bình Lặn (Bar) | 120
+stat: the_luc | Thể Lực Sinh Tồn (%) | 75
+var: da_nap_binh_phu = false
+var: da_so_cuu_duc = false
+var: da_vuot_xi_phong = false
+var: da_bac_thang_day = false
+var: da_phat_xung_xuyen_dat = false
+var: da_mo_ong_khoi_gio = false
+item: cuon_cap_kevlar | Cuộn cáp dẫn hướng Kevlar | Sáu mươi thước dây phản quang lõi sợi Kevlar chịu tải hai tấn, dùng dẫn đường lặn xi-phông ngầm và leo vách giếng trời.
+item: binh_khi_du_phong | Bình khí nén phụ 6 lít | Bình lặn dự phòng van hợp kim titan còn đầy áp suất, trục vớt kịp thời từ trạm neo trung chuyển ngập lũ.
+item: bua_dia_chat | Búa chim địa chất hợp kim | Cây búa thép không gỉ của Đoàn Khảo Sát 74B để lại từ năm 1974, dùng tách thớ can-xit và phá chốt đá hàn.
+item: nep_nhom_y_te | Bộ nẹp nhôm và gel năng lượng | Túi cứu thương chống nước giúp cố định khớp vai chấn thương cho đồng đội và bù khoáng phục hồi thể lực.
+item: dau_do_xuyen_dat | Bộ phát xung từ xuyên đá VLF | Thiết bị định vị sóng từ trường tần cực thấp xuyên qua ba trăm thước đá vôi để phát tín hiệu cầu cứu lên mặt đất.
+item: loi_mang_da_co | Ống mẫu lõi thạch nhũ cổ khí hậu | Ống titan niêm chân không bảo quản lõi măng đá vạn năm và mẫu vi sinh quý giá của chuyến khảo sát.
+clue: nhat_ky_doan_74b | Nhật ký chống ẩm Đoàn Khảo Sát 74B | Cuốn sổ giấy dầu năm 1974 ghi lại lộ trình đoàn trắc địa tiền bối vượt lũ ngầm thoát lên Giếng Trời Vọng Dương.
+clue: ky_hieu_mui_ten_than | Dấu mũi tên than chì trên vách can-xit | Ký hiệu dẫn hướng của tiền bối năm 1974 chỉ luồng lặn an toàn bên nhánh phải Xi-phông Hắc Thủy.
+clue: ban_do_sonar_ngam | Bản quét địa chấn Vòm Cột Trời | Bản in chống nước của Tiến sĩ Hà cảnh báo túi khí độc CO2 dưới hố trũng và hành lang Gờ Đá Cao giàu oxy.
+clue: cong_thuc_lam_khuan | Ghi chép đặc tính thảm Lam Khuẩn | Quy luật sinh học sống còn: thảm vi sinh phát ánh lam lạnh chỉ bừng sáng nơi có luồng oxy tươi từ giếng trời thổi xuống!
+clue: tan_so_vlf_cuu_ho | Tần số cộng hưởng đất 8.2 kHz | Mã tần số chuẩn ghi trên vỏ máy địa chất giúp xung cầu cứu xuyên tầng núi đá vôi tới Trạm Cứu Hộ Đá Dựng.
+clue: so_do_ong_khoi_da | Sơ đồ Ống Khói Gió Vọng Dương | Bản vẽ kỹ thuật từ trại cổ 1974 chỉ đúng điểm tựa mở phiến đá cân bằng dẫn thẳng lên rừng đỉnh núi.
+
+== them_da_thien_uyen
+HỒI I: ĐỘ SÂU -380M HỐ SỤT THIÊN UYÊN & DÒNG SÔNG LỬA LẠNH
+
+Một tiếng gầm trầm đục như sấm nổ trong lòng đất làm rung chuyển toàn bộ vòm đá vôi ở độ sâu 380 thước dưới đáy hố sụt Thiên Uyên, giữa vùng núi đá vôi trùng điệp Quảng Bình. Chỉ trong chưa đầy mười phút sau trận mưa lũ cực đoan trên thượng nguồn, dòng thác bùn đỏ giận dữ đã đổ ập xuống khóa kín hoàn toàn Cửa Hang Chính phía Nam, biến lối ra duy nhất mà đội khảo sát Địa Tâm Việt vừa đi qua ban sáng thành một bức tường nước cuộn xoáy không lối thoát!
+
+Khi bạn — Kiên, đội trưởng kỹ thuật kiêm thợ lặn hang ngầm — ra hiệu cho cả đội hạ công suất đèn mũ để tiết kiệm pin, bóng tối vĩnh cửu của hệ hang Huyền Thạch bỗng bừng lên sắc sáng kỳ ảo. Dọc hai bờ dòng sông ngầm lạnh buốt đang dâng cao, hàng vạn dải vi sinh cổ đại Lam Khuẩn trên thềm can-xit phát ánh lân tinh xanh lam nhợt nhạt — khiến dòng nước đen thẳm trông hệt một Dòng Sông Lửa Lạnh đang cháy âm ỉ trong lòng đất!
+
+Khí Nén Bình Lặn trên lưng bạn hiện còn {khi_nen} Bar, Thể Lực Sinh Tồn ở mức {the_luc}%. Trên gờ đá khô phía cao là Trạm Lều Tạm nơi Tiến sĩ cổ khí hậu Hà đang dìu cậu kỹ thuật viên Đức bị chấn thương vai; phía dưới thấp là Bãi Đá Cuội Ngập Lũ nơi sóng đang liếm tới trạm vật tư; dọc sườn phải là Vách Can-xit Phát Quang và cuối dòng là Cửa Xi-phông Hắc Thủy dẫn sâu vào lòng núi Bắc.
+
+* [1 lần] Kiểm tra cụm van điều áp và thu hồi Cuộn cáp dẫn hướng Kevlar neo bên mỏm đá ~ +cuon_cap_kevlar; the_luc = min(100, the_luc + 5) -> thu_cuon_cap_kevlar
+* Leo lên gờ đá cao hội ý cùng Tiến sĩ Hà và kiểm tra vết thương của Đức tại Trạm Lều Tạm -> tram_leu_tam
+* Lao xuống Bãi Đá Cuội Ngập Lũ thu hồi vật tư trước khi nước nhấn chìm trạm neo -> bai_da_cuoi_ngap
+* Soi đèn khảo sát Vách Can-xit Phát Quang dọc bờ dòng sông ngầm Lửa Lạnh -> vach_can_xit_lam
+* Tiến tới Cửa Xi-phông Hắc Thủy tìm đường sang hệ thống hang cao phía Bắc -> cua_xi_phong_hac_thuy
+
+== thu_cuon_cap_kevlar
+Bạn tháo khóa móc carabiner hợp kim nhôm khỏi mấu neo đá vôi, thu cuộn gọn sáu mươi thước Cuộn cáp dẫn hướng Kevlar vào tang quay đeo bên hông đai lặn. Sợi cáp dệt từ lõi Kevlar siêu bền bọc sợi phản quang dạ quang có sức chịu tải tới hai tấn — sinh mạng của người thợ lặn hang ngầm khi phải luồn qua những đoạn xi-phông ngập nước mù mịt hay giăng dây leo vách đá trơn ướt.
+
+Kiểm tra lại hai đồng hồ áp kế dạ quang và bộ mồm thở phụ dự phòng dùng để chia khí cho đồng đội khi khẩn cấp, bạn hít một hơi thở sâu điều hòa nhịp tim, cảm nhận sự vững tâm lan tỏa khắp cơ bắp giữa cơn nguy biến dưới đáy vực sâu.
+
+-> them_da_thien_uyen
+
+== tram_leu_tam
+Trên gờ đá phẳng cao hơn mặt sông ngầm năm thước, tấm bạt phản nhiệt màu bạc của Trạm Lều Tạm phản chiếu ánh sáng lam lạnh từ dưới dòng nước hắt lên lung linh ma mị. Cậu kỹ thuật viên trắc địa Đức ngồi tựa lưng vào ba-lô, hàm răng cắn chặt nén đau khi giữ bên bả vai trái sưng tấy do bị tảng đá trượt va trúng lúc lao khỏi hành lang cửa hang ngập lũ.
+
+Bên cạnh Đức, Tiến sĩ Hà đang trải tấm bản in radar xuyên đất chống nước lên mặt thùng thiết bị, gương mặt vị nữ khoa học gia trung niên vẫn giữ được vẻ điềm tĩnh đáng quý: "Kiên này, áp kế khí quyển không hề tăng vọt dù nước lũ đã bịt kín cửa chính! Điều đó chứng tỏ khối không khí khổng lồ trong hang đang thoát lên một giếng trời tự nhiên nào đó trên đỉnh núi phía Bắc!"
+
+{da_so_cuu_duc: Khớp bả vai trái của Đức đã được cố định chắc chắn bằng bộ nẹp nhôm y tế, sắc mặt cậu đã hồng hào tỉnh táo trở lại.|Tuy nhiên, nếu khớp bả vai chấn thương của Đức chưa được nẹp cố định đàng hoàng, cậu ấy sẽ rất khó chịu đựng được chặng lặn ngầm và leo vách đá dựng đứng sắp tới.}
+
+* [1 lần] Cùng Tiến sĩ Hà phân tích Bản quét địa chấn Vòm Cột Trời và mã Tần số cộng hưởng đất 8.2 kHz ~ +ban_do_sonar_ngam; +tan_so_vlf_cuu_ho -> doc_ban_quet_sonar
+* [1 lần] {nep_nhom_y_te ? Cần vật phẩm: Bộ nẹp nhôm và gel năng lượng} Cố định khớp bả vai cho Đức bằng nẹp nhôm và chia gel năng lượng hồi sức cho cả đội! ~ da_so_cuu_duc = true; the_luc = min(100, the_luc + 15) -> so_cuu_dong_doi
+* Tụt theo gờ đá xuống lại Thềm Đá Đổ bên bờ sông ngầm -> them_da_thien_uyen
+
+== doc_ban_quet_sonar
+Tiến sĩ Hà chỉ đầu bút chì chống nước dọc theo lát cắt địa chấn in trước giờ lũ quét: "Phía bên kia đoạn ngập nước Xi-phông Hắc Thủy là đại sảnh Vòm Thạch Nhũ Cột Trời cao vút nối thông vào một đứt gãy kiến tạo thẳng đứng! Nhưng hãy hết sức dè chừng vùng trũng thấp giữa đại sảnh — cấu trúc lòng chảo kín gió ở đó rất dễ tích tụ túi khí độc CO2 nặng hơn không khí gây ngạt tức thời, chúng ta bắt buộc phải tìm gờ vách cao có dưỡng khí!"
+
+Bà chỉ thêm vào mảnh nhãn kỹ thuật dán trên nắp hộp máy định vị: "Ngoài ra, trước khi xuống hố sụt Thiên Uyên, tôi đã thống nhất với Trạm Cứu Hộ Đá Dựng trên sườn núi mở máy thu trực chiến ở Tần số cộng hưởng đất 8.2 kHz. Nếu thu hồi được bộ phát xung từ VLF để quên trong Hẻm Đá Măng bên kia xi-phông, ta có thể bắn tín hiệu xuyên thẳng ba trăm thước đá vôi lên mặt đất!"
+
+Bạn gấp kỹ tấm Bản quét địa chấn Vòm Cột Trời vào túi đùi áo lặn khô, ghi nhớ con số 8.2 kHz sống còn vào trí não.
+
+-> tram_leu_tam
+
+== so_cuu_dong_doi
+Bạn mở khóa túi cứu thương chống nước, rút thanh nẹp nhôm định hình lót mút mềm uốn ôm khít khớp bả vai và xương đòn trái của Đức rồi quấn băng thun cố định chắc chắn vào lồng ngực. Khớp xương bị chấn động vừa được khóa êm không còn xê dịch mỗi khi cử động khiến Đức thở phào nhẹ nhõm, bàn tay phải khỏe mạnh của cậu đã có thể nắm chắc dây cáp leo núi không chút trở ngại!
+
+Ngay sau đó, bạn phát cho Tiến sĩ Hà và Đức mỗi người hai gói gel năng lượng đậm đặc pha điện giải ấm, tự mình nạp nhanh một phần dưỡng chất cao năng lượng. Luồng nhiệt ngọt dịu thấm nhanh vào máu xua tan cơn mỏi cơ, nâng Thể Lực Sinh Tồn của bạn lên {the_luc}% để sẵn sàng cho cuộc vượt ngầm sinh tử!
+
+-> tram_leu_tam
+
+== bai_da_cuoi_ngap
+Bạn trượt xuống Bãi Đá Cuội Ngập Lũ sát rìa họng hang chính đang bị dòng nước đục ngầu khóa chặt. Mỗi phút trôi qua, mực nước sông ngầm Lửa Lạnh lại dâng cao thêm vài phân, cuộn thành những vòng xoáy trắng xóa phát ánh lân tinh xanh lam kỳ dị quanh chân cọc sắt của trạm tập kết vật tư phụ!
+
+Nổi lập lờ trong hốc đá cuội cách bờ ba thước là chiếc túi cứu thương màu cam phản quang đang chực tuột khỏi rãnh đá. Xa hơn ở giữa luồng nước xiết ngập ngang ngực, một chiếc bình khí nén dự phòng vỏ vàng vẫn đang bị dây đai khóa chặt vào cọc neo ngập sâu dưới dòng xoáy — nếu nhảy liều ra giữa luồng nước dữ mà không có dây cáp bảo hiểm giữ thân, sức nước ngầm hoàn toàn có thể cuốn phăng người xuống hốc đá ngầm!
+
+* [1 lần] Lội nhanh xuống hốc đá gần bờ vớt Bộ nẹp nhôm và gel năng lượng trước khi sóng cuốn ~ +nep_nhom_y_te; the_luc = max(0, the_luc - 5) -> vot_tui_y_te
+* [1 lần] {cuon_cap_kevlar ? Cần vật phẩm: Cuộn cáp dẫn hướng Kevlar} Neo chặt cáp Kevlar vào trụ đá trên bờ, rẽ sóng ra cọc ngập nước tháo Bình khí nén phụ 6 lít và nạp bổ sung khí! ~ +binh_khi_du_phong; da_nap_binh_phu = true; khi_nen = min(200, khi_nen + 50) -> truc_vot_binh_khi
+* Leo ngược lên Thềm Đá Đổ cao ráo -> them_da_thien_uyen
+
+== vot_tui_y_te
+Bạn tì chắc tay trái vào gờ đá vôi nhám, bước xuống làn nước sông ngầm lạnh buốt 14 độ C ngập tới ngang đùi và vươn hết sải tay chộp gọn quai chiếc túi cứu thương màu cam ngay khoảnh khắc một con sóng ngầm vừa chồm tới!
+
+Dù cái lạnh xuyên qua lớp ủng cao su rút bớt chút ít sức lực, bên trong lớp khóa kéo kín khí vẫn bảo quản hoàn hảo Bộ nẹp nhôm y tế chuyên dụng cùng những gói gel năng lượng cô đặc — vật phẩm thiết yếu để cứu chữa chấn thương cho Đức trên Trạm Lều Tạm.
+
+-> bai_da_cuoi_ngap
+
+== truc_vot_binh_khi
+Bạn móc đầu Cuộn cáp dẫn hướng Kevlar vào mỏm đá cột tự nhiên trên cao, quấn hai vòng khóa an toàn ngang đai lưng rồi lao mình xuống luồng nước lũ đang gầm réo quanh cọc sắt trung chuyển! Dòng nước xiết lạnh buốt quật mạnh vào lồng ngực muốn giật tung chân bạn khỏi nền sỏi, nhưng sợi cáp Kevlar căng đét như dây đàn đã ghìm giữ vị trí vững như bàn thạch!
+
+Lặn hụp dưới làn nước sủi bọt trắng xóa trong mười lăm giây nín thở, bạn mở chốt khóa tháo thành công chiếc Bình khí nén phụ 6 lít bằng hợp kim titan kéo ngược lên bờ! Đấu ống san áp suất cao từ bình phụ sang cụm bình chính trên lưng, kim đồng hồ áp kế của bạn vọt mạnh lên mức {khi_nen} Bar — một nguồn dưỡng khí dồi dào vô giá cho chặng lặn xi-phông sắp tới!
+
+-> bai_da_cuoi_ngap
+
+== vach_can_xit_lam
+Men theo lối gờ hẹp bên sườn phải sông ngầm, bạn tiến sát Vách Can-xit Phát Quang — nơi bức tường đá vôi kết tinh trắng ngà cao hai mươi thước được phủ kín bởi những dải vi sinh vật cổ đại Lam Khuẩn tỏa ánh sáng xanh lam dịu mát như dải cực quang ngầm dưới lòng đất Quảng Bình. Không cần bật đèn mũ, bạn vẫn thấy rõ từng giọt nước nhỏ từ nhũ đá xuống mặt sông tạo thành những vòng tròn sóng phát sáng đồng tâm tuyệt đẹp.
+
+Đưa mắt quan sát cao hơn ngấn bùn lũ cổ khoảng bốn thước, bạn bỗng sững người khi phát hiện một chiếc đinh móc sắt rỉ sét đóng sâu vào kẽ đá từ hàng chục năm trước, đỡ một chiếc hộp đồng chống ẩm trát kín sáp ong rừng! Ngay bên dưới hộp đồng, trên mảng can-xit phẳng lỳ có ai đó đã dùng lõi than chì vạch một ký hiệu mũi tên hướng về phía Bắc.
+
+* [1 lần] Khảo sát sự phân bố sáng tối của thảm vi sinh trên vách đá, rút ra Ghi chép đặc tính thảm Lam Khuẩn ~ +cong_thuc_lam_khuan -> nghien_cuu_lam_khuan
+* [1 lần] Cạy lớp sáp ong mở chiếc hộp đồng cổ trên gờ đá, thu giữ Nhật ký chống ẩm Đoàn Khảo Sát 74B và Dấu mũi tên than chì! ~ +nhat_ky_doan_74b; +ky_hieu_mui_ten_than -> mo_hop_dong_1974
+* [1 lần] {nhat_ky_doan_74b ? Cần manh mối: Nhật ký chống ẩm Đoàn Khảo Sát 74B} Dò theo chỉ dẫn cuối nhật ký 1974 tìm hốc măng đá giấu Búa chim địa chất hợp kim của đoàn tiền bối ~ +bua_dia_chat -> thu_hoi_bua_dia_chat
+* Trở lại Thềm Đá Đổ trung tâm -> them_da_thien_uyen
+
+== nghien_cuu_lam_khuan
+Đưa kính lúp địa chất soi sát vào hai mảng vách đá nằm cạnh nhau, bạn phát hiện một hiện tượng sinh thái cực kỳ quan trọng: những quần thể Lam Khuẩn nằm đón luồng gió nhẹ lưu thông trong hang đều phát ánh sáng xanh lam rực rỡ, trong khi ở một hốc đá trũng kín gió sực mùi khí cacbonic gần đó, toàn bộ thảm vi sinh đều chuyển sang màu xám tro tắt lịm!
+
+"Loài vi sinh phát quang này là sinh vật hiếu khí cực nhạy!" Bạn tốc ký ngay phát hiện sống còn vào sổ tay chống nước: trên suốt chặng đường vượt hang sâu phía trước, nơi nào thảm Lam Khuẩn bừng sáng xanh ngọc chính là hành lang có luồng oxy tươi dẫn từ giếng trời mặt đất xuống; ngược lại, nơi nào ánh lam tắt ngấm chính là bẫy khí độc CO2 chết người cần tuyệt đối tránh xa!
+
+-> vach_can_xit_lam
+
+== mo_hop_dong_1974
+Bạn dùng lưỡi dao lặn tách lớp sáp ong rừng đã hóa cứng như nhựa thông quanh nắp chiếc hộp đồng đạn pháo cải tiến. Bên trong lớp vải dầu còn thơm mùi long não là cuốn Nhật ký chống ẩm của Đoàn Khảo Sát 74B — đội trắc địa địa chất từng tiến vào lòng Thiên Uyên vào mùa thu năm 1974, đúng năm mươi năm về trước!
+
+Những dòng mực kim trên giấy dầu của đội trưởng tiền bối hiện lên rõ nét dưới ánh lam lạnh: "Ngày 18/10/1974: Mưa nguồn bít chặt cửa hang chính! Sáu anh em chúng tôi lặn qua Cửa Xi-phông Hắc Thủy theo họng đá bên phải (đã vạch Dấu mũi tên than chì chỉ hướng, tránh họng bên trái có phễu xoáy ngầm!). Sang bên kia sẽ gặp Vòm Cột Trời và Ống Khói Gió kiến tạo dẫn thẳng lên Giếng Trời Vọng Dương ở cao độ +410m! Chúng tôi để lại nhật ký và cây búa chim địa chất ở hốc măng đá cách ba sải tay hướng Bắc phòng khi hậu thế gặp nạn..."
+
+Tim bạn đập rộn ràng niềm xúc động khôn tả: giữa độ sâu 380 thước tưởng chừng tuyệt vọng, bàn tay của những nhà địa chất nửa thế kỷ trước vừa vươn xuyên thời gian để trao cho đội của bạn tấm bản đồ sinh mệnh!
+
+-> vach_can_xit_lam
+
+== thu_hoi_bua_dia_chat
+Đo chuẩn xác ba sải tay về hướng Bắc dọc gờ đá khô theo lời dặn trong cuốn nhật ký năm 1974, bạn luồn tay ra sau một bức rèm măng đá mỏng và chạm ngay vào cán gỗ lim bọc đồng đầm chắc của cây Búa chim địa chất hợp kim!
+
+Đầu búa được rèn từ thép hợp kim crôm-vanadi không gỉ của ngành trắc địa xưa, một đầu dẹt đóng chốt neo và một đầu chim nhọn hoắt chuyên dùng tách thớ đá kết tinh mà không gây chấn động sập trần hang. Bạn gài chặt cây búa quý giá vào móc đai lưng, thầm nghiêng mình cảm tạ những người mở đường Đoàn Khảo Sát 74B.
+
+-> vach_can_xit_lam
+
+== cua_xi_phong_hac_thuy
+HỒI II: VƯỢT XI-PHÔNG HẮC THỦY & ĐẠI SẢNH VÒM CỘT TRỜI
+
+Mực nước lũ từ họng hang chính đã tràn lên nhấn chìm nửa dưới Thềm Đá Đổ, buộc Tiến sĩ Hà và Đức phải khoác bình thở dự phòng hội quân cùng bạn ngay trước Cửa Xi-phông Hắc Thủy! Tại đây, trần hang đá vôi đột ngột chúc thấp xuống cắm sâu dưới mặt nước sông ngầm đen thẳm, tạo thành một đường hầm ngập nước hoàn toàn dài khoảng bốn mươi thước ngăn cách với hệ hang cao phía Bắc.
+
+Soi đèn pha lặn xuyên xuống làn nước xanh đen lạnh buốt, bạn thấy vách đá dưới sâu chia tách thành hai họng hầm ngầm song song: họng bên trái rộng thênh thang nhưng dòng nước trôi hút gấp gáp bất thường, còn họng bên phải hẹp hơn với những gờ can-xit nhô ra kín đáo. Khí Nén Bình Lặn: {khi_nen} Bar | Thể Lực Sinh Tồn: {the_luc}%.
+
+* [1 lần] {not da_vuot_xi_phong and cuon_cap_kevlar and ky_hieu_mui_ten_than ? Cần: Cuộn cáp dẫn hướng Kevlar + Dấu mũi tên than chì trên vách} Cố định cáp Kevlar dẫn hướng cho đồng đội, lặn chuẩn theo họng bên phải có dấu mũi tên năm 1974 vượt êm qua Xi-phông Hắc Thủy! ~ da_vuot_xi_phong = true; khi_nen = max(0, khi_nen - 25); the_luc = max(0, the_luc - 5) -> lan_qua_nhanh_phai
+* [1 lần] {not da_vuot_xi_phong} Chưa có đủ dây dẫn hoặc ký hiệu chỉ luồng — liều lĩnh dìu đồng đội lặn mò vào họng nước rộng bên trái để sang bên kia! ~ da_vuot_xi_phong = true; khi_nen = max(0, khi_nen - 55); the_luc = max(0, the_luc - 25) -> lac_xoay_xi_phong
+* {da_vuot_xi_phong} Bám theo sợi cáp dẫn hướng phản quang lặn qua Xi-phông Hắc Thủy sang Bờ Cát Ngọc Hang Trong -> bo_cat_ngoc_hang_trong
+* Quay lại Thềm Đá Đổ kiểm tra lần cuối trước khi nước dâng kín -> them_da_thien_uyen
+* {khi_nen <= 0 or the_luc <= 0} Hơi thở trong van điều áp tắt nghẹn trước bức tường nước đen lạnh... -> can_khi_duoi_vuc
+
+== lan_qua_nhanh_phai
+Bạn buộc chặt đầu Cuộn cáp dẫn hướng Kevlar vào trụ thạch nhũ trước cửa nước, ngậm mồm thở điều áp rồi lặn tiên phong rẽ vào đúng họng hầm bên phải theo chỉ dẫn của Dấu mũi tên than chì năm 1974! Quả nhiên chỉ sau năm thước lách qua cổ đá hẹp, lòng hầm ngầm mở ra êm ả không một gợn xoáy ngầm, trên vách đá dưới nước vẫn còn nguyên chiếc đinh dẫn đường cũ của Đoàn 74B!
+
+Chỉ mất ba phút nhả tang dây phản quang sáng rực dưới nước và hỗ trợ Tiến sĩ Hà cùng cậu Đức lần theo cáp vượt bốn mươi thước hầm ngầm, cả ba người đã đồng loạt đạp chân nhô đầu lên mặt hồ tĩnh lặng phía bên kia xi-phông với lượng khí nén tiêu hao cực thấp (còn {khi_nen} Bar)!
+
+-> bo_cat_ngoc_hang_trong
+
+== lac_xoay_xi_phong
+Thấy họng hầm bên trái rộng rãi dễ bơi, bạn ra hiệu cho Tiến sĩ Hà và Đức nối tay nhau lặn sâu vào trong. Thế nhưng vừa đi được hai mươi thước giữa làn bùn khuấy đục mù mịt không dây dẫn hướng, lòng hầm bất ngờ thắt hẹp thành một chiếc phễu xoáy ngầm hút thẳng xuống khe vực đáy sông!
+
+Luồng nước xoáy giật mạnh suýt kéo tuột Đức vào hốc đá sắc! Giữa bóng tối nghẹt thở ngàn cân treo sợi tóc, bạn phải mở tối đa van xả khí tạo lực nổi áo lặn và quạt chân hết sức bình sinh đẩy hai đồng đội lách qua một khe nứt ngang thông sang nhánh phải mới trồi lên được mặt nước bên kia! Cuộc vật lộn sinh tử dưới đáy xi-phông làm Khí Nén Bình Lặn sụt mạnh xuống {khi_nen} Bar và Thể Lực chỉ còn {the_luc}%!
+
+-> {khi_nen <= 0 or the_luc <= 0} can_khi_duoi_vuc
+-> bo_cat_ngoc_hang_trong
+
+== bo_cat_ngoc_hang_trong
+Cả đội bước lên Bờ Cát Ngọc Hang Trong — một bãi bồi cát thạch anh trắng muốt cao hơn mặt sông ngầm tám thước, nơi hàng ngàn viên ngọc động kết tinh tròn trĩnh trong những ruộng bậc thang can-xit phản chiếu ánh sáng xanh lam huyền diệu từ vòm Lam Khuẩn trên cao. Tạm thời bức tường đá của xi-phông đã cản bớt đà dâng trực tiếp của lũ quét, cho đội khảo sát một khoảng nghỉ ngắn ngủi nhưng quý giá.
+
+Từ bãi cát ngọc này mở ra ba ngả địa hình rõ rệt: phía trên bậc đá phẳng bên phải thấp thoáng dấu tích Di Tích Trại Cổ 74B; ngách hẹp bên trái là Hẻm Đá Măng Cổ Khí Hậu nơi đội Địa Tâm Việt lắp trạm lấy mẫu từ hôm qua; và chính diện phía Bắc là con dốc đá lớn dẫn lên đại sảnh Vòm Thạch Nhũ Cột Trời. Khí Nén: {khi_nen} Bar | Thể Lực: {the_luc}%.
+
+* Leo lên bậc đá khô bên phải khảo sát Di Tích Trại Cổ 74B -> trai_co_doan_74b
+* Rẽ vào Hẻm Đá Măng Cổ Khí Hậu kiểm tra trạm thiết bị khoa học của đội -> hem_mang_da_co
+* Dẫn Tiến sĩ Hà và Đức tiến lên dốc đá lớn vào Vòm Thạch Nhũ Cột Trời -> vom_thach_nhu_cot_troi
+* Theo dây dẫn hướng lặn ngược qua cửa Xi-phông Hắc Thủy -> cua_xi_phong_hac_thuy
+
+== trai_co_doan_74b
+Bước lên thềm đá cao khô ráo, cả đội lặng người xúc động khi nhìn thấy Di Tích Trại Cổ 74B vẫn nằm nguyên vẹn như một bảo tàng thời gian ngủ yên nửa thế kỷ dưới lòng núi Quảng Bình. Quanh một khe nước khoáng địa nhiệt ấm 32 độ C rỉ ra từ đứt gãy đá vôi sâu, những vỏ hộp lương khô rỗng xếp ngay ngắn bên chiếc ba-lô vải bạt quân dụng đã được lớp màng vôi can-xit mỏng phủ ngoài bảo vệ khỏi mục nát.
+
+Hơi nước ấm áp bốc lên từ vũng khoáng nóng nhỏ giữa hang lạnh 15 độ C chẳng khác nào một trạm hồi sức tự nhiên kỳ diệu mà thiên nhiên ban tặng cho những nhà thám hiểm kiệt sức.
+
+* [1 lần] Cho cả đội ngâm tay sưởi ấm bên mạch khoáng địa nhiệt và thu giữ Sơ đồ Ống Khói Gió Vọng Dương trong ba-lô 1974 ~ +so_do_ong_khoi_da; the_luc = min(100, the_luc + 15) -> nghi_mach_nuoc_am
+* Trở xuống Bờ Cát Ngọc Hang Trong -> bo_cat_ngoc_hang_trong
+
+== nghi_mach_nuoc_am
+Cả ba người ngồi quây quanh mạch nước khoáng địa nhiệt ấm 32 độ C, nhúng đôi bàn tay tê cóng sau chuyến lặn sông ngầm vào làn nước giàu khoáng chất ấm sực. Hơi ấm dịu dàng truyền nhanh qua mạch máu xua tan nguy cơ hạ thân nhiệt hang sâu, nâng Thể Lực Sinh Tồn của bạn phục hồi lên mức {the_luc}%!
+
+Mở chiếc túi nilon hai lớp niêm kín bên trong chiếc ba-lô vải bạt năm 1974, bạn reo khẽ khi tìm thấy tờ Sơ đồ Ống Khói Gió Vọng Dương vẽ tay bằng mực tàu của kỹ sư địa chất Đoàn 74B! Bản vẽ chỉ rõ tại cửa ống khói kiến tạo thông lên đỉnh núi có một phiến đá chèn đối trọng tự nhiên: chỉ cần gõ vỡ ngấn vôi kết tủa ở góc nghiêng 35 độ dưới chốt sắt cũ, phiến đá sẽ tự mở lối leo thông thoáng lên tận Giếng Trời!
+
+-> trai_co_doan_74b
+
+== hem_mang_da_co
+Bạn rẽ vào Hẻm Đá Măng Cổ Khí Hậu — buồng hang nhánh nơi Tiến sĩ Hà và bạn đã đặt giàn khoan rút lõi măng đá cùng bộ máy định vị xuyên đất trước khi rút ra cửa hang chiều nay. Thế nhưng chấn động thủy áp từ trận lũ đầu nguồn vừa làm một khối nhũ đá từ trần hẻm gãy rơi xuống, đè chéo qua chân giá đỡ bằng hợp kim của hai thiết bị quan trọng nhất!
+
+Nằm kẹt dưới khe đá vôi kết tinh cứng chắc là Bộ phát xung từ xuyên đá VLF và chiếc Ống mẫu lõi thạch nhũ cổ khí hậu bằng titan chứa toàn bộ thành quả nghiên cứu mười ngàn năm biến đổi khí hậu miền Trung! Nếu dùng tay không giật mạnh, vỏ máy phát xung sẽ vỡ nát ngay lập tức; cần một dụng cụ địa chất đầu nhọn chuẩn xác để tách thớ đá vôi giải cứu thiết bị.
+
+* [1 lần] {bua_dia_chat ? Cần vật phẩm: Búa chim địa chất hợp kim} Dùng đầu nhọn búa chim địa chất tách đúng thớ can-xit, thu hồi nguyên vẹn Bộ phát xung từ VLF và Ống mẫu lõi thạch nhũ! ~ +dau_do_xuyen_dat; +loi_mang_da_co; the_luc = max(0, the_luc - 5) -> giai_cuu_thiet_bi_khoa_hoc
+* Quay trở ra Bờ Cát Ngọc Hang Trong -> bo_cat_ngoc_hang_trong
+
+== giai_cuu_thiet_bi_khoa_hoc
+Bạn soi đèn xác định đường thớ phân lớp của khối nhũ đá đổ rồi vung đầu nhọn Búa chim địa chất hợp kim gõ ba nhát chuẩn xác như thợ điêu khắc đá! Một vết nứt thẳng tắp chạy dọc khối can-xit làm tảng đá đè tách làm đôi lăn sang bên mà không hề chạm xước tới lớp vỏ thiết bị bên dưới!
+
+Tiến sĩ Hà xúc động đón lấy chiếc Ống mẫu lõi thạch nhũ cổ khí hậu niêm chân không cài chặt vào đai lưng chuyên dụng của bạn, còn bạn nhanh chóng kiểm tra đèn báo nguồn vẫn sáng xanh tốt của Bộ phát xung từ xuyên đá VLF rồi quàng gọn máy lên vai.
+
+-> hem_mang_da_co
+
+== vom_thach_nhu_cot_troi
+HỒI III: BẪY KHÍ ĐỘC HỐ TRŨNG & ỐNG KHÓI GIÓ VỌNG DƯƠNG
+
+Vượt hết con dốc đá lớn, cả đội bước vào đại sảnh Vòm Thạch Nhũ Cột Trời — kỳ quan ngầm rộng hàng vạn thước vuông với những cột măng đá cao bốn mươi thước nối nền hang lên vòm trần như những cột chống trời cổ đại! Ánh sáng xanh lam lạnh từ hàng triệu khuẩn lạc Lam Khuẩn trên rèm đá cao phản chiếu lung linh trong bóng tối bao la.
+
+Thế nhưng nhịp cầu đá tự nhiên bắc ngang giữa đại sảnh đã bị chấn động nước lũ làm sập đổ xuống vực trũng! Để sang được Chân Vách Ống Khói ở bờ Đông đối diện, trước mắt đội bạn hiện ra hai lộ trình: một là trèo vòng theo Gờ Đá Cao men sát các rèm đá phát sáng xanh biếc trên vách Bắc, hai là đi tắt băng thẳng qua lòng Đáy Hố Trũng phẳng phiu nhưng tối xám kỳ lạ ngay bên dưới. Khí Nén: {khi_nen} Bar | Thể Lực: {the_luc}%.
+
+* [1 lần] {not da_bac_thang_day and ban_do_sonar_ngam and cong_thuc_lam_khuan ? Cần: Bản quét địa chấn Vòm Cột Trời + Ghi chép đặc tính thảm Lam Khuẩn} Nhận diện túi khí độc CO2 qua vùng tắt sáng Lam Khuẩn và bản đồ địa chấn, dẫn đội men Gờ Đá Cao giàu oxy vượt sang bờ Đông! ~ da_bac_thang_day = true; the_luc = max(0, the_luc - 5) -> vuot_go_da_lam_khuan
+* [1 lần] {not da_bac_thang_day} Chưa nắm được quy luật khí độc — chọn lối bằng phẳng đi tắt qua Đáy Hố Trũng tối xám để sang bờ Đông! ~ da_bac_thang_day = true; khi_nen = max(0, khi_nen - 35); the_luc = max(0, the_luc - 20) -> roi_vao_tui_khi_co2
+* {da_bac_thang_day} Đi theo hành lang Gờ Đá Cao an toàn sang Chân Vách Ống Khói -> chan_vach_ong_khoi
+* Lùi xuống dốc đá về Bờ Cát Ngọc Hang Trong -> bo_cat_ngoc_hang_trong
+* {khi_nen <= 0 or the_luc <= 0} Cơn choáng ngạt khí ập tới giữa lòng đại sảnh đá vôi mênh mông... -> can_khi_duoi_vuc
+
+== vuot_go_da_lam_khuan
+Đối chiếu Bản quét địa chấn Vòm Cột Trời với Ghi chép đặc tính thảm Lam Khuẩn, bạn chỉ tay xuống lòng Đáy Hố Trũng nơi mọi đốm vi sinh đều tắt ngấm thành màu xám tro chết chóc: "Dưới đáy trũng kia là túi khí độc CO2 đậm đặc không một chút dưỡng khí! Nhìn lên vách Bắc kìa — dải Lam Khuẩn sáng rực rỡ nhất chính là luồng gió oxy tươi đang chảy xuống từ Giếng Trời!"
+
+Cả đội lập tức bám theo các bậc thềm tự nhiên trên Gờ Đá Cao lấp lánh ánh sáng xanh ngọc, hít thở luồng không khí mát lành trong vắt và vượt qua sườn đại sảnh sang tới Chân Vách Ống Khói một cách an toàn tuyệt đối!
+
+-> chan_vach_ong_khoi
+
+== roi_vao_tui_khi_co2
+Thấy lối đi dưới Đáy Hố Trũng phẳng phiu dễ bước, bạn dẫn Tiến sĩ Hà và Đức lội xuống lòng chảo đá vôi xám xịt mà không nhận ra sự vắng bóng hoàn toàn của ánh sáng Lam Khuẩn! Chỉ mới đi sâu hai mươi bước, cả ba người bỗng tối sầm mặt mày, hai thái dương giật thót và lồng ngực co thắt dữ dội vì hít phải túi khí độc CO2 đậm đặc tích tụ dưới đáy trũng!
+
+Trong giây phút sinh tử trước khi ngất lịm, bạn kịp giật hai bộ mồm thở điều áp từ cụm bình lặn trên lưng chụp vào miệng Tiến sĩ Hà và Đức, luân phiên chia từng hơi khí nén quý giá rồi gồng hết sức bình sinh dìu hai đồng đội leo thoát lên sườn đá cao bờ Đông! Thoát khỏi bẫy khí ngạt trong gang tấc, Khí Nén Bình Lặn của bạn chỉ còn {khi_nen} Bar và Thể Lực tụt xuống {the_luc}%!
+
+-> {khi_nen <= 0 or the_luc <= 0} can_khi_duoi_vuc
+-> chan_vach_ong_khoi
+
+== chan_vach_ong_khoi
+Đặt chân tới Chân Vách Ống Khói ở rìa Đông đại sảnh, cả ba người cùng ngước lên sững sờ: một khe đứt gãy kiến tạo khổng lồ dựng đứng như một ống khói đá vôi xuyên thẳng ba trăm thước lên đỉnh khối núi karst Quảng Bình! Từ tít tắp trên cao, một luồng gió rừng thanh khiết mang theo mùi lá cây ướt mưa và hương đất rừng thoảng xuống làm thảm Lam Khuẩn quanh chân vách bừng sáng rực rỡ như sao sa!
+
+Sát bên trái chân vách là một Bệ Đá Định Vị Từ Trường phẳng lỳ nằm ngay dưới trục thẳng đứng của giếng trời, còn chính diện là cửa Lối Leo Ống Khói Gió đang bị một khối đá chèn tự nhiên che hẹp. Từ phía sau lưng, tiếng nước sông ngầm Lửa Lạnh phá qua xi-phông tràn vào đáy Vòm Cột Trời đã bắt đầu vang vọng mỗi lúc một gần!
+
+* Bước sang Bệ Đá Định Vị Từ Trường lắp máy phát tín hiệu cầu cứu xuyên đất -> be_da_dinh_vi_vlf
+* Tiến lại cửa Lối Leo Ống Khói Gió tìm cách mở đường leo lên đỉnh núi -> cua_ong_khoi_gio
+* Quay lại sườn cao Vòm Thạch Nhũ Cột Trời -> vom_thach_nhu_cot_troi
+
+== be_da_dinh_vi_vlf
+Phiến đá vôi nguyên khối rộng ba thước vuông nằm ngay dưới tâm trục thẳng đứng của ống khói kiến tạo, hoàn toàn không lẫn tạp chất quặng sắt gây nhiễu từ. Đây là điểm đặt ăng-ten lý tưởng độc nhất dưới độ sâu hàng trăm thước để sóng từ trường tần cực thấp VLF có thể xuyên thẳng lên bề mặt rừng núi mà không bị tán xạ!
+
+{da_phat_xung_xuyen_dat: Đèn báo thu phát trên Bộ phát xung từ VLF đang chớp xanh đều đặn — xác nhận Trạm Cứu Hộ Đá Dựng trên mặt đất đã khóa chuẩn tọa độ Giếng Trời Vọng Dương và đang cơ động tới đỉnh núi!|Nếu có trong tay Bộ phát xung từ xuyên đá VLF và biết chính xác mã tần số cộng hưởng đất trực chiến, bạn có thể gọi đội tời cứu nạn mặt đất tới đón ngay trên miệng Giếng Trời!}
+
+* [1 lần] {dau_do_xuyen_dat and tan_so_vlf_cuu_ho ? Cần: Bộ phát xung từ xuyên đá VLF + Tần số cộng hưởng đất 8.2 kHz} Trải vòng ăng-ten đồng nằm ngang, phát xung cầu cứu 8.2 kHz xuyên tầng núi báo tọa độ Giếng Trời lên Trạm Đá Dựng! ~ da_phat_xung_xuyen_dat = true -> phat_tin_hieu_xuyen_da
+* Trở lại Chân Vách Ống Khói -> chan_vach_ong_khoi
+
+== phat_tin_hieu_xuyen_da
+Bạn nhanh tay trải cuộn dây ăng-ten vòng từ trường đồng khít theo chu vi phiến đá phẳng, xoay núm biến tần trên Bộ phát xung từ xuyên đá VLF khớp chính xác vào vạch Tần số cộng hưởng đất 8.2 kHz rồi bấm khóa phát chuỗi mã cầu cứu định vị liên tục!
+
+Dòng xung từ tần cực thấp âm thầm xuyên thấu qua ba trăm thước đá vôi đặc quánh hướng thẳng lên bầu trời Quảng Bình. Chưa đầy bốn mươi giây sau, cả bạn, Tiến sĩ Hà và Đức cùng vỡ òa nắm chặt tay nhau khi kim thu hồi đáp trên mặt máy giật mạnh ba nhịp chuẩn xác: Trạm Cứu Hộ Đá Dựng trên sườn núi đã bắt được tín hiệu của đội Địa Tâm Việt và đang lập tức cơ động đội tời cứu nạn chuyên dụng băng rừng lên miệng Giếng Trời Vọng Dương đón đầu!
+
+-> be_da_dinh_vi_vlf
+
+== cua_ong_khoi_gio
+Tại cửa Lối Leo Ống Khói Gió Vọng Dương, một phiến đá vôi hình nêm nặng hàng tấn mắc chênh vênh chắn mất ba phần tư lòng khe leo thẳng đứng. Năm 1974, các thành viên Đoàn Khảo Sát 74B từng chèn một chốt thép làm đòn bẩy xoay nghiêng phiến đá này để mở lối thoát, nhưng suốt nửa thế kỷ qua nước nhỏ giọt giàu can-xi đã kết tủa hàn cứng rãnh trượt lại như xi-măng đá!
+
+Phía dưới đại sảnh Vòm Cột Trời, dòng nước lũ đầu nguồn đen ngòm đã bắt đầu tràn ngập đáy hố trũng với tiếng gầm vang dội thúc ép từng phút! Khí Nén: {khi_nen} Bar | Thể Lực: {the_luc}%.
+
+* [1 lần] {not da_mo_ong_khoi_gio and so_do_ong_khoi_da and bua_dia_chat} Đối chiếu đúng góc chốt 35 độ trên Sơ đồ Ống Khói Gió 1974, dùng Búa chim địa chất gõ vỡ ngấn vôi hàn mở rộng cửa leo! ~ da_mo_ong_khoi_gio = true; the_luc = max(0, the_luc - 5) -> mo_chot_da_can_bang
+* [1 lần] {not da_mo_ong_khoi_gio} Thiếu sơ đồ 1974 hoặc búa địa chất — nghiến răng dùng trụ nhũ đá gãy nạy cưỡng bức qua rãnh đá sắc mở đường máu! ~ da_mo_ong_khoi_gio = true; the_luc = max(0, the_luc - 25) -> cay_khe_da_cuong_buc
+* {da_mo_ong_khoi_gio} Dẫn Tiến sĩ Hà và Đức leo vào lòng Ống Khói Gió Vọng Dương tiến lên đỉnh núi! -> long_ong_khoi_vong_duong
+* Lùi lại Chân Vách Ống Khói -> chan_vach_ong_khoi
+* {khi_nen <= 0 or the_luc <= 0} Cơ bắp rã rời khuỵu ngã ngay trước ngưỡng cửa thoát lên mặt đất... -> can_khi_duoi_vuc
+
+== mo_chot_da_can_bang
+Soi đèn đối chiếu từng chi tiết trên tờ Sơ đồ Ống Khói Gió Vọng Dương năm 1974, bạn tìm thấy ngay đầu chốt thép cũ nằm ẩn dưới lớp măng vôi trắng đục ở góc nghiêng 35 độ bên chân phải phiến đá nêm! Vung cây Búa chim địa chất hợp kim giáng ba nhát gọn đanh vào đúng mạch kết tủa giòn, lớp vôi hàn năm mươi năm lập tức nứt toác rơi rụng!
+
+Mất lực ma sát khóa cứng, phiến đá đối trọng từ từ nghiêng mình trượt vào hốc đá phụ với một tiếng "ình" trầm ấm, mở toang lòng ống khói đá vôi rộng rãi có sẵn những gờ bậc tự nhiên nối nhau vươn thẳng lên cao!
+
+-> long_ong_khoi_vong_duong
+
+== cay_khe_da_cuong_buc
+Không biết vị trí chốt cân bằng ẩn dưới lớp trầm tích vôi dày, bạn buộc phải nhặt một đoạn trụ thạch nhũ gãy to bằng cổ tay chèn vào khe hẹp, gồng cả hai bả vai tì hết sức lực nạy từng mảng đá vôi sắc lẹm suốt hai mươi phút đẫm mồ hôi!
+
+Gờ đá sắc cứa rách lớp găng bảo hộ làm lòng bàn tay rớm máu đau rát trước khi mảng vôi kẹt cuối cùng chịu vỡ bung mở ra khe lách vừa thân người chui vào ống khói! Cú gắng sức quá tải làm Thể Lực Sinh Tồn của bạn sụt mạnh xuống chỉ còn {the_luc}%!
+
+-> {khi_nen <= 0 or the_luc <= 0} can_khi_duoi_vuc
+-> long_ong_khoi_vong_duong
+
+== long_ong_khoi_vong_duong
+HỒI IV: ÁNH SÁNG GIẾNG TRỜI VỌNG DƯƠNG & SÁU KẾT CỤC SINH TỒN
+
+Suốt hơn một giờ bám gờ đá tai mèo leo ngược lên theo luồng gió mát trong ống khói kiến tạo, cả ba thành viên Địa Tâm Việt đã tới thềm nghỉ cuối cùng cách miệng Giếng Trời Vọng Dương sáu mươi thước thẳng đứng! Dưới sâu ba trăm thước, dòng nước lũ vừa nhấn chìm đại sảnh Vòm Cột Trời, nuốt chửng những vệt sáng lam lạnh cuối cùng dưới làn sóng gầm gào; còn ngước lên đỉnh đầu, khoảng trời rạng sáng màu ngọc bích sau mưa rừng Quảng Bình đã lấp lánh qua vòm cây cổ thụ miệng giếng!
+
+Trước chặng vách đá sáu mươi thước trơn ướt cuối cùng quyết định thành bại của toàn bộ cuộc giải cứu, bạn kiểm điểm toàn diện tình trạng của cả đội:
+- Khí Nén Bình Lặn còn dư: {khi_nen} Bar | Thể Lực Sinh Tồn: {the_luc}%
+- Chấn thương bả vai của Đức: {da_so_cuu_duc: ĐÃ NẸP CỐ ĐỊNH VỮNG VÀNG|CHƯA ĐƯỢC NẸP CỐ ĐỊNH}
+- Ống mẫu lõi thạch nhũ vạn năm: {loi_mang_da_co: ĐANG ĐEO CHẮC TRÊN ĐAI LƯNG|ĐÃ BỎ LẠI DƯỚI HẺM HANG}
+- Đội tời cứu nạn Trạm Đá Dựng (8.2 kHz): {da_phat_xung_xuyen_dat: ĐANG TIẾP CẬN MIỆNG GIẾNG TRỜI|CHƯA NHẬN ĐƯỢC TỌA ĐỘ}
+
+* Tiến sát chân vách đá thẳng đứng sáu mươi thước cuối cùng, triển khai phương án vượt lên miệng Giếng Trời Vọng Dương! -> quyet_dinh_gieng_troi
+* Thấy vách đá sáu mươi thước cuối trơn mưa quá mạo hiểm — neo chặt cả đội tại thềm đá khô cao độ an toàn này chờ lũ rút và đội tìm kiếm tới sau -> tru_lai_hoc_da_cao
+
+== quyet_dinh_gieng_troi
+Sáu mươi thước vách đá vôi cuối cùng mở lên miệng Giếng Trời Vọng Dương dựng đứng gần như chín mươi độ, nước mưa rừng còn nhỏ giọt trơn bóng trên lớp rêu xanh và chùm rễ cây đa cổ thụ chỉ buông rủ xuống tới nửa chừng vách núi! Tiếng gió bình minh xào xạc qua tán rừng già trên đỉnh núi đã nghe rõ mồn một ngay trên đầu.
+
+Giữa hơi nước mát lạnh và nhịp tim đập dồn của hai đồng đội đang đặt trọn niềm tin nơi người đội trưởng, bạn siết khóa đai leo núi và chọn nước cờ sinh tồn cuối cùng:
+
+* {loi_mang_da_co and da_phat_xung_xuyen_dat and da_so_cuu_duc and cuon_cap_kevlar and the_luc >= 45 and khi_nen >= 30 ? Cần: Ống mẫu lõi thạch nhũ + Đã phát xung VLF 8.2 kHz + Đã nẹp vai cho Đức + Cáp Kevlar + Thể Lực >= 45% + Khí >= 30 Bar} Leo tiên phong bằng cáp Kevlar đón đầu dây tời chuyên dụng của Trạm Cứu Hộ Đá Dựng vừa thả xuống miệng giếng, đưa cả đội cùng trọn bộ mẫu vật quý lên đỉnh núi! -> don_day_toi_dinh_nui
+* {cuon_cap_kevlar and da_so_cuu_duc and the_luc >= 35} Chưa có đội tời cứu hộ trên đỉnh núi — tự leo tiên phong buộc cáp Kevlar vào gốc đa cổ thụ, lập hệ ròng rọc tay kéo Tiến sĩ Hà và Đức lên miệng giếng an toàn! -> lap_rong_roc_re_da
+* {loi_mang_da_co and not da_so_cuu_duc and the_luc >= 30} Vai Đức chưa được nẹp không thể tự leo khi mang nặng — tháo bỏ toàn bộ bình lặn và máy móc phụ, một tay giữ ống mẫu nhỏ một vai dìu Đức vượt vách đá! -> diu_duc_vuot_vach
+* {the_luc >= 25} Tháo bỏ toàn bộ khí cụ nặng nề lại thềm đá dưới sâu, nối dây đai ba người nhẹ nhàng bám từng chùm rễ đá leo thoát tay không lên rừng đỉnh núi! -> ket_vuot_thoat_tay_khong
+* {the_luc < 25} Thể lực đã cạn kiệt dưới ngưỡng an toàn sau hành trình ngầm khốc liệt — cố bấu những ngón tay tê dại vào gờ đá trơn ướt... -> can_khi_duoi_vuc
+
+== don_day_toi_dinh_nui
+Với Thể Lực Sinh Tồn sung mãn ({the_luc}%) và Cuộn cáp dẫn hướng Kevlar bên hông, bạn thoăn thoắt bám các gờ đá vôi leo tiên phong ba mươi thước đầu tiên bắt tới chùm rễ đa cổ thụ — đúng ngay khoảnh khắc từ trên miệng Giếng Trời Vọng Dương vang xuống tiếng còi hiệu cứu nạn cùng sợi cáp tời thép của đội đặc nhiệm Trạm Cứu Hộ Đá Dựng vừa nhận sóng VLF 8.2 kHz băng rừng tới kịp!
+
+Bạn móc khóa cáp Kevlar dẫn hướng nối thẳng cụm đai tời chuyên dụng xuống thềm đá cho Tiến sĩ Hà và cậu Đức (với bả vai đã được nẹp nhôm bảo vệ êm ái), lần lượt kéo cả hai đồng đội cùng chiếc Ống mẫu lõi thạch nhũ cổ khí hậu và cuốn nhật ký năm 1974 của Đoàn 74B vọt thẳng lên giữa vòng tay reo hò trên đỉnh núi!
+
+-> ket_hoan_hao_dia_tam
+
+== lap_rong_roc_re_da
+Dù trên miệng giếng trời hoang vu chưa có bóng đội cứu hộ mặt đất tiếp ứng, sợi Cuộn cáp dẫn hướng Kevlar dài đúng sáu mươi thước cùng thể lực dẻo dai đã biến điều không thể thành có thể! Bạn cởi bỏ cụm vỏ bình lặn rỗng cho nhẹ người, một mình leo kỹ thuật vượt ba mươi thước vách đá trơn rồi đu theo rễ đa cổ thụ trồi hẳn lên miệng Giếng Trời Vọng Dương!
+
+Neo chặt sợi cáp Kevlar chịu tải hai tấn quanh gốc đa đại thụ và lắp khóa ròng rọc hãm tự động bằng móc carabiner kép, bạn phối hợp cùng Đức (đã được nẹp chắc vai trái nên tay phải kéo dây rất khỏe) và Tiến sĩ Hà từng nhịp đưa cả hai đồng đội thoát khỏi lòng vực sâu lên thảm cỏ rừng ngập nắng sớm!
+
+-> ket_anh_sang_vong_duong
+
+== diu_duc_vuot_vach
+Vì khớp vai chấn thương của Đức chưa được nẹp cố định nên cơn đau nhói khiến cậu không thể tự đu vách đá dựng đứng nếu cả đội còn mang theo ba-lô khí tài nặng trịch! Không một giây đắn đo, bạn quyết định tháo bỏ toàn bộ khung bình khí titan, máy đo phụ và túi đồ nghề để lại thềm đá, chỉ cài duy nhất chiếc Ống mẫu lõi thạch nhũ nhỏ gọn trước ngực áo rồi khóa đai an toàn của Đức sát vào vai mình!
+
+Bằng ý chí thép của người đội trưởng, bạn vừa làm điểm tựa sống đỡ bên vai đau cho đồng đội trẻ, vừa cùng Tiến sĩ Hà nhích từng gang tay qua các hốc đá vôi sắc lẹm và rễ cây trơn trượt suốt gần hai tiếng đồng hồ nghẹt thở để trồi lên ánh sáng mặt đất!
+
+-> ket_danh_doi_giua_vach_da
+
+== can_khi_duoi_vuc
+Hành trình vật lộn liên tục với dòng nước ngầm lạnh buốt, xoáy xi-phông và những vách đá vôi dựng đứng đã rút cạn kiệt nguồn dưỡng khí hoặc chút thể lực cuối cùng trong cơ thể bạn! Đôi bàn tay tê cứng trượt khỏi gờ đá ướt khiến bạn khuỵu xuống trên bậc thềm đá hẹp trên cao ngấn nước lũ cực đại, hơi thở dốc nặng nề giữa màn sương hơi nước mờ mịt.
+
+Không còn đủ sức vượt vách đá cuối cùng, bạn đóng chốt neo khóa chặt đai an toàn của mình cùng Tiến sĩ Hà và Đức vào mỏm đá cao tránh lũ rồi quấn chăn bạc giữ nhiệt nằm cầm cự. Ba ngày sau khi nước sông ngầm Lửa Lạnh rút xuống mở lại Cửa Hang Chính, đội cứu hộ bên ngoài mới tiến vào đưa cả ba người trong tình trạng suy kiệt ra viện điều trị, khép lại chuyến khảo sát dang dở.
+
+@ending: ket_bong_toi_lua_lanh | Kiệt Sức Giữa Bóng Tối Lửa Lạnh (Kết thúc Kiệt sức)
+
+== tru_lai_hoc_da_cao
+Đánh giá việc leo vách đá sáu mươi thước trơn mưa không có thiết bị tời chuyên dụng có thể gây nguy hiểm tính mạng cho đồng đội đang chấn thương, bạn quyết định dừng lại ở thềm đá nghỉ cao hơn đỉnh lũ ngầm năm mươi thước, dựng lều bạt phản nhiệt và chia nhỏ từng giọt nước mưa hứng từ giếng trời để cố thủ.
+
+Suốt bốn mươi tám giờ đồng hồ lạnh lẽo nghe tiếng nước gầm dưới chân và ngắm mảnh trời xanh nhỏ xíu trên đỉnh đầu, cả ba người kiên cường giữ ấm cho nhau cho tới khi trực thăng trinh sát phát hiện ánh đèn pin chớp mã SOS hắt lên từ miệng Giếng Trời Vọng Dương và thả thang dây giải cứu. Cả đội trở về bình an vô sự, nhưng toàn bộ thiết bị cùng mẫu lõi măng đá dưới tầng sâu đã vĩnh viễn chôn vùi dưới lớp bùn lũ.
+
+@ending: ket_doi_cho_trong_long_nui | Bốn Mươi Tám Giờ Trong Hốc Đá Cao (Kết thúc Cầm cự)
+
+== ket_vuot_thoat_tay_khong
+Quyết định dứt khoát trút bỏ toàn bộ gánh nặng bình lặn và máy móc khảo sát dưới thềm đá đã giúp ba thành viên nhẹ bẫng người để thực hiện cú leo tay không ngoạn mục! Nối liền ba sợi dây đai an toàn ngắn thành một chuỗi sinh mệnh hỗ trợ nhau không rời nửa bước, bạn dẫn Tiến sĩ Hà và Đức bám từng kẽ nứt can-xit và chùm rễ đa rừng vượt trọn sáu mươi thước vách đứng ngay khi mặt trời vừa ló rạng!
+
+Băng rừng theo đường mòn sườn núi thêm ba cây số với đôi bàn tay trầy xước và bộ đồ lặn rách bươm, cả ba xuất hiện trước cổng Trạm Cứu Hộ Đá Dựng trong sự kinh ngạc vỡ òa của đồng nghiệp! Dẫu về tay không không giữ được mẫu vật khoa học nào, kỳ tích tự cứu sống toàn đội khỏi độ sâu 380m dưới lòng Thiên Uyên vẫn đi vào lịch sử thám hiểm hang động.
+
+@ending: ket_tro_ve_tu_day_vuc | Trở Về Từ Đáy Hố Sụt Thiên Uyên (Kết thúc Mạo hiểm)
+
+== ket_danh_doi_giua_vach_da
+Khi bàn tay rướm máu của bạn kéo được Đức và Tiến sĩ Hà lăn qua mép cỏ ướt sương trên miệng Giếng Trời Vọng Dương, cả ba người nằm vật ra thảm lá rừng thở dốc nhìn bầu trời xanh ngắt của đại ngàn Quảng Bình như vừa được sinh ra lần thứ hai! Dù toàn bộ dàn máy phát xung đắt tiền và trang bị lặn đã phải bỏ lại dưới lòng núi, chiếc Ống mẫu lõi thạch nhũ cổ khí hậu cài trước ngực bạn vẫn còn nguyên vẹn!
+
+Trên đường được đội tuần rừng dìu về trạm xá huyện băng bó bả vai cho Đức, Tiến sĩ Hà nhìn chiếc ống titan lấp lánh dưới nắng mai mà rưng rưng nói với bạn: "Máy móc mất đi năm sau viện có thể sắm lại, còn giữ được mạng sống cho cậu Đức và mang được lõi ký ức vạn năm của đất trời về tới mặt đất thế này đã là chiến thắng phi thường rồi, Kiên ạ!"
+
+@ending: ket_giu_tron_sinh_mang | Giữ Trọn Sinh Mạng Đồng Đội (Kết thúc Đánh đổi)
+
+== ket_anh_sang_vong_duong
+Hệ thống ròng rọc cáp Kevlar tự chế neo vào gốc đa cổ thụ trên miệng Giếng Trời Vọng Dương của bạn vận hành trơn tru chuẩn xác như giáo trình cứu hộ mẫu mực! Không một ai bị trượt ngã hay chấn thương thêm, cả Tiến sĩ Hà và cậu Đức đều được kéo lên thảm cỏ đỉnh núi an toàn tuyệt đối giữa tiếng chim rừng hót vang sau cơn mưa lũ!
+
+Định vị hướng mặt trời mọc, bạn dẫn hai đồng đội men theo sống núi đá vôi đi thẳng về Trạm Cứu Hộ Đá Dựng trước buổi trưa trong niềm hân hoan khôn xiết của toàn đoàn khảo sát. Cuốn nhật ký năm 1974 bạn mang theo về từ lòng đất đã giúp Hội Địa Chất chính thức vinh danh hành trình mở đường huyền thoại của Đoàn Khảo Sát 74B nửa thế kỷ trước.
+
+@ending: ket_vuot_gieng_troi_da_voi | Ròng Rọc Trên Giếng Trời Vọng Dương (Giải cứu Thành công)
+
+== ket_hoan_hao_dia_tam
+Đúng bảy giờ sáng trên đỉnh núi đá vôi Quảng Bình rực nắng vàng sau bão lũ, chiếc tời cứu hộ chuyên dụng của Trạm Cứu Hộ Đá Dựng đã đưa trọn vẹn ba thành viên đội Địa Tâm Việt lên khỏi miệng Giếng Trời Vọng Dương không một vết thương nghiêm trọng! Trên tay Tiến sĩ Hà là chiếc Ống mẫu lõi thạch nhũ vạn năm cùng tiêu bản Lam Khuẩn vô giá, còn trên tay bạn là cuốn Nhật ký chống ẩm năm 1974 nối liền hai thế hệ thám hiểm địa chất Việt Nam!
+
+Đứng trên đỉnh núi cao bốn trăm thước phóng tầm mắt nhìn biển mây trắng xóa ôm ấp những dãy tháp karst hùng vĩ trải dài tới chân trời, bạn mỉm cười nhớ lại dòng ánh sáng xanh lam kỳ diệu của Dòng Sông Lửa Lạnh dưới độ sâu 380m đêm qua — nơi trí tuệ khoa học, tình đồng đội và di sản của những người đi trước đã cùng thắp lên ngọn lửa sinh tồn bất diệt giữa bóng tối vĩnh cửu của lòng đất mẹ.
+
+@ending: ket_binh_minh_tren_dinh_karst | Bình Minh Trên Đỉnh Núi Đá Vôi (Kết thúc Đích thực)

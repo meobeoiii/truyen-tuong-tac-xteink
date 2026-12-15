@@ -1,0 +1,406 @@
+title: Chuyến Tàu Đêm Đèo Hải Vân
+version: 0.1.0
+genre: Trinh thám - Giật gân trên tàu hỏa
+author: meobeoiii
+disclaimer: Tác phẩm lấy bối cảnh thiên nhiên cung đường đèo Hải Vân, vịnh Đà Nẵng và vùng biển miền Trung để tạo không khí văn học. Toàn bộ đoàn tàu Phương Nam Số 7, Công ty Đường sắt Hải Vân Xuyên Việt, Hầm Đá Vòm Số 14, Viện Khảo Sát Địa Chất Nam Hải, Tập đoàn Khai Khoáng Thái Dương cùng mọi hồ sơ, thiết bị, nhân vật và tình tiết trong truyện đều hoàn toàn hư cấu.
+about: Đúng 1 giờ sáng giữa cơn mưa bão biển dữ dội, đoàn tàu tốc hành Phương Nam Số 7 buộc phải phanh gấp sát vách vực đèo Hải Vân do đá lở chắn ngang miệng Hầm Đá Vòm Số 14. Khi nguồn điện dự phòng vừa bật sáng trên năm toa tàu bị cô lập giữa sương mù và sóng gầm, vị kỹ sư địa chất ở Khoang số 3 khóa chốt trong bỗng biến mất kỳ lạ cùng tập hồ sơ khoáng sản mật, chỉ để lại chiếc đồng hồ quả quýt vỡ mặt kính dừng lúc 00:47 và vệt bột huỳnh quang dẫn về phía toa hàng niêm phong cuối tàu.
+start: hanh_lang_toa_a
+stat: pin_uv | Pin Đèn Soi Chuyên Dụng (%) | 70
+stat: nhay_ben | Nhạy Bén Điều Tra | 3
+var: da_mo_nap_san = false
+var: da_mo_toa_hang = false
+var: da_cuu_ky_su = false
+var: da_goi_bien_phong = false
+item: den_tia_uv | Đèn pin kép chiếu tia cực tím | Đèn tuần tra chuyên dụng hai chế độ sáng trắng và tia UV tím, dùng lần dấu bột huỳnh quang đánh dấu mẫu địa chất.
+item: dong_ho_qua_quyt | Đồng hồ quả quýt vỡ lúc 00:47 | Đồng hồ đồng thau của Kỹ sư Kiên vỡ mặt kính trên sàn Khoang số 3, mặt nắp sau có khắc quy tắc mở hộp mật mã.
+item: khoa_tam_giac | Chìa khóa tam giác đường sắt | Chìa thép ba cạnh mở nắp sập bảo dưỡng dưới sàn toa, tủ cầu chì kỹ thuật và chốt phụ cửa Toa Hàng Niêm Phong.
+item: cau_chi_du_phong | Cầu chì sứ cao áp 30A | Linh kiện dự phòng thu tại tủ đồ Toa Bưu Kiện, dùng khôi phục nguồn phát của điện đài sóng ngắn trên Đầu Máy.
+item: tui_cuu_thuong | Bộ tiêm hồi sức trợ tim | Hộp cấp cứu của Bác sĩ Lê Thu Hà dùng hóa giải thuốc an thần quá liều và chống hạ thân nhiệt nguy kịch.
+item: vi_phim_khoang_san | Cuộn vi phim Hồ sơ Khoáng sản mật | Bản chụp vi phim sơ đồ trữ lượng đất hiếm Mạch Hải Vân B được Kỹ sư Kiên giấu trong ngăn mã số vách khoang.
+clue: vet_bot_huynh_quang | Vệt bột huỳnh quang quặng hiếm | Bột đánh dấu quặng chỉ phát sáng xanh dưới tia UV, kéo từ bàn trà Khoang số 3 chui xuống dưới thảm len và dẫn về cuối tàu.
+clue: bang_toc_ky_dau_may | Băng giấy ghi tốc độ Đầu máy | Biểu đồ hộp đen chứng minh có kẻ đã kéo van phanh phụ ở khớp nối Toa Hàng lúc 00:58, trước cả khi tàu gặp đá sạt.
+clue: vo_ong_an_than | Vỏ ống thuốc an thần dưới quầy bar | Tang vật bọc trong khăn giấy dính dầu máy đường sắt, chứng tỏ kẻ gian trộm ống thuốc của Bác sĩ Hà để pha vào cà phê.
+clue: dien_bao_mat_ma | Mảnh điện báo hẹn xuồng ghềnh đá | Bản giấy than trong túi áo mưa của Lâm Vỹ Thành hẹn xuồng cao tốc Thái Dương áp sát ghềnh đá Hầm Số 14 lúc 02:30 sáng.
+clue: loi_khai_bac_si_ha | Lời chứng của Bác sĩ Lê Thu Hà | Bác sĩ Hà ở khoang sát vách xác nhận lúc 00:47 nghe tiếng vật nặng rơi trên sàn Khoang số 3 kèm tiếng lẫy thép dưới gầm toa.
+clue: ma_so_hop_vach | Quy tắc mã số khắc đáy đồng hồ | Dòng chữ khắc mảnh "Lấy phút ghép giờ theo kim dừng 00:47" chỉ đúng tổ hợp 47-00 mở ngăn âm sau tấm ốp đồng đầu giường.
+
+== hanh_lang_toa_a
+HỒI I: PHANH GẤP TRƯỚC HẦM SỐ 14 & KHOANG KHÓA KÍN
+
+Tiếng guồng phanh sắt nghiến trên đường ray ướt mưa rít lên chói óc rồi khựng lại bằng một cú giật mạnh làm cả năm toa của đoàn tàu tốc hành Phương Nam Số 7 rung bần bật giữa lưng chừng đèo Hải Vân. Bên ngoài lớp kính mờ hơi nước lạnh toát, mưa bão biển lúc một giờ sáng quất ngang vách núi đá dựng đứng; thấp thoáng cách taluy đường sắt chưa đầy ba thước là vực sâu đen thẳm nơi sóng biển vịnh Đà Nẵng đang gầm réo trắng xóa dưới ánh chớp xanh lè.
+
+Hệ thống đèn trần chính vụt tắt trong mười giây trước khi dải đèn vàng dự phòng 24V bật sáng yếu ớt dọc hành lang gỗ tếch của Toa Giường Nằm Hạng Nhất (Toa A). Bạn — Thanh tra An ninh Vận tải Hoàng Minh Quân — vừa bước ra khỏi khoang riêng thì thấy tiếp viên trực đêm tái mét mặt mày đập cửa Khoang số 3: vị khách VIP bên trong là Kỹ sư địa chất Đỗ Trọng Kiên không hề trả lời, dù dây xích chốt an toàn từ bên trong vẫn cài cứng! Khi bạn dùng thẻ thanh tra gạt mở dây xích lách vào, căn khoang hạng nhất hoàn toàn trống không như thể một con người bằng xương bằng thịt cùng cặp Hồ Sơ Khoáng Sản Mật vừa bốc hơi qua vách thép giữa cơn cuồng phong!
+
+Pin Đèn Soi Chuyên Dụng của bạn hiện ở mức {pin_uv}%; độ Nhạy Bén Điều Tra đạt mức {nhay_ben}. Dọc hành lang hẹp đang phảng phất mùi sắt ướt và cà phê đắng: ngay đầu toa là Quầy trực tiếp viên có hộp dụng cụ tuần tàu, trước mặt bạn là cánh cửa khép hờ của Khoang số 3 đầy bí ẩn, còn lối thông toa phía sau dẫn sang Toa Nhà Hàng Trà Đêm nơi các hành khách thức giấc đang xôn xao bàn tán.
+
+* Ghé vào Quầy trực tiếp viên đầu Toa A lấy đèn tuần tra chuyên dụng và nạp pin -> tram_truc_tiep_vien
+* Bước vào bên trong khám nghiệm kỹ hiện trường Khoang số 3 khóa kín -> khoang_so_ba
+* Đi qua cửa khớp nối cao su sang Toa Nhà Hàng Trà Đêm (Toa B) -> toa_nha_hang
+
+== tram_truc_tiep_vien
+Quầy trực tiếp viên ở đầu Toa A là một buồng gỗ nhỏ kê sát tủ điện chuyển mạch dự phòng của toa hạng nhất. Cậu tiếp viên trẻ vừa xuống cuối tàu báo tin cho Phó trưởng tàu nên trong buồng chỉ còn tiếng rơ-le tích điện kêu tích tắc đều đặn cùng ấm nước sôi đang bốc hơi mờ trên bếp từ đã ngắt nguồn.
+
+Trên giá kẹp an ninh gắn vách gỗ vẫn đặt chiếc đèn tuần tra chuyên dụng dành cho thanh tra đường sắt khi kiểm tra niêm chì ban đêm, nối cạnh ổ sạc một chiều trích từ bình ắc-quy dự phòng dưới gầm toa. Trong hoàn cảnh đường dây điện lưới đầu máy đang sụt áp giữa đêm bão kéo dài, đây là trang bị sống còn giúp bạn soi thấu những dấu vết mà mắt thường không thể nhìn ra dưới ánh đèn vàng mờ đục.
+
+* [1 lần] Lấy Đèn pin kép chiếu tia cực tím và cắm sạc đầy thêm nguồn pin dự phòng ~ +den_tia_uv; pin_uv = min(100, pin_uv + 15) -> thu_den_uv
+* Rời quầy trực quay trở ra hành lang chính Toa A -> hanh_lang_toa_a
+
+== thu_den_uv
+Bạn nhấc chiếc Đèn pin kép chiếu tia cực tím vỏ hợp kim nhôm đen nhám khỏi giá kẹp, bật thử công tắc hai nấc: nấc đầu cho luồng sáng trắng hội tụ sắc lẹm, còn nấc thứ hai phát ra chùm tia cực tím bước sóng 365 nanomet chuyên dùng phát hiện hóa chất đánh dấu và dấu vết sinh học ẩn trên vải thảm.
+
+Tranh thủ ba phút dòng điện ắc-quy đầu toa đang ổn định, bạn cắm cáp nạp nhanh đẩy dung lượng Pin Đèn Soi Chuyên Dụng lên mức {pin_uv}%. Cầm chắc thân đèn ấm nhẹ trong lòng bàn tay, bạn bước ra hành lang với tâm thế sẵn sàng bóc tách từng lớp ngụy tạo của căn phòng kín.
+
+-> tram_truc_tiep_vien
+
+== khoang_so_ba
+Không gian Khoang số 3 rộng chừng bốn mét vuông ốp gỗ gụ đánh vecni bóng, bài trí hai giường bọc nệm nhung xanh rêu và một bàn trà nhỏ gắn sát khung cửa sổ kính cường lực hai lớp. Điều kỳ quái đầu tiên đập vào mắt bạn là khung cửa sổ nhìn ra vách núi vẫn khóa chặt chốt vít chống bão từ bên trong, mặt kính không một vết nứt hay dấu cạy mở — hoàn toàn loại trừ khả năng có ai đó trèo ra ngoài thành tàu đang lao đi trên vực đèo!
+
+Trên tấm thảm len dệt hoa văn hình học trải giữa sàn khoang, chiếc đồng hồ quả quýt bằng đồng thau của Kỹ sư Đỗ Trọng Kiên nằm lật ngửa với mặt kính nứt toác; chiếc cặp da đựng tài liệu mở tung trên giường dưới chỉ còn trơ lại mấy tập báo cáo địa chất thông thường. Phía trên đầu giường bên phải, tấm ốp đồng trang trí mang biểu tượng bánh xe có cánh của hãng tàu Hải Vân Xuyên Việt có khe hở dày hơn bình thường như che giấu một hộp âm tường.
+
+{da_mo_nap_san: Tấm thảm len giữa khoang đã được lật sang bên, để lộ nắp sập bảo dưỡng sàn âm mở thông xuống đường gầm kỹ thuật dưới bụng tàu!|Tấm thảm len giữa sàn khoang trông bề ngoài phẳng phiu nhưng bốn góc thảm không hề đóng nẹp cố định như các khoang hạng nhất khác.}
+
+* [1 lần] Nhặt chiếc đồng hồ quả quýt vỡ trên sàn lên kiểm tra kim dừng và mặt nắp sau ~ +dong_ho_qua_quyt; +ma_so_hop_vach; nhay_ben = min(10, nhay_ben + 1) -> thu_dong_ho_vo
+* [1 lần] {den_tia_uv ? Cần: Đèn pin kép chiếu tia cực tím} Bật chế độ tia cực tím UV quét khắp tấm thảm len và khe cửa Khoang số 3 ~ +vet_bot_huynh_quang; pin_uv = max(0, pin_uv - 5); nhay_ben = min(10, nhay_ben + 2) -> soi_uv_khoang_ba
+* Kiểm tra kỹ tấm ốp đồng trang trí ẩn hộp số cơ khí ở vách đầu giường -> hop_op_dau_giuong
+* [1 lần] {not da_mo_nap_san and khoa_tam_giac and vet_bot_huynh_quang ? Cần: Chìa khóa tam giác đường sắt + Manh mối Vệt bột huỳnh quang} Lật tấm thảm len, tra chìa khóa tam giác mở nắp sập bảo dưỡng sàn âm! ~ da_mo_nap_san = true; nhay_ben = min(10, nhay_ben + 1) -> mo_nap_san_am
+* {da_mo_nap_san} Tụt qua miệng nắp sập sàn âm xuống đường Gầm kỹ thuật dưới bụng tàu -> gam_ky_thuat_tau
+* Bước ra khỏi Khoang số 3 trở lại hành lang Toa A -> hanh_lang_toa_a
+
+== thu_dong_ho_vo
+Bạn dùng khăn tay nâng chiếc Đồng hồ quả quýt vỡ lúc 00:47 lên dưới ánh đèn: hai kim thép xanh đã cong gập và kẹt cứng ở đúng vị trí không giờ bốn mươi bảy phút — tức là mười ba phút trước khi đoàn tàu Phương Nam Số 7 phanh gấp trước Hầm Đá Vòm Số 14! Điều đó chứng tỏ vụ tấn công hay bắt cóc Kỹ sư Kiên đã diễn ra ngay khi tàu đang leo đèo chứ không phải sau lúc tàu dừng.
+
+Lật mặt nắp đồng phía sau đồng hồ, bạn phát hiện một dòng chữ mới được chính Kỹ sư Kiên dùng đầu bút kim cương khắc địa chất vạch vội thành nét mảnh sắc lẹm:
+"Hộp âm đầu giường — lấy số phút đặt trước số giờ ngay khoảnh khắc đồng hồ vỡ!"
+
+Một thủ thuật ghi nhớ đầy bản lĩnh của nhà khoa học khi biết mình sắp ngấm thuốc mê: ông đã cố tình đập mạnh mặt đồng hồ vào cạnh giường lúc 00:47 để khóa chết con số 47-00 làm chìa khóa cho người đến cứu tìm lại tài liệu mật!
+
+-> khoang_so_ba
+
+== soi_uv_khoang_ba
+Bạn khép hờ cánh cửa khoang để cản bớt ánh đèn vàng hành lang, rồi bấm công tắc chuyển chiếc đèn tuần tra sang chùm tia cực tím tím ngắt. Vừa quét luồng sáng UV qua mặt bàn trà xuống nền khoang, một cảnh tượng ngoạn mục lập tức bừng hiện giữa bóng tối!
+
+Rải rác từ quai chiếc cặp da bị lục soát kéo xuống sàn là hàng chục vệt bụi mịn phát ánh lân tinh màu lục bảo rực rỡ — thứ bột huỳnh quang chuyên dụng của Viện Khảo Sát Địa Chất Nam Hải dùng rắc đánh dấu mẫu lõi khoan đất hiếm mà Kỹ sư Kiên mang trên găng tay làm việc! Đáng kinh ngạc hơn cả, vệt bột phát sáng và hai vết kéo lê gót giày tuyệt nhiên không hề hướng ra cánh cửa chính đang cài xích trong, mà kết thúc đột ngột thành một khung hình vuông ngay bên dưới tâm tấm thảm len trải giữa hai giường! Bí ẩn "căn phòng khóa kín" đã lộ diện một nửa: bên dưới tấm thảm kia có một lối thoát âm sàn!
+
+-> khoang_so_ba
+
+== hop_op_dau_giuong
+Bạn gạt nhẹ tấm phù điêu bánh xe đồng ở đầu giường dưới sang bên trái; lớp bản lề ngầm trượt ra để lộ một két bảo mật nhỏ gắn âm vào vách thép chống cháy của khoang VIP — thiết kế đặc biệt của dòng toa Phương Nam Số 7 dành cho yếu nhân vận chuyển công văn mật.
+
+Trên mặt hộp thép có bốn vòng bánh răng chữ số bằng đồng từ 00 đến 99 nối với bộ chốt khóa cơ học chống cạy phá. Kẻ bắt cóc trong lúc vội vã kéo nạn nhân đi giữa bóng tối rõ ràng đã không hề hay biết sự tồn tại của ngăn két ẩn sau tấm phù điêu này, hoặc không tài nào đoán nổi bốn chữ số mật mã được giấu ngay trên chiếc đồng hồ vỡ dưới sàn!
+
+{vi_phim_khoang_san: Ngăn két âm vách đầu giường đã mở, và Cuộn vi phim Hồ sơ Khoáng sản mật đã được bạn cất giữ an toàn!|Bốn vòng số đồng trên mặt két vẫn đang khóa chặt; nếu dò mò từng nấc dưới ánh đèn hẹp sẽ ngốn rất nhiều thời gian và pin đèn.}
+
+* [1 lần] {ma_so_hop_vach ? Cần: Manh mối Quy tắc mã số khắc đáy đồng hồ} Xoay bốn vòng số đồng đúng tổ hợp 4-7-0-0 theo kim đồng hồ vỡ để mở két âm vách ~ +vi_phim_khoang_san; nhay_ben = min(10, nhay_ben + 2) -> mo_ngan_vi_phim
+* [1 lần] {not vi_phim_khoang_san} Chưa rõ quy tắc mật mã — rọi đèn sát khe bánh răng cố lắng nghe tiếng lẫy để dò mò! ~ pin_uv = max(0, pin_uv - 20) -> xoay_mo_hop_so
+* Đậy tấm phù điêu đồng, quay lại giữa Khoang số 3 -> khoang_so_ba
+
+== mo_ngan_vi_phim
+Áp dụng chuẩn xác lời nhắn khắc dưới đáy đồng hồ quả quýt — đặt số phút 47 lên trước số giờ 00 của thời điểm 00:47 — bạn lần lượt xoay bốn bánh răng đồng khớp thẳng hàng dãy số **4 - 7 - 0 - 0** rồi ấn nhẹ lẫy mở!
+
+Một tiếng "cạch" thanh thoát vang lên. Cửa hộp thép bật mở, để lộ một ống nhôm chống từ tính niêm kín đặt cạnh tấm thẻ công tác của Kỹ sư Đỗ Trọng Kiên! Bên trong ống nhôm chính là Cuộn vi phim Hồ sơ Khoáng sản mật chụp toàn bộ bản đồ tọa độ và trữ lượng mỏ đất hiếm chiến lược Mạch Hải Vân B chưa từng công bố. Thì ra trước khi ngấm thuốc mê của kẻ gian, vị kỹ sư lão luyện đã kịp tráo tập giấy nháp vào cặp da và giấu cuộn vi phim gốc vào két âm vách này! Bạn cất chặt ống vi phim vào túi áo trong với độ Nhạy Bén tăng lên {nhay_ben}.
+
+-> hop_op_dau_giuong
+
+== xoay_mo_hop_so
+Chưa tìm được gợi ý mật mã nào, bạn bật đèn rọi sát khe hở của bốn bánh răng đồng, cố vận dụng kinh nghiệm nghe tiếng lẫy cơ khí để xoay thử hàng chục tổ hợp ngày tháng ngẫu nhiên giữa tiếng gió bão đập rầm rầm vào thành toa.
+
+Tiếng mưa gào và tiếng khung tàu rền rĩ trên vách đèo hoàn toàn lấn át âm thanh cực nhỏ của lò xo khóa! Sau gần hai mươi phút căng mắt rọi đèn xoay thử bất thành, bộ chống dò của két tự động siết cứng các vòng số và dung lượng Pin Đèn Soi Chuyên Dụng của bạn đã sụt xuống còn {pin_uv}%. Bạn buộc phải tạm dừng để tìm manh mối chính xác trước khi cạn sạch ánh sáng.
+
+-> {pin_uv <= 0} ket_tat_den_giua_bao
+-> hop_op_dau_giuong
+
+== mo_nap_san_am
+Bạn cuộn tấm thảm len dày lật gọn lên mép giường dưới: hiện ra giữa sàn gỗ gụ là một nắp sập thép vuông rộng sáu mươi phân dùng cho thợ máy kiểm tra đường ống phanh hơi khẩn cấp mà không cần đưa toa vào xưởng! Ổ khóa ở góc nắp sập là một lỗ chìm hình tam giác đều — chuẩn khóa chuyên dụng chỉ nhân viên vận hành tàu mới được cấp phát, xung quanh miệng lỗ vẫn còn dính vệt dầu bôi trơn mới toanh.
+
+Bạn tra chiếc Chìa khóa tam giác đường sắt vào ổ, vặn ngược chiều kim đồng hồ nửa vòng rồi nhấc bổng nắp thép lên. Một luồng gió biển mặn chát lạnh buốt lập tức thốc ngược từ dưới gầm tàu lên mặt bạn! Dưới ánh đèn soi xuống, vệt bột huỳnh quang cùng vết trầy vải áo kéo dài rõ mồn một dọc theo máng thép kỹ thuật chạy dưới bụng đoàn tàu về phía cuối đoàn!
+
+-> gam_ky_thuat_tau
+
+== gam_ky_thuat_tau
+Bạn hạ người tụt qua miệng nắp sập xuống đường Gầm kỹ thuật bảo dưỡng — một hành lang khung dầm chữ I cao chừng một thước chạy dọc giữa hai trục bánh xe dưới bụng dòng toa đặc chủng Phương Nam Số 7. Ngay dưới lớp lưới thép bảo vệ dưới đầu gối bạn là tà-vẹt đường ray chênh vênh sát mép vực đèo Hải Vân; từng đợt gió bão biển luồn qua gầm bánh sắt rít lên như tiếng còi ma quái giữa màn sương mặn đặc quánh.
+
+Dưới ánh đèn soi dọc các đường ống dẫn khí nén phanh tàu, những vệt bột huỳnh quang đánh dấu quặng của Kỹ sư Kiên quệt dọc vách dầm thép chỉ thẳng một mạch vượt qua gầm Toa Nhà Hàng và Toa Bưu Kiện để kết thúc ở cửa sập đáy và bậc khớp nối dẫn lên Toa Hàng Niêm Phong (Toa D) ở cuối đoàn tàu! Thủ pháp bắt cóc người ngay khỏi khoang khóa chốt trong mà không đi qua hành lang hành khách đã hoàn toàn sáng tỏ!
+
+Pin Đèn Soi Chuyên Dụng: {pin_uv}% | Nhạy Bén Điều Tra: {nhay_ben}.
+
+* Trườn dọc máng kỹ thuật thoát lên bậc khớp nối trước Cửa Toa Hàng Niêm Phong -> cua_toa_hang
+* Leo ngược lên nắp sập sàn âm trở vào trong Khoang số 3 (Toa A) -> khoang_so_ba
+* {pin_uv <= 0} Ánh đèn soi chớp tắt lần cuối giữa gầm tàu tối đen ngập gió bão... -> ket_tat_den_giua_bao
+
+== toa_nha_hang
+HỒI II: TOA NHÀ HÀNG TRÀ ĐÊM & BA NGHI PHẠM
+
+Bước qua ống nối cao su lắc lư giữa hai toa, bạn tiến vào Toa Nhà Hàng Trà Đêm (Toa B) — không gian sang trọng ốp gỗ sồi với những dãy bàn bọc khăn trắng và đèn chụp đồng cổ điển nay chỉ còn leo lét ánh sáng vàng dự phòng. Mùi cà phê rang quyện lẫn mùi rượu mạnh và hơi lạnh từ những tấm kính lớn đọng đẫm nước mưa ngoài vịnh biển.
+
+Giữa toa lúc này có ba nhân vật đáng chú ý nhất vẫn chưa về khoang ngủ: ngồi ở bàn góc trái cạnh túi y tế chữ thập là Bác sĩ ngoại khoa Lê Thu Hà (hành khách ở khoang số 4 sát vách Kỹ sư Kiên); ngồi nhâm nhi ly rượu hổ phách ở bàn giữa với vẻ bình thản đáng ngờ là tay thương nhân đồ cổ Lâm Vỹ Thành (người từng lân la bắt chuyện với Kỹ sư Kiên hồi tối); và đứng kiểm tra sổ trực cạnh cửa thông xuống cuối tàu là Phó trưởng tàu Ngô Bảo Sơn với chùm chìa khóa lủng lẳng bên thắt lưng. Phía đầu toa là Quầy pha chế đang bỏ trống, còn cửa cuối toa dẫn sang Toa Bưu Kiện & Hành Lý.
+
+Pin Đèn Soi Chuyên Dụng: {pin_uv}% | Nhạy Bén Điều Tra: {nhay_ben}.
+
+* Lách vào kiểm tra Quầy pha chế và thùng rác inox phía sau quầy bar -> quay_pha_che
+* Ngồi xuống bàn góc trái hỏi chuyện Bác sĩ ngoại khoa Lê Thu Hà -> hoi_chuyen_bac_si_ha
+* [1 lần] {vo_ong_an_than ? Cần: Manh mối Vỏ ống thuốc an thần dưới quầy bar} Đưa vỏ ống thuốc bọc khăn dính dầu máy để minh oan và mời Bác sĩ Hà hỗ trợ ~ +loi_khai_bac_si_ha; +tui_cuu_thuong; nhay_ben = min(10, nhay_ben + 1) -> thuyet_phuc_bac_si_ha
+* Tiến tới bàn giữa thăm dò gã thương nhân Lâm Vỹ Thành -> tham_do_lam_vy_thanh
+* Tiếp cận chất vấn Phó trưởng tàu Ngô Bảo Sơn ở cửa thông toa -> chat_van_pho_tau_son
+* Mở cửa cuối toa bước sang Toa Bưu Kiện & Hành Lý (Toa C) -> toa_buu_kien
+* Quay ngược lại hành lang Toa Giường Nằm Hạng Nhất (Toa A) -> hanh_lang_toa_a
+
+== quay_pha_che
+Khi nhân viên pha chế vừa được điều lên toa trên phát nước ấm trấn an hành khách, bạn vòng ra sau quầy bar gỗ gụ rọi đèn kiểm tra khay ly tách chưa kịp rửa từ ca đêm. Giữa đám cốc thủy tinh có một tách sứ trắng từng mang phục vụ Kỹ sư Đỗ Trọng Kiên lúc nửa đêm, dưới đáy cặn cà phê đen vẫn còn lắng một lớp bột kết tủa trắng mịn không tan hết!
+
+Cúi xuống kiểm tra chiếc thùng rác inox có nắp đạp dưới chân quầy pha chế, bạn thấy nằm lấp dưới lớp bã cà phê là một mảnh khăn giấy ăn vo tròn bọc vật gì cứng và sắc cạnh vừa mới bị vứt vội vào đây chưa lâu.
+
+* [1 lần] Dùng kẹp gắp mở mảnh khăn giấy dưới đáy thùng rác kiểm tra tang vật ~ +vo_ong_an_than; nhay_ben = min(10, nhay_ben + 1) -> thu_vo_ong_thuoc
+* Bước ra khỏi quầy pha chế trở lại không gian chính Toa Nhà Hàng -> toa_nha_hang
+
+== thu_vo_ong_thuoc
+Bạn mở lớp khăn giấy ăn ra trên mặt khay inox sạch: bên trong là chiếc Vỏ ống thuốc an thần Diazepam bằng thủy tinh nâu đã bị bẻ gãy đầu ống và dốc cạn dung dịch! Nhãn lô thuốc in trên thân ống trùng khớp với loại thuốc tiền mê chuyên dụng trong danh mục hộp cấp cứu ngoại khoa của bệnh viện tuyến trung ương.
+
+Thế nhưng một chi tiết cực nhỏ trên tờ khăn giấy bọc ống thuốc đã lọt vào mắt nhà điều tra: in hằn nơi vết bẻ cổ ống thủy tinh không phải mùi cồn sát khuẩn của thầy thuốc, mà là hai vết ngón tay đen nhẻm mùi mỡ bò chịu nhiệt và dầu hỏa bảo dưỡng đường ray! Kẻ thủ ác đã trộm ống thuốc từ túi y tế để pha vào tách cà phê của Kỹ sư Kiên rồi vứt vỏ lại quầy bar hòng biến vị nữ bác sĩ thành kẻ thế mạng hoàn hảo!
+
+-> quay_pha_che
+
+== hoi_chuyen_bac_si_ha
+Bác sĩ ngoại khoa Lê Thu Hà — người phụ nữ ngoài ba mươi tuổi có gương mặt sắc sảo nhưng thấm mệt sau ca trực dài ở Huế trước khi lên tàu vào Đà Nẵng — khẽ nhíu mày khi bạn hỏi về động tĩnh ở Khoang số 3 sát vách và chiếc túi y tế mở khóa kéo bên cạnh bà.
+
+* [1 lần] Ghi nhận phản ứng ban đầu và nỗi lo mất ống thuốc của Bác sĩ Lê Thu Hà ~ nhay_ben = min(10, nhay_ben + 1) -> ghi_nhan_bac_si_ha
+* Rời bàn góc trái quay lại giữa Toa Nhà Hàng -> toa_nha_hang
+
+== ghi_nhan_bac_si_ha
+Bác sĩ Thu Hà nhìn xuống ngăn ngoài chiếc túi da y tế của mình rồi thở dài thẳng thắn thú nhận với bạn bằng giọng lo lắng:
+"Anh là Thanh tra an ninh nên tôi không giấu: lúc 00:30 tôi treo áo khoác và túi cấp cứu ngoài giá gỗ Toa Nhà Hàng để vào buồng rửa tay, khi quay ra thấy khóa túi hơi lệch và kiểm lại thì thiếu mất một ống thuốc an thần Diazepam liều cao! Chính vì sợ kẻ xấu trên tàu lấy trộm gây án mang vạ lây cho mình nên tôi mới ngồi thức ở đây rà soát lại mọi người qua lại, nhưng chưa có bằng chứng minh oan thì tôi biết giải thích thế nào?"
+
+Thái độ hợp tác nhưng cảnh giác của vị bác sĩ cho thấy nếu bạn tìm được tang chứng giải tỏa mối nghi ngờ đánh cắp thuốc, bà sẽ cung cấp những thông tin thính giác cực kỳ quý giá từ khoang số 4 sát vách!
+
+-> toa_nha_hang
+
+== thuyet_phuc_bac_si_ha
+Bạn đặt chiếc túi nilon đựng Vỏ ống thuốc an thần bọc trong tờ khăn giấy dính vệt mỡ bò bảo dưỡng đường ray xuống mặt bàn cho Bác sĩ Lê Thu Hà quan sát. Thấy vết dầu máy đen đặc in rõ dấu ngón tay thô ráp hoàn toàn khác biệt với đôi tay phẫu thuật viên sạch sẽ của mình, Bác sĩ Hà thở phào nhẹ nhõm và lập tức kể rành mạch những gì bà nghe được ở khoang số 4 sát vách:
+
+"Đúng 00:45, tôi thấy ông Kiên loạng choạng vịn vách hành lang đi từ Toa Nhà Hàng về Khoang số 3 khóa xích cửa lại, dáng đi y hệt người trúng thuốc an thần pha trong đồ uống! Hai phút sau — đúng 00:47 — tôi nghe một tiếng *choang* nhỏ như mặt kính đồng hồ đập vào thành giường rồi tiếng thân người ngã bịch xuống thảm. Lạ nhất là ngay sau đó không hề có tiếng mở cửa khoang, mà dưới sàn chân tôi lại vang lên tiếng lẫy sắt xoay ken két và tiếng nắp thép sập lại từ phía dưới gầm tàu!"
+
+Lo lắng cho tính mạng nạn nhân, Bác sĩ Hà mở ngay hộp kim loại trao cho bạn Bộ tiêm hồi sức trợ tim cùng ống thuốc đối kháng an thần:
+"Trời bão trên đèo lạnh dưới mười lăm độ thế này, người trúng Diazepam liều cao bị nhốt ở toa lạnh rất dễ suy hô hấp và hạ thân nhiệt tử vong! Khi tìm thấy Kỹ sư Kiên, anh hãy tiêm ngay ống hồi sức này vào bắp tay ông ấy theo vạch đỏ tôi đánh dấu sẵn!"
+
+-> toa_nha_hang
+
+== tham_do_lam_vy_thanh
+Lâm Vỹ Thành — gã đàn ông trạc bốn mươi lăm tuổi mặc bộ vest dạ xám cắt may đắt tiền, cổ tay đeo nhẫn đá mã não — mỉm cười nhã nhặn nâng ly rượu mạnh chào bạn khi thấy thẻ Thanh tra An ninh Vận tải. Hắn tự giới thiệu là nhà sưu tầm gốm cổ đi chuyến đêm vào hội chợ Đà Nẵng, khẳng định từ nửa đêm đến giờ chỉ ngồi yên tại Toa Nhà Hàng thưởng rượu ngắm mưa biển.
+
+Tuy nhiên ánh mắt sắc lạnh đầy toan tính của hắn thỉnh thoảng lại liếc nhanh ra khung cửa kính đen kịt phía vách biển như đang ngóng tín hiệu đèn nào đó dưới chân ghềnh đá đèo Hải Vân! Đáng chú ý hơn, treo trên cây mắc áo đồng ở góc khuất cuối toa ngay sau lưng bàn hắn là chiếc áo mưa vải dù màu đen mang nhãn hiệu dã ngoại giống hệt đôi giày da chống nước hắn đang đi, vạt áo vẫn còn nhỏ giọt nước lẫn cặn muối biển!
+
+* [1 lần] Mượn cớ gọi nhân viên kiểm tra vé để áp sát khám nhanh túi chiếc áo mưa đen ở góc toa ~ +dien_bao_mat_ma; nhay_ben = min(10, nhay_ben + 1) -> luc_ao_mua_vy_thanh
+* Rời bàn rượu của Lâm Vỹ Thành quay lại giữa Toa Nhà Hàng -> toa_nha_hang
+
+== luc_ao_mua_vy_thanh
+Bạn vờ bước về phía cuối toa kiểm tra chốt cửa sổ chống bão, khéo léo dùng lưng che tầm nhìn của Lâm Vỹ Thành rồi luồn tay sờ nhẹ ngăn kéo khóa chống nước bên hông chiếc áo mưa đen còn ẩm mùi gió mặn ngoài khớp nối toa!
+
+Ngón tay bạn chạm phải một tờ giấy than mỏng gấp tư còn in hằn nét bút bi viết mật mã vừa được dịch chú thích bên lề! Bạn rút nhanh tờ giấy đọc dưới ánh đèn khuất:
+"ĐIỆN BÁO KHẨN - THÁI DƯƠNG GROUP: Đúng 00:58 cho dừng tàu trước miệng Hầm Số 14 sát Ghềnh Đá Cạn. Xuồng cao tốc hai máy sẽ lợi dụng mắt bão lặng sóng lúc 02:30 áp sát vách ghềnh đón người, nhận cả Kỹ sư Đỗ Trọng Kiên lẫn Hồ sơ Mạch Hải Vân B. Phá cầu chì điện đài đầu máy để cắt sóng cứu viện trước 02:30!"
+
+Tim bạn đập dồn dập: gã "thương nhân đồ cổ" Lâm Vỹ Thành chính là đặc phái viên của Tập đoàn Khai Khoáng Thái Dương chuyên săn lùng dữ liệu tài nguyên quốc gia, và hắn có một kẻ nội ứng nắm quyền điều khiển kỹ thuật ngay trên đoàn tàu này! Bạn nhét lại tờ biên lai rỗng vào túi áo mưa để không đánh rắn động cỏ rồi cất kỹ mảnh điện báo giấy than vào sổ nghiệp vụ.
+
+-> toa_nha_hang
+
+== chat_van_pho_tau_son
+Đứng chặn trước cửa thông xuống nửa sau đoàn tàu là Phó trưởng tàu Ngô Bảo Sơn — gã nhân viên kỳ cựu ngoài bốn mươi tuổi có dáng người vạm vỡ trong bộ đồng phục xanh đậm, hai ống quần hơi sờn bụi sắt. Khi bạn hỏi về việc kiểm tra Toa Hàng Niêm Phong ở cuối tàu và yêu cầu mượn chìa khóa kỹ thuật mở nắp sàn kiểm tra, gã thoáng cứng người rồi xua tay lia lịa.
+
+* [1 lần] Quan sát kỹ bàn tay dính mỡ bò và lời biện hộ quanh co của Phó tàu Ngô Bảo Sơn ~ nhay_ben = min(10, nhay_ben + 1) -> ghi_nhan_pho_tau_son
+* Quay lại khu vực bàn khách giữa Toa Nhà Hàng -> toa_nha_hang
+
+== ghi_nhan_pho_tau_son
+Phó trưởng tàu Ngô Bảo Sơn giấu vội bàn tay phải có kẽ móng tay dính vệt mỡ bò đen nhẻm ra sau lưng, gượng cười đáp bằng giọng gắt gỏng:
+"Ấy chết, anh Quân bên thanh tra cũng biết quy định mà! Toa Hàng Niêm Phong số 4 chở máy móc ký gửi đã kẹp chì từ ga Huế, không ai được bén mảng xuống đó đâu! Còn chiếc chìa khóa tam giác của tôi thì lúc tàu phanh gấp đã rơi đâu mất trong Toa Bưu Kiện rồi; đầu máy trên kia cũng vừa cháy cầu chì bộ đàm vì sấm sét nên giờ chỉ có ngồi chờ tới sáng đội gác hầm tới dọn đá thôi!"
+
+Từng câu nói của Ngô Bảo Sơn đều toát ra mùi dối trá có chủ đích: kẽ móng tay dính đúng loại mỡ bò chịu nhiệt trên tờ khăn bọc ống thuốc an thần, việc "đánh rơi" chìa khóa tam giác, lời ngăn cản kiểm tra Toa Hàng và sự cố cháy cầu chì điện đài đầu máy khớp đến từng chi tiết với bức điện báo của Tập đoàn Thái Dương!
+
+-> toa_nha_hang
+
+== toa_buu_kien
+Mở cánh cửa thép ngăn cách cuối Toa Nhà Hàng, bạn bước sang Toa Bưu Kiện & Hành Lý (Toa C). Không có ghế hành khách, lòng toa dài hun hút xếp đầy những kiện bưu phẩm buộc dây đai nhựa, hòm gỗ vận chuyển thiết bị và dãy giá sắt neo xe máy lắc lư kẽo kẹt mỗi khi gió bão biển tạt mạnh vào sườn tàu trên vách đèo.
+
+Toa C đóng vai trò là trạm trung chuyển kỹ thuật của cả đoàn tàu: sát vách phải là Tủ đồ nghề bảo dưỡng đường sắt kèm bộ kích điện ắc-quy dự phòng; hành lang thép hẹp bọc dọc khoang máy phía trước cho phép đi vòng lên thẳng Buồng Đầu Máy & Điện Đài ở mũi tàu; còn cánh cửa sắt nặng nề phía đuôi toa dẫn xuống khớp nối của Toa Hàng Niêm Phong cuối cùng.
+
+Pin Đèn Soi Chuyên Dụng: {pin_uv}% | Nhạy Bén Điều Tra: {nhay_ben}.
+
+* [1 lần] Khám xét Tủ đồ nghề bảo dưỡng bị khép hờ để tìm dụng cụ kỹ thuật và sạc bù đèn ~ +khoa_tam_giac; +cau_chi_du_phong; pin_uv = min(100, pin_uv + 15) -> luc_tu_ky_thuat
+* Đi dọc hành lang kỹ thuật phía mũi tàu tiến lên Buồng Đầu Máy & Điện Đài (Toa E) -> buong_dau_may
+* Tiến về phía đuôi tàu tiếp cận khớp nối Cửa Toa Hàng Niêm Phong (Toa D) -> cua_toa_hang
+* Quay trở lại Toa Nhà Hàng Trà Đêm (Toa B) -> toa_nha_hang
+
+== luc_tu_ky_thuat
+Bạn kéo cánh cửa Tủ đồ nghề bảo dưỡng bằng tôn xám đang khép hờ không khóa: ngăn trên cùng có dấu hiệu vừa bị ai đó lục bới vội vàng để lấy cuộn thang dây cứu sinh! May mắn thay, mắc kẹt sau hộp cờ-lê dưới đáy tủ vẫn còn nguyên một chiếc Chìa khóa tam giác đường sắt dự phòng bằng thép tôi sáng loáng cùng một hộp giấy đựng chiếc Cầu chì sứ cao áp 30A chuyên dùng cho máy phát vô tuyến đầu máy!
+
+Sẵn cổng ra 12V trên bộ kích điện ắc-quy đặt ngay kệ giữa tủ, bạn cắm dây nạp bổ sung cho Đèn pin kép chiếu tia cực tím lên mức {pin_uv}% pin. Nắm trong tay chiếc chìa khóa tam giác mở mọi chốt sàn và cửa kỹ thuật trên đoàn tàu Phương Nam Số 7, toàn bộ các ngả đường bí mật từ bụng Khoang số 3 đến Toa Hàng cuối tàu giờ đã nằm trong tầm kiểm soát của bạn!
+
+-> toa_buu_kien
+
+== buong_dau_may
+Vượt qua hành lang cách âm nồng mùi dầu diesel nóng ấm, bạn bước lên Buồng Đầu Máy & Điện Đài (Toa E) nằm sát ngay đầu đoàn tàu. Qua lớp kính chắn gió dày có cần gạt mưa đang quét dồn dập, luồng đèn pha đầu máy chiếu rõ một khối đá tảng lở từ vách núi đèo Hải Vân nằm chắn ngang trước miệng Hầm Đá Vòm Số 14 đen ngòm — nhưng lượng đất đá thực tế không quá lớn như lời Phó tàu Sơn thổi phồng!
+
+Người lái tàu chính đang chườm khăn lạnh lên vết bầm trên trán do cú va đập lúc tàu khựng gấp, chỉ tay về phía bảng điều khiển bên phụ: hộp ghi băng tốc ký hành trình vẫn còn cuộn giấy biểu đồ in tự động, trong khi cụm Điện đài sóng ngắn VHF đường sắt cạnh đó đang tắt ngấm đèn nguồn vì ổ cầu chì cao áp đã bị ai đó rút lõi sứ đập vỡ vụn dưới sàn!
+
+{da_goi_bien_phong: Đèn xanh trên Điện đài sóng ngắn VHF đã sáng rực; biên đội tàu tuần tra Trạm Biên Phòng Lăng Cô đã xác nhận đang cơ động khóa chặt Ghềnh Đá Cạn dưới chân Hầm Số 14!|Điện đài sóng ngắn VHF hiện mất nguồn hoàn toàn; nếu không thay đúng cầu chì sứ 30A kịp thời, đoàn tàu sẽ mù liên lạc cho tới lúc xuồng của bọn bắt cóc tẩu thoát lúc 02:30!}
+
+* [1 lần] Kiểm tra cuộn giấy biểu đồ trong Hộp đen tốc ký hành trình của đầu máy ~ +bang_toc_ky_dau_may; nhay_ben = min(10, nhay_ben + 1) -> doc_bang_toc_ky
+* [1 lần] {cau_chi_du_phong ? Cần: Cầu chì sứ cao áp 30A} Lắp cầu chì sứ 30A khôi phục điện đài VHF, gọi tàu Biên phòng khóa chặt ghềnh đá và sạc đầy đèn! ~ da_goi_bien_phong = true; pin_uv = min(100, pin_uv + 20); nhay_ben = min(10, nhay_ben + 1) -> khoi_phuc_dien_dai
+* Theo hành lang kỹ thuật quay trở xuống Toa Bưu Kiện & Hành Lý (Toa C) -> toa_buu_kien
+
+== doc_bang_toc_ky
+Bạn mở nắp kính hộp ghi tốc ký cơ điện của đầu máy, kéo dải băng giấy in kim ra soi dưới ánh đèn cùng người lái tàu chính. Từng đường kim đỏ vẽ đồ thị áp suất ống gió phanh suốt chặng leo đèo Hải Vân hiện lên rõ ràng không thể làm giả!
+
+Người lái tàu sững sờ chỉ vào vạch sụt áp dựng đứng ở mốc **00:58**:
+"Trời đất ơi anh Quân xem này! Tôi kéo phanh chính khi thấy đá sạt trước miệng Hầm Số 14 là lúc **01:00**, nhưng biểu đồ áp suất ghi rõ van xả phanh khẩn cấp phụ ở khớp nối Toa Hàng cuối tàu đã bị ai đó giật mở từ lúc **00:58** để ghìm tốc độ đoàn tàu dừng đúng tọa độ mỏm vực trước miệng hầm này! Thảo nào lúc 00:55 thằng Sơn phó tàu cứ nằng nặc xin xuống cuối đoàn kiểm tra phanh trước rồi lúc chạy lên đây xem xét lại lén đạp vỡ cầu chì bộ đàm của tôi!"
+
+Bạn xé bản sao liên hai của Băng giấy ghi tốc độ Đầu máy có chữ ký xác nhận của lái tàu chính cất vào túi — bằng chứng kỹ thuật đanh thép vạch trần kẻ nội gián Ngô Bảo Sơn!
+
+-> buong_dau_may
+
+== khoi_phuc_dien_dai
+Bạn tháo nắp hộp nguồn bộ đàm đầu máy, gạt sạch mảnh sứ vỡ do kẻ phá hoại để lại rồi ấn chặt chiếc Cầu chì sứ cao áp 30A mới tinh vào ngàm đồng và bật công tắc nguồn! Màn hình tần số của cụm Điện đài sóng ngắn VHF lập tức bừng sáng màu xanh lục ấm áp giữa tiếng reo mừng của người lái tàu chính, đồng thời bạn tranh thủ cắm đèn tuần tra vào ổ điện 24V ổn áp của đầu máy nạp Pin Đèn Soi lên {pin_uv}%!
+
+Xoay tần số trực chiến hàng hải - đường sắt ven đèo Hải Vân, bạn bóp tổ hợp phát tín hiệu khẩn cấp của Thanh tra An ninh Vận tải báo rõ tọa độ Ghềnh Đá Cạn trước Hầm Số 14 cùng âm mưu tiếp ứng lúc 02:30 của xuồng cao tốc Thái Dương! Chỉ năm giây sau, tiếng đáp trả đanh gọn vang lên qua loa buồng lái:
+"Trạm Biên Phòng Vịnh Lăng Cô nghe rõ đồng chí Quân! Tàu tuần tra cao tốc BP-412 đang nổ máy xuất kích vòng qua mũi đèo, sẽ tắt đèn phục kích khóa chặt đường biển dưới chân Hầm Số 14 trước 02:20! Đồng chí hãy bảo đảm an toàn cho con tin trên tàu!"
+
+-> buong_dau_may
+
+== cua_toa_hang
+Đứng trên bệ thép khớp nối cuối cùng giữa Toa Bưu Kiện và Toa Hàng Niêm Phong (Toa D), bạn phải bám chắc tay vịn sắt khi gió bão biển cấp 8 quật từng luồng mưa mặn chát xuyên qua bạt che rách phần phật. Ngay dưới khe sàn nối hai toa là vách đá dựng đứng lao thẳng xuống ghềnh sóng trắng xóa sâu hàng chục thước dưới chân đèo Hải Vân!
+
+Trước mặt bạn, cánh cửa thép thông vào Toa Hàng Niêm Phong vẫn còn đeo dây chì đỏ giả tạo ở tay nắm ngoài, nhưng chốt khóa phụ hình tam giác bên hông khung cửa lại có vết xước kim loại mới tinh — chứng tỏ kẻ gian đã mở khóa phụ lách vào rồi khéo léo gài lại dây chì cũ để đánh lừa người kiểm tra sơ sài! Phía bên trái thành toa có một thang sắt leo lên cửa thông gió trên nóc toa, nhưng leo nóc tàu giữa gió bão trên vực đèo lúc này là một canh bạc sinh tử.
+
+{da_mo_toa_hang: Chốt khóa cửa thông vào Toa Hàng Niêm Phong đã được bạn mở sẵn an toàn.|Cánh cửa thép Toa Hàng vẫn đang đóng chốt tam giác; bạn cần Chìa khóa tam giác đường sắt hoặc phải mạo hiểm trèo thang sắt lên cửa thông gió nóc toa.}
+
+* [1 lần] {not da_mo_toa_hang and khoa_tam_giac ? Cần: Chìa khóa tam giác đường sắt} Dùng chìa khóa tam giác mở êm chốt phụ cánh cửa thép tiến vào Toa Hàng Niêm Phong! ~ da_mo_toa_hang = true -> toa_hang_niem_phong
+* {da_mo_toa_hang} Lách qua cánh cửa thép đã mở bước vào lòng Toa Hàng Niêm Phong (Toa D) -> toa_hang_niem_phong
+* [1 lần] {not da_mo_toa_hang} Chưa có chìa khóa tam giác — bám thang sắt trèo lên nóc toa giữa bão biển để tụt qua cửa thông gió! ~ da_mo_toa_hang = true; pin_uv = max(0, pin_uv - 30) -> treo_noc_toa_bao
+* Theo thang hẹp dưới khớp nối tụt xuống lại đường Gầm kỹ thuật dưới bụng tàu -> gam_ky_thuat_tau
+* Quay ngược vào bên trong Toa Bưu Kiện & Hành Lý (Toa C) -> toa_buu_kien
+
+== treo_noc_toa_bao
+Không có chìa khóa tam giác trong tay khi thời gian đến mốc 02:30 đang cạn dần, bạn cắn chặt quai đèn tuần tra rồi bám từng bậc thang sắt ướt trơn leo lên nóc Toa Hàng Niêm Phong! Vừa nhô người lên khỏi gờ mái thép, một cơn gió lốc từ ngoài biển Đông quật ngang như bàn tay khổng lồ xô bạn trượt gót suýt văng xuống vực sâu hun hút bên dưới!
+
+Bạn phải nằm rạp sát mui toa thép lạnh buốt, bật đèn công suất tối đa chiếu xuyên màn mưa mù mịt suốt mười lăm phút để cạy chốt lá sách cửa thông gió nóc toa rồi thả người rơi xuống đống bạt bên trong! Cú va chạm vào khung sắt làm mặt kính đèn trầy xước và ngốn sụt Pin Đèn Soi xuống chỉ còn {pin_uv}%; ngay khi đáp xuống sàn, bạn vặn mở sẵn chốt trong cánh cửa chính để đảm bảo có đường rút lui.
+
+-> {pin_uv <= 0} ket_tat_den_giua_bao
+-> toa_hang_niem_phong
+
+== toa_hang_niem_phong
+HỒI III: BÍ MẬT TRONG TOA HÀNG NIÊM PHONG & CỬA VỰC
+
+Lòng Toa Hàng Niêm Phong (Toa D) chìm trong bóng tối đặc quánh không một bóng đèn dự phòng, sực nức mùi gỗ thông đóng kiện, mùi dầu bảo quản máy móc và hơi lạnh buốt giá lùa qua các khe cửa thép. Khi bạn bật tia sáng quét ngang sàn toa, những vệt bột huỳnh quang xanh lục dẫn từ nắp sập gầm sàn hiện lên rõ rệt như một chuỗi dấu chân phát sáng chỉ thẳng về góc trong cùng!
+
+Giữa hàng chục kiện máy trắc địa xếp chồng chằng dây xích, hai điểm bất thường lập tức thu hút toàn bộ giác quan của bạn: nằm ở góc khuất bên trái là Thùng thiết bị gỗ số 09 có khoét mấy lỗ thở nhỏ vừa bị đóng chốt gài tạm bên ngoài; còn ở vách phải hướng thẳng ra vực biển đèo Hải Vân, cánh Cửa lùa bốc hàng khổng lồ đã được ai đó tháo niêm chì từ bên trong và kéo hé ra hai tấc cho gió biển thổi lồng lộng!
+
+Pin Đèn Soi Chuyên Dụng: {pin_uv}% | Nhạy Bén Điều Tra: {nhay_ben}.
+
+* Lao tới tháo chốt gài bên ngoài để kiểm tra bên trong Thùng thiết bị gỗ số 09 -> thung_thiet_bi_lon
+* Tiếp cận cánh Cửa lùa bốc hàng đang hé mở bên mép vực biển để kiểm tra -> cua_lua_vach_vuc
+* Lùi qua cửa thép thông toa trở ra bệ khớp nối Toa Bưu Kiện -> cua_toa_hang
+* {pin_uv <= 0} Nguồn pin đèn soi cạn kiệt tắt phụt giữa toa hàng tối đen như mực... -> ket_tat_den_giua_bao
+
+== thung_thiet_bi_lon
+Bạn rút thanh chốt sắt gài ngoài, mở toang nắp bên của Thùng thiết bị gỗ số 09 rồi rọi đèn vào trong: nằm co quắp trên lớp mút xốp giảm chấn không ai khác chính là Kỹ sư địa chất Đỗ Trọng Kiên! Cổ tay ông bị trói bằng dây rút nhựa đường sắt, miệng dán băng keo, chiếc găng tay vải bên phải của ông vẫn còn bám đầy thứ bột huỳnh quang đánh dấu quặng mà ông đã cố tình quệt dọc đường gầm tàu để chỉ lối cho người giải cứu!
+
+Bạn lập tức cắt dây trói và nhẹ nhàng gỡ băng keo cho ông, nhưng đôi môi vị kỹ sư ngoài năm mươi tuổi đã tím tái vì ngấm liều cao thuốc an thần Diazepam cộng với cái lạnh cắt da trong toa hàng sắt trên đỉnh đèo gió lộng. Nhịp thở của ông thoi thóp ngắt quãng; nếu không được tiêm thuốc đối kháng hồi sức kịp thời, ông có nguy cơ rơi vào hôn mê sâu nguy kịch trước khi tàu cứu hộ tới nơi!
+
+{da_cuu_ky_su: Nhờ mũi tiêm hồi sức trợ tim và chăn giữ nhiệt của Bác sĩ Hà, Kỹ sư Đỗ Trọng Kiên đã tỉnh lại, mạch đập ổn định và sẵn sàng đứng ra chỉ mặt kẻ chủ mưu!|Kỹ sư Đỗ Trọng Kiên vẫn đang lịm đi trong cơn hạ thân nhiệt và ức chế hô hấp do thuốc an thần quá liều; bạn rất cần Bộ tiêm hồi sức trợ tim của Bác sĩ Lê Thu Hà!}
+
+* [1 lần] {tui_cuu_thuong ? Cần: Bộ tiêm hồi sức trợ tim} Tiêm thuốc trợ tim giải độc an thần và quấn chăn giữ nhiệt cứu tỉnh Kỹ sư Đỗ Trọng Kiên! ~ da_cuu_ky_su = true; nhay_ben = min(10, nhay_ben + 2) -> cuu_tinh_ky_su_kien
+* Khép hờ vách thùng che chắn gió lạnh, quay ra giữa Toa Hàng Niêm Phong -> toa_hang_niem_phong
+
+== cuu_tinh_ky_su_kien
+Bạn mở nhanh hộp kim loại của Bác sĩ Lê Thu Hà, phủ tấm chăn bạc giữ nhiệt y tế quấn kín người Kỹ sư Đỗ Trọng Kiên rồi sát trùng và tiêm chính xác ống thuốc hồi sức đối kháng vào bắp tay ông theo đúng vạch chỉ dẫn. Chưa đầy một phút sau, lồng ngực vị kỹ sư co giãn sâu trở lại; ông bật ho hai tiếng rồi mở bừng đôi mắt sau cặp kính gọng bạc lệch một bên!
+
+Nắm chặt lấy cổ tay áo thanh tra của bạn, Kỹ sư Kiên thở gấp nói rành rọt từng lời:
+"Cảm ơn anh đã cứu mạng tôi! Lúc 00:45 khi vừa uống cà phê ở Toa Nhà Hàng về khoang cài xích cửa thấy đầu óc quay cuồng, tôi biết có biến nên kịp giấu ống vi phim Mạch Hải Vân B vào két âm đầu giường rồi đập vỡ đồng hồ lúc 00:47 làm ám hiệu! Ngay giây phút tôi gục xuống thảm, tấm nắp sắt dưới sàn bật mở — chính thằng Phó trưởng tàu Ngô Bảo Sơn đeo mặt nạ vải đã kéo tôi xuống gầm tàu đem nhốt vào đây theo lệnh của gã Lâm Vỹ Thành!"
+
+Có nhân chứng sống hoàn toàn tỉnh táo trong tay, lưới pháp luật quanh hai kẻ phản bội đã khép chặt! Bạn dìu ông tựa vào góc ấm an toàn chờ tín hiệu hành động tiếp theo.
+
+-> thung_thiet_bi_lon
+
+== cua_lua_vach_vuc
+Bạn men theo các kiện hàng tiến sát khe hở của cánh Cửa lùa bốc hàng bên sườn phải Toa Hàng. Nhìn qua khe sắt rộng hai tấc xuống chân vách đá đèo Hải Vân dựng đứng bên dưới, cơn mưa bão đang dịu dần khi tâm áp thấp đi qua, để lộ một vùng Ghềnh Đá Cạn khuất sóng nơi một chiếc xuồng cao tốc vỏ sơn đen không số hiệu vừa mới bật đèn hiệu xanh chớp nháy ba nhịp chờ giờ hẹn 02:30!
+
+Ngay dưới bệ sắt cửa lùa, một cuộn thang dây cáp bọc cao su lấy từ tủ kỹ thuật Toa C đã được móc chặt vào hai khuyên chằng hàng dưới sàn toa, sẵn sàng thả thõng xuống mỏm ghềnh đá ngay bên dưới để chuyển người và tài liệu mật tẩu thoát ra vùng biển quốc tế! Đúng giây phút ấy, tiếng cửa sắt đầu Toa Hàng bật mở kèm theo tiếng bước chân gấp gáp của hai kẻ đang lao thẳng vào toa trong bóng tối!
+
+* Nép sau kiện máy trắc địa chuẩn bị chặn đứng hai kẻ chủ mưu ngay bên Cửa lùa vách vực! -> chan_thang_day_vuc
+* Lùi lại trung tâm Toa Hàng Niêm Phong kiểm tra tình hình -> toa_hang_niem_phong
+
+== chan_thang_day_vuc
+HỒI IV: ĐỐI CHẤT LÚC RẠNG ĐÔNG TRÊN ĐÈO HẢI VÂN
+
+Hai bóng đen rọi đèn pin nhỏ tiến nhanh vào lòng Toa Hàng — chính là thương nhân Lâm Vỹ Thành đã cởi bỏ lớp vỏ lịch lãm để lộ khẩu súng bắn pháo hiệu cầm tay, đi cùng Phó trưởng tàu Ngô Bảo Sơn đang lăm lăm chiếc cờ-lê sắt! Vừa thấy nắp Thùng thiết bị số 09 đã bị mở tung, Lâm Vỹ Thành gầm lên ra lệnh cho Ngô Bảo Sơn kéo toang cánh cửa lùa vách vực để ném thang dây xuống chiếc xuồng cao tốc đang gầm máy áp sát ghềnh đá bên dưới!
+
+Gió biển lùa thốc vào khoang toa làm các tấm bạt bay phần phật; đồng hồ trên tay bạn chỉ đúng **02:25 sáng**! Trong khoảnh khắc ngàn cân treo sợi tóc giữa mép vực đèo Hải Vân, bạn nắm quyền quyết định chiến thuật hạ màn vụ án:
+
+Pin Đèn Soi Chuyên Dụng: {pin_uv}% | Nhạy Bén Điều Tra: {nhay_ben}.
+
+* {da_cuu_ky_su and da_goi_bien_phong and pin_uv >= 20} Bật đèn chớp cường độ cao làm lóa mắt hai tên tội phạm, rút chốt thả rơi thang dây và phối hợp tàu Biên phòng vây bắt ngay tại cửa vực! -> khong_che_cua_vuc
+* {pin_uv >= 15} Khóa trái cánh cửa lùa từ chốt hông cầm chân chúng rồi rút nhanh về Toa Nhà Hàng bật còi báo động mở cuộc đối chất trước toàn đoàn tàu! -> doi_chat_toa_nha_hang
+* {pin_uv < 15} Pin đèn soi đã kiệt dưới 15% đúng lúc bóng tối ập xuống giữa cuộc rượt đuổi trong toa hàng chật hẹp... -> ket_tat_den_giua_bao
+
+== khong_che_cua_vuc
+Ngay khi Ngô Bảo Sơn vừa đẩy cánh cửa lùa sắt trượt rộng ra phía vực biển và Lâm Vỹ Thành vươn người định thả cuộn thang dây xuống mỏm đá, bạn bất ngờ lao ra từ sau kiện máy trắc địa, bật chế độ chớp sáng trắng cực đại của chiếc Đèn pin kép chiếu thẳng vào mắt cả hai tên ở cự ly ba thước!
+
+Luồng sáng chói lòa bất thần giữa bóng tối làm Lâm Vỹ Thành loạng choạng bắn chệch phát pháo hiệu vút ra biển khơi! Không bỏ lỡ nửa giây, bạn tung cú đá dứt khoát gạt bung chốt móc khuyên sàn khiến toàn bộ cuộn thang dây tuột khỏi thành toa rơi thẳng xuống vực sóng trắng xóa, đồng thời quật khóa tay Ngô Bảo Sơn xuống sàn gỗ! Đúng khoảnh khắc tiếng pháo hiệu lạc hướng vừa nổ trên bầu trời đêm, từ sau mũi ghềnh đá Hầm Số 14, ba luồng đèn pha cao áp cùng tiếng còi hụ vang dội của tàu tuần tra Biên phòng BP-412 bất ngờ bật sáng rực, ép chiếc xuồng cao tốc của Tập đoàn Thái Dương đầu hàng vô điều kiện ngay dưới chân vực!
+
+-> ket_chan_dung_tren_vuc
+
+== doi_chat_toa_nha_hang
+Tiếng còi báo động khẩn cấp của Thanh tra An ninh Vận tải vang rền khắp bốn toa khách kéo cả Trưởng tàu chính, nhân viên bảo vệ cùng hơn hai mươi hành khách thức giấc tập trung đông đủ tại Toa Nhà Hàng Trà Đêm (Toa B) lúc 02:28 sáng! Cửa thông xuống cuối tàu đã bị đội bảo vệ khóa chặt khiến Lâm Vỹ Thành và Phó trưởng tàu Ngô Bảo Sơn — vừa hớt hải lùi từ Toa C lên để tránh bị kẹt lại hiện trường — buộc phải đứng đối diện với bạn giữa vòng vây ánh mắt dò xét của cả đoàn tàu.
+
+Lâm Vỹ Thành nhanh chóng lấy lại vẻ mặt lạnh lùng của một thương nhân giàu có, lớn tiếng đe dọa sẽ kiện Công ty Đường sắt Hải Vân Xuyên Việt vì dám giam giữ hành khách hạng nhất vô cớ, trong khi Ngô Bảo Sơn lắp bắp đổ vấy rằng vụ mất tích của Kỹ sư Kiên có liên quan tới ống thuốc an thần của Bác sĩ Lê Thu Hà! Giữa tiếng sóng biển vỗ ầm ầm dưới chân đèo, bạn bước ra giữa toa xe đưa ra kết luận cuối cùng:
+
+* {vi_phim_khoang_san and bang_toc_ky_dau_may and dien_bao_mat_ma and da_cuu_ky_su and da_goi_bien_phong ? Cần: Vi phim mật + Băng tốc ký + Điện báo ghềnh đá + Đã cứu Kỹ sư Kiên + Đã gọi Biên phòng} Đưa Kỹ sư Kiên bước ra chỉ chứng cùng trọn bộ vật chứng thép và tín hiệu tàu Biên phòng bắt gọn xuồng giặc dưới chân đèo! -> lat_mat_hoan_hao
+* {vi_phim_khoang_san and da_cuu_ky_su} Đưa Kỹ sư Đỗ Trọng Kiên đã bình phục cùng Cuộn vi phim Hồ sơ Khoáng sản mật ra trình diện, bảo toàn trọn vẹn sinh mạng và tài sản quốc gia! -> ket_cuu_nguoi_giu_mat
+* {da_cuu_ky_su and not da_goi_bien_phong} Đã cứu được Kỹ sư Kiên và vạch mặt Ngô Bảo Sơn trên tàu, nhưng chưa kịp khôi phục điện đài gọi Biên phòng khóa đường biển dưới ghềnh đá! -> ket_xuong_thoat_trong_suong
+* Chưa mở được lối sàn âm hoặc chưa cứu kịp nhân chứng và tài liệu gốc khi đội cứu hộ đường sắt thông hầm tới nơi... -> ket_nghi_an_toa_kin
+
+== lat_mat_hoan_hao
+Trước sự sững sờ của toàn thể hành khách trên Toa Nhà Hàng, bạn bật chùm tia cực tím UV rọi thẳng vào gấu quần đồng phục của Phó tàu Ngô Bảo Sơn và đế giày chống nước của Lâm Vỹ Thành: hàng vạn hạt bột huỳnh quang đánh dấu quặng đất hiếm từ Khoang số 3 lập tức phát sáng xanh rực rỡ không thể chối cãi! Với tư duy sắc bén đỉnh cao ({nhay_ben} điểm Nhạy Bén), bạn rành mạch dựng lại toàn bộ thủ pháp đánh cắp ống thuốc an thần vu oan cho Bác sĩ Hà, màn kịch mở nắp sập sàn âm lúc 00:47 rút người khỏi khoang khóa xích trong, cú kéo van phanh phụ lúc 00:58 in trên Băng tốc ký Đầu máy và bức Điện báo mật hẹn xuồng cao tốc Thái Dương lúc 02:30!
+
+Đòn quyết định giáng xuống khi cánh cửa cuối toa bật mở: Bác sĩ Lê Thu Hà dìu Kỹ sư Đỗ Trọng Kiên hoàn toàn tỉnh táo bước vào chỉ thẳng mặt hai kẻ bắt cóc, trên tay bạn là Cuộn vi phim Hồ sơ Khoáng sản Mạch Hải Vân B nguyên vẹn! Cùng giây phút đó, qua khung cửa kính lớn nhìn xuống vịnh biển chân đèo, ánh đèn chớp xanh đỏ của tàu tuần tra Biên phòng Lăng Cô bừng sáng bao vây gọn chiếc xuồng cao tốc Thái Dương vừa lọt vào ổ phục kích khiến Lâm Vỹ Thành và Ngô Bảo Sơn sụp đổ hoàn toàn tra tay vào còng!
+
+-> ket_binh_minh_hai_van
+
+== ket_binh_minh_hai_van
+Đúng năm giờ ba mươi phút sáng, khi xe công binh đường sắt vừa dọn sạch khối đá sạt trước miệng Hầm Đá Vòm Số 14 và bàn giao Lâm Vỹ Thành cùng Ngô Bảo Sơn cho lực lượng an ninh chuyên trách áp giải từ ga Lăng Cô, cơn bão biển đêm qua cũng tan hẳn sau dãy Trường Sơn hùng vĩ. Đoàn tàu tốc hành Phương Nam Số 7 kéo một hồi còi dài kiêu hãnh rồi từ từ chuyển bánh lăn qua vòm hầm đá, tiến ra sườn nam đèo Hải Vân ngập tràn ánh nắng sớm.
+
+Đứng bên khung cửa sổ Toa Nhà Hàng cùng Kỹ sư Đỗ Trọng Kiên và Bác sĩ Lê Thu Hà cầm tách trà nóng nhìn mặt trời đỏ rực nhô lên từ mặt biển vịnh Đà Nẵng xanh ngắt như ngọc bích ({pin_uv}% pin đèn tuần tra vẫn còn lưu lại sau đêm trắng), bạn mỉm cười nhẹ nhõm khi ống vi phim Mạch Hải Vân B đã nằm an toàn trong cặp khóa niêm phong quốc gia. Chuyến tàu bão tố xuyên qua bóng tối phòng kín đã khép lại bằng một huyền thoại phá án xuất sắc nhất lịch sử ngành an ninh đường sắt Hải Vân Xuyên Việt.
+
+@ending: ket_binh_minh_hai_van | Rạng Đông Trên Đỉnh Đèo Hải Vân (Kết thúc Đích thực)
+
+== ket_chan_dung_tren_vuc
+Cuộc đột kích nghẹt thở ngay bên mép Cửa lùa vách vực Toa Hàng Niêm Phong đã khép lại với thắng lợi trọn vẹn của lòng quả cảm và sự phối hợp tác chiến chuẩn xác đến từng giây! Cả Lâm Vỹ Thành lẫn kẻ nội gián Ngô Bảo Sơn đều bị khống chế còng tay ngay tại hiện trường cùng tang vật thang dây, trong khi bên dưới chân Ghềnh Đá Cạn, biên đội tàu tuần tra Biên phòng BP-412 đã khóa lưới bắt sống toàn bộ nhóm lính đánh thuê trên xuồng cao tốc Thái Dương.
+
+Khi bình minh ló rạng trên đỉnh đèo Hải Vân và Kỹ sư Đỗ Trọng Kiên được Bác sĩ Lê Thu Hà chăm sóc hồi phục sức khỏe ổn định trên toa hạng nhất, cả đoàn tàu Phương Nam Số 7 vang tiếng vỗ tay cảm phục người Thanh tra trẻ tuổi đã một mình dấn thân xuống gầm tàu bão biển cứu người. Một chiến công hành động chớp nhoáng bảo vệ bình yên cho cung đường sắt hiểm trở bậc nhất đất nước.
+
+@ending: ket_chan_dung_tren_vuc | Cuộc Vây Bắt Bên Vực Sóng (Phá án Quả cảm)
+
+== ket_cuu_nguoi_giu_mat
+Khi Kỹ sư Đỗ Trọng Kiên bình an bước ra trước sự chứng kiến của Trưởng tàu chính cùng Cuộn vi phim Hồ sơ Khoáng sản mật nguyên vẹn trên tay bạn, toàn bộ hành khách trên Toa Nhà Hàng đều thở phào nhẹ nhõm! Nhờ lời khai trực tiếp của nạn nhân và dấu bột huỳnh quang dưới nắp sàn âm, Phó trưởng tàu Ngô Bảo Sơn lập tức bị tước chìa khóa bắt giữ ngay trên tàu để bàn giao cho công an ga kế tiếp.
+
+Tuy nhiên, vì bạn chưa thu thập đủ bức điện báo giấy than và chưa khôi phục điện đài đầu máy gọi tàu Biên phòng đón lõng dưới chân đèo, gã cáo già Lâm Vỹ Thành đã khéo léo phủi sạch liên đới trực tiếp nhờ không chạm tay vào nắp hầm, còn chiếc xuồng cao tốc của Tập đoàn Thái Dương dưới Ghềnh Đá Cạn thấy động đã kịp quay mũi lẩn mất vào sương mù biển Đông. Dẫu kẻ chủ mưu hậu trường còn chờ chuyên án mở rộng truy xét, việc cứu sống nhà khoa học và giữ trọn bí mật mỏ đất hiếm quốc gia đã là thắng lợi vô cùng đáng tự hào.
+
+@ending: ket_cuu_nguoi_giu_mat | Giữ Trọn Sinh Mạng & Vi Phim (Hoàn thành Nhiệm vụ)
+
+== ket_xuong_thoat_trong_suong
+Nhờ kịp thời tìm ra Thùng thiết bị số 09 và phối hợp cùng Bác sĩ Lê Thu Hà tiêm hồi sức cứu tỉnh Kỹ sư Đỗ Trọng Kiên, bạn đã bảo toàn được tính mạng của vị chuyên gia địa chất và bắt giữ tên nội gián Ngô Bảo Sơn ngay tại Toa Nhà Hàng! Tiếng thở phào vang lên khắp đoàn tàu khi âm mưu bắt cóc giữa đêm bão trên đèo Hải Vân bị bẻ gãy phút chót.
+
+Thế nhưng, do cụm điện đài sóng ngắn trên Buồng Đầu Máy vẫn chưa được thay cầu chì khôi phục liên lạc với lực lượng Biên phòng ven biển, đúng 02:30 sáng trong lúc cả đoàn tàu đang dồn sự chú ý vào Ngô Bảo Sơn, Lâm Vỹ Thành đã thừa cơ giật cửa thoát hiểm Toa C tụt dây xuống chiếc xuồng cao tốc chờ sẵn ở Ghềnh Đá Cạn rồi rú ga biến mất vào màn sương biển mù mịt! Nhìn vệt sóng trắng lẩn khuất dưới chân vực đèo lúc rạng sáng, bạn tự nhủ cuộc đấu trí với Tập đoàn Thái Dương chắc chắn sẽ còn một hiệp tái đấu trong tương lai.
+
+@ending: ket_xuong_thoat_trong_suong | Bóng Xuồng Lẩn Khuất Ngoài Ghềnh Đá (Kết thúc Đánh đổi)
+
+== ket_nghi_an_toa_kin
+Đến bốn giờ sáng khi đội cứu hộ đường sắt từ hai đầu đèo Hải Vân nổ máy xúc dọn thông tảng đá chắn trước miệng Hầm Đá Vòm Số 14, bạn vẫn chưa thể ghép nối trọn vẹn bí mật lối thoát dưới tấm thảm Khoang số 3 cũng như chưa thu hồi được cuộn vi phim gốc và chứng cứ buộc tội tại chỗ. Khi tàu cứu viện cập tới mở niêm phong kiểm tra toàn bộ các toa cuối, Kỹ sư Đỗ Trọng Kiên mới được tìm thấy trong tình trạng mê man suy kiệt nặng phải chuyển thẳng lên xe cấp cứu về bệnh viện Đà Nẵng.
+
+Giữa cảnh hỗn loạn lúc chuyển tàu rạng sáng, kẻ chủ mưu thật sự đã kịp xóa sạch dấu vết bột huỳnh quang và trà trộn vào dòng hành khách rời ga bình thản như người vô can, còn tung tích sơ đồ khoáng sản Mạch Hải Vân B rơi vào vòng điều tra kéo dài hàng tháng trời. Nhìn đoàn tàu Phương Nam Số 7 lăn bánh khuất vào lòng hầm đá mờ sương, căn phòng khóa kín lúc 00:47 vẫn để lại trong hồ sơ thanh tra của bạn một nốt trầm đầy tiếc nuối.
+
+@ending: ket_nghi_an_toa_kin | Nghi Án Chưa Lời Giải Ở Khoang Số 3 (Kết thúc Đáng tiếc)
+
+== ket_tat_den_giua_bao
+Ánh đèn tuần tra trên tay bạn chớp giật hai nhịp đỏ quạch rồi tắt lịm hoàn toàn, bỏ lại bạn chơ vơ giữa không gian thép tối đen như hũ nút trong tiếng gió bão biển gào rít điên cuồng bên vách vực đèo Hải Vân! Không còn tia sáng dẫn đường giữa những dầm sắt trơn dầu mỡ và khe hở thông thẳng xuống vực sâu hàng chục thước bên dưới, mọi bước di chuyển mù quáng lúc này đều đồng nghĩa với cái chết cận kề.
+
+Bạn buộc phải ngồi thụp xuống khóa chặt tay vào một thanh giằng khung toa chịu đựng cái lạnh thấu xương suốt gần ba tiếng đồng hồ cho tới khi trời sáng và điện lưới đầu máy được đội cứu hộ bên ngoài đấu nối trở lại. Khi đồng nghiệp tìm thấy và kéo bạn ra khỏi bóng tối thì chiếc xuồng lạ dưới chân Ghềnh Đá Cạn đã cao chạy xa bay tự bao giờ, khép lại một đêm bão biển thất bại cay đắng trên cung đèo hiểm trở.
+
+@ending: ket_tat_den_giua_bao | Mắc Kẹt Trong Bóng Tối Gầm Tàu (Kết thúc Thất bại)

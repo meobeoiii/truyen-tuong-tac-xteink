@@ -1,0 +1,398 @@
+title: Men Ngọc Huyết: Bí Ẩn Làng Gốm Ven Sông
+version: 0.1.0
+genre: Trinh thám văn hóa - Bí ẩn làng nghề
+author: meobeoiii
+disclaimer: Tác phẩm lấy cảm hứng từ không gian văn hóa bãi bồi ven sông Hồng ngoại thành Hà Nội, nhưng làng gốm Vân Giang, lò bầu Cổ Long, dòng họ Chu, dòng men Ngọc Huyết, thương hội Đông Bảo cùng toàn bộ địa danh cụ thể, tổ chức và nhân vật trong truyện đều hoàn toàn hư cấu.
+about: Trên vùng bãi bồi ven sông Hồng ngoại thành Hà Nội, làng gốm Vân Giang thức trắng đêm canh mẻ lửa cuối cùng của lò bầu Cổ Long nhằm phục dựng dòng men "Ngọc Huyết" thất truyền ba thế kỷ. Đúng giờ Tý khi lửa lò đạt đỉnh nhiệt, bậc thầy giữ sổ tay công thức phối men đột ngột biến mất khỏi chòi canh lò khóa từ bên trong, chỉ để lại mảnh sành nung thử khắc mật hiệu ngũ hành và dấu bùn lạ dẫn ra bến đò sương mù. Bạn phải giải mã công thức men cổ, chặn âm mưu đánh tráo đôi độc bình tiến vua và cứu người nghệ nhân già trước giờ mở lò lúc rạng đông.
+start: san_lo_bau_gio_ty
+stat: am_hieu_gom | Tinh Tường Nghề Gốm | 4
+stat: lua_lo | Độ Ổn Định Nhiệt Lò (%) | 75
+var: da_mo_choi_canh = false
+var: da_bit_lo_gio_doc = false
+var: da_dao_cui_kho = false
+var: da_mo_ham_dat_bach_lanh = false
+var: da_do_ben_suong_mu = false
+var: da_cat_day_khoang_thuyen = false
+var: da_lat_tay_doc_binh_gia = false
+item: den_bao_gio_dong | Đèn bão đồng chắn gió bãi sông | Ngọn đèn dầu chụp thủy tinh dày chịu gió bấc, soi tỏ dấu chân bùn non xuyên qua sương đặc ven đê sông Hồng.
+item: dao_khac_tre_gia | Dao gọt phôi bằng cật tre hun khói | Thanh dao tre già cứng như sừng của nghệ nhân chuốt gốm, dùng nâng chốt cửa gỗ và cắt dây chằng êm ái.
+item: tui_tro_vo_trau_nep | Túi tro trấu nếp hoa vàng ủ sương | Phụ liệu giữ nhiệt tinh khiết của làng Vân Giang, dùng trát kín khe cửa gió bị cạy phá để ghìm đỉnh nhiệt lò bầu.
+item: chi_khoa_dong_tu_tho | Chìa khóa đồng hình búp sen | Chiếc chìa đồng cổ của tộc trưởng họ Chu dùng mở ổ khóa nền đá dẫn xuống hầm ủ đất sét trắng Bạch Lãnh.
+item: hop_khoang_chu_sa | Hộp khoáng thạch Chu Sa nguyên bản | Bột khoáng đỏ nghiền mịn cất dưới hầm đất Tổ, khi pha cốt chanh nóng sẽ làm lộ nguyên hình men chì giả cổ.
+item: so_tay_men_ngoc_huyet | Sổ tay bí truyền Men Ngọc Huyết | Cuốn sổ giấy bản chép tay của Cụ Đồ Sơn ghi trọn tỷ lệ năm tầng khoáng chất và ấn triện chìm dưới đáy độc bình thật.
+clue: manh_sanh_ngu_hanh | Mảnh sành nung thử khắc Ngũ Hành | Mảnh thử men đỏ thẫm vạch năm chữ Kim - Thủy - Mộc - Hỏa - Thổ chỉ thứ tự mở phiến đá hầm đất dưới từ đường.
+clue: dau_bun_dat_set_trang | Dấu bùn đất sét Bạch Lãnh | Vết bùn trắng dẻo lấp lánh vảy mica bạc in dưới nắp hầm thoát lũ chòi canh và kéo dài ra hướng triền đê sông Hồng.
+clue: co_thuat_chot_day_gai | Mẹo rút chốt trong bằng chỉ gai | Tro sợi chỉ gai vương trên khe liếp tre chứng minh kẻ bắt cóc kéo chốt gỗ từ bên ngoài rồi đốt đứt chỉ tạo phòng kín.
+clue: hoa_don_thuong_hoi | Khế ước ngầm Thương hội Đông Bảo | Văn tự xóa nợ cờ bạc phơi bày âm mưu của thương gia Lê Vĩnh Hào thuê nội gián phá lò và bắt cóc Cụ Đồ Sơn.
+clue: vet_han_chi_day_binh | Dấu men chì giả cổ dưới đáy bình | Phản ứng xỉn đen tanh mùi kim loại chứng tỏ đôi bình dự phòng của Lê Vĩnh Hào là hàng nhái công nghiệp tráng chì độc hại.
+clue: tin_hieu_khoi_ben_do | Ám hiệu cọc tiêu Bến Đò Mù Sương | Ba vạch vôi trắng mới quét trên cọc tiêu tre chỉ luồng lạch áp sát chiếc thuyền bầu hai đáy neo sau bãi lau Cồn Giữa.
+
+== san_lo_bau_gio_ty
+HỒI I: ĐỈNH NHIỆT GIỜ TÝ & CHÒI CANH KHÓA KÍN
+
+Sương giá rằm tháng Chạp giăng trắng vùng bãi bồi ven sông Hồng ngoại thành Hà Nội, nhưng quanh sân Lò bầu Cổ Long giữa làng gốm Vân Giang lại hầm hập hơi nóng từ năm vòm gạch nung uốn lượn như sống lưng rồng đất. Suốt ba ngày đêm tiếp củi, mẻ nung phục dựng đôi độc bình "Men Ngọc Huyết" thất truyền ba thế kỷ đã chạm ngưỡng quyết định lúc nửa đêm giờ Tý — đỉnh lửa hoàn nguyên một ngàn hai trăm tám mươi độ khiến cốt đất hóa ngọc và tia huyết hồng bung nở trong lòng men.
+
+Bạn — Chu Minh Quân, nhà nghiên cứu gốm cổ trẻ tuổi về quê phụ bác ruột là lão nghệ nhân Cụ Đồ Chu Hoài Sơn — chợt thấy bất an dữ dội. Đúng khắc đầu giờ Tý, Cụ Đồ Sơn phải gõ kẻng đồng từ Chòi canh lò báo điều tiết gió, vậy mà cả chòi canh im phăng phắc, cửa gỗ khóa chặt từ bên trong! Đã thế, sườn Bầu lò thứ tư phía trên bỗng rít gió bấc lùa bất thường làm ngọn lửa chao đảo!
+
+Tinh Tường Nghề Gốm của bạn hiện ở mức {am_hieu_gom}; Độ Ổn Định Nhiệt Lò đang ở mức {lua_lo}%. Sát hiên sân lò là bàn đồ nghề chuốt phôi và Kho củi nhãn khô, phía Đông là Chòi canh lò khóa kín, còn cổng gạch phía Nam dẫn vào Ngõ gạch cổ Vân Giang hoặc tiến ra Lễ đài mở lò khi rạng đông tới.
+
+* [1 lần] Kiểm tra bàn thợ đầu sân lấy thanh Dao gọt phôi cật tre hun khói và xem sổ đo lửa ~ +dao_khac_tre_gia; am_hieu_gom = min(10, am_hieu_gom + 1) -> lay_dao_tre_ban_tho
+* Bước sang kiểm tra Vách ngoài Chòi canh lò đang cài chặt then gỗ từ bên trong -> vach_ngoai_choi_canh
+* Leo bậc gạch dọc sườn lò lên xem xét tiếng gió rít lạ ở Bầu lò thứ tư -> bau_lo_thu_tu
+* Ghé vào Kho củi nhãn cổ thụ bên hông lò kiểm tra nguồn củi bức hỏa -> kho_cui_nhan_co
+* Rẽ qua cổng vòm bước vào Ngõ gạch cổ làng gốm Vân Giang -> ngo_gach_van_giang
+* Tiến ra Cửa lò chính chuẩn bị cho thời khắc Khai lò Rạng đông! -> gio_khai_lo_rang_dong
+
+== lay_dao_tre_ban_tho
+Trên mặt bàn gỗ mít phủ bụi cao lanh trắng mịn, bạn cầm lên thanh Dao gọt phôi bằng cật tre hun khói đã lên nước nâu bóng của bác ruột. Được vót từ cật tre già ngâm bùn gác bếp suốt mười năm, lưỡi dao mỏng mảnh như lá lúa nhưng cứng và dẻo không kém thép non, vừa gọt sáp trôn bình vừa luồn lách qua các khe ván hẹp dễ dàng.
+
+Bên cạnh là tập phiếu ghi nhiệt độ từng canh giờ nét chữ cứng cỏi của Cụ Đồ Sơn, dòng cuối cùng dừng ở hai mươi ba giờ bốn mươi phút: "Lửa bầu ba đã đạt sắc trắng hồng hoàn mỹ, song có kẻ rình rập quanh kho phôi và hầm đất Tổ. Nếu ta gặp chuyện bất trắc, quyết không để công thức rơi vào tay bọn buôn thần bán thánh!"
+
+Bạn giắt thanh dao cật tre vào bao vải bên hông, tim đập dồn trước điềm báo chẳng lành vừa hiện hữu ngay trên sân lò.
+
+-> san_lo_bau_gio_ty
+
+== kho_cui_nhan_co
+Kho củi sát sườn Tây lò bầu chất cao hàng trăm thước củi nhãn cổ thụ phơi nỏ suốt hai mùa nắng, tỏa mùi nhựa gỗ trầm ấm trong sương đêm. Để tạo sắc ngọc bích ẩn mây huyết hồng tự nhiên không dùng phẩm màu hóa học, giai đoạn giữ lửa cuối cùng trước bình minh bắt buộc phải đượm ngọn lửa dài giàu tro kiềm của củi nhãn già.
+
+{da_dao_cui_kho: Bạn đã gạt bỏ chồng củi bị tẩm nước ngầm ra riêng và đôn củi nhãn khô nỏ lên sát cửa đốt an toàn.|Thế nhưng khi chạm thử vào chồng củi xếp đầu lối trực đêm, ngón tay bạn lạnh toát: lõi vỏ bên dưới ẩm sũng nước giếng lẫn mùi dầu hỏa nhạt vừa bị kẻ gian tưới lén lúc chạng vạng!}
+
+* [1 lần] {not da_dao_cui_kho} Nhanh tay dỡ bỏ chồng củi bị tưới ẩm, chuyển loạt củi nhãn khô nỏ trong kho sâu ra tiếp lửa cho lò bầu! ~ da_dao_cui_kho = true; lua_lo = min(100, lua_lo + 10); am_hieu_gom = min(10, am_hieu_gom + 1) -> kiem_tra_cui_uom_am
+* Rời Kho củi nhãn quay trở ra Sân lò bầu Cổ Long -> san_lo_bau_gio_ty
+
+== kiem_tra_cui_uom_am
+Không quản vất vả, bạn khuân dẹp ngay bó củi nhãn bị tưới nước ngầm sang góc sân trống — bởi nếu thợ phụ lò sơ ý quăng củi ướt lẫn dầu hỏa vào buồng đốt lúc đỉnh nhiệt, hơi nước bốc đột ngột kèm khói muội đen sẽ làm xỉn đục toàn bộ lớp men Ngọc Huyết trên đôi độc bình trong tích tắc!
+
+Bạn lôi từ ngăn kho trong cùng ra mười bó củi nhãn lõi đỏ khô giòn như ngói, tự tay đút ba thanh củi lớn vào cửa hỏa chính. Ngọn lửa reo vui phần phật, bốc ánh hồng trong trẻo đẩy Độ Ổn Định Nhiệt Lò tăng vững vàng lên {lua_lo}%! Kẻ phá hoại rõ ràng là người trong nghề hiểu tường tận tính nết của lò bầu Cổ Long.
+
+-> kho_cui_nhan_co
+
+== vach_ngoai_choi_canh
+Chòi canh lò dựng bằng khung gỗ thông ghép liếp tre trát vách đất nung nằm tựa lưng vào triền đê đất cao để tiện trông chừng cả năm bầu lửa. Bạn gõ mạnh lên cánh cửa gỗ gọi tên Cụ Đồ Sơn ba lần nhưng đáp lại chỉ có tiếng lửa reo ù ù bên sườn lò và tiếng gió bấc xào xạc qua rặng nhãn ngoài bãi sông.
+
+Ghé mắt nhìn qua khe ván cửa khép khích chừng hai ly, bạn thấy thanh then ngang bằng gỗ lim bên trong vẫn nằm gác nguyên vẹn vào hai ngoàm khóa — căn chòi hoàn toàn bị chốt chặt từ phía trong và không hề có cửa sổ mở ra hướng khác! Dưới bậu cửa liếp tre chỉ vương lại một nhúm tro xám mảnh như sợi tóc dễ bị gió thổi bay nếu không tinh ý.
+
+* [1 lần] {not da_mo_choi_canh and dao_khac_tre_gia ? Cần: Dao gọt phôi bằng cật tre hun khói} Luồn lưỡi dao tre mỏng qua khe ván cửa, khéo léo hất nâng thanh then gỗ bên trong để mở Chòi canh lò! ~ da_mo_choi_canh = true -> san_choi_canh_khoa_kin
+* {da_mo_choi_canh} Đẩy cánh cửa gỗ thông bước vào bên trong Chòi canh lò -> san_choi_canh_khoa_kin
+* Lùi trở lại trung tâm Sân lò bầu Cổ Long -> san_lo_bau_gio_ty
+
+== san_choi_canh_khoa_kin
+Cánh cửa gỗ thông mở ra một căn chòi nhỏ vẫn còn vương hơi ấm từ bếp than ủ ấm trà sen đặt trên chiếc kỷ gỗ. Ấm trà còn nóng già nhưng bóng dáng Cụ Đồ Chu Hoài Sơn — bậc thầy duy nhất còn nắm giữ công thức phối men Ngọc Huyết — đã bặt tăm như bốc hơi khỏi căn phòng khóa trái!
+
+Trên mặt bàn ghi chép không thấy cuốn sổ tay bìa vải chàm đâu, chỉ có một mảnh sành nung thử tráng men đỏ thẫm vừa rút khỏi lỗ thăm lò còn ấm nóng bị đặt úp vội ngay cạnh nghiên mực, trong khi thanh chốt cửa gỗ bên trong có một vết cứa mảnh chạy vòng qua thớ gỗ. Phía góc trong chòi là chiếc sập tre trải chiếu cói nằm sát chân vách đất tựa vào sườn đê tối om.
+
+* [1 lần] Thu giữ mảnh sành nung thử trên bàn và khám kỹ vết cứa mảnh nơi thanh chốt cửa gỗ ~ +manh_sanh_ngu_hanh; +co_thuat_chot_day_gai; am_hieu_gom = min(10, am_hieu_gom + 1) -> kham_manh_sanh_chot_cua
+* [1 lần] {den_bao_gio_dong ? Cần: Đèn bão đồng chắn gió bãi sông} Hạ thấp Đèn bão đồng soi sâu xuống gầm sập tre tối khuất sát chân đê ~ +dau_bun_dat_set_trang; am_hieu_gom = min(10, am_hieu_gom + 1) -> soi_gam_sap_choi_canh
+* Bước ra Vách ngoài Chòi canh lò -> vach_ngoai_choi_canh
+
+== kham_manh_sanh_chot_cua
+Lật mặt sau không tráng men của mảnh sành nung thử, bạn thấy năm chữ Hán giản lược được Cụ Đồ Sơn dùng kim nhọn vạch gấp lên cốt đất trước lúc gặp biến: "Kim — Thủy — Mộc — Hỏa — Thổ", bên dưới chấm hình búp sen hướng về Từ đường họ Chu!
+
+Kiểm tra thanh chốt gỗ lim trên cửa, bạn nhặt được mẩu chỉ gai bện sáp ong cháy đen mắc ở dằm gỗ. Bí ẩn "phòng khóa trong" lập tức sáng tỏ: kẻ đột nhập đã quàng vòng chỉ gai qua chốt, luồn hai đầu chỉ qua khe liếp tre để kéo sập then gỗ từ bên ngoài rồi dùng đầu hương đốt đứt chỉ thành tro!
+
+Vậy nhưng khi cửa chính đã gài chốt, chúng đưa ông cụ bảy mươi tuổi rời chòi canh bằng lối nào mà sân lò không ai hay biết?
+
+-> san_choi_canh_khoa_kin
+
+== soi_gam_sap_choi_canh
+Bạn vặn cao bấc Đèn bão đồng rồi cúi rạp soi luồng sáng vàng rực xuống gầm sập tre sát chân đê. Giữa lớp bụi trấu khô bỗng lộ ra viền nắp ván hầm thoát nước mùa lũ thông thẳng ra cống gạch cũ sau triền đê!
+
+Trên mép nắp hầm in rõ vết đế giày bết bùn trắng ngà dẻo quánh, lấp lánh vô số vảy mica bạc li ti! Lớn lên cùng đất gốm Vân Giang, bạn nhận ra ngay: bãi sông chỉ có phù sa đỏ, còn thứ đất sét trắng ngậm mica bạc này chỉ có dưới Hầm ủ đất cổ Bạch Lãnh nền Từ đường họ Chu — và vết bùn ấy đang kéo dọc rãnh cống ngược lên mặt đê ra Bến đò!
+
+Kẻ gian đã mò xuống hầm đất Tổ tìm trộm bảo vật không thành, rồi theo cống thoát lũ lẻn lên bắt cóc Cụ Đồ Sơn đưa ra sông Hồng!
+
+-> san_choi_canh_khoa_kin
+
+== bau_lo_thu_tu
+Leo dọc bậc gạch nung nóng rẫy lên sườn Bầu lò thứ tư — buồng lò trung tâm nơi đặt cặp bao nung chứa đôi độc bình Men Ngọc Huyết tiến lễ — bạn nghe rõ tiếng gió bấc rít "huýt... huýt" lạnh người! Một viên gạch chịu lửa trát đất sét ở cửa gió phụ ngang hông lò vừa bị ai đó dùng xà beng sắt cạy bửa ra một khe hở rộng bằng bàn tay!
+
+Luồng khí lạnh ẩm từ bãi sông bị sức hút chân không của buồng đốt kéo thốc qua khe vỡ làm ngọn lửa bên trong xoáy lệch, biến bầu khí quyển hoàn nguyên thành ô-xy hóa dư thừa! Độ Ổn Định Nhiệt Lò đang chao đảo ở mức {lua_lo}%; nếu không bít kín lỗ gió độc này bằng vật liệu chịu nhiệt tương thích, lớp men ngọc sẽ bị xỉn xám hoặc rạn nứt toàn bộ trước lúc hừng đông!
+
+* [1 lần] {not da_bit_lo_gio_doc and tui_tro_vo_trau_nep ? Cần: Túi tro trấu nếp hoa vàng ủ sương} Nhào đất sét chịu lửa trộn Túi tro trấu nếp hoa vàng đắp kín khe cửa gió vỡ, ghìm chuẩn ngọn lửa hoàn nguyên! ~ da_bit_lo_gio_doc = true; lua_lo = min(100, lua_lo + 20); am_hieu_gom = min(10, am_hieu_gom + 1) -> cuu_nhiet_bau_lo
+* [1 lần] {not da_bit_lo_gio_doc} Chưa tìm được tro trấu nếp cách nhiệt — nhặt vội gạch xây thường nhét tạm vào khe vỡ chắn gió! ~ da_bit_lo_gio_doc = true; lua_lo = max(0, lua_lo - 25) -> tram_tam_gach_tho
+* Theo bậc gạch lùi xuống Sân lò bầu Cổ Long -> san_lo_bau_gio_ty
+
+== cuu_nhiet_bau_lo
+Đúng theo bí pháp trát lò gia truyền của họ Chu, bạn nhào nhanh vốc bùn cao lanh bên rãnh lò với nửa Túi tro trấu nếp hoa vàng giàu tinh thể si-líc xốp nhẹ, rồi dùng bay gỗ miết chặt viên gạch chịu lửa khít rịt vào cửa gió phụ!
+
+Hỗn hợp tro trấu nếp gặp sức nóng ngàn độ lập tức kết khối thành lớp áo gốm xốp cách nhiệt tuyệt hảo không một vết nứt chân chim. Nhìn qua lỗ thăm lửa bọc kính sẫm, quầng lửa trong Bầu lò thứ tư êm ả gom ngọn trở lại sắc trắng hồng trong vắt như ngọc nung chảy, kéo Độ Ổn Định Nhiệt Lò vọt lên mức an toàn {lua_lo}%!
+
+-> bau_lo_thu_tu
+
+== tram_tam_gach_tho
+Trong cơn sốt ruột chưa tìm được tro trấu nếp chuyên dụng, bạn vớ hai viên gạch chỉ xây tường thường nhét ép vào lỗ hổng cửa gió phụ. Thế nhưng vừa tiếp xúc với chênh lệch nhiệt độ hơn một ngàn độ bên trong vòm lò, viên gạch đất thường liền nổ "đốp" nứt toác làm ba mảnh, khiến gió bấc lạnh vẫn lọt rỉ rả vào buồng nung và làm sụt mất một mảng vữa vòm lò!
+
+Độ Ổn Định Nhiệt Lò tụt mạnh xuống chỉ còn {lua_lo}%! Bạn vội phủ tạm tấm bao tải ướt bên ngoài cầm cự nhưng lòng nóng như lửa đốt vì mẻ men quý đã mấp mé bờ vực biến sắc.
+
+-> {lua_lo <= 0} lo_nut_vo_men
+-> bau_lo_thu_tu
+
+== ngo_gach_van_giang
+HỒI II: NGÕ GẠCH CỔ, HẦM ĐẤT TỔ & ÂM MƯU TRÁO BÌNH
+
+Rời sân lò qua cổng gạch vồ, bạn bước vào con ngõ cổ làng Vân Giang: đường lát gạch nghiêng đẫm sương, hai bên là tường cao ghép từ hàng vạn bao nung sành ám men nâu bóng qua ba thế kỷ. Gió sông Hồng luồn qua khe sành rỗng ngân vi vu như tiếng vọng của bao đời thợ gốm.
+
+Từ ngã tư giếng đá tỏa đi năm ngả: bên trái đỏ lửa ấm là Sân phơi và lán sàng tro bà cụ Mến; đối diện là Xưởng chuốt gốm; dưới rặng đại cổ thụ là Từ đường họ Chu; gần đình làng rực đèn là Khu lễ đài khai lò; còn dốc đá phía Đông dẫn lên Triền đê gió bấc nhìn ra sông Hồng.
+
+Tinh Tường Nghề Gốm: {am_hieu_gom} | Độ Ổn Định Nhiệt Lò: {lua_lo}%.
+
+* Ghé vào Sân phơi gốm và lán sàng tro hỏi thăm bà cụ Mến -> san_phoi_tro_trau
+* Đẩy cửa gỗ kiểm tra Xưởng chuốt gốm và kho phôi mộc -> xuong_chuot_gom
+* Rẽ vào gốc đại cổ thụ viếng Từ đường họ Chu -> tu_duong_ho_chu
+* Đi sang Khu lễ đài thủy đình nơi trưng bày vật phẩm chờ lễ khai lò -> ban_le_khai_lo
+* Leo dốc đá xanh lên Triền đê gió bấc hướng ra bến sông Hồng -> trien_de_gio_bac
+* Quay trở lại Sân lò bầu Cổ Long -> san_lo_bau_gio_ty
+
+== san_phoi_tro_trau
+Giữa khoảng sân gạch rộng xếp hàng dãy phôi chum vại úp ngược như nấm sau mưa, ánh lửa củi bập bùng hắt ra từ chiếc lán tranh góc sân. Bà cụ Mến — lão thợ pha tro men ngoài bảy mươi tuổi nổi tiếng tinh tường nhất làng Vân Giang — vẫn đang khoác áo bông chần ngồi canh chiếc chảo gang ủ tro trấu nếp thơm lừng mùi rơm nếp cái hoa vàng.
+
+Thấy bạn hớt hải bước vào giữa đêm khuya, bà cụ Mến đặt chiếc sàng tre xuống, nheo đôi mắt già lo lắng: "Cậu Quân đấy ư? Sao giờ Tý quá nửa rồi mà bác Sơn trên chòi lò không đánh kẻng chuyển canh lửa cho đám thợ trẻ?"
+
+* [1 lần] Kể nhanh sự biến trên chòi canh để mượn bà cụ Mến chiếc Đèn bão đồng và xin Túi tro trấu nếp hoa vàng ~ +den_bao_gio_dong; +tui_tro_vo_trau_nep -> nhan_do_ba_men
+* Chào bà cụ Mến quay trở ra Ngõ gạch cổ Vân Giang -> ngo_gach_van_giang
+
+== nhan_do_ba_men
+Nghe tin Cụ Đồ Sơn mất tích bí ẩn còn cửa gió lò bầu bị cạy phá, bà cụ Mến biến sắc mặt, lập tức nhấc chiếc Đèn bão đồng chắn gió đã châm đầy dầu hỏa sáng quắc trên cột lán trao cho bạn, rồi xúc đầy một Túi tro trấu nếp hoa vàng ủ sương mịn như nhung buộc chặt miệng túi đặt vào tay bạn:
+
+"Mang ngay túi tro trấu nếp này lên trát kín cửa gió bầu bốn kẻo hỏng mất cốt men Ngọc Huyết tâm huyết cả đời bác cháu cậu! Còn chiếc đèn bão chụp thủy tinh dày này gió cấp sáu ngoài bãi sông cũng không tắt nổi đâu!"
+
+Bà cụ nắm cổ tay áo bạn dặn khẽ thêm một chi tiết quý giá: "Chừng nửa canh giờ trước lúc sương xuống dày, già thấy gã phó quản xưởng Quách Trọng cùng hai kẻ lạ mặc áo tơi đen khiêng một bọc vải dài lầm lũi rẽ tắt sau rãnh cống leo vọt lên mặt đê hướng ra Bến đò cũ đấy, cậu cẩn thận kẻo chúng có hung khí!"
+
+-> san_phoi_tro_trau
+
+== xuong_chuot_gom
+Xưởng chuốt gốm rộng hai gian im lìm trong bóng tối, thoang thoảng mùi đất sét phù sa ngâm ngấu quyện mùi gỗ mít ẩm của hai chục chiếc bàn xoay đạp chân. Những cốt bình mộc chưa tráng men đứng lặng lẽ trên kệ cao như những pho tượng đất đang nín thở nghe ngóng biến cố của làng nghề.
+
+Khi bạn vừa bước qua dãy kệ phôi giữa xưởng, từ phía ngách lò nung thử bằng gạch cũ ở góc trong bỗng dội ra ba tiếng gõ cồm cộp dồn dập vào cánh cửa gỗ bị chèn xà beng sắt từ bên ngoài! Sát vách đối diện ngách lò ấy là chiếc tủ gỗ khóa hờ đựng sổ sách chấm công của gã phó quản xưởng Quách Trọng.
+
+* [1 lần] Rút thanh xà beng chèn cửa ngách lò cũ để giải cứu người bị nhốt bên trong! ~ +chi_khoa_dong_tu_tho; lua_lo = min(100, lua_lo + 5) -> giai_cuu_tho_ca_bach
+* [1 lần] Lục soát hộc tủ gỗ riêng của phó quản xưởng Quách Trọng tìm manh mối nội gián ~ +hoa_don_thuong_hoi; am_hieu_gom = min(10, am_hieu_gom + 1) -> luc_tu_quach_trong
+* Bước ra Ngõ gạch cổ Vân Giang -> ngo_gach_van_giang
+
+== giai_cuu_tho_ca_bach
+Bạn nhấc thanh xà beng sắt mở toang cửa ngách lò thử: anh thợ cả Đinh Văn Bách — học trò trung hậu nhất của bác bạn — đang bị trói quặt tay, miệng nhét giẻ và sau gáy sưng bầm! Vừa được cởi trói, Bách nắm chặt vai bạn nói gấp:
+
+"Anh Quân ơi! Kẻ nội gián là phó quản xưởng Quách Trọng! Chạng vạng nay thầy Sơn nghi có biến nên giao riêng em giữ Chìa khóa đồng hình búp sen mở hầm đất Tổ. Em đi tuần bắt gặp Quách Trọng dẫn người của Thương hội Đông Bảo lẻn cạy cửa gió lò bầu nên bị chúng đánh lén nhốt vào đây!"
+
+Bách trao chiếc chìa khóa đồng cho bạn rồi đứng phắt dậy: "Em khỏe rồi, để em chạy về Sân lò bầu trực canh củi giữ lửa không cho ai phá nữa! Anh mau xuống hầm đất Tổ và ra bến sông cứu thầy Sơn đi!" Nhờ Bách về tiếp sức canh lửa, Độ Ổn Định Nhiệt Lò tăng lên {lua_lo}%!
+
+-> xuong_chuot_gom
+
+== luc_tu_quach_trong
+Bạn giật bung chiếc móc đồng cài hờ trên tủ cá nhân của phó quản xưởng Quách Trọng. Giữa đống phơi đề và giấy cầm cố ruộng vườn thua bạc, dưới đáy ngăn kéo giấu một phong bì giấy nến in chìm con dấu song ngư của Thương hội cổ vật Đông Bảo do đại gia Lê Vĩnh Hào đứng đầu!
+
+Tờ Khế ước ngầm bên trong viết rành rành cam kết của Lê Vĩnh Hào: xóa sạch món nợ sòng bạc năm trăm triệu cùng khoản thưởng hậu hĩnh nếu Quách Trọng cạy cửa gió phá hỏng mẻ gốm thật trong lò Cổ Long đêm nay, đồng thời bắt sống Cụ Đồ Chu Hoài Sơn giam dưới thuyền bầu ngoài bãi sông ép đọc mật khẩu cuốn sổ phối men Ngọc Huyết trước năm giờ sáng!
+
+Độc địa hơn nữa, mặt sau tờ giấy ghi chú rằng Lê Vĩnh Hào đã chuẩn bị sẵn "một đôi độc bình thế mạng" ngay tại Khu lễ đài để sáng mai đánh tráo danh hiệu phục dựng độc quyền đem bán đấu giá ở nước ngoài!
+
+-> xuong_chuot_gom
+
+== tu_duong_ho_chu
+Dưới tán cây đại ba trăm năm tuổi nở hoa trắng muốt trong sương giá, ngôi Từ đường họ Chu năm gian gỗ lim lợp ngói mũi hài trầm mặc tỏa hương trầm bài thanh tịnh. Trên bức hoành phi sơn son khắc bốn chữ vàng "Thổ Hỏa Tinh Hoa" do triều đình ban tặng tổ tiên làng Vân Giang từ ba thế kỷ trước khi lần đầu dâng đôi bình Men Ngọc Huyết tiến cung.
+
+Sát chân tường gạch sau hương án Tổ nghề là tấm Bia đá cổ khắc bài minh văn dạy đạo làm gốm, và ngay dưới nền gạch bát tràng chính giữa là một phiến đá xanh vuông vức chạm ổ khóa đồng hình đài sen bao quanh bởi năm viên gạch nổi khắc chữ Kim — Thủy — Mộc — Hỏa — Thổ.
+
+* [1 lần] Đọc bài minh văn khắc trên tấm Bia đá Tổ nghề để thấu hiểu triết lý phối lửa dòng men Ngọc Huyết ~ am_hieu_gom = min(10, am_hieu_gom + 1) -> doc_bia_da_to_nghe
+* [1 lần] {not da_mo_ham_dat_bach_lanh and chi_khoa_dong_tu_tho and manh_sanh_ngu_hanh ? Cần: Chìa khóa đồng hình búp sen + Mảnh sành khắc Ngũ Hành} Tra chìa khóa đồng búp sen và nhấn năm viên gạch theo đúng trình tự Ngũ Hành mở nắp Hầm đất Bạch Lãnh! ~ da_mo_ham_dat_bach_lanh = true; am_hieu_gom = min(10, am_hieu_gom + 1) -> ham_dat_bach_lanh
+* {da_mo_ham_dat_bach_lanh} Bước xuống bậc đá ngầm dẫn vào Hầm ủ đất sét trắng Bạch Lãnh -> ham_dat_bach_lanh
+* Rời Từ đường họ Chu bước ra Ngõ gạch cổ Vân Giang -> ngo_gach_van_giang
+
+== doc_bia_da_to_nghe
+Bạn phủi nhẹ lớp bụi hương trên mặt tấm bia đá xanh dựng từ niên hiệu Chính Hòa, lặng đọc từng dòng chữ Nho khắc sâu giải nghĩa linh hồn của dòng men huyền thoại làng Vân Giang:
+
+"Men Ngọc Huyết chẳng phải sắc đỏ vẽ bằng son chì hời hợt ngoài da, mà là máu của quặng đồng đỏ ẩn mình dưới năm tầng tro thạch anh tinh khiết. Khi lửa lò chưa đủ độ hoàn nguyên hoặc pha tạp chì kẽm công nghiệp, gặp chua của chanh và sắc dương của khoáng Chu Sa ắt sẽ hóa đen tanh nồng mà tự phơi bày cái giả dối trước trời đất!"
+
+Lời dạy ba trăm năm của tiền nhân khiến trí óc bạn bừng sáng: không chỉ là triết lý nghề gốm, tấm bia cổ vừa chỉ thẳng cho bạn phương pháp hóa học cổ truyền để kiểm chứng bất kỳ món đồ giả mạo men Ngọc Huyết nào!
+
+-> tu_duong_ho_chu
+
+== ham_dat_bach_lanh
+Khi chiếc Chìa khóa đồng hình búp sen xoay nửa vòng và năm viên gạch quanh đài sen được nhấn lún theo đúng chuỗi mật hiệu Kim — Thủy — Mộc — Hỏa — Thổ trên mảnh sành của Cụ Đồ Sơn, cơ cấu đối trọng dưới nền từ đường kêu lên tiếng "rầm" trầm đục rồi phiến đá xanh từ từ trượt mở!
+
+Mười hai bậc đá ong mát lạnh dẫn bạn xuống Hầm ủ đất Bạch Lãnh vòm gạch cuốn cổ kính. Xếp dọc hai bên vách hầm là hai mươi chum sành lớn ủ thứ đất sét trắng tinh khiết khai thác từ mạch ngầm lòng sông Hồng hai chục năm trước, bề mặt đất mịn dẻo lấp lánh vảy mica bạc! Trên sàn hầm gần chum ngoài cùng có vết giày cạy đất bừa bãi của Quách Trọng khi hắn lẻn vào đây lúc chiều, nhưng chiếc ngăn đá khóa chìm sau bức phù điêu Tổ nghề trong cùng vẫn còn nguyên niêm phong!
+
+* [1 lần] Mở ngăn đá bí mật sau phù điêu Tổ nghề lấy Hộp khoáng thạch Chu Sa và thư dặn của Cụ Đồ Sơn ~ +hop_khoang_chu_sa; am_hieu_gom = min(10, am_hieu_gom + 1) -> thu_hop_khoang_chu_sa
+* Leo bậc đá ong trở lên nền Từ đường họ Chu -> tu_duong_ho_chu
+
+== thu_hop_khoang_chu_sa
+Bạn ấn mắt rồng trên phù điêu đất nung cuối hầm, mở hốc đá cất Hộp khoáng thạch Chu Sa nguyên bản đựng bột quặng đỏ mịn kèm lọ cốt chanh muối cô đặc thử men cổ.
+
+Dưới đáy hộp là thư tay Cụ Đồ Sơn để lại ban chiều: "Quân cháu! Bác biết Lê Vĩnh Hào mưu đồ bất chính nên đã khâu cuốn Sổ tay công thức gốc vào vạt áo bông bác đang mặc chứ không để dưới hầm. Đôi độc bình thật trong Bầu lò thứ tư dưới trôn khắc chìm ấn chữ Chu lồng sen; nếu kẻ gian đem bình giả tráng men chì ra lừa Hội đồng, cháu hãy pha bột Chu Sa với cốt chanh chấm lên trôn bình để vạch mặt chúng!"
+
+Bạn cất hộp khoáng Chu Sa vào túi ngực, thầm phục sự cẩn trọng cao tay của bác ruột.
+
+-> ham_dat_bach_lanh
+
+== ban_le_khai_lo
+Khu nhà thủy đình trước sân đình làng Vân Giang đã được chăng đèn kết hoa và treo cờ ngũ sắc trang trọng để đón đoàn chuyên gia Hội đồng Di sản từ nội thành Hà Nội sang dự lễ mở lò lúc sáu giờ sáng. Trên bàn hương án phủ nhung điều chính giữa đặt một chiếc lồng kính lớn che tấm khăn lụa đỏ thêu rồng, bên trong thấp thoáng bóng dáng một đôi độc bình cao ba thước tấc!
+
+Đứng chắp tay đi lại bên thềm thủy đình là gã thương gia Lê Vĩnh Hào — chủ Thương hội Đông Bảo — trong bộ vest dạ sang trọng khoác ngoài áo chùng tơ tằm, miệng liên tục giục đám tay chân dọn sẵn biên bản nghiệm thu dù lò bầu Cổ Long còn chưa tới giờ dỡ gạch.
+
+* [1 lần] {not da_lat_tay_doc_binh_gia and hop_khoang_chu_sa ? Cần: Hộp khoáng thạch Chu Sa nguyên bản} Nhân lúc Lê Vĩnh Hào quay ra cổng nghe điện thoại, vén khăn lụa thử bột khoáng Chu Sa lên viền đế đôi độc bình trong tủ kính! ~ da_lat_tay_doc_binh_gia = true; +vet_han_chi_day_binh; am_hieu_gom = min(10, am_hieu_gom + 1) -> vach_tran_men_chi_gia
+* [1 lần] Tiến lên thềm thủy đình bắt chuyện thăm dò thái độ của thương gia Lê Vĩnh Hào ~ am_hieu_gom = min(10, am_hieu_gom + 1) -> tham_do_le_vinh_hao
+* Rời Khu lễ đài quay trở lại Ngõ gạch cổ Vân Giang -> ngo_gach_van_giang
+
+== vach_tran_men_chi_gia
+Canh lúc Lê Vĩnh Hào ra gốc đa nghe điện thoại mật, bạn lách sau án thư, vén góc lụa đỏ và chấm cốt chanh pha bột khoáng Chu Sa sát viền chân men đáy chiếc độc bình trưng sẵn!
+
+Chỉ ba giây sau, vệt men đỏ bóng loáng lập tức sủi bọt xỉn đen như bồ hóng, bốc mùi tanh lợm của ô-xít chì công nghiệp, đồng thời lớp sáp ong dưới trôn bình chảy ra để lộ vết mài xóa nhãn xưởng gốm thương mại!
+
+Âm mưu của Lê Vĩnh Hào đã phơi bày trần trụi: hắn phá lò Cổ Long và bắt Cụ Đồ Sơn để sáng mai vu cho mẻ nung cổ truyền thất bại, rồi tráo đôi bình men chì giả cổ này lên chiếm đoạt thương hiệu Ngọc Huyết Vân Giang! Bạn phủ lại khăn lụa nguyên vẹn trước khi Hào quay vào.
+
+-> ban_le_khai_lo
+
+== tham_do_le_vinh_hao
+Thấy bạn bước lên thềm thủy đình, Lê Vĩnh Hào vội nở nụ cười giả lả nhưng ánh mắt lấm lét không giấu nổi vẻ bồn chồn khi liếc nhìn đồng hồ đeo tay vàng ròng: "Chà, anh Minh Quân đấy à! Tôi vừa nghe đám thợ xầm xì rằng bác Đồ Sơn tuổi cao sức yếu chắc sợ mẻ lửa cuối thất bại nên đã tự ý bỏ đi lánh mặt khỏi làng đêm nay rồi!"
+
+Gã thương gia vỗ nhẹ vào chiếc tủ kính phủ lụa đỏ, hạ giọng gạ gẫm: "Nếu rạng sáng nay lò Cổ Long mở ra chỉ toàn sành nứt men xám thì mất mặt dòng họ Chu lắm. Chi bằng anh ký giấy xác nhận đôi bình mẫu do thương hội tôi bảo trợ phục chế trong tủ này là thành phẩm chính thức của làng Vân Giang, tôi sẽ chia riêng cho anh ba phần cổ tức xuất khẩu!"
+
+Bạn điềm tĩnh từ chối lời gạ gẫm bẩn thỉu ấy, càng khẳng định chắc chắn Lê Vĩnh Hào chính là kẻ giật dây chiếc thuyền giam giữ bác ruột mình ngoài sông đêm.
+
+-> ban_le_khai_lo
+
+== trien_de_gio_bac
+HỒI III: BẾN ĐÒ SƯƠNG MÙ & CHIẾC THUYỀN BẦU CỒN GIỮA
+
+Leo hết ba mươi bậc đá xanh lên đỉnh Triền đê sông Hồng, từng đợt gió bấc cuối đông thổi thốc vào mặt bạn lạnh buốt như dao cắt. Phía dưới chân đê ngoại thành, cả vùng bãi bồi ngô dâu và mặt sông Hồng mênh mông đang chìm nghỉm dưới biển sương mù trắng đục dày đặc tới mức đứng cách năm bước chân đã hóa thành bóng ảo.
+
+Tiếng sóng nước phù sa vỗ ì oạp vào kè đá hộ đê hòa lẫn tiếng còi tàu kéo sà lan trầm đục vọng về từ tít luồng sông chính. Giữa mặt đê lát gạch và triền cỏ lau dẫn xuống bờ nước có hàng chục lối mòn chằng chịt đan vào bãi lầy; nếu không có nguồn sáng mạnh và dấu vết dẫn đường rõ ràng, người đi đêm rất dễ lạc vào vũng bùn thụt ven sông.
+
+Tinh Tường Nghề Gốm: {am_hieu_gom} | Độ Ổn Định Nhiệt Lò: {lua_lo}%.
+
+* [1 lần] {not da_do_ben_suong_mu and den_bao_gio_dong and dau_bun_dat_set_trang ? Cần: Đèn bão đồng chắn gió + Dấu bùn đất sét Bạch Lãnh} Giơ cao Đèn bão đồng rọi sát mặt cỏ, lần chuẩn xác theo vệt bùn trắng mica lấp lánh dẫn xuống Bến đò sương mù! ~ da_do_ben_suong_mu = true -> ben_do_suong_mu
+* {da_do_ben_suong_mu} Theo lối mòn triền đê đã xác định để xuống Bến đò sương mù -> ben_do_suong_mu
+* [1 lần] {not da_do_ben_suong_mu} Chưa đủ đèn bão hoặc dấu bùn chỉ hướng — liều mình rẽ cỏ lau mò mẫm băng đại xuống bãi bồi tìm bến đò! ~ da_do_ben_suong_mu = true; lua_lo = max(0, lua_lo - 25) -> lac_giua_bai_boi
+* Quay xuống bậc đá trở về Ngõ gạch cổ Vân Giang -> ngo_gach_van_giang
+
+== lac_giua_bai_boi
+Không có ánh đèn bão xuyên sương để nhận diện vệt bùn mica trên cỏ ướt, bạn rẽ đám cỏ may trượt xuống triền bãi bồi mù mịt trắng xóa. Chỉ đi được vài chục thước, đất phù sa mềm nhão dưới chân bỗng sụt lún tới ngang đầu gối giữ chặt hai ống ủng giữa làn nước sông lạnh cóng!
+
+Phải bám vào rễ đám sậy dại vật lộn suốt gần một canh giờ rã rời trong sương giá bạn mới thoát khỏi đầm bùn thụt để lần ra mỏm cát Bến đò cũ! Khoảng thời gian quý báu bị đánh mất giữa đêm khiến lửa Lò bầu Cổ Long phía trong đê không được bạn kịp thời cân chỉnh, làm Độ Ổn Định Nhiệt Lò tụt xuống còn {lua_lo}%!
+
+-> {lua_lo <= 0} lo_nut_vo_men
+-> ben_do_suong_mu
+
+== ben_do_suong_mu
+Bến đò cổ Vân Giang hiện ra tịch mịch dưới gốc cây sung già rủ rễ xuống mép nước phù sa đỏ nặng. Neo sát bến ván chỉ còn độc nhất một chiếc đò nan nhỏ gắn đôi dầm gỗ nhẹ của lão chài trong xóm, bên cạnh bãi cát ướt in hằn vệt sống thuyền lớn vừa cày sâu rồi đẩy ngược ra dòng nước tối.
+
+Nhìn chếch ra mặt sông mịt mùng sương trắng phía trước chừng bảy mươi sải nước là bóng đen sẫm của Bãi lau Cồn Giữa — dải cồn cát hoang rậm rạp lau sậy nằm chắn giữa lạch trong và dòng sông Hồng cuồn cuộn. Dọc theo lạch nước dẫn ra cồn cát có một hàng cọc tiêu bằng tre cắm nhô lên khỏi mặt sóng lăn tăn.
+
+* [1 lần] Rọi đèn quan sát kỹ vệt sơn lạ mới quét trên hàng cọc tiêu tre và vết cày mũi thuyền trên cát ~ +tin_hieu_khoi_ben_do; am_hieu_gom = min(10, am_hieu_gom + 1) -> giai_ma_coc_tieu
+* Tháo dây neo chiếc đò nan nhỏ, khua nhẹ mái dầm rẽ sương tiến ra Bãi lau Cồn Giữa! -> bai_lau_con_giua
+* Leo ngược triền dốc trở lên Triền đê gió bấc -> trien_de_gio_bac
+
+== giai_ma_coc_tieu
+Soi kỹ thân cây cọc tiêu tre đầu bến, bạn phát hiện ba vạch vôi trắng còn ướt nhẹp vừa được quét ngang thân tre hướng về phía lạch nước bên tả ngạn Cồn Giữa! Đó là ám hiệu đi đêm quen thuộc của dân buôn đường thủy sông Hồng dùng đánh dấu luồng lạch sâu không vướng cồn cát ngầm để tàu thuyền tải trọng lớn rút êm ra sông cái trước lúc trời sáng.
+
+Chiếu theo góc thẳng của ba cọc vôi trắng xuyên qua màn sương, tai bạn lập tức bắt được tiếng lạch cạch rất khẽ của dây xích mỏ neo cọ vào mạn gỗ từ phía sau vạt lau trắng rậm nhất của Cồn Giữa — chiếc thuyền bầu hai đáy giam giữ Cụ Đồ Sơn đang nằm phục ngay tại tử huyệt khuất gió ấy!
+
+-> ben_do_suong_mu
+
+== bai_lau_con_giua
+Bạn khom thấp người trên mũi chiếc đò nan, khua mái dầm êm như lá rụng lách sâu vào rừng lau sậy cao quá đầu người của Bãi lau Cồn Giữa. Hiện ra cách mũi đò chưa đầy năm sải nước trong hốc lạch kín gió là một chiếc thuyền bầu gỗ lim lớn phủ bạt đen trùi trũi, không thắp một ngọn đèn hiệu nào!
+
+Trên sạp mũi thuyền bầu, gã phản bội Quách Trọng cùng hai tên tay chân vạm vỡ của Thương hội Đông Bảo đang cầm gậy gỗ đi lại canh chừng; trong khi dưới khoang đáy đóng kín ván sau lái thuyền vọng ra tiếng ho khan nhưng đanh thép của Cụ Đồ Chu Hoài Sơn: "Dù chúng mày có dìm lão già này xuống lòng sông Hồng thì bí quyết Men Ngọc Huyết của tổ tiên Vân Giang cũng quyết không bao giờ hầu hạ lũ buôn lậu phản nghề!"
+
+* [1 lần] {not da_cat_day_khoang_thuyen and dao_khac_tre_gia and tin_hieu_khoi_ben_do ? Cần: Dao gọt phôi cật tre + Ám hiệu cọc tiêu Bến Đò} Mượn luồng nước theo cọc tiêu lách ra sau lái thuyền, dùng dao cật tre cắt dây chằng bánh lái làm thuyền xoay nghiêng rồi cạy cửa khoang đáy cứu Cụ Đồ Sơn! ~ da_cat_day_khoang_thuyen = true; +so_tay_men_ngoc_huyet; am_hieu_gom = min(10, am_hieu_gom + 1) -> dot_nhap_khoang_thuyen
+* {da_cat_day_khoang_thuyen} Đã đón Cụ Đồ Sơn cùng cuốn Sổ tay bí truyền xuống đò nan — dốc sức chèo vượt sông quay về Lò bầu Cổ Long! -> vuot_song_ve_lo
+* Không có dao cật tre hoặc chưa nắm rõ luồng lạch êm — đánh liều lao đò nan thẳng vào mạn mũi thuyền bầu xông lên mở khoang cứu bác ruột! -> xung_dot_tren_mui_thuyen
+* Tạm lùi đò nan rút êm về Bến đò sương mù tìm thêm phương án -> ben_do_suong_mu
+
+== dot_nhap_khoang_thuyen
+Nương theo luồng nước sâu sát cọc tiêu vôi trắng không chạm một cọng lau, đò nan của bạn áp sát lái thuyền bầu êm như bóng nước! Bạn rút thanh Dao gọt phôi cật tre cứa đứt phăng dây gai chằng cứng cần bánh lái gỗ!
+
+Mất dây ghìm lái giữa xoáy ngầm Cồn Giữa, mũi thuyền bầu quăng ngang cạ rột vào cồn cát khiến cả ba gã canh gác hốt hoảng chạy dồn hết lên mũi thuyền chống sào! Chớp ba mươi giây trống trải ấy, bạn dùng dao tre bẩy chốt cửa thông gió khoang sau, đỡ Cụ Đồ Chu Hoài Sơn thoát êm sang đò nan!
+
+Giữa màn sương che khuất mắt giặc, Cụ Đồ Sơn xúc động rút từ lớp áo bông cuốn Sổ tay bí truyền Men Ngọc Huyết trao tận tay bạn trước khi hai bác cháu đẩy đò lẩn vào vạt lau trắng!
+
+-> bai_lau_con_giua
+
+== vuot_song_ve_lo
+Mái dầm trong tay bạn rẽ sóng sông Hồng thoăn thoắt đưa chiếc đò nan chở Cụ Đồ Sơn thoát khỏi Cồn Giữa, cập thẳng vào Bến đò cổ Vân Giang khi chân trời phía Đông bắt đầu ửng lên một vệt hồng phớt màu hoa đào trong sương sớm.
+
+Từ trên triền đê nhìn xuống mái ngói cổ kính của làng nghề, cột khói mảnh mai bay lên từ đỉnh ống khói Lò bầu Cổ Long đã chuyển sang sắc xanh trong vắt không một gợn muội than — dấu hiệu ngàn năm có một báo tin mẻ nung đã chín tới độ kết tinh và giờ phút mở lò rạng đông đang chờ hai bác cháu bạn trở về định đoạt!
+
+-> ngo_gach_van_giang
+
+== gio_khai_lo_rang_dong
+HỒI IV: RẠNG ĐÔNG MỞ LÒ CỔ LONG & SÁU NGẢ ĐỊNH MỆNH
+
+Năm giờ bốn mươi lăm phút sáng, sương mù sông Hồng tan dần dưới ánh nắng đầu ngày nhuộm vàng rực năm vòm gạch cổ kính của Lò bầu Cổ Long. Tiếng trống chiêng khai lò từ sân đình vọng sang rộn rã; các bậc cao niên làng gốm Vân Giang, đoàn chuyên gia Hội đồng Di sản từ Hà Nội cùng đội dân phòng xã và gã thương gia Lê Vĩnh Hào đều đã kéo cả về tụ hội trước Cửa lò chính!
+
+Trước giờ phút bước lên thềm gạch chủ trì nghi thức dỡ cửa lò đối chất trước bàn dân thiên hạ, bạn điểm lại toàn bộ cục diện đêm trắng vừa qua:
+- Tinh Tường Nghề Gốm: {am_hieu_gom} | Độ Ổn Định Nhiệt Lò: {lua_lo}%
+- Cụ Đồ Sơn & Sổ tay Men Ngọc Huyết: {so_tay_men_ngoc_huyet: ĐÃ GIẢI CỨU BÌNH AN|CÒN MẮC KẸT NGOÀI BÃI SÔNG}
+- Khế ước ngầm Thương hội Đông Bảo: {hoa_don_thuong_hoi: ĐÃ NẮM TRONG TAY|CHƯA THU THẬP}
+- Chân tướng đôi bình giả của Lê Vĩnh Hào: {da_lat_tay_doc_binh_gia: ĐÃ XÁC ĐỊNH MEN CHÌ GIẢ|CHƯA KIỂM ĐỊNH}
+
+* Bước thẳng ra Cửa lò chính chủ trì lễ Khai lò Rạng đông và đối chất trực diện với Lê Vĩnh Hào! -> doi_chat_truoc_cua_lo
+* Khoan gõ chiêng mở lò — quay lại Sân lò bầu Cổ Long rà soát nốt những việc còn dang dở -> san_lo_bau_gio_ty
+* Lo ngại thế lực Thương hội Đông Bảo quá mạnh khi chưa chuẩn bị kịp — xin công an xã lập tức đình chỉ lễ mở lò, phong tỏa toàn vùng chờ ca-nô cứu hộ -> bao_cong_an_dung_le
+
+== doi_chat_truoc_cua_lo
+Giữa vòng vây trang nghiêm của hàng trăm người dân làng Vân Giang và Hội đồng thẩm định, thương gia Lê Vĩnh Hào sải bước ra giữa sân lò với vẻ đắc thắng, lớn tiếng tuyên bố rằng Cụ Đồ Chu Hoài Sơn vì biết mẻ nung cổ truyền thất bại nên đã bỏ đi trong đêm, đồng thời sai tay chân khiêng chiếc tủ kính đựng "đôi độc bình dự phòng" của Thương hội Đông Bảo đặt ngay trước cửa lò đòi ký biên bản công nhận bản quyền thuộc về hắn!
+
+Mọi ánh mắt khắp sân Lò bầu Cổ Long đổ dồn về phía bạn bên bức vách gạch niêm phong cửa lò vẫn còn tỏa hơi ấm rực rỡ của đêm lửa Chạp:
+
+* {lua_lo < 50} Độ ổn định nhiệt lò đêm qua sụt quá sâu dưới ngưỡng kết tinh khiến mẻ men cổ không qua khỏi cơn gió độc... -> lo_nut_vo_men
+* {lua_lo >= 50 and so_tay_men_ngoc_huyet and hoa_don_thuong_hoi and da_lat_tay_doc_binh_gia and da_bit_lo_gio_doc and am_hieu_gom >= 7 ? Cần: Sổ tay Men Ngọc Huyết + Khế ước Đông Bảo + Đã vạch mặt bình giả + Đã cứu nhiệt lò + Tinh Tường >= 7} Mời Cụ Đồ Sơn bước ra cùng Sổ tay bí truyền, dùng khoáng Chu Sa lật tẩy đôi bình men chì giả mạo cùng khế ước bắt cóc của Lê Vĩnh Hào rồi khai mở kiệt tác Ngọc Huyết chân chính! -> khai_lo_rang_dong
+* {lua_lo >= 50 and da_cat_day_khoang_thuyen} Đã cứu Cụ Đồ Sơn trở về bình an và giữ vững nhiệt lò — cùng bác ruột đập gạch khai mở đôi độc bình thật đập tan lời bịa đặt của Lê Vĩnh Hào! -> ket_giu_tron_lua_nghe
+* {lua_lo >= 50 and not da_cat_day_khoang_thuyen} Giờ mở lò đã điểm khi Cụ Đồ Sơn vẫn bị giữ ngoài sông — tự tay mở lò lấy đôi độc bình thật chặn đứng âm mưu tráo bình của Lê Vĩnh Hào rồi dẫn dân phòng lao ra Cồn Giữa cứu người! -> ket_cuu_nguoi_muon_mang
+
+== khai_lo_rang_dong
+"Ai bảo với ông rằng lão già họ Chu này bỏ lò chạy trốn?" Giọng sang sảng của Cụ Đồ Chu Hoài Sơn vang lên từ cổng gạch khi bác bạn khoác áo chàm ung dung bước ra sân lò cùng thợ cả Bách, khiến Lê Vĩnh Hào tái mét lùi bật như gặp sét đánh!
+
+Trước Hội đồng Di sản, bạn trình ra Khế ước ngầm đóng dấu Thương hội Đông Bảo thuê Quách Trọng phá lò bắt cóc, rồi nhỏ cốt chanh pha khoáng Chu Sa lên đáy bình của Hào: lớp men nhái lập tức sủi bọt xỉn đen tanh mùi chì độc trước tiếng phẫn nộ của cả làng nghề! Giữa lúc Lê Vĩnh Hào và bọn Quách Trọng vừa mò lên đê bị công an xã khóa tay tại trận, bạn cùng Cụ Đồ Sơn gõ búa khai mở vách gạch Bầu lò thứ tư!
+
+Khi bao nung sành nhấc mở dưới nắng sớm sông Hồng, tất cả đều nín thở lặng đi: đôi độc bình Men Ngọc Huyết bước ra từ lửa nhãn chuẩn xác ({lua_lo}% nhiệt), lớp men ngọc bích trong vắt ẩn từng dải mây huyết hồng sống động tựa mạch máu rồng thiêng thức giấc sau ba trăm năm!
+
+-> ket_men_ngoc_huyet_ngan_nam
+
+== bao_cong_an_dung_le
+Đánh giá việc một mình đối phó với cả đường dây buôn lậu trên sông lẫn âm mưu tại lễ đài trong đêm tối quá đỗi mạo hiểm, bạn quyết định chạy thẳng lên trụ sở ủy ban xã báo động khẩn cấp, yêu cầu đình chỉ hoàn toàn buổi lễ khai lò rạng đông và lập chốt phong tỏa toàn bộ đoạn sông Vân Giang.
+
+Tiếng còi báo động và ánh đèn pha tuần tra vang động khắp mặt đê suốt từ rạng sáng cho tới trưa hôm sau.
+
+-> ket_phong_toa_ben_song
+
+== lo_nut_vo_men
+Khi những viên gạch niêm phong cửa Bầu lò thứ tư được tháo dỡ trong buổi sáng lạnh lẽo, một tiếng thở dài đau xót buông xuống khắp sân Lò bầu Cổ Long. Vì luồng gió bấc lạnh đêm qua lùa qua khe cửa gió bị phá và lượng nhiệt thất thoát quá lớn khiến Độ Ổn Định Nhiệt Lò tụt xuống dưới ngưỡng kết tinh ({lua_lo}%), toàn bộ lớp men trên đôi độc bình đã bị sốc nhiệt rạn vỡ thành màu xám xỉn đục ngầu!
+
+Dẫu lực lượng chức năng sau đó đã kịp thời lần ra bến sông đưa Cụ Đồ Sơn trở về làng an toàn và ngăn chặn gã thương gia Lê Vĩnh Hào thừa nước đục thả câu, tâm huyết ba năm nhào đất luyện tro của cả dòng họ Chu đành tan thành mảnh sành vụn, để lại bài học đắt giá về ngọn lửa nghề không cho phép một khắc lơ là.
+
+@ending: ket_vet_ran_trong_lua | Vết Rạn Đáng Tiếc Trong Đêm Gió Bấc (Kết thúc Thất bại)
+
+== ket_phong_toa_ben_song
+Thấy công an xã và dân phòng giăng đèn vây chặt cả bến đò lẫn các ngả đê từ trước lúc trời sáng, nhóm Quách Trọng trên chiếc thuyền bầu ngoài Cồn Giữa hoảng sợ vội thả Cụ Đồ Chu Hoài Sơn lên bãi cát rồi nổ máy thuyền xuôi dòng trốn biệt, còn Lê Vĩnh Hào cũng cáo ốm rút êm khỏi buổi lễ.
+
+Người nghệ nhân già được đón về làng bình an vô sự cùng cuốn sổ tay trong áo là niềm may mắn lớn nhất; song vì khu vực lò bầu bị phong tỏa nghiêm ngặt không ai kịp điều tiết quy trình hạ hỏa từ từ suốt buổi sáng, mẻ gốm Ngọc Huyết trong lò bị ngộp khói nguội gấp nên không đạt được sắc huyết hồng như ý. Hai bác cháu bạn đành mỉm cười động viên nhau gom củi ủ đất, hẹn mùa lửa tháng Chạp năm sau sẽ làm lại từ đầu.
+
+@ending: ket_hen_mua_lua_nam_sau | Hẹn Lại Mùa Lửa Chạp Năm Sau (Kết thúc Cầm cự)
+
+== xung_dot_tren_mui_thuyen
+Không có dao tre cắt dây lái đánh lạc hướng hay luồng tiếp cận bí mật từ sau lái, bạn nghiến răng khua mạnh mái dầm lao thẳng chiếc đò nan đâm sầm vào mạn mũi thuyền bầu rồi tung người nhảy lên sạp gỗ giữa tiếng hô hoán kinh hoàng của nhóm Quách Trọng!
+
+Giữa màn sương đặc trên sông Hồng, bạn dũng cảm tả xung hữu đột giằng được cây sào tre quật ngã tên canh khoang và đạp tung chốt sập kéo Cụ Đồ Sơn thoát lên bãi cạn Cồn Giữa khi tiếng kẻng dân phòng trên đê vừa kịp vọng xuống làm đám bắt cóc nhảy sông tẩu thoát! Tuy cứu sống được bác ruột cùng cuốn sổ cổ ngoạn mục, bả vai trái của bạn bị mái chèo quật trật khớp phải đưa thẳng lên trạm xá huyện bó bột, đành nghe tin vui mẻ lò mở cửa qua lời kể tự hào của anh thợ cả Bách vào chiều hôm sau.
+
+@ending: ket_song_gio_con_giua | Cuộc Giằng Co Giữa Sương Mù Cồn Giữa (Kết thúc Kịch tính)
+
+== ket_cuu_nguoi_muon_mang
+Đứng trước âm mưu cướp công trắng trợn của Lê Vĩnh Hào khi Cụ Đồ Sơn vẫn chưa trở về, bạn kiên quyết tự tay dỡ gạch khai mở Bầu lò thứ tư nhờ ngọn lửa đêm qua vẫn giữ vững độ chín ({lua_lo}%)! Ánh sáng kỳ diệu của đôi độc bình Men Ngọc Huyết thật có ấn chữ Chu chìm dưới đáy lập tức khiến đôi bình giả mạo của Thương hội Đông Bảo không còn chỗ chen chân trước Hội đồng Di sản!
+
+Ngay sau khi giữ trọn danh dự làng nghề tại cửa lò, bạn lập tức dẫn đội ca-nô dân phòng xã phóng thẳng ra Bãi lau Cồn Giữa vây bắt thuyền bầu, giải cứu Cụ Đồ Sơn bình an vô sự! Chỉ tiếc rằng trong cơn hoảng loạn trước lúc bị bắt, tên Quách Trọng đã giật cuốn Sổ tay công thức gốc ném chìm xuống dòng nước xiết sông Hồng — buộc hai bác cháu phải mất thêm nhiều năm ghi chép phục hồi lại từng con số từ trí nhớ của người nghệ nhân già.
+
+@ending: ket_cong_thuc_troi_theo_song | Đôi Độc Bình Còn, Sổ Cổ Trôi Sông (Kết thúc Đánh đổi)
+
+== ket_giu_tron_lua_nghe
+Sự xuất hiện bất ngờ của Cụ Đồ Chu Hoài Sơn khỏe mạnh ngay trước cửa Lò bầu Cổ Long cùng đôi độc bình Men Ngọc Huyết rực rỡ bước ra từ ngọn lửa hoàn nguyên chuẩn mực đã đập tan hoàn toàn mưu đồ đánh tráo danh hiệu của Thương hội Đông Bảo! Trước kiệt tác men cổ tỏa sắc ngọc ẩn mây hồng không thể chối cãi, cả Hội đồng Di sản lẫn bà con làng Vân Giang đều vỡ òa trong niềm kiêu hãnh.
+
+Dẫu gã thương gia cáo già Lê Vĩnh Hào kịp khéo léo phủi tay đổ mọi tội lỗi phá hoại đêm qua cho tên phó quản xưởng Quách Trọng đang bỏ trốn vì bạn chưa gom đủ trọn bộ chứng cứ khép tội hắn tại trận, Thương hội Đông Bảo vẫn bị trục xuất vĩnh viễn khỏi làng nghề, trả lại sự thanh bình ấm áp cho những mùa lửa đỏ bên bờ sông Hồng.
+
+@ending: ket_lua_am_lang_van_giang | Giữ Trọn Lửa Hồng Làng Vân Giang (Phá án Thành công)
+
+== ket_men_ngoc_huyet_ngan_nam
+Chuyên án phá hoại di sản tại làng gốm Vân Giang khép lại viên mãn khi đường dây buôn lậu của Lê Vĩnh Hào và Quách Trọng bị khởi tố nhờ những bằng chứng thép bạn thu thập suốt đêm trắng. Đôi độc bình Men Ngọc Huyết từ Lò bầu Cổ Long được Hội đồng Di sản vinh danh Quốc bảo thủ công truyền thống, mở ra thời kỳ hồi sinh rực rỡ cho gốm cổ ven sông Hồng.
+
+Chiều ba mươi Tết, đứng bên Cụ Đồ Sơn trên triền đê nhìn nắng xuân trải vàng sông nước với Tinh Tường Nghề Gốm đỉnh cao ({am_hieu_gom}/10), bạn nâng niu cuốn Sổ tay bí truyền bác ruột trao lại — nghe trong gió sông Hồng ngân vang nhịp thở bất diệt của đất mẹ, lửa nhãn và hồn Việt ngàn năm.
+
+@ending: ket_men_ngoc_huyet_ngan_nam | Sắc Men Ngọc Huyết Rạng Ngời Sông Hồng (Kết thúc Đích thực)

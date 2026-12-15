@@ -1,0 +1,265 @@
+title: Bóng Rối Trên Mặt Hồ Sương
+version: 0.1.0
+genre: Trinh thám dân gian - Làng cổ Bắc Bộ
+author: meobeoiii
+disclaimer: Truyện lấy cảm hứng không gian làng cổ đá ong xứ Đoài ngoại thành Hà Nội, nhưng làng Vân Đầm, thủy đình, phường rối nước và mọi nhân vật trong truyện hoàn toàn là hư cấu 100%.
+about: Đêm rằm thu mở hội múa rối nước trên mặt hồ sương tại làng cổ đá ong Vân Đầm xứ Đoài, ngay khoảnh khắc con rối gỗ sung trăm tuổi Thủy Tướng Quân trồi lên giữa khói pháo, buồng điều khiển sau mành trúc bỗng lặng ngắt. Lão nghệ nhân trưởng phường rối gục ngã vì độc châm gắn trên tay sào điều khiển, còn ống đồng chạm rồng cất giấu cổ thư trong lòng con rối đã biến mất.
+start: bo_ho_thuy_dinh
+stat: minh_man | Độ minh mẫn | 85
+stat: long_dan | Lòng tin dân làng | 65
+item: sao_tre_roi | Đoạn sào tre gắn lẫy | Đoạn tay sào điều khiển con rối Thủy Tướng Quân có đầu kim đồng tẩm nhựa độc.
+item: chia_khoa_thuy_dinh | Chìa khóa đồng gác chuông | Chiếc chìa khóa cổ mở cửa phòng chứa rương rối trên lầu thủy đình.
+item: den_bao_co | Đèn bão đồng nhỏ | Chiếc đèn bão soi rõ mặt nước đục và gầm sàn gỗ lim dưới thủy đình.
+item: bua_duc_go | Bộ đục chạm gỗ sung | Bộ ba mũi đục thép sắc bén của xưởng mộc ông Ba Mộc.
+item: ong_dong_co_thu | Ống đồng chạm rồng | Chiếc ống đồng cổ chứa bản vẽ hệ thống giếng ngầm và gia phả phường rối.
+item: con_roi_chu_teu | Con rối Chú Tễu nhỏ | Con rối gỗ cổ giấu khóa chốt bí mật trong búi tóc chỏm.
+clue: vet_nhua_o_o | Nhựa cây lạ đầu tay sào | Chất nhựa trắng ngà mùi hạnh nhân đắng bám trên đốt sào tre số ba.
+clue: giay_vay_tien | Giấy biên nhận cầm cố đất | Tờ văn tự thế chấp xưởng gỗ của anh Cả Lân với lái buôn cổ vật.
+clue: dau_chan_bun_set | Vết bùn sét xanh dưới cầu gỗ | Loại bùn sét trắng xanh chỉ có ở giếng đá cổ phía sau miếu Bản Thổ.
+clue: ban_ve_day_roi | Sơ đồ mắc dây kéo ngầm | Bản phác thảo bằng mực nho cách điều khiển con rối từ bờ bên kia hồ.
+clue: loi_khai_nhac_cong | Lời khai của người đánh trống cái | Nhân chứng thấy một bóng áo nâu lội nước ngang bụi lau giữa lúc đốt pháo hoa.
+clue: di_chuc_truong_phuong | Tờ di chúc truyền nghề | Tờ giấy dó cất trong hòm áo mão xác nhận truyền nhân thực sự của phường rối.
+
+== bo_ho_thuy_dinh
+Trăng rằm tháng Tám tỏa ánh sáng bạc lạnh lẽo xuống mặt hồ sương phẳng lặng giữa làng cổ đá ong Vân Đầm, xứ Đoài ngoại thành Hà Nội. Phía giữa hồ, ngôi thủy đình mái ngói mũi hài cong vút rực sáng ánh nến và đèn lồng kéo quân, in bóng lung linh xuống làn nước xanh thẫm. Hàng trăm người dân trong làng đang đứng chật kín quanh bờ kè đá ong chờ đợi tiết mục kết hội: màn biểu diễn con rối gỗ sung trăm tuổi mang tên Thủy Tướng Quân.
+
+Bạn — một cán bộ bảo tồn văn hóa dân gian về làng ghi chép tư liệu hội mùa — đứng ngay hàng đầu bên cầu gỗ nối ra thủy đình. Tiếng trống cái nổi lên dồn dập hòa cùng tiếng tù và ốc biển, khói pháo hoa ngũ sắc cuộn tròn trên mặt hồ. Giữa làn khói trắng xóa, tượng Thủy Tướng Quân sơn son thếp vàng từ từ trồi lên khỏi mặt nước, oai vệ vung thanh gươm gỗ.
+
+Thế nhưng ngay khoảnh khắc cả bờ hồ vừa vỗ tay reo hò, con rối khổng lồ đột ngột nghiêng hẳn sang một bên rồi đổ sập xuống mặt nước đánh ùm! Phía sau tấm mành trúc buồng trò bỗng vang lên tiếng kêu thất thanh của anh học trò giữ dây: "Cứu với! Cụ Trưởng phường ngã gục xuống nước rồi!"
+
+* Chạy dọc cầu gỗ lao ngay vào trong buồng trò thủy đình -> buong_tro_thuy_dinh
+* [1 lần] Quan sát nhanh đám đông quanh bờ hồ trước khi chạy ra cầu gỗ ~ minh_man = min(100, minh_man + 5) -> quan_sat_bo_ho
+* Sang bên rìa sân khấu hỏi chuyện ông lão đánh trống cái ngồi sát mép nước -> hoi_nhac_cong
+
+== quan_sat_bo_ho
+Bạn đứng nép lại hai giây trên bậc đá ong đầu cầu gỗ, đưa mắt quét qua hàng rào người đang nhốn nháo xô đẩy về phía thủy đình. Ở góc tối cạnh bụi lau sậy phía Đông mặt hồ — nơi hoàn toàn tách biệt với lối cầu gỗ chính — một bóng người mặc áo nâu sồng ướt sũng từ ngực trở xuống đang khom lưng lội vội lên bờ rồi lẩn mất vào con ngõ tường đá ong!
+
+Đáng chú ý hơn, người đó kẹp chặt dưới nách một vật hình ống dài lấp lánh ánh đồng dưới trăng rằm. Có ai đó đã chờ sẵn ngay trong làn nước lạnh lúc pháo hoa nổ rộ để tiếp nhận món đồ từ thủy đình!
+
+* Chạy ngay qua cầu gỗ vào buồng trò kiểm tra tình trạng cụ Trưởng phường -> buong_tro_thuy_dinh
+* Sang gặp người đánh trống cái ở rạp nhạc bên hông bờ hồ -> hoi_nhac_cong
+
+== hoi_nhac_cong
+Bên sạp gỗ rạp nhạc bát âm sát mép nước, ông lão đánh trống cái vẫn chưa hết bàng hoàng, đôi tay gầy guộc vẫn nắm chặt cặp dùi trống gỗ mít. Khi bạn hỏi về những phút trước lúc con rối Thủy Tướng Quân đổ sập, ông lão run giọng kể ngay:
+
+"Lúc tiếng pháo hỏa mù vừa bùng lên át hết tiếng chiêng trống, tôi ngồi ngay mạn phải thấy rõ một bóng người mặc áo tơi nâu đứng nấp sau cụm lau giữa hồ kéo căng một sợi dây gai mảnh nối thẳng vào dưới sàn gỗ thủy đình. Chỉ mấy giây sau thì buồng trò loạn lên!"
+
+Ông lão chỉ tay về phía xưởng đục gỗ sung nằm khuất sau gốc đa đầu làng: "Cả làng này chỉ có người trong phường mới biết chỗ đặt ròng rọc ngầm dưới đáy hồ thôi."
+
+~ {not loi_khai_nhac_cong} +loi_khai_nhac_cong
+
+* Chạy theo cầu gỗ vào buồng trò thủy đình -> buong_tro_thuy_dinh
+* Men theo bờ ngõ đá ong đi tới xưởng mộc của ông Ba Mộc -> xuong_moc_lang_co
+
+== buong_tro_thuy_dinh
+Không gian sau tấm mành trúc bên trong thủy đình nồng nặc mùi thuốc pháo, mồ hôi và nước ao bùn. Cụ Trưởng phường râu tóc bạc phơ đã được các thanh niên trong phường dìu lên sàn gỗ khô, hơi thở yếu ớt và bàn tay phải sưng tấy tím bầm quanh một vết chích nhỏ ở đầu ngón trỏ!
+
+Thầy lang của làng vội vã đắp lá giải độc lên tay cụ rồi ngẩng mặt nhìn cả nhóm với vẻ kinh hãi: "Không phải trượt ngã! Có kẻ tẩm nhựa độc vào đầu tay sào điều khiển! May mà vết chích nông, giữ ấm tĩnh dưỡng qua đêm mới thoát nguy."
+
+Cậu học trò trẻ tên Tí ôm con rối Thủy Tướng Quân ướt sũng vừa kéo lên khỏi mặt nước, hoảng hốt reo lên: "Trống rỗng rồi! Cái ống đồng chạm rồng cụ Trưởng giấu trong bụng con rối đã bị ai tháo chốt rút mất từ khi nào!"
+
+* Kiểm tra ngay đoạn tay sào điều khiển rơi vướng trên sàn nước -> kiem_tra_tay_sao
+* Soi đèn quan sát gầm sàn gỗ thủy đình và hệ thống dây kéo ngầm -> gam_san_thuy_dinh
+* Trò chuyện thẩm vấn những người có mặt trong buồng trò đêm nay -> tham_van_phuong_roi
+
+== kiem_tra_tay_sao
+Bạn cúi xuống nhặt đoạn sào tre dài ba mét nối liền trục xoay con rối Thủy Tướng Quân. Quấn quanh đốt tre thứ ba — đúng chỗ người điều khiển phải tì tay vặn chốt mở màn — là một đầu kim đồng mảnh như sợi tóc nối vào ống cao su nhỏ ép sát thân tre, đầu kim còn đọng giọt nhựa trắng ngà tỏa mùi hạnh nhân đắng gắt!
+
+"Tay sào này vốn cất trong hòm khóa ở xưởng mộc suốt cả tuần qua," cậu Tí run rẩy nói, chỉ vào nét chạm hình lá liễu dưới gốc tre. "Chiều nay anh Cả Lân tự tay mang ra lắp ráp sớm trước khi cụ Trưởng tới."
+
+~ {not sao_tre_roi} +sao_tre_roi; {not vet_nhua_o_o} +vet_nhua_o_o
+
+* Cúi xuống kiểm tra phần gầm sàn gỗ lim ngập nửa trong nước hồ -> gam_san_thuy_dinh
+* Quay sang hỏi chuyện những thành viên phường rối đang đứng quanh buồng trò -> tham_van_phuong_roi
+* Rời thủy đình đi thẳng tới xưởng mộc kiểm tra hòm đồ nghề -> xuong_moc_lang_co
+
+== gam_san_thuy_dinh
+Bạn xin cây đèn dầu nhỏ, vén tấm ván sàn gỗ lim bước xuống bậc thang ngập tới đầu gối bên dưới thủy đình. Dưới gầm sàn tối om nồng mùi rong rêu, hàng chục sợi dây tời bằng cước bện chạy ngang dọc trên các ròng rọc gỗ ngâm nước.
+
+Ở góc trụ đá ong khuất sau màn nước, một cây đèn bão đồng nhỏ vẫn còn ấm vỏ sắt bị kẹt giữa hai thanh giằng gỗ, bên cạnh là một chiếc chìa khóa đồng khắc chữ "Thượng" buộc dải lụa vàng vừa tuột rơi khỏi túi áo ai đó. Kéo nhẹ thanh giằng lên, bạn còn phát hiện một sợi dây gai lạ mới mắc nối thêm kéo dài thẳng hướng về bụi lau phía Đông bờ hồ!
+
+~ {not den_bao_co} +den_bao_co; {not chia_khoa_thuy_dinh} +chia_khoa_thuy_dinh
+
+* Leo ngược lên sàn gỗ để phỏng vấn các thành viên phường rối -> tham_van_phuong_roi
+* {chia_khoa_thuy_dinh ? Cần vật phẩm: Chìa khóa đồng gác chuông} Lên thẳng lầu hai thủy đình kiểm tra phòng chứa rương rối cổ -> lau_thuy_dinh
+* Lên bờ men theo ngõ đá ong ra kiểm tra bụi lau phía Đông hồ -> bui_lau_dong_ho
+
+== tham_van_phuong_roi
+Trong buồng trò chật hẹp lúc này chỉ còn ba người thân cận nhất của cụ Trưởng phường: anh Cả Lân — con trưởng phường mặt mày cau có nhưng bồn chồn liếc nhìn ra cửa mành; ông Ba Mộc — thợ cả tạc rối có đôi bàn tay đầy vết sẹo đục gỗ; và cô Mây — người giữ hòm áo mão và phụ trách trống chầu.
+
+"Làng xóm giữ lấy hiện trường! Không cho người ngoài đụng vào hòm đồ nghề của cha tôi!" — anh Cả Lân gằn giọng, cố ý đứng chắn trước chiếc cầu thang nhỏ dẫn lên lầu gác thủy đình.
+
+Ông Ba Mộc trầm giọng đáp trả đầy ẩn ý: "Lân à, chính anh là người giữ chìa khóa xưởng mộc từ chiều hôm qua. Còn ống đồng trong bụng Thủy Tướng Quân là báu vật ghi mạch nước cổ của làng Vân Đầm, đâu phải tài sản riêng nhà anh mà anh đòi giữ?"
+
+* [1 lần] Hỏi khéo cô Mây giữ hòm áo mão về chuyện nội bộ phường rối ~ long_dan = min(100, long_dan + 5) -> hoi_co_may
+* Hỏi thẳng anh Cả Lân về lý do anh vội vã đóng cầu thang lên lầu gác -> hoi_ca_lan
+* {chia_khoa_thuy_dinh ? Cần vật phẩm: Chìa khóa đồng gác chuông} Lựa lúc mọi người mải dìu cụ Trưởng lên bờ, mở cửa lên lầu thủy đình -> lau_thuy_dinh
+* Rời thủy đình tiến về xưởng mộc của ông Ba Mộc ở đầu ngõ đá ong -> xuong_moc_lang_co
+
+== hoi_co_may
+Cô Mây khẽ kéo bạn ra góc hành lang hẹp sau mành trúc, liếc nhìn anh Cả Lân rồi nói khẽ như tiếng gió: "Hai tuần nay anh Cả Lân mắc nợ cờ bạc ngoài tỉnh nặng lắm, có mấy gã buôn đồ cổ đeo kính đen về tận đầu làng rình rập dạm mua pho Thủy Tướng Quân và chiếc ống đồng ghi thủy đạo ngầm. Nhưng cụ Trưởng kiên quyết không bán."
+
+Cô mở nhẹ góc hòm áo mão bằng gỗ mít, lấy ra một tờ giấy dó gấp vuông trao cho bạn: "Cụ Trưởng dặn nếu có chuyện bất trắc hãy giao tờ di chúc truyền nghề này cho người đáng tin. Cụ định truyền chức Trưởng phường lại cho anh Hai Tấn chứ không phải anh Cả Lân!"
+
+~ {not di_chuc_truong_phuong} +di_chuc_truong_phuong
+
+* Lên lầu hai thủy đình xem phòng chứa rương rối cổ nếu đã có chìa khóa -> {chia_khoa_thuy_dinh ? Cần vật phẩm: Chìa khóa đồng gác chuông} lau_thuy_dinh
+* Rời thủy đình qua kiểm tra xưởng mộc ông Ba Mộc -> xuong_moc_lang_co
+* Ra bờ hồ kiểm tra dấu vết tại bụi lau phía Đông -> bui_lau_dong_ho
+
+== hoi_ca_lan
+Bạn tiến tới đối mặt với anh Cả Lân bên chân cầu thang gỗ. Dưới ánh nến bập bùng, trán anh ta lấm tấm mồ hôi lạnh dù gió hồ thổi rất buốt.
+
+"Anh lo cho cụ Trưởng, hay anh sợ người ta tìm thấy thứ gì trên lầu hai và trong xưởng mộc?" — bạn hỏi thẳng.
+
+Anh Cả Lân thoáng giật mình lùi nửa bước rồi gắt lên: "Tôi chỉ sợ đám người tò mò làm hỏng mấy con rối cổ gia bảo! Từ chiều tới giờ tôi đứng suốt ở hậu trường lo pháo hoa, làm sao chạy xuống nước tẩm độc vào tay sào được!"
+
+* Giữ thái độ ôn hòa, tạm rút ra bờ hồ điều tra bụi lau phía Đông -> bui_lau_dong_ho
+* Đi thẳng sang xưởng mộc cổ của ông Ba Mộc -> xuong_moc_lang_co
+
+== lau_thuy_dinh
+Chiếc chìa khóa đồng khắc chữ "Thượng" tra vừa khít vào ổ khóa đồng cổ trên cánh cửa gác lầu hai thủy đình. Bước vào căn phòng áp mái nồng mùi sơn ta và cánh kiến, bạn thấy hàng chục con rối gỗ cổ xếp thành hai hàng im lìm dưới ánh trăng lọt qua cửa sổ tròn hình bán nguyệt.
+
+Trên chiếc bàn thờ tổ nhỏ giữa phòng đặt một tờ bản vẽ mực nho trải rộng ghi chi tiết sơ đồ mắc dây kéo ngầm xuyên qua bụi lau phía Đông mặt hồ, cùng một con rối Chú Tễu nhỏ bằng gỗ mít có phần búi tóc chỏm lỏng lẻo như vừa được vặn mở!
+
+~ {not ban_ve_day_roi} +ban_ve_day_roi; {not con_roi_chu_teu} +con_roi_chu_teu
+
+* [1 lần] Kiểm tra kỹ búi tóc rỗng của con rối Chú Tễu trên bàn thờ tổ ~ minh_man = min(100, minh_man + 5) -> xem_chu_teu
+* Bước xuống cầu thang, rời thủy đình tới kiểm tra bụi lau phía Đông hồ -> bui_lau_dong_ho
+* Sang xưởng mộc làng cổ tìm thêm vật chứng -> xuong_moc_lang_co
+
+== xem_chu_teu
+Bạn khẽ xoay nửa vòng búi tóc gỗ trên đỉnh đầu con rối Chú Tễu. Nắp gỗ bật mở, để lộ một mảnh giấy gấp nhỏ ghi bốn chữ mật hiệu cổ của phường rối Vân Đầm: *"Nước rút giếng Bạch, rồng ẩn hang sâu"* — ám chỉ khu giếng đá cổ bỏ hoang phía sau miếu Bản Thổ cuối làng!
+
+"Thì ra ngoài ống đồng trong bụng Thủy Tướng Quân, cụ Trưởng còn giấu chìa khóa chỉ đường tại đây..." Bạn cất gọn con rối Chú Tễu vào túi áo vải rồi vội vã xuống tầng.
+
+* Men theo bờ hồ tìm tới bụi lau sậy phía Đông -> bui_lau_dong_ho
+* Ghé qua xưởng mộc của ông Ba Mộc để đối chiếu dụng cụ -> xuong_moc_lang_co
+
+== bui_lau_dong_ho
+Lần theo bờ kè đá ong rêu phong ra tới rìa phía Đông mặt hồ, bạn bật chiếc đèn bão đồng rọi xuyên qua cụm lau sậy cao quá đầu người. Quả nhiên ngay dưới gốc lau ngập nước có một chiếc cọc gỗ mới đóng và đầu sợi dây gai nối thẳng từ gầm thủy đình vẫn còn buộc chặt!
+
+Trên bậc đá ẩm ướt sát mép bụi lau hằn rõ hai dấu chân đất cỡ lớn dính thứ bùn sét màu trắng xanh rất đặc trưng — hoàn toàn khác loại bùn đen thường thấy dưới lòng hồ sương! Nếu bám theo vệt bùn trắng xanh này qua ngõ đá ong, chắc chắn sẽ tìm ra nơi hung thủ vừa tẩu thoát tới.
+
+~ {not dau_chan_bun_set} +dau_chan_bun_set
+
+* Lần theo dấu bùn trắng xanh qua ngõ đá ong hướng về miếu Bản Thổ -> ngo_da_ong_co
+* Rẽ sang xưởng mộc của ông Ba Mộc ngay cạnh đầu ngõ xem xét trước -> xuong_moc_lang_co
+
+== xuong_moc_lang_co
+Xưởng mộc cổ của ông Ba Mộc nằm trong một ngôi nhà ba gian tường đá ong xám bạc, cửa gỗ khép hờ nhưng thanh cài bên trong không khóa. Bên trong xưởng sực mùi mùn cưa gỗ sung thơm mát hòa lẫn mùi sơn mài cánh kiến.
+
+Trên chiếc bàn thợ dài đầy phoi bào, ánh đèn bão chiếu rõ bộ ba mũi đục chạm gỗ sung sắc bén đặt cạnh một chiếc lọ thủy tinh nhỏ mất nắp — thứ nhựa cây trắng ngà còn sót dưới đáy lọ tỏa ra đúng mùi hạnh nhân đắng gắt như trên đầu tay sào độc!
+
+Nằm kẹp dưới chiếc thước thợ bằng đồng là một tờ văn tự giấy đánh máy có đóng dấu đỏ tiệm cầm đồ ngoài tỉnh!
+
+* [1 lần] Thu lấy bộ đục gỗ sung phòng thân và đọc tờ văn tự cầm cố ~ +bua_duc_go; +giay_vay_tien -> doc_van_tu_xuong_moc
+* Rời xưởng mộc lần theo dấu vết sang ngõ đá ong cổ tới khu miếu Bản Thổ -> ngo_da_ong_co
+
+== doc_van_tu_xuong_moc
+Ánh đèn rọi rõ từng dòng chữ trên tờ văn tự cầm cố: người ký tên thế chấp xưởng mộc không phải ông Ba Mộc, mà chính là chữ ký của **anh Cả Lân**! Món nợ sẽ đáo hạn vào sáng mai, trừ khi anh ta giao nộp cho tay buôn cổ vật chiếc ống đồng chạm rồng chứa gia phả thủy đạo của làng Vân Đầm!
+
+Thế nhưng một câu hỏi lớn chợt lóe lên trong đầu bạn: nếu anh Cả Lân chỉ giữ vai trò tiếp tay mở hòm từ chiều, ai mới là kẻ lội nước bụi lau nhận ống đồng lúc pháo hoa nổ rộ để rồi để lại dấu bùn sét trắng xanh?
+
+~ minh_man = min(100, minh_man + 5)
+
+* Lần theo dấu chân bùn trắng xanh xuyên qua ngõ đá ong tới khu miếu Bản Thổ -> ngo_da_ong_co
+
+== ngo_da_ong_co
+Con ngõ đá ong nhỏ hẹp uốn lượn giữa những bức tường cổ vàng sẫm màu thời gian, phủ bóng râm tĩnh mịch dưới ánh trăng rằm. Làng xóm lúc này hầu như đã đổ dồn cả về phía đình và hồ sương sau biến cố, khiến khu vực cuối làng vắng lặng đến nghe rõ tiếng dế kêu trong hốc đá.
+
+Dấu bùn sét màu trắng xanh rải rác trên từng phiến đá lát đường dẫn thẳng ra cổng rêu phong của ngôi miếu Bản Thổ cổ kính, nơi sau vườn có chiếc giếng đá sâu cạn nước theo mùa mà lời giải trong con rối Chú Tễu từng nhắc tới!
+
+* Tiến vào khu giếng đá cổ phía sau miếu Bản Thổ -> gieng_co_mieu_ban_tho
+* {den_bao_co ? Cần vật phẩm: Đèn bão đồng nhỏ} Rọi đèn vào hốc tường đá ong ven ngõ để tìm người đang ẩn nấp -> hoc_tuong_ngoi_mieu
+
+== hoc_tuong_ngoi_mieu
+Ánh đèn bão đồng quét dọc hốc tường đá ong rêu phong bên hông miếu. Bạn khẽ giật mình khi thấy cậu học trò Tí — không phải bị thương hay ở thủy đình như mọi người nghĩ — đang ôm vai ngồi thu lu sau bức tường thấp, quần áo dính đầy bùn sét trắng xanh từ đầu gối trở xuống!
+
+Thấy bạn xuất hiện, cậu Tí hốt hoảng định bỏ chạy nhưng khuỵu xuống vì vết trầy ở cổ chân. "Khoan đã, Tí! Tôi biết cậu không tẩm độc cụ Trưởng!" — bạn nói dứt khoát. "Chính anh Cả Lân ép cậu lội nước đón ống đồng qua sợi dây gai phải không?"
+
+* Ngồi xuống trấn an và nghe cậu Tí thú nhận toàn bộ sự việc -> loi_thu_nhan_cua_ti
+* Bắt giữ cậu Tí giải thẳng về thủy đình giao cho dân làng -> ket_bat_nham_dong_pham
+
+== loi_thu_nhan_cua_ti
+Cậu Tí bật khóc nức nở trong ngõ tối: "Anh Cả Lân dọa nếu tôi không làm theo thì sẽ đuổi tôi khỏi phường rối, không cho học nghề nữa! Anh ta bảo chỉ lấy ống đồng ra sao chép rồi trả lại, nào ngờ anh ta lại lén gài kim độc lên tay sào khiến cụ Trưởng ngã xuống nước!"
+
+"Khi thấy cụ Trưởng gục ngã, tôi sợ quá mới mang ống đồng chạy thẳng ra giếng đá sau miếu giấu vào hốc đá... Nhưng vừa ra tới nơi thì gã thương lái lạ mặt mặc áo tơi từ đâu xuất hiện cướp mất ống đồng rồi xô tôi ngã xuống giếng cạn!"
+
+~ long_dan = min(100, long_dan + 10)
+
+* {bua_duc_go ? Cần vật phẩm: Bộ đục chạm gỗ sung} Dìu cậu Tí đứng dậy, cầm bộ đục gỗ chạy ngay ra giếng đá cổ chặn gã thương lái -> gieng_co_mieu_ban_tho
+* Chạy một mình tới thẳng giếng đá cổ sau miếu Bản Thổ -> gieng_co_mieu_ban_tho
+
+== gieng_co_mieu_ban_tho
+Khoảng sân nhỏ sau miếu Bản Thổ ngập ánh trăng trắng bệch. Giữa sân là miệng giếng đá ong cổ sâu hun hút, đáy giếng mùa thu chỉ còn lớp bùn sét trắng xanh ẩm ướt nối thông với một đường hầm thoát thủy cổ chạy ngầm ra sông lớn bên ngoài làng!
+
+Ngay bên thành giếng rêu phong, một gã đàn ông mặc áo tơi tối màu đeo kính râm đang hối hả dùng đèn pin soi tìm cửa ngách thoát ra sông, tay phải siết chặt chiếc ống đồng chạm rồng bóng loáng! Đứng chắn ngay bậc đá đầu sân là anh Cả Lân đang run rẩy đưa tay đòi lấy nốt bọc tiền bán cổ vật.
+
+"Tiền cái gì mà tiền! Làng sắp báo công an rồi, tao chuồn qua đường hầm giếng cổ trước đây!" — gã buôn cổ vật gầm gừ hất ngã anh Cả Lân sang một bên.
+
+* {ban_ve_day_roi and con_roi_chu_teu ? Cần đủ: Sơ đồ dây kéo + Con rối Chú Tễu} Kích hoạt bẫy dây ròng rọc cũ giấu bên mái miếu chặn ngang lối xuống giếng cổ -> khoa_chan_duong_ham
+* {bua_duc_go ? Cần vật phẩm: Bộ đục chạm gỗ sung} Xông thẳng vào chặn đường gã buôn cổ vật trước khi hắn tụt xuống lòng giếng -> xung_dot_ben_thanh_gieng
+* Hô hoán lớn tiếng gọi dân làng ngoài đầu ngõ chạy vào vây bắt -> ho_hoan_dan_lang
+
+== khoa_chan_duong_ham
+Nhờ sơ đồ dây kéo ngầm và mật hiệu trong con rối Chú Tễu, bạn lập tức nhận ra chốt gỗ khóa sập cửa hầm giếng cổ được ngụy trang ngay sau bệ đá bát hương góc miếu!
+
+Không chần chừ nửa giây, bạn lao tới dùng thanh đục gỗ gạt mạnh chốt khóa bằng đồng xanh. Một tiếng "RẦM!" nặng nề vang lên từ sâu trong lòng giếng — phiến đá ong dày nửa thước trượt dọc rãnh đá sập khít hoàn toàn miệng cửa hầm thông ra sông!
+
+Gã buôn cổ vật chết trân tại miệng giếng không còn đường rút lui, cùng lúc ánh đuốc của ông Ba Mộc, cô Mây và hàng chục trai tráng làng Vân Đầm ùa vào kín sân miếu!
+
+~ {not ong_dong_co_thu} +ong_dong_co_thu; minh_man = min(100, minh_man + 10)
+
+* {vet_nhua_o_o and giay_vay_tien and di_chuc_truong_phuong ? Cần đủ: Nhựa độc + Văn tự cầm cố + Di chúc truyền nghề} Phơi bày trọn vẹn chân tướng cả anh Cả Lân lẫn gã buôn cổ vật trước toàn thể dân làng -> ket_chan_tuong_lang_co
+* Thu hồi chiếc ống đồng chạm rồng giao lại cho ông Ba Mộc rồi đưa kẻ trộm lên xã -> ket_cuu_duoc_bau_vat
+
+== xung_dot_ben_thanh_gieng
+Bạn nắm chặt chiếc đục gỗ sung trong tay lao thẳng tới chắn ngang miệng giếng cổ. Gã buôn cổ vật rút phắt con dao bấm sáng loáng quét ngang trong không trung, buộc bạn phải né người áp sát.
+
+Nhờ lợi thế thuộc địa hình sân miếu trơn rêu và một cú gạt tay dứt khoát bằng cán gỗ chắc nịch, bạn đánh văng con dao bấm khỏi tay hắn, đồng thời giật lại chiếc ống đồng chạm rồng lăn lóc bên thành giếng! Tuy nhiên trong lúc giằng co với anh Cả Lân vừa nhào tới cản đường, gã buôn cổ vật kịp trèo qua bức tường đá thấp phía sau chạy biến vào cánh đồng đêm!
+
+~ {not ong_dong_co_thu} +ong_dong_co_thu; minh_man = max(0, minh_man - 15)
+
+* Ôm chặt ống đồng chạm rồng giao trả trước mặt dân làng đang chạy tới -> ket_cuu_duoc_bau_vat
+* Đuổi theo gã buôn cổ vật xuyên ra cánh đồng mía đêm trăng -> ket_duoi_theo_bo_song
+
+== ho_hoan_dan_lang
+Bạn cất tiếng hô vang động cả góc miếu cổ để gọi trai tráng trong làng đang tụ tập ngoài đường lớn chạy vào tiếp ứng. Thế nhưng tiếng hô lại vô tình đánh động gã buôn cổ vật đúng lúc hắn vừa tìm thấy cửa hầm thông ra sông dưới đáy giếng!
+
+Không kịp quay lại đôi co với anh Cả Lân, gã đàn ông phóng thẳng xuống sợi dây thang thả sẵn trong giếng cạn, ôm theo chiếc ống đồng chạm rồng mất hút vào đường hầm tối om dẫn ra bến sông!
+
+* Cầm đèn bão tụt vội xuống giếng đuổi theo trong tuyệt vọng -> ket_mat_co_vat_duoi_ham
+* Trói giữ anh Cả Lân tại sân miếu chờ dân làng vào giải quyết -> ket_bat_duoc_noi_gian_mat_bau_vat
+
+== ket_chan_tuong_lang_co
+Dưới ánh đuốc sáng rực sân miếu Bản Thổ, bạn lần lượt trình ra toàn bộ bằng chứng không thể chối cãi: lọ nhựa độc trong xưởng mộc, văn tự cầm cố đất của anh Cả Lân, sợi dây gai nối từ gầm thủy đình và tờ di chúc truyền nghề của cụ Trưởng phường. Anh Cả Lân khuỵu gối cúi đầu nhận tội trước sự sững sờ của cả làng Vân Đầm, còn gã buôn cổ vật bị trói gô bên thành giếng đá.
+
+Đến nửa đêm, thầy lang báo tin cụ Trưởng phường đã qua cơn nguy kịch và tỉnh táo trở lại. Dưới ánh trăng rằm thanh bình soi bóng mái ngói thủy đình, chiếc ống đồng chạm rồng chứa gia phả phường rối được đặt trang trọng trở lại lòng con rối Thủy Tướng Quân, giữ trọn linh hồn nghề rối nước trăm năm của làng cổ xứ Đoài.
+
+@ending: ket_1 | Ánh Trăng Thủy Đình Vân Đầm (Kết thúc Đích thực)
+
+== ket_cuu_duoc_bau_vat
+Dù chưa lật mở hết toàn bộ giấy tờ âm mưu đằng sau, việc bạn kịp thời giữ chặt được chiếc ống đồng chạm rồng ngay bên miệng giếng cổ đã cứu trọn báu vật vô giá của phường rối Vân Đầm. Ông Ba Mộc xúc động nâng ống đồng bằng hai tay trước sự reo hò của bà con làng xóm, còn cụ Trưởng phường sau khi bình phục đã đích thân tổ chức một đêm diễn tạ ơn dưới ánh đèn lồng rực rỡ bên mặt hồ sương.
+
+@ending: ket_2 | Giữ Trọn Hồn Rối Nước
+
+== ket_duoi_theo_bo_song
+Tin tưởng vào chiếc ống đồng vừa thu hồi lại được trên tay, bạn băng qua bức tường đá thấp đuổi theo gã buôn cổ vật dọc triền đê lộng gió. Tuy cuối cùng hắn vẫn nhảy lên chiếc xuồng máy đợi sẵn ngoài bến sông trốn thoát vào màn đêm, nhưng báu vật gia truyền của làng Vân Đầm đã được bảo toàn nguyên vẹn và toàn bộ dấu vết tại hiện trường đủ sức giúp công an lần ra tung tích băng nhóm buôn lậu cổ vật ngay hôm sau.
+
+@ending: ket_3 | Dấu Xuồng Đêm Sông Đáy
+
+== ket_bat_nham_dong_pham
+Tin rằng cậu học trò Tí chính là kẻ chủ mưu vụ đầu độc cụ Trưởng phường, bạn vội vã trói cậu bé dẫn thẳng về thủy đình trước sự chứng kiến của dân làng. Sự náo loạn ngoài cầu gỗ đã tạo cơ hội vàng cho kẻ gian thực sự — gã buôn cổ vật cùng anh Cả Lân — ung dung thoát qua đường hầm giếng cổ mang theo chiếc ống đồng chạm rồng biến mất khỏi làng Vân Đầm trước lúc nửa đêm.
+
+@ending: ket_4 | Nghi Án Bị Đánh Lạc Hướng
+
+== ket_bat_duoc_noi_gian_mat_bau_vat
+Khi trai tráng làng Vân Đầm ùa tới sân miếu, anh Cả Lân bị bắt giữ tại chỗ và phải khai nhận toàn bộ kế hoạch câu kết với đám buôn cổ vật vì món nợ cờ bạc. Thế nhưng gã thương lái lạ mặt đã kịp chuồn qua đường hầm thoát thủy mang theo chiếc ống đồng chạm rồng mất dạng giữa đêm sương, để lại nỗi tiếc nuối khôn nguôi cho cả phường rối trăm năm.
+
+@ending: ket_5 | Hầm Nước Trống Rỗng
+
+== ket_mat_co_vat_duoi_ham
+Bạn cố gắng tụt xuống bậc đá trơn trượt của chiếc giếng cổ để đuổi theo ánh đèn pin yếu ớt phía cuối đường hầm. Nhưng mùa thu nước sông lên cao đã ngập gần sát vòm gạch thoát thủy, buộc bạn phải dừng bước giữa làn nước lạnh cắt da khi tiếng xuồng máy ngoài cửa sông xa dần rồi tắt hẳn trong đêm rằm xứ Đoài.
+
+@ending: ket_6 | Tiếng Sóng Cuối Đường Hầm

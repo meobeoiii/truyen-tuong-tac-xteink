@@ -1,0 +1,410 @@
+title: Bóng Ma Nhà Hát Lục Lạc Vàng
+version: 0.1.0
+genre: Trinh thám - Hoài cổ Sài Gòn 1930
+author: meobeoiii
+disclaimer: Tác phẩm lấy cảm hứng từ không khí đô thị Sài Gòn – Chợ Lớn thập niên 1930, nhưng Đại hí viện Lục Lạc Vàng, gánh cải lương Thanh Bình Ban, vở tuồng Nguyệt Cầm Oán, tờ tuần báo Đông Dương Tân Văn, tiệm cầm đồ Vạn Thịnh cùng toàn bộ nhân vật và sự kiện trong truyện đều hoàn toàn hư cấu.
+about: Sài Gòn – Chợ Lớn mùa mưa năm 1934, Đại hí viện Lục Lạc Vàng mở đêm tổng duyệt phục dựng vở cải lương kinh điển "Nguyệt Cầm Oán" sau mười năm đóng cửa vì vụ hỏa hoạn bí ẩn. Ngay giữa màn hai, đối trọng dây cáp sân khấu bị cắt đứt suýt rơi trúng đào chính và bức thư cảnh cáo ký tên "Người Soạn Tuồng Trong Lửa" xuất hiện trong buồng hóa trang khóa kín. Trong vai ký giả điều tra Hoàng Vũ, bạn lần theo hầm xoay sân khấu, giàn đèn trần, tiệm cầm đồ khu Chợ Lớn để phơi bày vụ cướp bản thảo năm xưa và kẻ dàn dựng bóng ma.
+start: tien_sanh_mua_dem
+stat: nhay_ben | Sắc Bén Điều Tra | 4
+stat: thoi_gian | Phút Trước Giờ Cảnh Sát Phong Tỏa | 90
+var: da_kham_doi_trong = false
+var: da_mo_buong_hoa_trang = false
+var: da_bat_cau_dao_ham = false
+var: da_di_cho_lon = false
+var: da_chuoc_ban_thao = false
+var: da_giai_ma_hop_nhac = false
+var: da_cat_bay_gian_den = false
+item: kinh_lup_bac | Kính lúp cán bạc của ký giả | Thấu kính phóng đại độ nét cao giúp soi vết ăn mòn dây cáp, ký hiệu khắc chìm và thớ giấy mực cổ.
+item: chia_khoa_dong_so_7 | Chìa khóa đồng hoa mai số 7 | Chiếc chìa đồng trổ hình mai năm cánh của quản gia hậu trường, mở được buồng hóa trang riêng của đào chính.
+item: den_pin_man_song | Đèn bấm vỏ kẽm chống ẩm | Đèn pin kiểu Pháp dùng pin đại chiếu luồng sáng gắt xuyên qua màn tối bụi bặm dưới hầm bàn xoay.
+item: bien_lai_cam_do | Biên lai cầm đồ Tiệm Vạn Thịnh | Tờ giấy bản điều đóng mộc son chữ Hoa ở Chợ Lớn, dùng chuộc chiếc tráp sơn mài ký gửi từ mùa thu năm 1924.
+item: ban_thao_goc_chay_canh | Bản thảo gốc Nguyệt Cầm Oán cháy xém | Tập tổng phổ viết tay nét chữ tài hoa của cố soạn giả Trần Mặc Lan kèm dấu giáp lai chứng thực tác quyền thật.
+item: day_phanh_thep_phu | Chốt hãm tời thép khẩn cấp | Thanh chốt cơ khí đúc đồng thau đặc, dùng khóa cứng bánh răng ròng rọc giữ chùm đèn pha lê trên vòm hí viện.
+clue: vet_cat_axit_cap | Vết ăn mòn a-xít trên cáp đối trọng | Sợi cáp treo bao cát không bị cưa đứt tức thì mà bị nhỏ dung dịch ăn mòn hẹn giờ rơi lệch sang biển tên ông bầu.
+clue: thu_canh_cao_muc_tim | Bức thư mực tím hương trầm | Thư đe dọa ký tên "Người Soạn Tuồng Trong Lửa" viết bằng mực tím pha bột lân tinh luồn qua ống đồng truyền âm.
+clue: mat_hieu_cung_thuong | Mật mã ngũ cung Hộp nhạc Nguyệt Cầm | Thứ tự gảy năm âm cổ nhạc Hồ - Xự - Xang - Xê - Cống để bật mở ngăn bí mật của chiếc hộp nhạc trên bàn thờ Tổ.
+clue: so_luong_ganh_hat_1924 | Sổ nợ và bảo hiểm Thanh Bình Ban 1924 | Sổ kế toán vùi dưới kho tro chứng minh Huỳnh Bá Lộc vỡ nợ và tăng gấp ba tiền bảo hiểm ngay trước đêm cháy rạp.
+clue: loi_khai_tho_may_cu | Lời kể thầm của lão Tư Đèn | Người thợ máy già tiết lộ con trai cố soạn giả Mặc Lan thoát chết năm xưa đang ẩn danh bằng cây đàn nguyệt trong đoàn.
+clue: so_do_gian_den_vom | Sơ đồ cơ khí Vòm Đèn Pha Lê | Bản vẽ kỹ thuật đánh dấu vị trí lẫy tời chùm đèn chính trên cầu treo phía Đông vừa bị ai đó khoanh mực đỏ bất thường.
+
+== tien_sanh_mua_dem
+HỒI I: ĐÊM TỔNG DUYỆT ĐẪM MƯA & TAI NẠN GIỮA MÀN HAI
+
+Mưa tháng Chín năm 1934 trút xuống vùng giáp ranh Sài Gòn – Chợ Lớn như thác đổ, gõ lộp bộp lên mái ngói âm dương và hàng hiên kính màu của Đại hí viện Lục Lạc Vàng. Dưới ánh đèn điện vàng vọt, đôi lục lạc đồng treo dưới vòm cổng rung khe khẽ trong gió giông, gợi nhắc đêm định mệnh mười năm trước khi lửa dữ thiêu rụi hậu trường gánh Thanh Bình Ban và cướp đi sinh mạng cố soạn giả tài hoa Trần Mặc Lan.
+
+Đêm nay, ông bầu giàu sụ Huỳnh Bá Lộc mở buổi tổng duyệt kín phục dựng kiệt tác cải lương "Nguyệt Cầm Oán", và bạn — ký giả điều tra Hoàng Vũ của tờ Đông Dương Tân Văn — là nhà báo duy nhất được dự khán. Thế nhưng ngay giữa khúc Nam Ai màn hai, bao cát đối trọng tám mươi ký bất ngờ đứt cáp lao thẳng xuống sàn diễn làm cả hí viện vỡ loạn!
+
+Ông bầu Lộc vội sai khóa các cửa phụ tránh tai tiếng trước ngày bán vé và hẹn đội cẩm cảnh sát tới lập biên bản sau chín mươi phút nữa. Sắc Bén Điều Tra của bạn ở mức {nhay_ben}; thời gian trước giờ phong tỏa còn {thoi_gian} phút. Dưới chân cột đá tiền sảnh, chiếc cặp da của bạn vẫn đặt trên ghế nhung.
+
+* [1 lần] Mở cặp da ký giả lấy Kính lúp cán bạc và đọc lại hồ sơ vụ cháy năm 1924 ~ +kinh_lup_bac; nhay_ben = min(10, nhay_ben + 1) -> soan_do_ky_gia
+* Đẩy đôi cánh cửa bọc nhung đỏ thẫm bước thẳng vào Khán phòng chính -> khan_phong_chinh
+
+== soan_do_ky_gia
+Bạn bật khóa chiếc cặp da sờn góc, lấy chiếc Kính lúp cán bạc sáng loáng đút vào túi áo khoác gabardine còn vương hơi mưa. Thấu kính mài dày của Pháp từng giúp bạn lật tẩy không ít vụ giả mạo chữ ký và hiện trường dàn dựng tinh vi khắp lục tỉnh.
+
+Kẹp dưới ngăn bìa cứng là mẩu báo Đông Dương Tân Văn mùa thu năm 1924 đã ố vàng. Bài báo ghi lại ngọn lửa bùng lên từ kho phông màn đúng nửa đêm trước ngày ra mắt "Nguyệt Cầm Oán": cố soạn giả Trần Mặc Lan tử nạn trong buồng viết khóa kín, còn người duy nhất ôm tập bản thảo chạy thoát là ông bầu Huỳnh Bá Lộc — kẻ sau đó đứng tên đồng tác giả và lĩnh trọn tiền bảo hiểm hỏa hoạn.
+
+Một linh cảm sắc lạnh chạy dọc sống lưng bạn: sự cố đứt cáp đêm nay quyết không phải tai nạn ngẫu nhiên. Bạn khép cặp da, chỉnh lại vành mũ phớt rồi hướng thẳng vào lòng hí viện.
+
+-> tien_sanh_mua_dem
+
+== khan_phong_chinh
+Khán phòng Đại hí viện Lục Lạc Vàng rộng mênh mông với ba tầng lô sơn nhũ vàng và năm trăm ghế nhung đỏ trống trải đến rợn người. Mùi gỗ vec-ni mới quyện lẫn mùi vôi ẩm lâu năm dưới ánh chùm đèn pha lê khổng lồ treo lơ lửng giữa mái vòm cao hai mươi thước.
+
+Giữa lối đi gạch bông, ông bầu Huỳnh Bá Lộc mặc áo dài gấm lam đang chống ba-toong bịt bạc quát đám kép phụ thu dọn, trán lão rịn mồ hôi lạnh. Trên Sân khấu chính phía trước, tấm phông vẽ lầu trăng nghiêng ngả cạnh bao cát vỡ tung. Bên phải sân khấu là rèm nhung vào Hành lang hậu trường, cánh Tây là Văn phòng ông bầu, còn cửa hông thông ra Mái hiên xe kéo ngoài đại lộ.
+
+Sắc Bén Điều Tra: {nhay_ben} | Thời gian còn lại: {thoi_gian} phút.
+
+* Bước lên Sân khấu chính khám nghiệm bao cát đối trọng vừa rơi -> san_khau_nguyet_cam
+* Vén rèm nhung bên phải tiến vào Hành lang hậu trường -> hanh_lang_hau_truong
+* Rẽ sang cánh Tây ghé Văn phòng riêng của ông bầu Huỳnh Bá Lộc -> van_phong_ong_bau
+* Đẩy cửa hông bước ra Mái hiên bến xe kéo bên đại lộ ngập mưa -> mai_hien_xe_keo
+
+== san_khau_nguyet_cam
+Mặt sàn gỗ sao bóng loáng vương đầy cát vàng tràn ra từ chiếc bao bố đối trọng rơi từ giàn ròng rọc mười thước xuống. Điều kỳ lạ đập ngay vào mắt bạn là điểm rơi: bao cát tám mươi ký không hề rơi xuống chiếu hoa nơi đào chính Bạch Trà đứng ca, mà giáng thẳng vào tấm hoành phi sơn son khắc dòng chữ "Ông Bầu kiêm Soạn Giả: Huỳnh Bá Lộc" dựng cách đó hai thước, đập tấm biển gãy đôi!
+
+Bên cánh gà, cô đào trẻ Bạch Trà khoác khăn lụa trắng vẫn run bần bật, đôi mắt nhòe lệ nhìn sợi cáp đứt lơ lửng trên cao. Ngay sát phông hậu phía sau bục diễn là nắp cửa sập sắt dẫn xuống Hầm bàn xoay cơ khí.
+
+* [1 lần] {not da_kham_doi_trong and kinh_lup_bac ? Cần: Kính lúp cán bạc của ký giả} Dùng kính lúp soi kỹ đầu sợi cáp thép đứt và những mảnh vụn lạ lẫn trong cát ~ da_kham_doi_trong = true; +vet_cat_axit_cap; nhay_ben = min(10, nhay_ben + 1); thoi_gian = max(0, thoi_gian - 5) -> soi_cap_doi_trong
+* [1 lần] Tiến lại cánh gà trấn an và hỏi đào chính Bạch Trà về điềm lạ trước giờ diễn ~ thoi_gian = max(0, thoi_gian - 5) -> hoi_chuyen_bach_tra
+* Lách ra sau phông vẽ lầu trăng kiểm tra cửa sập xuống Hầm bàn xoay -> cua_ham_ban_xoay
+* Bước xuống bậc gỗ quay trở lại Khán phòng chính -> khan_phong_chinh
+
+== soi_cap_doi_trong
+Bạn quỳ xuống sàn gỗ, đưa Kính lúp cán bạc áp sát đầu sợi cáp thép bện bảy tao vừa đứt rời. Dưới thấu kính phóng đại, các tao thép không hề có vết cưa hay vết kìm bấm; trái lại, lõi kim loại sủi bọt xám đen, teo tóp dần vào tâm kèm mùi hăng chua đặc trưng của a-xít sun-fu-ríc đậm đặc!
+
+Gạt lớp cát quanh tấm biển gãy đôi của ông bầu Lộc, bạn nhặt được mấy mảnh ống thủy tinh mỏng gắn nút sáp ong bị ăn thủng một lỗ kim. Thủ pháp hẹn giờ cực kỳ tinh quái của người am hiểu cơ học sân khấu: kẻ ra tay buộc ống a-xít lên cáp từ trước giờ mở màn, tính tốc độ ăn mòn sáp ong để cáp đứt đúng cao trào màn hai!
+
+Hơn nữa, sợi cáp bị đốt vốn chỉ treo biển vinh danh Huỳnh Bá Lộc chứ không treo giàn đèn trên đầu Bạch Trà. Kẻ giấu mặt không hề muốn giết cô đào trẻ — hắn chỉ muốn đập nát danh vị "soạn giả" giả mạo của lão bầu trước bàn dân thiên hạ!
+
+-> san_khau_nguyet_cam
+
+== hoi_chuyen_bach_tra
+Bạn trao chiếc khăn tay sạch cho Bạch Trà thấm mồ hôi lạnh. Biết bạn là ký giả báo Đông Dương Tân Văn chứ không phải người của ông bầu Lộc, sắc mặt cô đào trẻ mới dịu bớt vẻ hoảng loạn. Cô hạ giọng thì thào giữa tiếng mưa dội rền trên mái rạp:
+
+"Thưa ông ký giả, mười lăm phút trước giờ ra màn hai, tôi cài chốt trong buồng hóa trang số 7 để dặm phấn. Đèn bỗng chớp tắt, rồi ngay sau lưng tôi vang lên giọng nam trầm ngâm câu mở đầu Nguyệt Cầm Oán y hệt giọng thầy Trần Mặc Lan trên đĩa hát cũ! Quay lại chẳng có bóng ai, nhưng trên bàn phấn trước gương bỗng xuất hiện bức thư mực tím thơm mùi trầm cảnh cáo tôi rời sân khấu ngay lập tức!"
+
+Vì quá khiếp đảm, Bạch Trà bỏ quên chìa khóa bên trong rồi sập ổ khóa tự động chạy ra ngoài nên cửa buồng số 7 hiện vẫn khóa cứng. Cô cho biết chỉ có lão Tư Đèn ở Kho đạo cụ hậu trường là giữ chiếc chìa khóa đồng dự phòng mở được căn buồng ấy.
+
+-> san_khau_nguyet_cam
+
+== hanh_lang_hau_truong
+Sau tấm rèm nhung nặng trịch là Hành lang hậu trường hẹp dài sực mùi phấn nụ bông bưởi, dầu lửa và khói nhang trầm bảng lảng. Những dãy gương viền bóng đèn vàng đục nối nhau hun hút, bên trên treo đầy xiêm y kim sa, mão phụng và lụa trắng rủ xuống như bóng người nép trong góc tối.
+
+Hành lang chia ra bốn lối: đầu lối vào là Kho đạo cụ của lão Tư Đèn; giữa dãy là cửa gỗ lim Buồng hóa trang số 7 của đào chính Bạch Trà đang khóa kín; cuối hành lang lập lòe nến đỏ là Gian thờ Tổ nghiệp; và khuất sau vách gạch thô bên trái là cửa sắt lên Cầu thang xoắn vòm trần.
+
+Sắc Bén Điều Tra: {nhay_ben} | Thời gian còn lại: {thoi_gian} phút.
+
+* Ghé vào Kho đạo cụ trò chuyện với người thợ máy già Tư Đèn -> kho_dao_cu
+* [1 lần] {not da_mo_buong_hoa_trang and chia_khoa_dong_so_7 ? Cần: Chìa khóa đồng hoa mai số 7} Tra chìa khóa đồng số 7 mở ổ khóa Buồng hóa trang của đào chính Bạch Trà ~ da_mo_buong_hoa_trang = true; thoi_gian = max(0, thoi_gian - 5) -> buong_hoa_trang_bach_tra
+* {da_mo_buong_hoa_trang} Bước vào khám xét Buồng hóa trang số 7 của Bạch Trà -> buong_hoa_trang_bach_tra
+* Đi tới cuối hành lang viếng Gian thờ Tổ nghiệp gánh hát -> ban_tho_to_nghiep
+* Kiểm tra cánh cửa sắt dẫn lên Cầu thang xoắn vòm trần -> chan_thang_vom_tran
+* Vén rèm nhung trở ra Khán phòng chính -> khan_phong_chinh
+
+== kho_dao_cu
+Kho đạo cụ ngổn ngang hòm mây binh khí gỗ, mặt nạ tuồng cổ và những cuộn thừng gai chất sát xà nhà. Dưới ánh đèn măng-xông, lão Tư Đèn — người thợ máy gù lưng gắn bó từ thuở Thanh Bình Ban mới lập — đang dùng giẻ lau vết dầu trên đôi bàn tay chằng chịt sẹo bỏng năm xưa.
+
+Nghe tiếng giày bạn bước vào, lão Tư ngước đôi mắt già tinh anh lên nhìn, giọng khàn hơi thuốc rê: "Ông nhà báo cũng tin lời lão Lộc rằng hồn ma thầy Mặc Lan về hại cô đào trẻ sao? Hí viện này mục ruỗng từ tâm địa kẻ làm chủ chứ chẳng có oan hồn nào hại người ngay đâu!"
+
+* [1 lần] Hỏi mượn lão Tư Đèn chiếc chìa khóa dự phòng buồng số 7 và cây đèn soi hầm tối ~ +chia_khoa_dong_so_7; +den_pin_man_song; thoi_gian = max(0, thoi_gian - 5) -> muon_do_lao_tu
+* [1 lần] {vet_cat_axit_cap} Chia sẻ phát hiện vết a-xít chỉ nhằm đập gãy biển tên ông bầu Lộc để lão Tư mở lòng kể chuyện cũ ~ +loi_khai_tho_may_cu; nhay_ben = min(10, nhay_ben + 1); thoi_gian = max(0, thoi_gian - 5) -> tam_su_lao_tu_den
+* Chào lão Tư Đèn bước ra Hành lang hậu trường -> hanh_lang_hau_truong
+
+== muon_do_lao_tu
+Biết bạn muốn phơi bày chân tướng trước khi cảnh sát khép vội hồ sơ theo ý ông bầu Lộc, ánh mắt lão Tư Đèn dịu hẳn. Lão mở ngăn bàn thợ, tháo chiếc Chìa khóa đồng hoa mai số 7 chạm năm cánh mai cổ kính đặt vào tay bạn.
+
+Lão còn với lên kệ lấy xuống chiếc Đèn bấm vỏ kẽm chống ẩm của Pháp vừa thay pin mới: "Dưới hầm bàn xoay tối như mực, cầu dao điện lại nằm tít dưới chân thang sắt. Ông cầm đèn này mà soi đường, kẻo trượt chân vào ổ bánh răng gang dưới đó thì khốn!"
+
+Bạn cảm tạ người thợ già rồi cất chìa khóa đồng cùng đèn bấm vào túi áo khoác.
+
+-> kho_dao_cu
+
+== tam_su_lao_tu_den
+Nghe bạn chỉ rõ sợi cáp ăn mòn bằng a-xít vốn được tính toán để tránh Bạch Trà và đập nát biển hiệu "soạn giả" của Huỳnh Bá Lộc, bàn tay lão Tư Đèn khẽ run lên. Lão khép hờ cửa kho rồi thì thầm bằng giọng nghẹn đắng cất giấu suốt mười mùa mưa:
+
+"Ông tinh tường lắm! Đêm cháy rạp tháng Chín năm hai mươi bốn, ai cũng tưởng cha con thầy Trần Mặc Lan đều thiệt mạng. Nhưng chính tay tôi đã đỡ thằng bé Mặc Phong — đứa con trai mười bốn tuổi của thầy Lan — nhảy qua cửa sổ xuống đống bạt ướt sau hẻm rồi gửi ghe bầu trốn sang Chợ Lớn trước khi tay chân lão Lộc kịp truy sát!"
+
+Lão Tư hướng mắt về cuối hành lang văng vẳng tiếng đàn nguyệt: "Tháng trước đoàn tuyển nhạc công trẻ tên Đinh Khải Phong kiêm chỉnh âm vòm trần. Cậu ta luôn cài kín cổ tay áo che sẹo cũ, nhưng ngón nhấn rung chữ Xang đứt ruột trên đàn nguyệt ấy thì khắp Sài Gòn – Chợ Lớn chỉ có dòng máu họ Trần mới gảy ra được!"
+
+-> kho_dao_cu
+
+== buong_hoa_trang_bach_tra
+Ổ khóa Buồng hóa trang số 7 bật mở, để lộ căn phòng khép kín không một ô cửa sổ. Trên bàn phấn gỗ cẩm lai, giữa những lọ nước hoa Pháp và trâm cài phượng hoàng, nằm ngay ngắn một phong thư giấy dó màu ngà tỏa hương trầm Bạch Đàn thanh khiết.
+
+Bạn mở tờ giấy bên trong đọc bốn dòng chữ Quốc ngữ viết mực tím sắc sảo như nét bút lông:
+"Kẻ cướp hồn Nguyệt Cầm năm xưa nay lại dám đem máu người khuất mặt ra mua danh trục lợi! Đào nương vô tội hãy rời ánh đèn đêm nay, bằng không lửa oan mười năm trước sẽ thiêu rụi chiếc ngai giả dối họ Huỳnh! — Người Soạn Tuồng Trong Lửa."
+
+Ngoài bức thư trước tấm gương đồng lớn chạm hoa cúc, dưới ngăn kệ hông bàn phấn còn kẹp một cuốn vở chép tuồng bìa vải cũ từ mười năm trước.
+
+* [1 lần] {kinh_lup_bac ? Cần: Kính lúp cán bạc của ký giả} Soi kính lúp vào nét mực tím trên giấy dó và rà dọc viền khung gương đồng bàn phấn ~ +thu_canh_cao_muc_tim; nhay_ben = min(10, nhay_ben + 1); thoi_gian = max(0, thoi_gian - 5) -> giai_ma_phong_kin
+* [1 lần] Rút cuốn vở chép tuồng bìa vải cũ dưới ngăn kệ ra xem các dòng ghi chú ~ +mat_hieu_cung_thuong; thoi_gian = max(0, thoi_gian - 5) -> doc_vo_chep_tuong
+* Khép cửa buồng hóa trang trở ra Hành lang hậu trường -> hanh_lang_hau_truong
+
+== giai_ma_phong_kin
+Qua Kính lúp cán bạc, nét mực tím trên giấy dó ánh lên những hạt tinh thể lân tinh xanh lục nhạt khi nghiêng vào bóng tối! Đó là thứ mực tím dạ quang cổ truyền của các tiệm văn phòng tứ bảo người Hoa ở Chợ Lớn — loại mực giới soạn giả xưa dùng ghi chữ nhắc tuồng trong cánh gà tắt đèn.
+
+Rê kính lúp dọc viền hoa cúc bên mép phải gương đồng, bạn tìm ra lời giải cho "căn phòng khóa kín": ẩn sau bông cúc xoay lệch là miệng ống đồng truyền âm rộng ba phân nối thẳng xuống mạng ống nhắc vở cổ của rạp! Khe hở dẹt chân gương vừa khít để người ở đầu ống kia dùng dây kẽm đẩy phong thư mỏng ra mặt bàn, đồng thời ngâm câu hát vọng thẳng vào phòng như tiếng ma hiện hình!
+
+Chẳng có bóng ma nào xuyên tường cả — chỉ có một người thấu hiểu từng mạch ngầm kiến trúc của Đại hí viện Lục Lạc Vàng.
+
+-> buong_hoa_trang_bach_tra
+
+== doc_vo_chep_tuong
+HỒI II: MẬT MÃ NGŨ CUNG, HẦM BÀN XOAY & ÂM MƯU TRONG BÓNG TỐI
+
+Bạn lật cuốn vở chép tay sờn gáy của cô đào chánh thế hệ 1924 — tri kỷ sân khấu một thời của cố soạn giả Trần Mặc Lan. Ở trang cuối, bên dưới khuôn nhịp song loan là dòng bút chì ghi lại bí mật riêng của người thầy quá cố:
+
+"Thầy Mặc Lan có chế tác chiếc hộp nhạc gỗ trắc chạm nguyệt cầm đặt dưới khay trầu Gian thờ Tổ. Mỗi khi cất giấy tờ hệ trọng, thầy gảy năm lẫy đồng bên hông hộp theo đúng năm cung mở đầu Nguyệt Cầm Oán: khởi âm Hồ trầm mặc, nâng âm Xự nghẹn ngào, vút âm Xang thanh thiết, chuyển âm Xê dồn dập rồi kết âm Cống ngân vang!"
+
+Bạn nhẩm kỹ chuỗi mật mã ngũ cung "Hồ - Xự - Xang - Xê - Cống", biết rằng mình vừa nắm được chìa khóa mở ra di vật Trần Mặc Lan để lại trước đêm lâm nạn.
+
+-> buong_hoa_trang_bach_tra
+
+== ban_tho_to_nghiep
+Cuối hành lang mở ra gian phòng thờ Tổ tĩnh mịch thơm ngát hương trầm. Trên án thư sơn son thếp vàng, đôi hạc đồng chầu quanh bài vị Tổ nghiệp dưới ánh nến đỏ. Sát chân khay trầu góc trái đặt chiếc hộp nhạc gỗ trắc đen bóng khảm trăng khuyết ôm đàn nguyệt, bên hông nhô ra năm lẫy đồng khắc chữ cổ nhạc.
+
+Đứng nép bên rèm nhung góc phòng là chàng thanh niên gầy mặc áo dài lương đen cài kín khuy cổ tay, gương mặt trầm uất ôm cây đàn nguyệt cổ — nhạc công Đinh Khải Phong. Đôi mắt sâu thẳm của anh ta khẽ liếc nhìn bạn qua làn khói nhang.
+
+* [1 lần] {not da_giai_ma_hop_nhac and mat_hieu_cung_thuong ? Cần: Mật mã ngũ cung Hộp nhạc Nguyệt Cầm} Vái Tổ nghiệp rồi gảy năm lẫy đồng hộp nhạc theo đúng thứ tự Hồ - Xự - Xang - Xê - Cống ~ da_giai_ma_hop_nhac = true; +bien_lai_cam_do; nhay_ben = min(10, nhay_ben + 1); thoi_gian = max(0, thoi_gian - 5) -> mo_hop_nhac_co
+* [1 lần] Bước tới bên rèm nhung bắt chuyện thăm dò nhạc công đàn nguyệt Đinh Khải Phong ~ thoi_gian = max(0, thoi_gian - 5) -> tham_do_khai_phong
+* Rời Gian thờ Tổ nghiệp quay ra Hành lang hậu trường -> hanh_lang_hau_truong
+
+== mo_hop_nhac_co
+Ngón tay bạn búng lần lượt năm lẫy đồng theo đúng ngũ cung: Hồ — Xự — Xang — Xê — Cống! Trục gai đồng bên trong lập tức ngân lên khúc dạo đầu thanh thoát mà bi thiết như trăng vỡ trên sông đêm, khiến chàng nhạc công bên rèm nhung khựng người sững sờ!
+
+Khi âm Cống vừa dứt, ngăn đáy kép dưới gầm hộp nhạc bật mở hai phân! Nằm trên lớp nhung phai màu là tờ Biên lai cầm đồ Tiệm Vạn Thịnh in giấy bản điều đóng mộc son chữ Hoa tại Chợ Lớn, đề ngày 14 tháng 9 năm 1924 — đúng chiều hôm trước đêm hí viện bốc cháy!
+
+Người ký gửi "Một tráp sơn mài đen niêm sáp" chính là Trần Mặc Lan, kèm giao ước ai cầm biên lai gốc đều được chuộc đồ bất cứ năm nào. Bạn gấp kỹ tờ biên lai cất vào ví ngực áo.
+
+-> ban_tho_to_nghiep
+
+== tham_do_khai_phong
+Bạn bước lại khen âm sắc cây đàn nguyệt gỗ ngô đồng trên tay Khải Phong. Khi anh nâng cần đàn đáp lễ, cổ tay áo đen xô lệch để lộ vết sẹo bỏng trắng ngà kéo dài từ mu bàn tay lẩn sâu vào ống tay trái!
+
+"Ông ký giả tìm gì ở chốn son phấn giả dối này?" Khải Phong cất giọng nam trầm vang rền — trùng khớp lạ lùng với tiếng ngâm thơ mà Bạch Trà nghe thấy sau gương đồng! "Một vở tuồng bị kẻ ác cướp cả danh phận lẫn mạng người viết, nếu đêm nay vẫn mở màn dưới tên Huỳnh Bá Lộc thì báo giới Sài Gòn cũng đành lòng phụ họa hay sao?"
+
+Đúng lúc ấy, gã quản lý hớt hải chạy vào truyền lệnh riêng của ông bầu Lộc gọi Khải Phong lên kiểm tra dây âm thanh trên mái vòm. Chàng nhạc công ôm đàn cúi chào bạn rồi rẽ ra hành lang với ánh mắt quyết liệt như sắp bước vào canh bạc cuối cùng.
+
+-> ban_tho_to_nghiep
+
+== cua_ham_ban_xoay
+Sau phông vẽ lầu trăng cuối sân khấu, bạn kéo chốt mở nắp cửa sập xuống Hầm bàn xoay cơ khí. Hơi lạnh ẩm sực mùi mỡ bò, gỉ sắt và tro bụi lưu niên phả ngược lên từ hốc tối đen ngòm dưới gầm sàn diễn.
+
+Cầu thang sắt dốc đứng cắm xuống lòng hầm không một bóng đèn vì cầu dao tổng lắp tận trụ gạch dưới chân thang. Từ đáy tối chỉ vọng lên tiếng nước mưa rỉ giọt tí tách qua kẽ móng gạch cổ lạnh người.
+
+* [1 lần] {not da_bat_cau_dao_ham and den_pin_man_song ? Cần: Đèn bấm vỏ kẽm chống ẩm} Bật đèn bấm vỏ kẽm soi rõ bậc thang sắt, bước xuống đóng cầu dao thắp sáng lòng hầm ~ da_bat_cau_dao_ham = true; thoi_gian = max(0, thoi_gian - 5) -> long_ham_ban_xoay
+* {da_bat_cau_dao_ham} Theo cầu thang sắt đã sáng đèn bước xuống Lòng hầm bàn xoay -> long_ham_ban_xoay
+* [1 lần] {not da_bat_cau_dao_ham} Không có đèn pin vẫn liều vịn tay sắt mò mẫm xuống hầm tối tìm cầu dao! ~ da_bat_cau_dao_ham = true; thoi_gian = max(0, thoi_gian - 20) -> vap_nga_ham_toi
+* Khép cửa sập trở lại mặt Sân khấu chính -> san_khau_nguyet_cam
+
+== vap_nga_ham_toi
+Không có đèn bấm, bạn quẹt diêm ẩm rồi lần tay vịn sắt bước xuống bóng tối đặc quánh. Tới bậc thứ bảy, gió lùa tắt phụt que diêm khiến đế giày bạn trượt trên vệt mỡ bò, cả người ngã nhào xuống sàn gạch sát dàn bánh răng gang lạnh buốt!
+
+Ống chân va đau điếng vào khung xích sắt giữa màn đêm mịt mùng. Phải mò mẫm dọc vách gạch ẩm suốt hai mươi phút đằng đẵng bạn mới chạm tới tay gạt sứ hộp cầu dao để bật dàn đèn dây tóc vàng đục dưới hầm! Thời gian trước giờ cảnh sát phong tỏa chỉ còn {thoi_gian} phút!
+
+-> {thoi_gian <= 0} het_gio_phong_toa
+-> long_ham_ban_xoay
+
+== long_ham_ban_xoay
+Dưới ánh đèn dây tóc chao sắt, kết cấu khổng lồ dưới gầm sân khấu hiện ra như bộ máy tàu thủy: trục gang lớn đỡ mâm bàn xoay gỗ sao mười hai thước, ăn khớp hàng chục bánh răng và mạng ống đồng truyền âm tỏa lên các buồng hóa trang lẫn vòm trần!
+
+Góc Đông hầm đặt chiếc bàn nguội cơ khí ngổn ngang bản vẽ và phụ tùng ròng rọc mới trùng tu. Phía đối diện sát móng gạch hướng Bắc là hốc tường vỡ dẫn vào Kho tro tàn cũ bị bít ván gỗ từ sau vụ cháy năm 1924.
+
+* [1 lần] Khám bàn nguội cơ khí, thu giữ chốt hãm tời đồng thau và sơ đồ kỹ thuật vòm đèn ~ +day_phanh_thep_phu; +so_do_gian_den_vom; thoi_gian = max(0, thoi_gian - 5) -> thu_chot_ham_ham_xoay
+* [1 lần] Lách qua ván mục vào Kho tro tàn năm 1924 lục tìm chiếc két sắt cháy sém ~ +so_luong_ganh_hat_1924; nhay_ben = min(10, nhay_ben + 1); thoi_gian = max(0, thoi_gian - 5) -> kho_tro_tan_1924
+* Leo thang sắt trở lên mặt Sân khấu chính -> san_khau_nguyet_cam
+
+== thu_chot_ham_ham_xoay
+Trên bàn nguội phủ mạt sắt, bạn nhặt được thanh Chốt hãm tời thép khẩn cấp đúc đồng thau đặc khắc chữ Pháp "VERROU DE SÉCURITÉ - LUSTRE CENTRAL" — chốt khóa dự phòng cho trục ròng rọc giữ chùm đèn pha lê nửa tấn giữa khán phòng!
+
+Trải ngay bên dưới là tấm Sơ đồ cơ khí Vòm Đèn Pha Lê. Tim bạn thót lại khi thấy hộp tời cáp tại Cầu treo phía Đông vừa bị ai đó dùng bút mực đỏ khoanh tròn đậm nét kèm vết dầu in hình kìm rút chốt! Sắc mực đỏ tươi ấy chính là loại mực ký giấy tờ quen thuộc của ông bầu Huỳnh Bá Lộc!
+
+Một cái bẫy sát nhân thực thụ đang giăng sẵn trên độ cao hai mươi thước đêm nay! Bạn gấp gọn sơ đồ và đút thanh chốt đồng vào túi áo.
+
+-> long_ham_ban_xoay
+
+== kho_tro_tan_1924
+Bạn đẩy tấm ván mục chắn hốc tường ám khói suốt một thập niên. Dưới lớp gạch vụn và than ẩm lộ ra chiếc két sắt nhỏ của phòng kế toán Thanh Bình Ban năm xưa với bản lề nứt toác vì nhiệt lửa.
+
+Dùng thanh sắt nạy bung cánh két rỉ, bạn tìm thấy trong lõi chống cháy cuốn Sổ nợ và bảo hiểm Thanh Bình Ban 1924 vẫn còn đọc rõ từng dòng! Những trang sổ phơi bày sự thật chấn động: thu năm 1924, Huỳnh Bá Lộc thua bạc trắng tay sắp bị tịch biên rạp hát, nhưng đúng ba ngày trước đêm cháy, lão đã vay nóng nâng mức bảo hiểm hỏa hoạn của kho phông và hí viện lên gấp ba lần!
+
+Động cơ đốt rạp trục lợi bảo hiểm và chiếm đoạt bản thảo "Nguyệt Cầm Oán" của lão bầu đã rành rành trên giấy trắng mực đen!
+
+-> long_ham_ban_xoay
+
+== van_phong_ong_bau
+Văn phòng riêng của Huỳnh Bá Lộc ở cánh Tây phô trương với thảm Ba Tư đỏ, tủ rượu Tây và chân dung sơn dầu vẽ chính lão bầu. Cửa phòng khép hờ không khóa vì chủ nhân vừa vội vã rời đi ít phút trước.
+
+Trên bàn gỗ gụ chạm trổ, điếu xì gà vẫn bốc khói khét trên gạt tàn đồng, đặt cạnh cây bút máy mực đỏ tươi và tờ giấy thấm mực lật ngửa dưới đèn bàn chụp xanh.
+
+* [1 lần] Kiểm tra tờ giấy thấm mực trên bàn gỗ gụ và ngăn kéo hông trước khi người của lão bầu quay lại ~ nhay_ben = min(10, nhay_ben + 1); thoi_gian = max(0, thoi_gian - 5) -> luc_ban_ong_bau
+* Khép nhẹ cửa phòng lùi ra Khán phòng chính -> khan_phong_chinh
+
+== luc_ban_ong_bau
+Bạn đưa tờ giấy thấm mực soi ngược trước gương tủ rượu để đọc dòng mực đỏ vừa in hằn lên đó ít phút trước — lời nhắn tay Huỳnh Bá Lộc gửi riêng cho nhạc công Khải Phong:
+
+"Ta biết ngươi là thằng bé họ Trần thoát chết năm xưa, Mặc Phong ạ! Mười một giờ khuya nay trước khi cảnh sát tới, lên Cầu treo vòm đèn phía Đông gặp ta nhận lại văn tự tác quyền của cha ngươi cùng một vạn đồng bạc cho êm chuyện!"
+
+Nhưng khi kéo ngăn bàn phải, bạn lạnh gáy thấy chiếc chốt thép gốc của tời chùm đèn pha lê nằm lăn lóc cạnh cây kìm dính mỡ bò! Bá Lộc không hề định thương lượng — lão nhử Mặc Phong lên bục gỗ phía Đông vòm đèn để giật sập chùm đèn nửa tấn giết chết nhân chứng cuối cùng, rồi đổ vấy cho nạn nhân "gặp nạn khi trèo lên phá rạp"!
+
+-> van_phong_ong_bau
+
+== mai_hien_xe_keo
+HỒI III: CHUYẾN XE KÉO XUYÊN MƯA ĐÊM CHỢ LỚN
+
+Bước qua cửa hông ra mái hiên kính màu mặt tiền hí viện, gió mưa Sài Gòn mát lạnh thổi tan hơi trầm ngột ngạt. Ngoài đại lộ rợp bóng me già, mưa trắng xóa phủ mờ ánh đèn đường vàng đục và mặt nhựa loang loáng bóng ô-tô thưa thớt đêm khuya.
+
+Dưới gốc me sát bậc thềm, bác phu xe kéo khoác áo tơi lá vẫn đứng chờ khách bên chiếc xe mui vải dầu đen. Khu phố cầm đồ Chợ Lớn chỉ cách mười lăm phút đường tắt dọc bờ rạch; nếu thuê bao xe chờ sẵn, bạn kịp sang Tiệm cầm đồ Vạn Thịnh xác minh chứng cứ rồi quay về trước giờ giới nghiêm.
+
+Sắc Bén Điều Tra: {nhay_ben} | Thời gian còn lại: {thoi_gian} phút.
+
+* {thoi_gian <= 0} Còi xe tuần cảnh đã rú vang từ ngã tư đầu đại lộ trong màn mưa... -> het_gio_phong_toa
+* [1 lần] {not da_di_cho_lon and thoi_gian > 0} Thuê bao bác phu xe kéo chạy gấp xuyên mưa sang khu Chợ Lớn tìm Tiệm cầm đồ Vạn Thịnh! ~ da_di_cho_lon = true; thoi_gian = max(0, thoi_gian - 15) -> duong_mua_cho_lon
+* {da_di_cho_lon and thoi_gian > 0} Lên chiếc xe kéo đã thuê sẵn quay sang Tiệm cầm đồ Vạn Thịnh ở Chợ Lớn -> tiem_cam_do_van_thinh
+* Quay trở vào Khán phòng chính Đại hí viện -> khan_phong_chinh
+* Ngại hiểm nguy phức tạp — gọi đội tuần cảnh gần đó tới tiếp quản sớm rồi khép lại bài phóng sự -> bo_do_dieu_tra
+
+== duong_mua_cho_lon
+Bạn nhảy lên nệm xe kéo khi bác phu xe hạ màn vải dầu chắn mưa rồi sải chân lao vút đi trong đêm. Bánh cao su rẽ nước rào rào hòa nhịp chuông đồng leng keng qua những dãy phố ngủ yên dưới mưa thu.
+
+Rời khu phố Tây tiến vào Chợ Lớn dọc bến sông, màn đêm bừng sắc đỏ trầm mặc của hàng trăm đèn lồng giấy dầu dưới mái ngói ống cổ kính. Mùi thuốc bắc nồng ấm quyện hương hủ tiếu gõ và khói nhang vòng dẫn lối tới căn nhà lầu hai tầng đắp nổi chữ vàng ngả màu đồng hun: "Vạn Thịnh Đương".
+
+-> {thoi_gian <= 0} het_gio_phong_toa
+-> tiem_cam_do_van_thinh
+
+== tiem_cam_do_van_thinh
+Tiệm cầm đồ Vạn Thịnh vẫn hé cánh cửa gỗ lim sắp nghỉ đêm. Sau chấn song sắt cao quá ngực nơi quầy giao dịch, ông Sáu chủ tiệm đeo kính gọng đồi mồi đang cặm cụi gẩy bàn tính gỗ trắc dưới ánh đèn dầu lạc ấm áp.
+
+Nghe bạn trình thẻ ký giả Đông Dương Tân Văn và nhắc danh tính cố soạn giả Trần Mặc Lan mười năm trước, tay gẩy bàn tính của ông Sáu khựng lại. Ông nâng kính nhìn bạn qua song sắt: "Mười năm mưa gió đổi thay ở Sài Gòn – Chợ Lớn, lão tưởng chẳng còn ai tìm lại kỷ vật của bậc kỳ tài bạc mệnh ấy nữa!"
+
+* [1 lần] {not da_chuoc_ban_thao and bien_lai_cam_do ? Cần: Biên lai cầm đồ Tiệm Vạn Thịnh} Đưa tờ Biên lai cầm đồ năm 1924 qua song sắt chuộc chiếc tráp sơn mài của Trần Mặc Lan! ~ da_chuoc_ban_thao = true; +ban_thao_goc_chay_canh; nhay_ben = min(10, nhay_ben + 1); thoi_gian = max(0, thoi_gian - 5) -> mo_trap_son_mai
+* [1 lần] {thu_canh_cao_muc_tim} Hỏi ông Sáu về người khách từng tìm mua thứ mực tím dạ quang hương trầm ở phố Chợ Lớn ~ nhay_ben = min(10, nhay_ben + 1) -> hoi_muc_tim_cho_lon
+* Ra chiếc xe kéo chờ ngoài hiên, giục phu xe chạy thẳng về Đại hí viện Lục Lạc Vàng! -> tro_ve_hi_vien
+
+== mo_trap_son_mai
+Ông Sáu soi kỹ con dấu mộc son năm 1924 trên tờ biên lai rồi xúc động gật đầu. Không tính một xu tiền lời lưu kho, ông mở kho sắt chống ẩm bưng ra chiếc tráp sơn mài đen khảm trai vẫn còn nguyên niêm sáp!
+
+Khi nắp tráp mở ra, hương giấy dó cổ tỏa ngát: bên trong là Bản thảo gốc Nguyệt Cầm Oán cháy xém mép giấy do Trần Mặc Lan viết tay, đóng dấu giáp lai chứng thực tác quyền của Hội Văn Nghệ Nam Kỳ ngày 12 tháng 9 năm 1924! Lá thư kẹp trang đầu ghi rõ chiều ấy ông phát hiện Huỳnh Bá Lộc giấu các can dầu hỏa sau kho phông và ép ông sang tên vở diễn trừ nợ, nên ông vội gửi bản gốc vào tiệm Vạn Thịnh làm bằng chứng phòng thân!
+
+Chứng cứ thép kết tội cướp bản thảo và phóng hỏa năm 1924 của Huỳnh Bá Lộc đã nằm trọn trong tay bạn!
+
+-> tiem_cam_do_van_thinh
+
+== hoi_muc_tim_cho_lon
+Nhìn sắc mực tím lân tinh và ngửi mùi trầm Bạch Đàn trên bức thư, ông Sáu khẽ thở dài: "Mực tím dạ quang pha nhựa trầm này do tiệm văn phòng tứ bảo Tụ Hiền ngõ sau chế riêng. Tháng trước chỉ có một chàng nhạc công trẻ có vết bỏng cổ tay ghé mua một lọ nhỏ."
+
+Ông già hạ giọng thương cảm: "Cậu ấy là con trai ruột thầy Mặc Lan. Mấy năm làm thợ sửa đàn và học cơ khí ở Chợ Lớn, dù không có biên lai chuộc tráp, tháng nào cậu ấy cũng nhịn ăn đem vài đồng lẻ qua xin lão giữ hộ di vật của cha! Đó là đứa con hiếu nghĩa, chỉ muốn ép kẻ ác tự thú trước bàn thờ Tổ chứ chẳng phải kẻ sát nhân, xin ông ký giả cứu cậu ấy khỏi lầm đường!"
+
+Lời ông chủ tiệm giúp bức tranh tâm lý toàn bộ vụ án trong bạn sáng tỏ vẹn toàn.
+
+-> tiem_cam_do_van_thinh
+
+== tro_ve_hi_vien
+Chiếc xe kéo lao vút qua những mặt đường loang nước mưa từ Chợ Lớn ngược về Sài Gòn. Gió giông quất ràn rạt vào mui vải dầu khi tiếng chuông nhà thờ xa xa ngân vang báo hiệu mười một giờ khuya đã cận kề.
+
+Khi đôi lục lạc đồng trên cổng Đại hí viện vừa hiện ra sau hàng me ướt đẫm, bạn thấy ô kính màu trên đỉnh mái vòm rạp hát chớp tắt ánh điện dữ dội! Bạn lập tức nhảy khỏi xe kéo băng qua bậc đá cẩm thạch lao thẳng vào Khán phòng chính!
+
+-> {thoi_gian <= 0} het_gio_phong_toa
+-> khan_phong_chinh
+
+== chan_thang_vom_tran
+HỒI IV: VÒM ĐÈN PHA LÊ & SÁU NGẢ HẠ MÀN
+
+Trước cánh cửa sắt cuối hành lang hậu trường, ổ khóa xích niêm phong lối lên mái vòm đã bị mở toang, cánh cửa đung đưa theo gió lùa lạnh buốt. Từ độ cao hai mươi thước trên thang xoắn gang, tiếng đàn nguyệt u uất chợt tắt bặt, nhường chỗ cho tiếng ba-toong gõ cồm cộp trên sàn kỹ thuật và giọng cười gằn của ông bầu Huỳnh Bá Lộc!
+
+Trước khi lao lên cầu thang xoắn bước vào cuộc đối đầu sinh tử, bạn điểm nhanh hành trang trong tay:
+- Sắc Bén Điều Tra: {nhay_ben} | Thời gian trước khi cảnh sát ập vào: {thoi_gian} phút
+- Bản thảo gốc Nguyệt Cầm Oán (1924): {ban_thao_goc_chay_canh: ĐÃ NẮM GIỮ|CHƯA THU HỒI}
+- Sổ nợ & Hợp đồng bảo hiểm hỏa hoạn: {so_luong_ganh_hat_1924: ĐÃ CÓ TRONG TAY|CHƯA TÌM THẤY}
+- Chốt hãm đồng thau & Sơ đồ vòm đèn: {day_phanh_thep_phu: SẴN SÀNG KHÓA TỜI|CHƯA ĐỦ DỤNG CỤ}
+
+* {thoi_gian <= 0} Còi xe cảnh sát đã vang dội ngoài sảnh chính trước khi bạn kịp leo lên vòm trần... -> het_gio_phong_toa
+* {thoi_gian > 0} Nín thở leo nhanh lên thang xoắn gang tiếp cận Cầu treo kỹ thuật Vòm Đèn Pha Lê! -> cau_treo_vom_den
+* Tạm lùi lại Hành lang hậu trường rà soát nốt manh mối còn sót -> hanh_lang_hau_truong
+
+== cau_treo_vom_den
+Hết sáu vòng thang xoắn, bạn bước ra Cầu treo kỹ thuật phía Đông lơ lửng sát mái vòm cao hai mươi thước. Phía dưới lan can là năm trăm ghế nhung đỏ sâu hun hút, còn ngay giữa khoảng không trước mặt là chùm đèn pha lê nửa tấn đang đung đưa kẽo kẹt trên cáp trục chính!
+
+Sát chân bạn là Hộp bánh răng tời cáp giữ chùm đèn nối liền sàn gỗ bục âm thanh phía trước: chiếc chốt chính đã bị Bá Lộc rút sạch, chỉ chờ người giật lẫy phụ là cả chùm đèn nửa tấn cùng bục gỗ sẽ sập thẳng xuống đáy khán phòng!
+
+Cách mười thước trên bục âm thanh, Trần Mặc Phong đang đứng tựa lan can đối diện Huỳnh Bá Lộc vừa tuốt lưỡi kiếm giấu trong gậy ba-toong, còn tay trái lão bầu đã đặt hờ lên cần gạt phụ của tời đèn!
+
+* [1 lần] {not da_cat_bay_gian_den and day_phanh_thep_phu and so_do_gian_den_vom ? Cần: Chốt hãm tời thép khẩn cấp + Sơ đồ cơ khí Vòm Đèn Pha Lê} Mượn bóng tối luồn Chốt hãm đồng thau khóa chết bánh răng tời chùm đèn pha lê theo sơ đồ! ~ da_cat_bay_gian_den = true; nhay_ben = min(10, nhay_ben + 1) -> khoa_chot_chum_den
+* Bước thẳng ra dưới ánh đèn vòm cao can thiệp trực diện giữa Huỳnh Bá Lộc và Mặc Phong! -> doi_dau_tren_vom_cao
+
+== khoa_chot_chum_den
+Giữa tiếng mưa gầm trên mái vòm đồng, bạn đối chiếu vị trí ngàm hãm trên Sơ đồ cơ khí rồi đút thanh Chốt hãm đồng thau đặc xuyên qua hai mắt bánh răng chủ lực của hộp tời cáp!
+
+Tiếng "khấc" chắc nịch hòa vào tiếng sấm ngoài trời: thanh đồng thau đã khóa chết cáp treo chùm đèn pha lê lẫn dầm gỗ bục âm thanh! Giờ đây dù Huỳnh Bá Lộc có dồn sức giật cần gạt phụ, bẫy sập đèn sát nhân cũng đã vô hiệu — thậm chí chính cú giật cần ấy sẽ tố cáo hành vi cố sát của lão tại trận!
+
+-> cau_treo_vom_den
+
+== doi_dau_tren_vom_cao
+"Dừng tay lại, Huỳnh Bá Lộc!" Tiếng quát đanh thép của bạn vang dội vòm trần làm cả lão bầu lẫn chàng nhạc công cùng ngoái lại! Đúng lúc ấy cửa lớn khán phòng bên dưới bật mở: ánh đèn pin của lão Tư Đèn, đào Bạch Trà cùng viên thanh tra và toán cảnh sát vừa ập vào rạp đồng loạt chiếu thẳng lên mái vòm!
+
+Bị vây trước mặt bao nhân chứng, Bá Lộc tái mặt nhưng lập tức tráo trở gào xuống rằng Khải Phong là kẻ giả ma cắt cáp và đang định phá sập đèn chùm, đồng thời tay lão siết chặt cần gạt tời phụ! Giữa tích tắc sinh tử định đoạt công lý mười năm, bạn tung nước cờ quyết định:
+
+* {ban_thao_goc_chay_canh and so_luong_ganh_hat_1924 and vet_cat_axit_cap and da_cat_bay_gian_den and nhay_ben >= 7 ? Cần: Bản thảo gốc + Sổ lương 1924 + Manh mối a-xít + Đã khóa chốt đèn + Sắc Bén >= 7} Giơ cao Bản thảo gốc cháy xém và Sổ bảo hiểm 1924, lật tẩy bẫy sát nhân ngay khi Bá Lộc giật cần tời và khuyên Mặc Phong trao công lý cho pháp luật! -> phoi_bay_chan_tuong
+* {da_cat_bay_gian_den and (ban_thao_goc_chay_canh or so_luong_ganh_hat_1924)} Đã khóa cứng tời đèn — tung chứng cứ năm 1924 ra trước mặt viên thanh tra để bắt giữ Huỳnh Bá Lộc ngay tại vòm trần! -> ket_cong_ly_muon_mang
+* {da_cat_bay_gian_den and not ban_thao_goc_chay_canh and not so_luong_ganh_hat_1924} Đã khóa chốt đèn cứu Mặc Phong nhưng thiếu chứng cứ giấy tờ kết tội lão Lộc — cản đường cho Mặc Phong đốt bản nhạc giả rồi thoát đi! -> ket_ngon_lua_tra_thu
+* {da_cat_bay_gian_den and nhay_ben >= 5} Chặn Huỳnh Bá Lộc nơi góc vòm, dùng bí mật nắm được ép lão ký giấy trả tác quyền họ Trần và rút khỏi giới sân khấu! -> ket_thoa_hiep_bong_toi
+* {not da_cat_bay_gian_den} Chưa khóa chốt hãm hộp tời — lao tay không tới giằng cần gạt sắt trong tay Huỳnh Bá Lộc! -> ket_chum_den_roi_xuong
+
+== phoi_bay_chan_tuong
+Bạn giơ cao Bản thảo gốc Nguyệt Cầm Oán năm 1924 cùng Sổ nợ bảo hiểm Thanh Bình Ban dưới luồng đèn pha chiếu từ khán phòng! Dưới sân khấu, lão Tư Đèn mở van hệ thống ống truyền âm cổ, khuếch đại từng lời luận tội đanh thép của bạn vang rền khắp rạp: từ tội ác Bá Lộc cướp bản thảo và đốt rạp trục lợi bảo hiểm mười năm trước, tới chứng cứ khoa học cho thấy Mặc Phong chỉ dùng a-xít cắt rơi tấm biển giả mạo chứ không hại Bạch Trà!
+
+Cùng đường, Huỳnh Bá Lộc gầm lên điên dại rồi giật mạnh cần gạt hòng làm sập chùm đèn giết Mặc Phong diệt khẩu! Nhưng chốt đồng bạn gài đã khóa cứng bánh răng — chùm đèn nửa tấn đứng vững không xê dịch, còn hành vi giật cần cố sát cùng lưỡi kiếm tuốt trần trên tay lão bầu đã bị viên thanh tra và cả đội cảnh sát bắt sống tại trận!
+
+Nghe bạn nhắn nhủ rằng di sản cao đẹp nhất của cha anh là tiếng đàn bất tử chứ không phải đôi tay nhuốm máu, Trần Mặc Phong rơi lệ hạ cây đàn nguyệt cúi chào cảm tạ bạn khi tiếng còng sắt khép chặt vào cổ tay Huỳnh Bá Lộc.
+
+-> ket_khuc_nguyet_cam_bat_tu
+
+== bo_do_dieu_tra
+Nhận thấy mối ân oán mười năm ẩn chứa quá nhiều hiểm nguy vượt ngoài khuôn khổ một bài báo văn nghệ, bạn quyết định không dấn sâu thêm vào những ngóc ngách tối tăm của Đại hí viện.
+
+Bạn ra bốt gác đầu đại lộ gọi đội tuần cảnh tới tiếp quản sớm rồi che ô trở về tòa soạn Đông Dương Tân Văn giữa mưa khuya tầm tã, bỏ lại mái vòm cổ kính chìm trong bí mật chưa lời giải.
+
+-> het_gio_phong_toa
+
+== het_gio_phong_toa
+Tiếng còi cảnh sát vang dội tiền sảnh chấm dứt quyền tự do khám xét của bạn trong hí viện. Nhờ thế lực đồng tiền dọn sẵn, Huỳnh Bá Lộc dễ dàng hướng biên bản theo kết luận "cáp cũ rỉ sét đứt ngẫu nhiên mùa mưa", còn bức thư mực tím chỉ bị xem là trò phá đám của đối thủ buôn bán.
+
+Đêm ấy nhạc công Khải Phong biến mất khỏi Sài Gòn, còn mọi chứng cứ dưới hầm sâu hay hiệu cầm đồ Chợ Lớn vĩnh viễn nằm lại trong bóng tối. Tuần sau "Nguyệt Cầm Oán" vẫn bán vé dưới tên Huỳnh Bá Lộc, để lại trong lòng bạn nỗi day dứt khôn nguôi mỗi bận đi ngang đôi lục lạc đồng dưới mưa chiều.
+
+@ending: ket_bi_an_chim_trong_mua | Hồ Sơ Khép Vội Trong Đêm Mưa (Kết thúc Bế tắc)
+
+== ket_chum_den_roi_xuong
+Thấy Bá Lộc giật cần sắt khi hộp tời chưa gài chốt phụ, bạn lao vọt tới giữ cáp nhưng chậm nửa nhịp thở! Dây thép tuột trục rít lên chói óc rồi cả chùm đèn pha lê nửa tấn tuột phăng khỏi mái vòm, kéo sập mảng sàn bục âm thanh rơi ầm xuống giữa khán phòng trống!
+
+Bạn kịp nhoài tay kéo giật cổ áo Mặc Phong lùi vào cầu sắt thoát chết gang tấc, trong khi Huỳnh Bá Lộc mất đà ngã nhào xuống tầng lưới phông bên dưới gãy xương trọng thương! Vạn mảnh pha lê phủ trắng thảm nhung đỏ như tuyết lạnh; Đại hí viện Lục Lạc Vàng đóng cửa vô thời hạn sau đêm đổ nát kinh hoàng chấn động Sài Gòn.
+
+@ending: ket_chum_den_roi_xuong | Tiếng Vỡ Pha Lê Giữa Khán Phòng (Kết thúc Bi kịch)
+
+== ket_ngon_lua_tra_thu
+Nhờ chốt đồng bạn cài sẵn, cú giật cần độc ác của Bá Lộc thất bại hoàn toàn! Song vì chưa thu được bản thảo gốc bên Chợ Lớn lẫn sổ bảo hiểm 1924 để buộc tội lão bầu trước tòa, bạn hiểu nếu cảnh sát ập lên lúc này chính Mặc Phong sẽ bị bắt vì cắt cáp sân khấu!
+
+Bạn lập tức chắn ngang cửa thang xoắn cầm chân đám người dưới sảnh hai phút quý giá. Trên bục cao, Mặc Phong giật tập tổng phổ in tên giả trên tay Bá Lộc châm lửa đốt thành tro bay lả tả xuống khán phòng rồi thoát qua ống nước mái vòm vào mưa đêm Chợ Lớn — bỏ lại lão bầu mất trắng đêm diễn trong nỗi ám ảnh "Bóng Ma Người Soạn Tuồng" suốt đời.
+
+@ending: ket_ngon_lua_tra_thu | Khúc Nam Ai Của Kẻ Báo Thù (Kết thúc Ám ảnh)
+
+== ket_thoa_hiep_bong_toi
+Giữa cầu treo đã khóa chặt chốt đèn, bạn lạnh lùng vạch rõ từng mắt xích từ đêm cháy năm 1924 tới chiếc chốt sắt tháo giấu trong ngăn bàn khiến Huỳnh Bá Lộc khuỵu gối đánh rơi ba-toong! Không muốn vụ kiện kéo dài làm Mặc Phong liên lụy tù tội vì dùng a-xít cắt cáp, bạn ép lão bầu ký ngay bản khế ước danh dự trước mặt lão Tư Đèn.
+
+Theo giao kèo, Bá Lộc phải khắc trả nguyên vẹn tên cố soạn giả Trần Mặc Lan lên mọi áp-phích "Nguyệt Cầm Oán", hiến lợi tức hí viện lập quỹ nghệ sĩ và bồi thường gia sản cho Mặc Phong, đổi lại lão cáo bệnh sang Pháp không bao giờ trở về Sài Gòn nữa. Một công lý lặng thầm nhưng giữ trọn bình yên cho người ở lại.
+
+@ending: ket_thoa_hiep_bong_toi | Bản Giao Kèo Dưới Ánh Đèn Sân Khấu (Kết thúc Đánh đổi)
+
+== ket_cong_ly_muon_mang
+Cú giật cần bất thành của Bá Lộc trước hộp tời khóa cứng cùng tập chứng cứ năm 1924 bạn trao tận tay viên thanh tra đã định đoạt số phận lão bầu độc ác! Trước hồ sơ nợ bảo hiểm rành rành và hành vi tháo chốt đèn mưu sát quả tang, Huỳnh Bá Lộc bị còng tay giải lên xe cảnh sát giữa mưa đêm để mở lại đại án phóng hỏa mười năm trước.
+
+Do chưa gom đủ mọi mắt xích chứng minh bao cát đối trọng chỉ nhắm vào biển gỗ trống, Trần Mặc Phong phải nhận vài tháng án treo về lỗi gây rối hậu trường — nhưng gương mặt chàng trai khi bước qua cổng hí viện lại bừng lên nụ cười thanh thản sau mười năm rửa sạch nỗi oan cho cha.
+
+@ending: ket_cong_ly_muon_mang | Bản Án Sau Mười Năm Tro Tàn (Phá án Thành công)
+
+== ket_khuc_nguyet_cam_bat_tu
+Loạt phóng sự "Sự Thật Đằng Sau Bóng Ma Nhà Hát Lục Lạc Vàng" của ký giả Hoàng Vũ trên trang nhất tờ Đông Dương Tân Văn sáng hôm sau làm chấn động khắp Sài Gòn – Chợ Lớn! Huỳnh Bá Lộc lĩnh án chung thân về tội phóng hỏa sát nhân năm 1924 và mưu sát trên vòm đèn; còn Mặc Phong nhờ chứng cứ vết cắt chỉ nhắm vào biển gỗ trống và đơn bảo lãnh của cả đoàn hát nên được tòa miễn truy cứu.
+
+Một tháng sau khi mưa tạnh, Đại hí viện Lục Lạc Vàng sáng đèn đêm công diễn chính thức dưới dải lụa đỏ thêu chữ vàng: "Kiệt tác Nguyệt Cầm Oán — Nguyên tác cố soạn giả Trần Mặc Lan". Ngồi hàng ghế danh dự với Sắc Bén Điều Tra đỉnh cao ({nhay_ben}/10), bạn lặng người khi màn nhung mở ra: dưới chùm đèn pha lê rực rỡ, tiếng đàn nguyệt của Mặc Phong ngân vang chữ Xang truyền đời nâng giọng ca Bạch Trà bay vút lên mái vòm — trả lại sự bất tử cho một linh hồn nghệ thuật bước ra từ lửa đỏ.
+
+@ending: ket_khuc_nguyet_cam_bat_tu | Khúc Nguyệt Cầm Bất Tử Giữa Sài Gòn (Kết thúc Đích thực)

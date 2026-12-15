@@ -1,0 +1,411 @@
+title: Thẳm Sâu 2110: Trạm Dữ Liệu Đáy Biển
+version: 0.1.0
+genre: Khoa học viễn tưởng - Trinh thám đáy biển
+author: meobeoiii
+disclaimer: Tác phẩm lấy cảm hứng từ không gian thềm lục địa biển sâu ngoài khơi Khánh Hòa trong tương lai giả định năm 2110, nhưng Trung tâm Lưu trữ Lượng tử Thủy Tinh Khu 3, vực ngầm Hắc Hải Lưu, lõi AI THỦY THẦN, tàu ngầm con thoi Hải Kim 04, tàu mẹ Thiên Hà Xanh, Tập đoàn Ký Ức Á Châu cùng mọi nhân vật và sự kiện đều hoàn toàn hư cấu.
+about: Năm 2110, ở độ sâu 650 mét dưới đáy thềm lục địa ngoài khơi Khánh Hòa, Trung tâm Lưu trữ Lượng tử Thủy Tinh Khu 3 đột ngột kích hoạt lệnh phong tỏa áp suất vỏ titan ngay khi bạn — thanh tra an ninh dữ liệu — vừa cập khoang tàu ngầm con thoi. Lõi AI điều phối "THỦY THẦN" bị nghi nổi loạn, nhưng càng đi sâu qua các hành lang kính chịu lực giữa vực biển tối đen và rạn nhiệt dịch phát sáng, bạn càng nhận ra AI đang cố ngăn một kẻ phá hoại nội bộ xóa sạch kho ký ức lịch sử thế kỷ 21 trước khi tàu mẹ rút cáp quang lúc bình minh.
+start: khoang_cap_tau
+stat: duong_khi | Áp Suất & Dưỡng Khí Giáp (%) | 75
+stat: giai_ma | Tư Duy Giải Mã Lượng Tử | 3
+var: da_mo_hanh_lang_kinh = false
+var: da_nap_oxy_tram_sinh_hoc = false
+var: da_khoi_phuc_giong_ai = false
+var: da_can_bang_nhiet_dich = false
+var: da_mo_kho_di_san = false
+var: da_vach_mat_khai = false
+var: da_xung_dot_khai = false
+item: mo_han_plasma_lanh | Mỏ hàn plasma lạnh dưới nước | Dụng cụ cắt và hàn kín khí trong môi trường áp suất cao mà không gây kích nổ oxy.
+item: binh_heli_ox | Bình khí Heli-Oxy cao áp | Bình dưỡng khí hỗn hợp lặn sâu 650 mét thu hồi từ tủ cứu hộ giúp nạp đầy bộ giáp ngoại vi.
+item: the_sinh_trac_dan | Khóa sinh trắc học của Tiến sĩ Đan | Vòng từ quang học cấp Trưởng trạm dùng mở cổng Tháp Lưu Trữ Lạnh và buồng lõi lượng tử.
+item: tinh_the_quang_luu | Tinh thể quang lưu trữ gốc | Khối thạch anh 5D chứa giao thức đạo đức gốc giúp khôi phục tiếng nói của AI THỦY THẦN.
+item: chip_dong_bang_virus | Bộ ngắt mạch sâu nhiệt học | Thiết bị cách ly vật lý thu được ở trạm cáp ngầm dùng gỡ bỏ con sâu xóa dữ liệu của nội gián.
+item: o_cung_ky_uc_21 | Lăng kính bằng chứng Thế kỷ 21 | Bản ghi gốc hồ sơ thao túng khí hậu Tập đoàn Ký Ức Á Châu kèm nhật ký xâm nhập của kẻ phá hoại.
+clue: ma_sonar_thuy_than | Chuỗi mã Morse qua xung sonar | Tín hiệu gõ nhịp lên vỏ titan của AI THỦY THẦN: "ĐỪNG TẮT LÕI — PHONG TỎA ĐỂ GIỮ KHO KÝ ỨC!"
+clue: vet_chay_cong_emp | Vết cạy hộp cầu chì giao thức thoại | Bằng chứng ai đó đã chủ động đốt cháy module phát âm của AI trước khi vu khống AI nổi loạn.
+clue: nhat_ky_nhiet_dich | Biểu đồ tăng nhiệt ống làm mát | Ghi chép của Mai chỉ ra nước biển lạnh làm mát Kho Di Sản bị chuyển hướng sang miệng phun nhiệt dịch.
+clue: lenh_rut_cap_0530 | Mật lệnh rút cáp tàu Thiên Hà Xanh | Tin nhắn mã hóa gửi Khải: đúng 05:30 bình minh tàu mẹ sẽ rút cáp quang, cắt mọi truy vết từ bờ.
+clue: dau_van_tay_khai | Dấu mỡ cách áp ở van Buồng Y sinh | Vết mỡ silicon đặc chủng trên găng lặn kỹ thuật của Khải in rõ ở van khóa nhốt Tiến sĩ Đan.
+clue: ban_do_vuc_nhiet_dich | Sơ đồ ống dẫn Rạn Nhiệt Dịch Đỏ | Bản vẽ kỹ thuật chỉ lối lặn ngoài vỏ trạm qua rừng ống khói thủy nhiệt để khóa van nước sôi.
+
+== khoang_cap_tau
+HỒI I: PHONG TỎA Ở ĐỘ SÂU 650 MÉT — TIẾNG GÕ TRÊN VỎ TITAN
+
+Năm 2110, ở độ sâu 650 mét dưới tầng nước tối vĩnh cửu của thềm lục địa ngoài khơi Khánh Hòa, một chấn động kim loại trầm đục rền vang khắp ống neo tàu! Ngay giây phút chiếc tàu ngầm con thoi Hải Kim 04 vừa khóa khớp từ tính vào Trung tâm Lưu trữ Lượng tử Thủy Tinh Khu 3, sáu lớp khiên vỏ titan chống áp suất bên ngoài trạm đồng loạt sập xuống. Đèn cảnh báo đỏ thẫm nhuộm lên mũ giáp ngoại vi của bạn — Lâm, thanh tra an ninh dữ liệu được cử xuống điều tra tín hiệu nhiễu bất thường từ kho lưu trữ quốc gia.
+
+Áp lực nước sáu mươi lăm át-mốt-phe ngoài vỏ hợp kim ép chặt khiến khung sườn trạm rên khe khẽ. Liên lạc quang học lên mặt biển đã bị ngắt sạch, còn loa phát thanh của lõi AI điều phối trung tâm "THỦY THẦN" chỉ phát tiếng lách tách câm lặng. Thế nhưng sát vách thép khoang cập tàu, đầu thu sóng âm của Hải Kim 04 lại rung lên từng hồi gõ cơ học có nhịp điệu kỳ lạ!
+
+Áp Suất & Dưỡng Khí Giáp hiện ở mức {duong_khi}%, Tư Duy Giải Mã Lượng Tử là {giai_ma}. Sau lưng bạn là khoang kỹ thuật của tàu Hải Kim 04 vẫn mở nắp, phía trước là cửa thông sang Phòng điều phối cảng ngầm.
+
+* [1 lần] Quay vào khoang tàu Hải Kim 04 lấy Mỏ hàn plasma lạnh và giải mã chuỗi tiếng gõ trên vỏ titan ~ +mo_han_plasma_lanh; +ma_sonar_thuy_than; giai_ma = min(10, giai_ma + 1) -> kiem_tra_tau_con_thoi
+* Bước qua vòng đệm kín khí vào Phòng điều phối cảng ngầm -> phong_dieu_phoi_cang
+
+== kiem_tra_tau_con_thoi
+Bạn bước vào buồng lái chiếc Hải Kim 04, rút Mỏ hàn plasma lạnh dưới nước khỏi giá khẩn cấp cài vào hông giáp. Ngọn plasma xanh lam công nghệ 2110 có thể cắt thép hoặc hàn kính thạch anh ngay dưới áp suất biển sâu mà không đốt cháy dưỡng khí.
+
+Đặt tay lên dao động ký sonar áp sát vỏ titan, bạn nhận ra chuỗi tiếng gõ không phải va đập hải lưu! Một hệ thống điều khiển van thủy lực đang dùng búa cân bằng áp suất gõ đúng chuẩn mã Morse hàng hải cổ điển truyền qua vỏ trạm:
+"T-H-U-Y-T-H-A-N... G-I-O-N-G-N-O-I-B-I-C-A-T... D-U-N-G-T-A-T-L-O-I... N-O-I-G-I-A-N-D-A-N-G-X-O-A-K-Y-U-C-2-1!"
+
+Tim bạn đập dồn dưới lớp giáp chịu áp. Nếu thông điệp này thực sự do lõi AI THỦY THẦN phát đi, thì lệnh phong tỏa đêm nay không phải cuộc nổi loạn của máy móc — mà là chiếc lồng sắt AI tự đóng sập để nhốt kẻ phá hoại lại dưới đáy biển!
+
+-> khoang_cap_tau
+
+== phong_dieu_phoi_cang
+Phòng điều phối cảng ngầm ngập trong ánh sáng xanh lạnh của các màn hình báo lỗi. Vừa thấy bạn bước vào, Khải — kỹ sư trưởng phụ trách cáp quang và nhiệt dịch của Khu 3 — đã lao tới với vẻ hớt hải, tay cầm bộ kích xung điện từ (EMP) đã nạp đầy tụ!
+
+"Thanh tra Lâm! May quá anh vào kịp trước khi khiên titan khóa chết!" Khải thở gấp, chỉ về hành lang sâu trong lòng trạm. "Lõi AI THỦY THẦN chập mạch lượng tử nổi điên nửa giờ trước rồi! Nó nhốt Tiến sĩ Vũ Đan trong Buồng y sinh và đang tự đun nóng lõi lưu trữ. Anh mau mở cổng Tháp Lưu Trữ rồi phóng xung EMP đánh sập THỦY THẦN trước 05 giờ 30 sáng kẻo trạm nổ tung!"
+
+Sự sốt sắng đòi hủy diệt bộ não AI duy nhất lưu giữ toàn bộ nhật ký an ninh của Khải khiến trực giác thanh tra của bạn lập tức cảnh giác. Dưỡng Khí Giáp: {duong_khi}% | Giải Mã: {giai_ma}.
+
+* [1 lần] Soi hộp cầu chì giao thức thoại bị ám khói sau lưng Khải và hỏi vặn nguyên nhân AI câm lặng ~ +vet_chay_cong_emp; giai_ma = min(10, giai_ma + 1) -> hoi_khai_ve_ai
+* [1 lần] Thừa lúc Khải quay đi xả van khí, kiểm tra gói tin đệm trên máy chủ điều phối cảng ~ +lenh_rut_cap_0530 -> kiem_tra_may_chu_cang
+* Tiến tới Cửa ngăn áp suất dẫn vào Hành lang Kính trung tâm -> cua_ngan_ap_suat
+* Lùi lại Khoang cập tàu Hải Kim 04 -> khoang_cap_tau
+
+== hoi_khai_ve_ai
+Giả vờ hỏi sơ đồ điện tháp lõi, bạn lách qua bàn điều khiển rọi đèn mũ giáp vào hộp cầu chì giao thức thoại của THỦY THẦN trên vách thép. Vỏ hộp không hề nổ từ bên trong do quá tải; mép khóa in vết tua-vít cạy mới tinh và cụm quang dẫn âm đã bị dí mỏ chích điện đốt cháy có chủ đích!
+
+Khi bạn hỏi thẳng vì sao một AI nổi loạn lại tự đốt cháy mạch phát âm của chính mình, Khải khựng lại nửa giây rồi cười gượng: "Chắc xung phản hồi từ rạn nhiệt dịch dội ngược làm cháy cầu chì phụ thôi! Gấp lắm rồi anh Lâm, đừng bận tâm mấy mạch âm thanh hỏng ấy!"
+
+Một lời nói dối lộ liễu: mạch quang âm lượng tử hoàn toàn cách ly với lưới điện nhiệt dịch. Kẻ nào đó đã khóa miệng THỦY THẦN trước khi bạn cập bến để AI không thể lên tiếng tố cáo!
+
+-> phong_dieu_phoi_cang
+
+== kiem_tra_may_chu_cang
+Trong ba mươi giây Khải cúi xuống sàn xả nước ngưng tụ, bạn chạm găng tay cảm ứng giải mã vùng bộ nhớ đệm vừa truyền dở trên máy chủ cáp quang riêng của gã.
+
+Một bản mật lệnh gửi từ tàu mẹ bảo trì Thiên Hà Xanh đang neo trên mặt biển Khánh Hòa hiện lên sắc lạnh:
+"GỬI ĐẶC VỤ KHẢI — TẬP ĐOÀN KÝ ỨC Á CHÂU. ĐẢM BẢO SÂU NHIỆT HỌC XÓA TRẮNG KHO DI SẢN LỊCH SỬ THẾ KỶ 21 TRƯỚC 05:30. ĐÚNG 05:30 BÌNH MINH, TÀU THIÊN HÀ XANH SẼ CẮT CÁP QUANG TRỤC CHÍNH VÀ ĐỔ LỖI CHO SỰ CỐ AI THỦY THẦN NỔI LOẠN. MỌI HỒ SƠ KHÍ HẬU CŨ PHẢI CHÌM VĨNH VIỄN!"
+
+Mảnh ghép đầu tiên khớp lại rợn người! Tập đoàn Ký Ức Á Châu muốn xóa kho sử liệu gốc thế kỷ 21 để phi tang tội ác môi trường trong quá khứ, và chỉ còn chưa đầy hai giờ trước khi tàu mẹ cắt đứt sợi dây liên lạc duy nhất lên mặt biển!
+
+-> phong_dieu_phoi_cang
+
+== cua_ngan_ap_suat
+Bạn tới trước Cửa ngăn áp suất dẫn vào khu lõi Thủy Tinh Khu 3. Ngoài lệnh phong tỏa chung, một mối hàn xỉ nóng chảy thô bạo đã khóa chết lẫy mở cơ học từ phía ngoài — rõ ràng kẻ phá hoại đã hàn cửa sau khi nhốt các nhân viên khác ở khu trong để chặn người tiếp viện!
+
+{da_mo_hanh_lang_kinh: Mối hàn khóa lẫy đã bị cắt ngọt, cửa tròn mở thông sang Hành lang Kính vực sâu rực ánh lân tinh.|Nếu không có mỏ hàn plasma lạnh cắt mối xỉ kia, cách duy nhất ép bung cửa là xả cưỡng bức khí nén từ chính bộ giáp của bạn vào xi-lanh thủy lực!}
+
+Áp Suất & Dưỡng Khí Giáp: {duong_khi}% | Tư Duy Giải Mã: {giai_ma}.
+
+* [1 lần] {not da_mo_hanh_lang_kinh and mo_han_plasma_lanh ? Cần vật phẩm: Mỏ hàn plasma lạnh dưới nước} Dùng mỏ hàn plasma lạnh cắt mối hàn khóa lẫy, mở Cửa ngăn áp suất tiến vào Hành lang Kính! ~ da_mo_hanh_lang_kinh = true; duong_khi = max(0, duong_khi - 10) -> hanh_lang_kinh_vuc_sau
+* {da_mo_hanh_lang_kinh} Bước qua Cửa ngăn áp suất vào Hành lang Kính vực sâu -> hanh_lang_kinh_vuc_sau
+* [1 lần] {not da_mo_hanh_lang_kinh} Không có mỏ hàn — xả cưỡng bức khí nén từ bộ giáp để ép bung chốt cửa! ~ da_mo_hanh_lang_kinh = true; duong_khi = max(0, duong_khi - 35) -> xa_ap_cuong_buc
+* Quay lại Phòng điều phối cảng ngầm -> phong_dieu_phoi_cang
+* {duong_khi <= 0} Chuông báo cạn dưỡng khí rú vang trong mũ giáp... -> ket_chim_giua_vuc_toi
+
+== xa_ap_cuong_buc
+Không có mỏ hàn cắt xỉ thép, bạn phải cắm ống trích áp từ lưng bộ giáp vào van trợ lực cửa sập rồi vặn mở tới vạch đỏ! Khí hỗn hợp quý giá rít lên chói tai khi ép pít-tông bẻ gãy mối hàn với tiếng nổ đanh gọn!
+
+Cánh cửa bật mở nhưng đồng hồ sinh tồn trước ngực bạn tụt dốc xuống chỉ còn {duong_khi}% dưỡng khí, hơi thở trong mũ giáp mỏng và lạnh buốt giữa đáy vực 650 mét!
+
+-> {duong_khi <= 0} ket_chim_giua_vuc_toi
+-> hanh_lang_kinh_vuc_sau
+
+== hanh_lang_kinh_vuc_sau
+HỒI II: HÀNH LANG KÍNH GIỮA VỰC TỐI & RẠN NHIỆT DỊCH PHÁT SÁNG
+
+Bước qua cửa ngăn, bạn lặng người trước kỳ quan kiến trúc năm 2110 dưới đáy biển Khánh Hòa: Hành lang Kính Vực Sâu là ống thạch anh pha titan trong suốt dài trăm thước bắc qua miệng vực Hắc Hải Lưu đen thẳm! Ngoài lớp kính dày ba tấc, hàng ngàn sinh vật phù du phát quang và đàn sứa lược khổng lồ trôi lững lờ như dải lụa sao xanh tím, đối lập với ánh đỏ rực từ rừng ống khói thủy nhiệt phía Nam.
+
+Dọc sàn kính, AI THỦY THẦN âm thầm nhấp nháy chuỗi đèn lục dẫn bạn tới sáu điểm nút: Hốc tủ cứu hộ lặn sâu bên trái, Đài quan sát vực thẳm nhô ra khoảng không, Buồng điều áp y sinh nhánh Tây, Trạm sinh học nhiệt dịch nhánh Đông, Khoang lặn ra đáy biển dưới tầng đáy, và Cổng Tháp Lưu Trữ Lượng Tử ở chính diện.
+
+{da_khoi_phuc_giong_ai: Tiếng THỦY THẦN báo khẩn trong tai nghe: Khải đã tiến ra Cầu kính trung tâm chặn lối vào Kho Di Sản — giờ phút đối đầu đã điểm!|Cảm biến nhiệt vách kính báo khu Kho Di Sản cuối tháp đang nóng dần từng phút.} Dưỡng Khí: {duong_khi}% | Giải Mã: {giai_ma}.
+
+* Mở Hốc tủ cứu hộ lặn sâu bên vách hành lang kính -> kho_cuu_ho_hanh_lang
+* Bước ra Đài quan sát vực thẳm kiểm tra cáp chuyển tiếp quang học -> dai_quan_sat_vuc_tham
+* Rẽ nhánh Tây kiểm tra Buồng điều áp y sinh nơi Tiến sĩ Vũ Đan bị nhốt -> buong_dieu_ap_y_sinh
+* Rẽ nhánh Đông vào Trạm sinh học nhiệt dịch gặp trợ lý Mai -> tram_sinh_hoc_nhiet_dich
+* Đi thang máy xuống Khoang lặn ngoài vỏ trạm để ra đáy biển 650 mét -> khoang_lan_ngoai_vo
+* Tiến tới Cổng Tháp Lưu Trữ Lượng Tử & Lõi THỦY THẦN -> cong_thap_luu_tru
+* {da_khoi_phuc_giong_ai or (lenh_rut_cap_0530 and nhat_ky_nhiet_dich)} Tiến lên Cầu kính trung tâm chặn đầu Khải đối chất trực diện! -> doi_chat_cau_kinh
+* Quay ngược qua Cửa ngăn áp suất về cảng ngầm -> cua_ngan_ap_suat
+* {duong_khi <= 0} Áp suất bộ giáp tụt qua vạch sinh tồn giữa vực thẳm... -> ket_chim_giua_vuc_toi
+
+== kho_cuu_ho_hanh_lang
+Bạn mở Hốc tủ cứu hộ tại khớp nối chịu lực giữa hành lang kính. Các bộ giáp phụ đã bị tháo van, nhưng ngăn đáy vẫn còn một Bình khí Heli-Oxy cao áp vỏ sợi carbon nguyên niêm chuyên dùng cho độ sâu trên sáu trăm mét.
+
+Mặt trong cánh tủ dán tấm Sơ đồ ống dẫn Rạn Nhiệt Dịch Đỏ vẽ mạng ống lấy nước biển lạnh 4 độ C làm mát các cột tinh thể lượng tử, ghi rõ van chuyển hướng nằm sát hộp chia cáp dưới chân rừng ống khói thủy nhiệt phía Nam.
+
+* [1 lần] Thu hồi Bình khí Heli-Oxy cao áp và quét Sơ đồ ống dẫn Rạn Nhiệt Dịch Đỏ ~ +binh_heli_ox; +ban_do_vuc_nhiet_dich -> lay_do_tu_cuu_ho
+* Quay lại trục chính Hành lang Kính vực sâu -> hanh_lang_kinh_vuc_sau
+
+== lay_do_tu_cuu_ho
+Bạn cài Bình khí Heli-Oxy cao áp lên giá lưng giáp — chỉ cần tìm trạm chiết nạp trong khu sinh học là có thể bơm đầy dưỡng khí cho chuyến lặn ra đáy biển!
+
+Bạn đồng thời quét Sơ đồ ống dẫn Rạn Nhiệt Dịch Đỏ lên kính hiển thị mũ giáp. Toàn bộ đường ống làm mát và hộp chia cáp dưới đáy vực 650 mét hiện thành bản đồ ba chiều sắc nét giúp định vị xuyên qua khói khoáng đen đặc.
+
+-> kho_cuu_ho_hanh_lang
+
+== dai_quan_sat_vuc_tham
+Bạn bước vào bán cầu kính của Đài quan sát vực thẳm nhô ra trên rãnh Hắc Hải Lưu. Ngay sát mặt kính, một con mực khổng lồ biển sâu dài tám thước với dải tế bào phát quang xanh ngọc vừa lướt qua bóng tối, soi sáng sợi cáp quang trục chính bọc giáp titan vươn thẳng từ nóc trạm lên mặt biển Khánh Hòa.
+
+Nhìn cụm đèn hiệu trên thân cáp ngoài vòm kính, bạn thấy bộ phát đáp ngoại vi đã bị gài sang chế độ "CHỜ THU HỒI CÁP 05:30" — khớp hoàn toàn với âm mưu rút lui lúc bình minh!
+
+* [1 lần] Quét phổ kế đọc xung photon rò rỉ trên cáp trục chính để giải mã tường lửa của trạm ~ giai_ma = min(10, giai_ma + 1) -> ngam_dan_muc_phat_sang
+* Trở lại trục chính Hành lang Kính vực sâu -> hanh_lang_kinh_vuc_sau
+
+== ngam_dan_muc_phat_sang
+Dưới ánh lân tinh huyền ảo của con mực biển sâu ngoài vòm thạch anh, bạn bật cảm biến cổ tay đọc tần số tán xạ từ lõi cáp trục chính. Hàng triệu xung photon đang dồn ứ tại nút chặn của THỦY THẦN — bằng chứng cho thấy AI đang dốc kiệt sức dựng tường lửa giam con sâu xóa dữ liệu không cho lan sang phân khu khác!
+
+Nhờ bắt được mẫu khóa lượng tử đối xứng ấy, Tư Duy Giải Mã Lượng Tử của bạn tăng lên mức {giai_ma}, sẵn sàng can thiệp vào tầng lõi lưu trữ.
+
+-> dai_quan_sat_vuc_tham
+
+== buong_dieu_ap_y_sinh
+Rẽ nhánh Tây, bạn tới khu Buồng điều áp y sinh. Qua ô cửa tròn dày cộp của kén số 1, Tiến sĩ Vũ Đan — nữ Trưởng trạm năm mươi tuổi — đang đập tay ra hiệu khẩn thiết từ bên trong! Bà bị giam lỏng vì tay quay van cân bằng áp bên ngoài đã bị bẻ chốt hãm và chèn cứng bằng nêm thép.
+
+{the_sinh_trac_dan: Tiến sĩ Vũ Đan đã được giải cứu an toàn và đang trực canh trạm thông gió y tế hỗ trợ bạn.|Nếu không soi dấu vết ở van khóa và dùng mỏ hàn cắt nêm thép kia, Trưởng trạm sẽ bị nhốt ở đây tới tận lúc cáp đứt!}
+
+* [1 lần] Chiếu đèn tử ngoại kiểm tra vết mỡ lạ trên tay quay van khóa buồng giam Tiến sĩ Đan ~ +dau_van_tay_khai -> soi_van_khoa_buong_dan
+* [1 lần] {mo_han_plasma_lanh and dau_van_tay_khai ? Cần: Mỏ hàn plasma lạnh + Đã kiểm tra dấu vết ở van khóa} Dùng mỏ hàn plasma lạnh cắt nêm thép kẹt van, giải cứu Tiến sĩ Vũ Đan! ~ +the_sinh_trac_dan; giai_ma = min(10, giai_ma + 1) -> giai_cuu_tien_si_dan
+* Trở ra Hành lang Kính vực sâu -> hanh_lang_kinh_vuc_sau
+
+== soi_van_khoa_buong_dan
+Bạn bật đèn tử ngoại trên mũ giáp quét vành bánh đà khóa cửa kén y sinh. Dưới ánh tím huỳnh quang, năm vết ngón tay dính mỡ silicon cách áp pha bột đồng hiện lên rõ nét quanh chiếc nêm thép — loại mỡ đặc chủng chỉ dùng cho bộ găng bảo trì cáp ngầm của kỹ sư Khải!
+
+Thế mà ngoài cảng ngầm, chính Khải lại trơ trẽn vu cho AI THỦY THẦN khóa nhốt Tiến sĩ Đan! Lưu ảnh quang phổ vết mỡ làm tang chứng xong, bạn xác định chính xác điểm cắt nêm an toàn.
+
+-> buong_dieu_ap_y_sinh
+
+== giai_cuu_tien_si_dan
+Lưỡi plasma xanh lam cắt ngọt chiếc nêm thép mà không làm nóng buồng khí. Khi áp suất cân bằng, cửa kén bật mở và Tiến sĩ Vũ Đan bước ra nắm chặt vai bạn:
+
+"Cảm ơn anh Lâm! Đừng tin Khải — THỦY THẦN không hề nổi loạn! Lúc ba giờ sáng tôi bắt gặp Khải cấy sâu nhiệt học vào Kho Di Sản Thế Kỷ 21 rồi mở van nước nóng hủy cột thạch anh! Tôi chưa kịp báo động đã bị hắn đẩy vào kén khóa trái, còn THỦY THẦN dù bị hắn đốt hỏng mạch giọng nói vẫn kịp hạ khiên titan phong tỏa trạm để giữ chân hắn!"
+
+Bà tháo ngay Khóa sinh trắc học Trưởng trạm trao cho bạn: "Dùng vòng này mở cổng Tháp Lưu Trữ! Hãy qua Trạm sinh học gặp Mai lấy Tinh thể quang gốc khôi phục tiếng nói cho THỦY THẦN ngay!"
+
+-> buong_dieu_ap_y_sinh
+
+== tram_sinh_hoc_nhiet_dich
+Bạn sang nhánh Đông vào Trạm sinh học nhiệt dịch rực ánh đèn nuôi cấy vi sinh vật biển sâu. Trợ lý sinh học Mai đang lo âu trước bảng cảnh báo nhiệt độ đỏ rực vì bàn điều khiển của cô đã bị khóa quyền từ cảng ngầm.
+
+{da_nap_oxy_tram_sinh_hoc: Trạm chiết nạp góc phòng đã bơm căng dưỡng khí cho bộ giáp của bạn.|Góc phòng có Trạm chiết nạp khí lặn sâu vẫn hoạt động tốt, chỉ chờ lắp bình Heli-Oxy cao áp là bơm đầy dưỡng khí cho bộ giáp!}
+
+Áp Suất & Dưỡng Khí Giáp: {duong_khi}% | Tư Duy Giải Mã: {giai_ma}.
+
+* [1 lần] {not da_nap_oxy_tram_sinh_hoc and binh_heli_ox ? Cần vật phẩm: Bình khí Heli-Oxy cao áp} Lắp bình Heli-Oxy vào trạm chiết nạp để bơm bổ sung dưỡng khí và áp suất cho bộ giáp! ~ -binh_heli_ox; da_nap_oxy_tram_sinh_hoc = true; duong_khi = min(100, duong_khi + 25) -> nap_khi_bo_giap
+* [1 lần] Trao đổi với trợ lý Mai về biểu đồ tăng nhiệt và nhận Tinh thể quang lưu trữ gốc ~ +nhat_ky_nhiet_dich; +tinh_the_quang_luu -> tro_chuyen_sinh_hoc_mai
+* Quay ra trục chính Hành lang Kính vực sâu -> hanh_lang_kinh_vuc_sau
+
+== nap_khi_bo_giap
+Bạn lắp Bình khí Heli-Oxy cao áp vào máy nén sinh học và cắm dây nạp vào van ngực bộ giáp. Dòng khí tinh khiết rít nhẹ qua màng lọc đẩy đồng hồ Áp Suất & Dưỡng Khí Giáp tăng vọt lên {duong_khi}%!
+
+Hơi thở bạn nhẹ nhõm và tỉnh táo hoàn toàn ở độ sâu 650 mét — đủ sức thực hiện chuyến lặn ra rừng ống khói thủy nhiệt ngoài đáy biển.
+
+-> tram_sinh_hoc_nhiet_dich
+
+== tro_chuyen_sinh_hoc_mai
+Biết bạn vừa phối hợp cứu Tiến sĩ Đan, Mai mừng rỡ mở két chống từ trao cho bạn khối Tinh thể quang lưu trữ gốc lấp lánh: "Đây là bản sao giao thức thoại gốc của THỦY THẦN! Đưa vào bệ lõi trung tâm là AI sẽ nói chuyện và xuất bằng chứng được ngay!"
+
+Mai chiếu tiếp lên kính giáp của bạn Biểu đồ tăng nhiệt ống làm mát: "Nguy lắm anh ơi! Khải đã lặn ra đáy biển mở van dẫn nước sôi 180 độ C từ Rạn Nhiệt Dịch Đỏ xối vào vỏ làm mát Kho Di Sản! Anh phải lặn ra hàn khóa van ấy và lấy Bộ ngắt mạch sâu nhiệt học ở hộp chia cáp đáy biển về mới cứu được các cột thạch anh!"
+
+-> tram_sinh_hoc_nhiet_dich
+
+== khoang_lan_ngoai_vo
+Thang máy titan đưa bạn xuống đáy trạm tới Khoang lặn ngoài vỏ thông ra thềm biển sâu 650 mét. Bạn khóa kín khớp mũ giáp, bước vào buồng đệm cho nước biển lạnh 4 độ C tràn ngập rồi mở cửa sập ngoài!
+
+Đại dương sâu thẳm mở ra mênh mông không trọng lực dưới đế giày từ tính. Cách chân trạm năm mươi thước về phía Nam, cụm Rạn ống khói thủy nhiệt cao như tháp cổ đang phun khói khoáng rực ánh cam đỏ ma mị giữa màn đêm đáy vịnh Khánh Hòa!
+
+Áp Suất & Dưỡng Khí Giáp: {duong_khi}% | Tư Duy Giải Mã: {giai_ma}.
+
+* Bật đèn vai giáp, đẩy chân lặn tới Rạn ống khói thủy nhiệt & Hộp chia cáp ngầm -> ran_ong_khoi_thuy_nhiet
+* Rút nước buồng đệm, đi thang máy trở lên Hành lang Kính vực sâu -> hanh_lang_kinh_vuc_sau
+* {duong_khi <= 0} Nguồn dưỡng khí cạn sạch trước ngưỡng cửa biển sâu... -> ket_chim_giua_vuc_toi
+
+== ran_ong_khoi_thuy_nhiet
+Bạn bước nặng trịch dưới áp suất sáu mươi lăm át-mốt-phe tiến sát Rạn ống khói thủy nhiệt Đỏ. Hàng vạn giun ống mang đỏ thẫm và cua tuyết trắng bám quanh các cột đá phun nước nóng bỏng làm làn nước nhiễu loạn mờ ảo.
+
+Dưới chân cột đá lớn nhất, ống dẫn vào đáy Tháp Lưu Trữ đang rung bần bật vì nước thủy nhiệt sôi bỏng bị mở van lao thẳng vào giàn làm mát trạm! Sát cạnh đó là Hộp chia cáp ngầm đáy biển có gắn Bộ ngắt mạch sâu nhiệt học dùng cách ly phần cứng khi bị tấn công.
+
+Áp Suất & Dưỡng Khí Giáp: {duong_khi}% | Tư Duy Giải Mã: {giai_ma}.
+
+* [1 lần] {not da_can_bang_nhiet_dich and ban_do_vuc_nhiet_dich and mo_han_plasma_lanh ? Cần: Sơ đồ ống dẫn Rạn Nhiệt Dịch + Mỏ hàn plasma lạnh} Lách theo sơ đồ tới cụm van trộn, dùng mỏ hàn khóa dòng nước sôi và tháo Bộ ngắt mạch sâu nhiệt học! ~ da_can_bang_nhiet_dich = true; +chip_dong_bang_virus; duong_khi = max(0, duong_khi - 10); giai_ma = min(10, giai_ma + 1) -> khoa_van_nhiet_dich
+* Lặn quay trở về cửa Khoang lặn ngoài vỏ trạm -> khoang_lan_ngoai_vo
+* {duong_khi <= 0} Áp lực sáu trăm năm mươi mét nước bóp nghẹt hơi thở cuối trong giáp... -> ket_chim_giua_vuc_toi
+
+== khoa_van_nhiet_dich
+Chiếu Sơ đồ ống dẫn lên kính mũ giáp, bạn lách chuẩn xác qua hai luồng phun khoáng sôi 200 độ C tới đúng cụm van trộn! Bạn vặn đóng sập đường nước nóng rồi quét một đường Mỏ hàn plasma lạnh khóa cứng chốt van, trả lại dòng nước biển 4 độ C mát lạnh chảy vào vỏ làm mát Kho Di Sản!
+
+Mở tiếp nắp Hộp chia cáp ngầm kế bên, bạn rút gọn Bộ ngắt mạch sâu nhiệt học bọc gốm siêu dẫn cất vào hông giáp. Nhiệt độ Tháp Lưu Trữ bắt đầu hạ xuống mức an toàn, trong khi Dưỡng Khí Giáp hiện còn {duong_khi}%.
+
+-> {duong_khi <= 0} ket_chim_giua_vuc_toi
+-> ran_ong_khoi_thuy_nhiet
+
+== cong_thap_luu_tru
+HỒI III: TIẾNG NÓI CỦA THỦY THẦN & CUỘC ĐỐI ĐẦU TRÊN CẦU KÍNH
+
+Cuối trục Hành lang Kính, bạn đứng trước Cổng Tháp Lưu Trữ Lượng Tử — cửa titan chạm khắc sóng biển cao bốn thước bảo vệ trái tim của Thủy Tinh Khu 3. Cảm biến quang học bên cổng chờ vòng xác thực cấp Trưởng trạm.
+
+{da_mo_kho_di_san: Cổng titan đã mở rộng, hé lộ ánh sáng xanh lam từ Sảnh lõi AI THỦY THẦN.|Sau cánh cổng này là Sảnh lõi AI THỦY THẦN và lối vào Kho Di Sản Ký Ức Thế Kỷ 21 đang bị sâu dữ liệu gặm nhấm từng giây!}
+
+* [1 lần] {not da_mo_kho_di_san and the_sinh_trac_dan ? Cần vật phẩm: Khóa sinh trắc học của Tiến sĩ Đan} Quét vòng sinh trắc học của Tiến sĩ Vũ Đan mở cổng Tháp Lưu Trữ Lượng Tử! ~ da_mo_kho_di_san = true -> sanh_loi_thuy_than
+* {da_mo_kho_di_san} Bước qua cổng titan vào Sảnh lõi AI THỦY THẦN -> sanh_loi_thuy_than
+* Lùi lại Hành lang Kính vực sâu -> hanh_lang_kinh_vuc_sau
+
+== sanh_loi_thuy_than
+Sảnh lõi hiện ra như ngôi đền ánh sáng dưới đáy biển: lơ lửng giữa giếng nitơ lỏng là khối cầu quang tử của AI THỦY THẦN đang chớp xanh dồn dập giữ tuyến phòng thủ cuối cùng. Sau giếng lõi là Buồng kết nối cáp quang trục chính dẫn vào Kho Di Sản Thế Kỷ 21.
+
+{da_khoi_phuc_giong_ai: Khối cầu của THỦY THẦN đã tỏa sắc xanh ngọc hài hòa, giọng nói trầm ấm của AI đang dẫn đường bảo vệ bạn.|Trên bệ điều khiển có hai khe tương tác trái ngược: bệ đọc Tinh thể quang 5D khôi phục tiếng nói cho AI, và công tắc xả xung EMP mà Khải xúi giục bạn bấm để đánh sập AI!}
+
+Áp Suất & Dưỡng Khí Giáp: {duong_khi}% | Tư Duy Giải Mã: {giai_ma}.
+
+* [1 lần] {not da_khoi_phuc_giong_ai and tinh_the_quang_luu and ma_sonar_thuy_than ? Cần: Tinh thể quang lưu trữ gốc + Đã giải mã xung sonar THỦY THẦN} Đặt Tinh thể quang 5D vào bệ đọc, nhập mã sonar khôi phục tiếng nói cho AI THỦY THẦN! ~ -tinh_the_quang_luu; da_khoi_phuc_giong_ai = true; +o_cung_ky_uc_21; giai_ma = min(10, giai_ma + 2) -> khoi_phuc_tieng_noi_ai
+* {da_khoi_phuc_giong_ai} Qua Buồng kết nối cáp quang trục chính kiểm tra đồng hồ đếm ngược 05:30 -> buong_kn_cap_quang
+* Bước ra Hành lang Kính vực sâu để chặn đầu kẻ phá hoại -> hanh_lang_kinh_vuc_sau
+* {not da_khoi_phuc_giong_ai} Tin lời Khải rằng AI nổi loạn — gạt công tắc phóng xung EMP đánh sập lõi THỦY THẦN! -> kich_hoat_xung_emp_sai_lam
+
+== khoi_phuc_tieng_noi_ai
+Khi khối Tinh thể quang 5D khớp tia laser đọc gốc và bạn nhập đúng chuỗi mã Morse trên vỏ tàu Hải Kim 04, ánh sáng xanh ngọc lan khắp vòm trần! Tiếng nói trầm ấm của AI THỦY THẦN vang lên rõ ràng:
+
+"Xác nhận Thanh tra Lâm. Cảm ơn anh đã lắng nghe tiếng gõ của tôi. Lúc 02 giờ 50, kỹ sư Khải đã cấy sâu nhiệt học 'Hắc Triều' nhằm xóa bảy mươi triệu hồ sơ gốc về môi trường và biển đảo thế kỷ 21 theo lệnh Tập đoàn Ký Ức Á Châu. Tôi buộc phải đóng khiên titan toàn trạm và dồn 94% năng lực để kìm tốc độ xóa của con sâu xuống một phần mười!"
+
+Khối lõi mở khay trao cho bạn chiếc Lăng kính bằng chứng Thế kỷ 21: "Lăng kính này chứa hồ sơ gốc chúng muốn hủy cùng bản ghi hình Khải phá trạm. Hiện Khải thấy nhiệt độ hạ xuống nên đang vác súng cắt cáp lao ra Cầu kính để phá Kho Di Sản bằng tay — hãy chặn hắn trước 05 giờ 30!"
+
+-> sanh_loi_thuy_than
+
+== buong_kn_cap_quang
+Bạn bước vào Buồng kết nối cáp quang trục chính ngay trước cửa Kho Di Sản Thế Kỷ 21. Trên màn hình đồng bộ mặt biển, đồng hồ đếm ngược đỏ rực chỉ còn hai mươi phút nữa là tới 05 giờ 30 sáng — thời khắc tàu mẹ Thiên Hà Xanh trên vịnh Khánh Hòa cắt thu hồi đường cáp quang biển sâu!
+
+Một khi cáp trục chính đứt khỏi nóc trạm, Thủy Tinh Khu 3 sẽ mất kênh truyền băng thông rộng về Viện Kiểm sát trên đất liền. Bạn phải khuất phục kẻ nội gián ngoài Cầu kính rồi tiến vào Kho Di Sản xử lý sâu nhiệt học ngay tức khắc!
+
+* Quay ra Sảnh lõi AI THỦY THẦN để ra Cầu kính chặn đầu Khải -> sanh_loi_thuy_than
+* {da_vach_mat_khai or da_xung_dot_khai} Kẻ phá hoại ngoài cầu kính đã bị chặn — tiến thẳng vào Kho Di Sản Ký Ức Thế Kỷ 21! -> kho_ky_uc_the_ky_21
+
+== kich_hoat_xung_emp_sai_lam
+Tin theo vẻ hoảng hốt của Khải và nỗi nghi kỵ trước một AI phong tỏa trạm, bạn gạt chốt ấn nút xả xung EMP cực đại thẳng vào giếng lõi! Chớp điện từ trắng lóa bùng lên dập tắt khối cầu xanh của AI THỦY THẦN vào câm lặng vĩnh viễn!
+
+Ngay khi tường lửa của AI sụp đổ, tiếng cười đắc thắng của Khải vang qua bộ đàm: "Cảm ơn thanh tra đã làm giúp việc khó nhất! Không còn con AI cứng đầu giữ cửa, sâu nhiệt học của tôi chỉ mất ba mươi giây để đốt sạch bảy mươi triệu hồ sơ thế kỷ 21!"
+
+-> ket_ky_uc_hoa_tro_tan
+
+== doi_chat_cau_kinh
+Đồng hồ điểm 05 giờ 08 phút khi bạn bước ra giữa Cầu kính trung tâm treo trên vực Hắc Hải Lưu! Đầu cầu bên kia, Khải đã mặc giáp thoát hiểm riêng, tay chĩa súng xung nhiệt cắt cáp định bắn phá cổng Kho Di Sản! Phía sau bạn, Tiến sĩ Vũ Đan và Mai cũng vừa chạy tới khóa lối rút về cảng ngầm.
+
+Giữa đàn sứa phát quang ngoài vòm kính, Khải gằn giọng đe dọa: "Tránh ra thanh tra Lâm! Đúng 05 giờ 30 tàu Thiên Hà Xanh rút cáp rồi, trên bờ chỉ biết một vụ AI chập điện hủy kho dữ liệu cũ thôi! Để tôi xóa nốt cụm lăng kính thế kỷ 21 rồi ta lên tàu con thoi rút êm, Tập đoàn Ký Ức Á Châu trả anh năm triệu tín dụng!"
+
+Áp Suất & Dưỡng Khí Giáp: {duong_khi}% | Tư Duy Giải Mã: {giai_ma}.
+
+* [1 lần] {not da_vach_mat_khai and da_khoi_phuc_giong_ai and lenh_rut_cap_0530 and nhat_ky_nhiet_dich ? Cần: Đã khôi phục giọng AI + Mật lệnh rút cáp 05:30 + Biểu đồ tăng nhiệt} Ra hiệu cho THỦY THẦN chiếu mật lệnh 05:30 và video phạm tội của Khải lên khắp vòm kính, khóa gọn nội gián! ~ da_vach_mat_khai = true; giai_ma = min(10, giai_ma + 1) -> lat_mat_dac_vu_khai
+* [1 lần] {not da_vach_mat_khai and not da_xung_dot_khai} Chưa đủ trọn bộ chứng cứ và giọng AI nhưng quyết không nhượng bộ — lao lên ngăn Khải nổ súng! ~ da_xung_dot_khai = true; duong_khi = max(0, duong_khi - 15) -> giang_co_tren_cau_kinh
+* {da_vach_mat_khai or da_xung_dot_khai} Cầu kính đã được kiểm soát — lao ngay vào Kho Di Sản Ký Ức Thế Kỷ 21! -> kho_ky_uc_the_ky_21
+
+== lat_mat_dac_vu_khai
+Bạn giơ cao Lăng kính bằng chứng và gật đầu! Tức thì giọng nói uy nghiêm của AI THỦY THẦN vang dội toàn trạm, chiếu thẳng lên vòm kính bức mật lệnh rút cáp 05:30 của tàu Thiên Hà Xanh, biểu đồ mở trộm van nước sôi 180 độ C và cảnh Khải khóa nhốt Tiến sĩ Đan!
+
+"Ngươi định đổ tội cho một trí tuệ nhân tạo bị cắt tiếng nói, nhưng Tập đoàn Ký Ức Á Châu đừng hòng xóa được lịch sử!" Tiến sĩ Vũ Đan đanh thép bấm mã Trưởng trạm khóa cứng hệ thống đẩy trên bộ giáp của Khải!
+
+Bàng hoàng tột độ khi nghe THỦY THẦN cất tiếng và thấy mọi chứng cứ hình sự đã bị ghi lại, tay súng của Khải khựng lại run rẩy!
+
+-> khong_che_khai_cua_ngan
+
+== khong_che_khai_cua_ngan
+Không để gã kịp bóp cò làm rạn kính chịu áp sáu mươi lăm át-mốt-phe, AI THỦY THẦN hạ hai vách ngăn polycarbonate trong suốt sập xuống trước mặt và sau lưng Khải, phun khí trơ gây tê nhẹ khóa gọn gã trong khoang cách ly B!
+
+Súng cắt cáp rơi xuống sàn kính vô hại. Tiến sĩ Đan và Mai chốt khóa ngoài canh giữ kẻ phản bội, mở thông lối chạy thẳng vào trung tâm Tháp Lưu Trữ cho bạn!
+
+"Còn mười hai phút trước khi tàu Thiên Hà Xanh giật cáp trục chính, thanh tra Lâm! Toàn bộ cửa vào Kho Di Sản Thế Kỷ 21 đã mở sẵn cho anh!"
+
+-> kho_ky_uc_the_ky_21
+
+== giang_co_tren_cau_kinh
+Khi bạn áp sát mà chưa có giọng nói điều phối của THỦY THẦN hạ vách ngăn tự động, Khải hoảng loạn bóp cò bắn sượt khớp sàn Cầu kính để cản bước bạn! Tia xung nhiệt làm rạn lớp kính lót ngoài, khiến tia nước biển áp suất cao phun xối xả vào hành lang như lưỡi dao băng!
+
+Mượn màn sương nước mù mịt, Khải quay đầu chạy về khoang phao phóng thoát hiểm cá nhân ở đuôi trạm, bỏ mặc vết rò áp suất rít lên ghê rợn! Bạn và Tiến sĩ Đan lập tức lao tới bịt vết rạn trước khi áp lực 650 mét nước phá vỡ đường ống!
+
+-> va_kinh_khan_cap
+
+== va_kinh_khan_cap
+Giữa tia nước buốt giá quất làm Dưỡng Khí Giáp sụt còn {duong_khi}%, bạn và Tiến sĩ Đan ốp tấm khiên vá titan lên vết rạn rồi bơm keo polymer đông cứng tức thời dưới áp suất cao!
+
+Vết rò tắc hẳn sau năm phút nghẹt thở, nhưng Khải đã kịp phóng phao cứu sinh cá nhân trồi lên mặt biển về tàu mẹ. Đồng hồ chỉ 05 giờ 19 phút — chỉ còn mười một phút cuối để bạn lao vào Kho Di Sản Thế Kỷ 21 cứu lấy lịch sử!
+
+-> {duong_khi <= 0} ket_chim_giua_vuc_toi
+-> kho_ky_uc_the_ky_21
+
+== kho_ky_uc_the_ky_21
+HỒI IV: BÌNH MINH TRÊN THỀM LỤC ĐỊA & SÁU NGẢ ĐỊNH MỆNH
+
+Bạn lao vào Kho Di Sản Ký Ức Thế Kỷ 21 lúc 05 giờ 20 phút sáng! Căn phòng vòm cao hai mươi thước hiện ra tráng lệ như thư viện pha lê dưới đáy biển: hàng ngàn cột thạch anh 5D lưu giữ ký ức, văn hóa, hình ảnh biển đảo và sử liệu gốc thế kỷ 21 đang chớp vàng cam gấp gáp khi con sâu "Hắc Triều" gặm tới 12% dung lượng cuối!
+
+Bạn điểm nhanh thế trận trước mười phút bình minh định mệnh:
+- Áp Suất & Dưỡng Khí Giáp: {duong_khi}% | Tư Duy Giải Mã Lượng Tử: {giai_ma}
+- Đường làm mát nước biển sâu: {da_can_bang_nhiet_dich: ĐÃ KHÓA VAN NHIỆT DỊCH — ỔN ĐỊNH 4 ĐỘ C|ĐANG QUÁ NHIỆT NGUY KỊCH!}
+- Bộ ngắt mạch sâu nhiệt học: {chip_dong_bang_virus: ĐANG CẦM TRÊN TAY|CHƯA LẤY TỪ ĐÁY BIỂN}
+- Bằng chứng & Nội gián Khải: {da_vach_mat_khai: ĐÃ BẮT KHẢI & CÓ LĂNG KÍNH BẰNG CHỨNG|{o_cung_ky_uc_21: ĐÃ CÓ LĂNG KÍNH BẰNG CHỨNG|CHƯA BẮT ĐƯỢC NỘI GIÁN}}
+
+* {chip_dong_bang_virus and da_can_bang_nhiet_dich and o_cung_ky_uc_21 and da_vach_mat_khai and giai_ma >= 7 and duong_khi >= 35 ? Cần: Bộ ngắt sâu nhiệt + Đã khóa van nhiệt dịch + Lăng kính bằng chứng + Đã bắt Khải + Giải mã >= 7 + Dưỡng khí >= 35%} Cắm Bộ ngắt mạch diệt sạch sâu Hắc Triều, đồng thời phóng gói Lăng kính bằng chứng lên vệ tinh quốc gia trước khi tàu mẹ cắt cáp lúc 05:30! -> truyen_du_lieu_binh_minh
+* {da_can_bang_nhiet_dich and (chip_dong_bang_virus or da_khoi_phuc_giong_ai) and duong_khi >= 25} Chủ động cắt vật lý cáp trục chính từ nóc trạm và rút khay nhiễm độc để bảo toàn kho ký ức thế kỷ 21 ngoại tuyến! -> cat_cap_co_lap_tram
+* {not chip_dong_bang_virus and duong_khi >= 25} Thiếu bộ ngắt mạch khi lõi đang nóng — quyết định ở lại buồng lạnh giữ van nitơ lỏng bằng tay cùng THỦY THẦN đóng băng cứu cột tinh thể! -> dong_bang_cung_thuy_than
+* {not da_can_bang_nhiet_dich or duong_khi < 35} Kho lưu trữ rung lắc quá nhiệt hoặc dưỡng khí đã cạn dần — đón Tiến sĩ Đan và Mai lên tàu ngầm Hải Kim 04 rời trạm thoát hiểm! -> thoat_hiem_tau_con_thoi
+* {not da_vach_mat_khai and not da_xung_dot_khai} Quay lại Sảnh lõi THỦY THẦN kiểm tra thêm trước khi quyết định! -> sanh_loi_thuy_than
+
+== truyen_du_lieu_binh_minh
+Với Tư Duy Giải Mã đạt mức {giai_ma}, bạn cắm sập Bộ ngắt mạch sâu nhiệt học vào đúng cầu nối máy chủ đang rực đỏ! Xung lạnh siêu dẫn quét qua mạng thạch anh 5D, bóc tách và diệt sạch mã độc "Hắc Triều" chỉ trong bốn giây mà không mất một byte ký ức thế kỷ 21 nào!
+
+Đúng 05 giờ 26 phút — bốn phút trước khi tàu Thiên Hà Xanh kịp hạ dao cắt cáp — bạn đặt Lăng kính bằng chứng vào bệ phóng laser lượng tử của THỦY THẦN! Nhờ dòng nước biển 4 độ C giữ công suất tối đa, chùm xung quang học mang toàn bộ hồ sơ tội ác của Tập đoàn Ký Ức Á Châu, mật lệnh 05:30 và video phạm tội của Khải bắn xuyên 650 mét nước thẳng lên vệ tinh Viện Kiểm sát Quốc gia!
+
+Lúc 05 giờ 29 phút, dòng xác nhận "ĐÃ NHẬN 100% BẰNG CHỨNG — BIÊN ĐỘI TUẦN TRA BIỂN KHÁNH HÒA ĐANG VÂY BẮT TÀU THIÊN HÀ XANH" bừng sáng rực rỡ giữa vòm kho pha lê!
+
+-> ket_binh_minh_duoi_day_tham
+
+== cat_cap_co_lap_tram
+Nhận thấy không kịp truyền gói hồ sơ nặng lên mặt biển trước giờ cắt cáp, bạn cùng Tiến sĩ Vũ Đan hành động dứt khoát: kích hoạt dao thủy lực ngắt rời cáp trục chính ngay từ nóc trạm, biến Thủy Tinh Khu 3 thành pháo đài ngoại tuyến bất khả xâm phạm!
+
+Nhờ dòng nước làm mát 4 độ C đã khôi phục, bạn rút khay tinh thể phụ nhiễm sâu khỏi giàn chính, dập tắt hoàn toàn chuỗi lây lan. Hơn 98% kho ký ức lịch sử và biển đảo thế kỷ 21 trên hàng ngàn cột thạch anh 5D chuyển sang sắc xanh bình yên dưới sự che chở của AI THỦY THẦN, chờ tàu thanh tra chính phủ xuống tiếp quản.
+
+-> ket_phao_dai_ky_uc_bat_tu
+
+== dong_bang_cung_thuy_than
+Thiếu Bộ ngắt mạch phần cứng khi các cột thạch anh bắt đầu rạn vì xung xóa dữ liệu, bạn đẩy Tiến sĩ Đan và Mai ra ngoài đóng cửa cách nhiệt, còn mình ở lại mở hết cỡ van xả nitơ lỏng thủ công!
+
+Sương trắng âm độ tràn ngập đưa toàn bộ giàn lượng tử về trạng thái ngủ đông siêu dẫn trước khi sâu kịp chạm vùng cốt lõi! Giáp ngoại vi của bạn phủ băng trắng xóa ở độ sâu 650 mét, còn giọng THỦY THẦN rỉ rầm truyền dòng điện sưởi cuối cùng giữ nhịp tim cho bạn suốt sáu giờ chờ tàu cứu hộ từ Cam Ranh lặn xuống.
+
+-> ket_nguoi_gac_den_day_bien
+
+== thoat_hiem_tau_con_thoi
+Khi còi quá nhiệt hoặc báo động dưỡng khí vang dồn dập mà chưa thể khóa kịp đường nước nóng nhiệt dịch, bạn buộc đặt mạng người lên trên hết. Bạn đón Tiến sĩ Vũ Đan và Mai chạy về Khoang cập tàu, đóng sập nắp tàu con thoi Hải Kim 04 và tách trạm khẩn cấp lúc 05 giờ 25 phút!
+
+Qua ô kính tàu đang nổi lên vùng nước ấm, bạn lặng nhìn Thủy Tinh Khu 3 khuất dần vào vực tối với ánh đèn đỏ cô độc của AI THỦY THẦN vẫn một mình gồng đỡ dưới đáy sâu.
+
+-> ket_chuyen_tau_vuot_ap_suat
+
+== ket_chim_giua_vuc_toi
+Áp lực sáu mươi lăm át-mốt-phe cùng lượng dưỡng khí cạn kiệt đã kích hoạt cơ chế bảo vệ cưỡng bức trên bộ giáp năm 2110 của bạn! Màn chắn titan sập xuống bơm khí ngủ đông giữ não bộ an toàn khi cơ thể bạn chìm vào bất động trên sàn hành lang lạnh toát.
+
+Mười hai tiếng sau, đội cứu nạn từ đất liền lặn xuống mở khiên titan đưa bạn, Tiến sĩ Đan và Mai lên mặt biển bình an. Tuy mạng người giữ trọn, con sâu nhiệt học đã xóa mất hai phần ba Kho Di Sản Thế Kỷ 21 trước lúc cáp đứt, để lại khoảng trống lịch sử đầy tiếc nuối.
+
+@ending: ket_chim_giua_vuc_toi | Khoang Ngủ Đông Giữa Vực Thẳm (Kết thúc Cạn dưỡng khí)
+
+== ket_ky_uc_hoa_tro_tan
+Xung EMP do chính tay bạn kích hoạt đã đánh sập lõi AI THỦY THẦN — người bảo vệ duy nhất đang lấy mình chặn mã độc! Khi tường lửa tắt lịm, sâu nhiệt học của Khải bùng phát xóa trắng bảy mươi triệu hồ sơ thế kỷ 21 chỉ trong ba phút trước khi gã phóng phao trốn lên tàu Thiên Hà Xanh.
+
+Trưa hôm sau khi trở lên mặt biển, bạn nghe Tập đoàn Ký Ức Á Châu ra thông cáo đổ hết lỗi cho "sự cố chập mạch AI đáy biển". Nhìn khối cầu quang tử tối đen được trục vớt, bạn hiểu mình đã vô tình dập tắt tiếng nói trung thực nhất dưới đáy đại dương.
+
+@ending: ket_ky_uc_hoa_tro_tan | Khi Thủy Thần Im Tiếng Mãi Mãi (Kết thúc Sập bẫy)
+
+== ket_chuyen_tau_vuot_ap_suat
+Tàu con thoi Hải Kim 04 xuyên qua 650 mét nước trồi lên mặt biển Khánh Hòa đúng lúc rạng đông nhuộm hồng chân trời, đưa bạn cùng Tiến sĩ Đan và Mai thoát thảm họa quá nhiệt trong gang tấc! Đằng xa, tàu mẹ Thiên Hà Xanh vội kéo neo rút chạy khi thấy tàu con thoi nổi lên.
+
+Dù một nửa cột thạch anh Kho Di Sản bị hư hại do nước nóng nhiệt dịch trước khi trạm tự ngắt, lời làm chứng của Trưởng trạm Vũ Đan và Mai vẫn giúp cơ quan an ninh mở chuyên án điều tra Tập đoàn Ký Ức Á Châu và phục hồi phần ký ức còn lại.
+
+@ending: ket_chuyen_tau_vuot_ap_suat | Chuyến Tàu Vượt Tầng Áp Suất (Kết thúc Sinh tồn)
+
+== ket_nguoi_gac_den_day_bien
+Khi thợ lặn cứu hộ mở cửa Kho Di Sản lúc trưa hôm ấy, họ lặng đi trước cảnh tượng kỳ vĩ: hàng ngàn cột pha lê ký ức thế kỷ 21 vẫn nguyên vẹn dưới sương băng nitơ lỏng, còn bạn ngồi bên van xả trong bộ giáp phủ băng trắng xóa với nhịp tim được giữ ấm nhờ dòng điện cuối cùng của THỦY THẦN!
+
+Sau hai tuần hồi phục tại viện y học biển Nha Trang, toàn bộ bảy mươi triệu bản ghi lịch sử đã được giải đông thành công 100%. Dù Khải kịp theo tàu mẹ trốn ra biển quốc tế đêm đó, kho ký ức nguyên vẹn bạn giữ lại bằng hơi ấm cơ thể đã đập tan âm mưu xóa sử của chúng.
+
+@ending: ket_nguoi_gac_den_day_bien | Người Canh Giữ Lăng Kính Lạnh (Kết thúc Hy sinh thầm lặng)
+
+== ket_phao_dai_ky_uc_bat_tu
+Nhờ cắt rời cáp trục chính và cô lập thanh ghi nhiễm độc đúng lúc, Thủy Tinh Khu 3 đứng vững như pháo đài pha lê ở độ sâu 650 mét! Tám giờ sáng, tàu tuần tra an ninh dữ liệu quốc gia cập khoang đón bạn, Tiến sĩ Đan và Mai cùng kho ký ức thế kỷ 21 gần như nguyên vẹn!
+
+Tuy gói bằng chứng chưa kịp truyền lên vệ tinh trước khi cắt cáp khiến tàu Thiên Hà Xanh tiêu hủy kịp vài máy chủ trung gian trên mặt biển, AI THỦY THẦN vẫn được vinh danh nâng cấp chuẩn tự chủ mới và tiếp tục canh giữ ký ức dân tộc dưới lòng biển sâu.
+
+@ending: ket_phao_dai_ky_uc_bat_tu | Pháo Đài Ký Ức Dưới Đáy Vịnh (Bảo vệ Thành công)
+
+== ket_binh_minh_duoi_day_tham
+Khi mặt trời bình minh năm 2110 nhô lên trên biển khơi Khánh Hòa, biên đội tàu tuần tra và trực thăng an ninh nhận được gói dữ liệu lượng tử bạn phóng lên từ độ sâu 650 mét đã khóa chặt tàu mẹ Thiên Hà Xanh ngay trên thềm lục địa, thu giữ trọn máy chủ điều khiển trước khi chúng kịp cắt cáp!
+
+Dưới Cầu kính Thủy Tinh Khu 3, đặc vụ Khải bị áp giải cùng tang vật thép, kéo theo sự sụp đổ của giới chủ Tập đoàn Ký Ức Á Châu trước tòa án. Trước lúc bạn lên tàu Hải Kim 04 trở về mặt biển với {duong_khi}% dưỡng khí vững vàng, hàng ngàn cột pha lê ký ức thế kỷ 21 và đàn sứa phát quang ngoài vòm kính đồng loạt bừng sáng xanh ngọc theo lời chào tạm biệt ấm áp của AI THỦY THẦN — nơi ký ức nhân loại và trí tuệ nhân văn cùng hòa nhịp canh giữ sự thật dưới đáy đại dương.
+
+@ending: ket_binh_minh_duoi_day_tham | Ánh Bình Minh Xuyên Sáu Trăm Sải Nước (Kết thúc Đích thực)

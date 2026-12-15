@@ -1,0 +1,348 @@
+title: Điệp Vụ Cao Nguyên: Bản Nhạc Nửa Đêm
+version: 0.1.0
+genre: Điệp báo - Trinh thám hoài cổ
+author: meobeoiii
+disclaimer: Truyện lấy cảm hứng không gian cao nguyên Lâm Viên giữa thế kỷ 20, nhưng Lữ quán Hoàng Lan, mạng lưới tình báo và mọi nhân vật trong truyện hoàn toàn là hư cấu 100%.
+about: Một đêm sương mù dày đặc giữa thế kỷ 20 trên cao nguyên Lâm Viên, tại buổi dạ tiệc độc tấu dương cầm trong Lữ quán Hoàng Lan, bạn vào vai người chỉnh dây đàn mang nhiệm vụ tiếp nhận cuộn vi phim mật từ liên lạc viên mang mật danh Chim Thông. Khi tiếng vỡ kính vang lên ở tầng lầu khóa kín và cả lữ quán bị phong tỏa, bạn phải giải mã hộp nhạc cơ khí 36 răng cưa rải rác qua bốn vị khách thượng lưu đầy bí ẩn.
+start: cong_lu_quan
+stat: vo_boc | Độ kín vỏ bọc | 85
+stat: binh_tinh | Sự bình tĩnh | 75
+item: chia_khoa_len_day | Chìa khóa lên dây đàn | Dụng cụ lên dây dương cầm bằng thép sáng bóng có thể mở một số chốt cơ khí nhỏ.
+item: ban_nhac_dieu_son | Bản nhạc Nocturne Số 9 | Tập bản nhạc chép tay có những dấu chấm chì lạ nằm dưới khuông nhạc thứ ba.
+item: truc_rang_dong | Trục đồng hộp nhạc | Chiếc trục trụ gắn 36 răng cưa siêu nhỏ vừa tháo ra từ hộp đàn gỗ.
+item: cuon_vi_phim | Cuộn vi phim mật | Ống kim loại nhỏ bằng đầu ngón tay chứa ảnh chụp bản đồ mật khu.
+item: the_ra_vao_lau | Thẻ đồng phòng áp mái | Chiếc thẻ phòng số 12 khắc hình cành thông vàng của Lữ quán Hoàng Lan.
+item: khau_luc_bac | Khẩu súng lục nhỏ | Vũ khí phòng thân giấu gọn dưới lớp đệm ghế đàn dương cầm.
+clue: mat_khau_chim_thong | Mật khẩu liên lạc Chim Thông | Câu hỏi đáp bí mật: "Đêm nay sương phủ đồi thông? — Chỉ còn tiếng hạc gọi vòng trăng khuya."
+clue: vet_giay_bun_do | Dấu giày bùn đỏ ở ban công | Dấu đế giày tây cỡ 41 dính đất bazan ướt in trên lan can tầng hai.
+clue: hoa_don_dien_bao | Bức điện tín đánh dở | Tờ giấy mỏng thu được ở quầy lễ tân nhắc tới "người thợ đàn mới tới lúc sáu giờ".
+clue: so_hieu_vali | Ký hiệu chữ thập trên vali da | Dấu phấn trắng bí mật vẽ dưới tay cầm chiếc vali của vị bác sĩ già.
+clue: loi_khai_nghe_si | Lời nhắn của nữ nghệ sĩ dương cầm | Mẩu giấy gập tư giấu trong ống tay áo nhung đỏ: "Cẩn thận gã sĩ quan ở bàn góc."
+clue: chan_tuong_ke_noi_gian | Danh sách gián điệp hai mang | Tờ ghi chú viết bằng mực tàng hình hiện lên khi hơ gần ngọn đèn cầy.
+
+== cong_lu_quan
+Sương mù tháng Mười Một trên cao nguyên Lâm Viên đổ xuống dày đặc như một tấm màn nhung trắng xóa, ôm lấy từng tán thông già quanh khuôn viên Lữ quán Hoàng Lan. Đứng dưới ngọn đèn đường vàng vọt ẩm hơi nước, bạn chỉnh lại ve áo vest dạ xám và xách chiếc va-li gỗ đựng bộ đồ nghề chỉnh dây đàn dương cầm bước qua bậc tam cấp đá chẻ rêu phong.
+
+Vỏ bọc của bạn đêm nay là một thợ lên dây đàn từ Sài Gòn lên theo đơn đặt hàng khẩn cấp của bà chủ lữ quán trước giờ khai mạc buổi dạ tiệc độc tấu lúc chín giờ tối. Nhưng nhiệm vụ thực sự lại nằm ở câu mật khẩu ngắn gọn khắc sâu trong trí nhớ suốt chặng đường đèo: tiếp nhận cuộn vi phim chứa danh sách cơ sở mật từ liên lạc viên mang mật danh "Chim Thông" rồi rời khỏi cao nguyên trước rạng đông.
+
+Tiếng đàn vĩ cầm thử âm dìu dặt vọng ra từ phòng trà tầng trệt qua khung cửa kính mờ hơi nước, ấm áp đến lạ giữa cái rét cắt da.
+
+~ {not chia_khoa_len_day} +chia_khoa_len_day; {not mat_khau_chim_thong} +mat_khau_chim_thong
+
+* Đẩy cửa gỗ bước vào sảnh chính Lữ quán Hoàng Lan -> sanh_lu_quan
+* [1 lần] Quan sát chiếc xe hơi đen đậu khuất dưới rặng thông bên hông lữ quán ~ binh_tinh = min(100, binh_tinh + 5) -> xem_xe_hoi
+* Rẽ qua vườn hoa dã quỳ vào nhà kính trồng lan cạnh hiên tây -> nha_kinh_hoa_lan
+
+== xem_xe_hoi
+Bạn bước chậm qua hàng rào hoa dã quỳ ướt sương để liếc nhìn chiếc xe hơi màu đen biển số lạ đậu khuất sau gốc thông lớn. Nắp ca-pô vẫn còn tỏa hơi ấm nhẹ chứng tỏ chiếc xe vừa mới tắt máy không lâu, và trên kính chắn gió dán tấm phù hiệu tuần tra đặc biệt của sở mật vụ vùng cao nguyên.
+
+Soi nhẹ xuống nền đá sỏi bên cửa ghế lái, bạn nhận ra ba tàn thuốc lá thơm ngoại nhập bị giẫm nát bằng mũi giày da gót nhọn còn mới nguyên. Chắc chắn tối nay trong buổi dạ tiệc không chỉ có những vị khách thưởng nhạc thuần túy. Bạn hít sâu một hơi không khí lạnh buốt, giữ vẻ điềm nhiên của một người thợ lành nghề rồi quay bước về phía cửa chính.
+
+* Mở cửa bước vào đại sảnh Lữ quán Hoàng Lan -> sanh_lu_quan
+* Ghé qua nhà kính trồng lan bên hiên tây trước khi vào tiệc -> nha_kinh_hoa_lan
+
+== nha_kinh_hoa_lan
+Nhà kính gỗ sơn trắng nằm nép bên hiên tây lữ quán ấm sực mùi rêu ẩm và hoa địa lan nở muộn. Ánh đèn bảo vệ ngoài sân hắt xuyên qua lớp kính đọng sương soi rõ hai hàng chậu đất nung xếp dọc lối đi hẹp.
+
+Bên dưới một chậu hoàng lan đặt sát cửa ngách thông vào sảnh trà, một chiếc khăn tay thêu hình cành thông nhỏ vương lại vài vệt bụi phấn trắng và đất đỏ bazan còn ướt. Ở mặt trong viền khăn có vết ghim kẹp giấy bị bẻ cong như vừa tháo rời một mẩu điện mật không lâu trước đó.
+
+* [1 lần] Ghi nhớ chi tiết bụi đất đỏ trên khăn tay vào sổ tay nghề nghiệp ~ binh_tinh = min(100, binh_tinh + 5) -> xem_khan_nha_kinh
+* Đẩy cửa ngách từ nhà kính bước thẳng vào sảnh chính lữ quán -> sanh_lu_quan
+
+== xem_khan_nha_kinh
+Bạn khẽ chạm đầu ngón tay vào vệt đất đỏ dính trên mép khăn: đất còn rất mềm và có mùi nhựa thông dập nát — dấu hiệu của kẻ vừa trèo tường rào phía sau vườn lan trước khi lẩn vào nhà kính trú sương. Bạn gập gọn chiếc khăn lại đặt nguyên vị trí cũ để tránh đánh động, rồi bước vào đại sảnh.
+
+* Bước vào sảnh chính Lữ quán Hoàng Lan -> sanh_lu_quan
+
+== sanh_lu_quan
+Đại sảnh Lữ quán Hoàng Lan ấm áp mùi gỗ thông đánh vec-ni và cà phê rang xay thơm ngát. Giữa phòng đặt một cây đại dương cầm đen bóng hiệu Pleyel, xung quanh là bốn bàn khách trải khăn trắng thắp đèn cầy lung linh trong tiếng trò chuyện rì rầm.
+
+Bà chủ lữ quán trong tà áo dài nhung tím vội vã bước tới đón bạn: "Thợ đàn tới đúng giờ quá! Nghệ sĩ Bích Ngọc vừa than phiền phím Sol quãng giữa hơi bị lệch tiếng do trời ẩm. Cậu tranh thủ kiểm tra trước khi khách dùng xong khai vị nhé."
+
+Đảo mắt nhanh một vòng căn phòng, bạn nhận diện bốn nhân vật đáng chú ý nhất: nữ nghệ sĩ Bích Ngọc đang ngồi chỉnh lại tập bản nhạc; vị bác sĩ già đeo kính gọng đồi mồi ôm chiếc va-li da cạnh lò sưởi; một gã sĩ quan cao lớn mặc thường phục ngồi bàn góc; và cậu thanh niên tiếp tân lặng lẽ ghi chép sau quầy gỗ.
+
+* Bước tới cây đại dương cầm bắt đầu chỉnh dây và quan sát nghệ sĩ Bích Ngọc -> ben_dan_duong_cam
+* Lại gần quầy lễ tân hỏi chuyện cậu thanh niên tiếp tân -> quay_le_tan
+* [1 lần] Giả vờ chỉnh đèn gần lò sưởi để bắt chuyện thăm dò vị bác sĩ già -> hoi_bac_si_gia
+* Đi ngang qua bàn góc để dò xét phản ứng của gã sĩ quan mặc thường phục -> do_xet_si_quan
+
+== do_xet_si_quan
+Bạn xách va-li đồ nghề chậm rãi đi ngang bàn góc nơi gã sĩ quan mặc áo măng-tô xám đang ngồi nhấp từng ngụm rượu mạnh. Dưới mép bàn, gã đặt sẵn một cặp da cứng khóa số kiểu quân dụng, còn đôi mắt sắc lạnh của hắn liên tục liếc nhìn cầu thang gỗ dẫn lên tầng hai chứ không hề để tâm tới tiếng đàn thử âm.
+
+Thấy bạn dừng lại xin phép đi qua, gã sĩ quan ngước nhìn từ đầu tới chân rồi buông một câu thăm dò: "Đêm sương thế này mà đường đèo từ Sài Gòn lên thông thoáng ghê nhỉ, cậu thợ đàn? Nghe nói dưới chân đèo mới có chốt kiểm tra giấy tờ từ sáu giờ."
+
+* Giữ nét mặt thản nhiên đáp khéo về chuyến xe buýt chiều để tránh nghi ngờ -> dap_kheo_si_quan
+* Chuyển hướng tiến tới cây đại dương cầm gặp nghệ sĩ Bích Ngọc -> ben_dan_duong_cam
+
+== dap_kheo_si_quan
+Bạn cười nhẹ, mở nắp va-li gỗ để lộ hàng khóa sắt và bộ nỉ chỉnh dây đàn: "Dạ thưa ngài, tôi đi chuyến xe hàng chở hoa lên cao nguyên từ hai giờ trưa nên kịp qua chốt trước khi sương xuống. Trễ tiệc của bà chủ lữ quán thì mất mối làm ăn mất ạ."
+
+Gã sĩ quan khẽ gật đầu không hỏi thêm nữa, quay mặt nhìn ra khung cửa sổ mù sương. Vỏ bọc của bạn tạm thời vẫn đứng vững trước ánh mắt nghi kỵ của hắn.
+
+~ vo_boc = min(100, vo_boc + 5)
+
+* Tiến về phía cây đại dương cầm bắt đầu kiểm tra phím đàn -> ben_dan_duong_cam
+* Ghé qua quầy lễ tân xin ly nước ấm -> quay_le_tan
+
+== ben_dan_duong_cam
+Bạn mở nắp hộp gỗ đồ nghề, lấy chiếc chìa khóa lên dây đàn đặt lên mép gỗ mun và khẽ gõ thử phím Sol quãng giữa. Âm thanh ngân lên trong trẻo tuyệt đối, chứng tỏ việc gọi thợ sửa đàn chỉ là cái cớ hợp thức hóa sự có mặt của bạn đêm nay.
+
+Nữ nghệ sĩ Bích Ngọc trong chiếc áo dài nhung đỏ thẫm bước lại gần, khẽ vuốt mái tóc uốn sóng cổ điển và đặt tập bản nhạc Nocturne Số 9 lên giá đỡ: "Đêm nay sương phủ đồi thông nhiều quá, cậu thợ đàn nhỉ?"
+
+Tim bạn khẽ đập mạnh một nhịp — chính xác từng chữ của nửa đầu câu mật khẩu!
+
+* Đáp lại trọn vẹn nửa sau câu mật khẩu: "Chỉ còn tiếng hạc gọi vòng trăng khuya." -> xac_nhan_chim_thong
+* Giữ nguyên vẻ mặt thợ đàn thuần túy, chỉ gật đầu xã giao để tránh lộ vỏ bọc -> tranh_lo_mat_khau
+
+== xac_nhan_chim_thong
+Đôi mắt của nghệ sĩ Bích Ngọc sáng lên thoáng chốc rồi lập tức trở lại vẻ điềm tĩnh thường ngày. Trong lúc cúi xuống lật trang bản nhạc giúp bạn che khuất tầm nhìn từ bàn góc, cô thì thầm thật nhanh không mấp máy môi:
+
+"Tôi là Chim Thông. Nhưng có kẻ mật vụ nằm vùng đã theo đuôi tôi từ sân ga lên tới đây! Cuộn vi phim tôi đã giấu vào trục hộp nhạc cơ khí tháo rời thành phần, chuyển lên tầng hai phòng số 12. Đừng để gã sĩ quan bàn góc thấy chúng ta nói chuyện lâu!"
+
+Cô lén nhét vào tay bạn tập bản nhạc chép tay và một mẩu giấy gấp tư, rồi quay lưng bước ra phía bàn tiệc với nụ cười xã giao hoàn hảo.
+
+~ {not ban_nhac_dieu_son} +ban_nhac_dieu_son; {not loi_khai_nghe_si} +loi_khai_nghe_si
+
+* [1 lần] Mở tập bản nhạc ra xem kỹ những dấu chấm chì dưới khuông nhạc ~ binh_tinh = min(100, binh_tinh + 5) -> xem_ban_nhac
+* Đi vòng sang quầy lễ tân quan sát tình hình trước khi lên tầng hai -> quay_le_tan
+* Ngồi kiểm tra lại dây đàn chờ diễn biến từ tầng trên -> tieng_vo_kinh_tang_hai
+
+== tranh_lo_mat_khau
+Bạn chọn cách im lặng mỉm cười nhẹ, gõ lại vài phím đàn rồi gật đầu: "Dạ thưa cô, sương lạnh dễ làm dây thép chùng xuống, tôi chỉnh lại ngay đây."
+
+Nghệ sĩ Bích Ngọc thoáng khựng lại một giây đầy thất vọng rồi khẽ thở dài thu tập bản nhạc bước đi, nhưng vẫn khéo léo đánh rơi một mẩu giấy nhỏ xuống cạnh chân ghế đàn như một tín hiệu dự phòng.
+
+~ vo_boc = min(100, vo_boc + 5)
+
+* [1 lần] Nhặt nhanh mẩu giấy dưới chân ghế đàn ~ +loi_khai_nghe_si -> doc_loi_nhan_nghe_si
+* Bước lại quầy lễ tân kiểm tra sổ khách lưu trú -> quay_le_tan
+
+== doc_loi_nhan_nghe_si
+Bạn cúi xuống giả vờ nhặt chiếc búa lên dây bị rơi, kẹp gọn mẩu giấy nhỏ vào lòng bàn tay. Trên giấy chỉ viết một dòng ngắn gọn bằng nét bút chì thanh mảnh: *"Cẩn thận gã sĩ quan ở bàn góc. Hộp nhạc đặt tại phòng 12 tầng trên."*
+
+Đúng lúc đó, một tiếng kính vỡ choang vang dội từ hành lang tầng hai dội thẳng xuống đại sảnh làm nhiều vị khách giật mình đánh rơi ly trà!
+
+* Chạy ngay theo bà chủ lữ quán lên cầu thang tầng hai -> tieng_vo_kinh_tang_hai
+
+== xem_ban_nhac
+Dưới ánh đèn cầy vàng dịu, những dấu chấm chì li ti dưới khuông nhạc thứ ba của bản Nocturne Số 9 hiện lên rõ ràng: chúng đánh dấu tọa độ tầng hai, phòng số 12, kèm ký hiệu **36 răng cưa** và vị trí chiếc trục đồng giấu tạm trong hộp đàn gỗ trước khi lắp ráp!
+
+Bất chợt, một tiếng vỡ kính chói tai từ tầng hai dội xuống khiến cả phòng trà sững sờ im bặt!
+
+* Rời cây đàn chạy ngay lên cầu thang tầng hai xem chuyện gì vừa xảy ra -> tieng_vo_kinh_tang_hai
+
+== quay_le_tan
+Bạn tiến lại quầy gỗ lễ tân xin một ly nước ấm. Cậu tiếp tân trẻ đang cúi đầu sắp xếp lại xấp thư từ trên mặt bàn gỗ. Ngay cạnh bình hoa cúc họa mi trắng là một tờ điện tín nhàu nát vừa đánh dở còn kẹp trên con lăn máy chữ.
+
+* [1 lần] Lợi dụng lúc cậu tiếp tân quay lưng lấy nước, đọc lướt tờ điện tín ~ +hoa_don_dien_bao -> doc_dien_tin
+* Hỏi khéo cậu tiếp tân về những vị khách đang nghỉ tại tầng hai -> hoi_bac_si_gia
+
+== doc_dien_tin
+Ánh mắt bạn lướt nhanh qua dòng chữ đánh máy trên tờ điện tín: *"Báo cáo cấp trên: mục tiêu Chim Thông đang ở Hoàng Lan. Đã cử người chặn hai đầu đèo lúc 19h. Kiểm tra kỹ người thợ đàn mới tới lúc sáu giờ tối."*
+
+Vỏ bọc thợ đàn của bạn đã bị nghi ngờ từ trước khi bước chân qua cổng lữ quán! Vừa kịp quay mặt đi trước khi cậu tiếp tân quay lại, bạn nghe tiếng kính vỡ lớn vang lên từ tầng hai làm rung chuyển cả chùm đèn pha lê trên trần!
+
+~ vo_boc = max(0, vo_boc - 10)
+
+* Hối hả theo mọi người chạy lên tầng hai -> tieng_vo_kinh_tang_hai
+
+== hoi_bac_si_gia
+Vị bác sĩ già ngồi bên lò sưởi hơi ngước mắt nhìn bạn qua cặp kính gọng đồi mồi. Bên cạnh chân ông là chiếc va-li da bò cũ có vẽ một dấu thập nhỏ bằng phấn trắng ngay dưới tay cầm — ám hiệu quen thuộc của các liên lạc viên y tế ngầm trong khu vực!
+
+"Âm thanh buổi tối nghe hơi nặng nề nhỉ, cậu thợ đàn," bác sĩ già nói giọng trầm ấm nhưng đầy ẩn ý. "Có người vừa mới lên tầng trên trước khi cậu tới không lâu, nghe nói mang theo món đồ cơ khí nhỏ."
+
+Ngay khi ông vừa dứt lời, tiếng kính vỡ vang động từ lầu hai xé tan bầu không khí êm đềm của phòng trà!
+
+~ {not so_hieu_vali} +so_hieu_vali
+
+* Cùng bác sĩ già và mọi người chạy lên kiểm tra tầng hai -> tieng_vo_kinh_tang_hai
+
+== tieng_vo_kinh_tang_hai
+Mọi người vội vã chạy lên cầu thang gỗ trải thảm đỏ dẫn lên hành lang tầng hai. Trước cửa phòng số 10 cuối dãy, gã sĩ quan mặc thường phục đã rút súng đứng chắn sẵn, ánh mắt sắc lạnh quét qua từng gương mặt vừa tới nơi.
+
+"Tất cả lùi lại! Phòng số 10 vừa bị đột nhập từ ban công ngoài, một vị khách đang nằm bất tỉnh bên trong!" — gã sĩ quan hô lớn át tiếng xì xào. "Lữ quán Hoàng Lan chính thức bị phong tỏa cho tới khi quân cảnh từ thị xã lên tới nơi!"
+
+Cả nhóm khách bị dồn trở xuống đại sảnh, riêng bạn nhận ra ổ khóa phòng số 12 ở góc đối diện hành lang vẫn còn nguyên vẹn — nhưng chiếc thẻ đồng mở phòng áp mái chắc chắn nằm đâu đó dưới tầng trệt hoặc trong tay một kẻ đang ẩn mình đêm nay.
+
+* Lặng lẽ tách khỏi dòng người xuống sảnh, kiểm tra nhanh bên trong phòng số 10 trước khi cửa bị khóa niêm phong -> kham_nghiem_phong_10
+* Kiểm tra nhanh ban công gỗ cuối hành lang tầng hai -> ban_cong_tang_hai
+* Trở xuống đại sảnh quan sát phản ứng của từng người và kiểm tra cây đàn dương cầm -> dai_sanh_phong_toa
+
+== kham_nghiem_phong_10
+Lợi dụng lúc gã sĩ quan quay sang quát bà chủ lữ quán dồn khách xuống cầu thang, bạn lách nhanh nửa bước qua khe cửa phòng số 10. Dưới sàn gỗ, một vị khách trung niên mặc áo ngủ bị đánh ngất nằm cạnh chiếc bàn viết lật nghiêng, bên thái dương chỉ trầy nhẹ không nguy hiểm tới tính mạng.
+
+Trên mặt bàn viết bị xáo trộn có một chiếc hộp đựng thuốc lá rỗng bật nắp — bên trong lót giấy bạc có vết hằn hình trụ tròn đúng kích thước một trục đồng hộp nhạc! Tuy nhiên kẻ đột nhập dường như tìm nhầm phòng rồi vội vã trốn ra ngoài ban công.
+
+* Lách tiếp ra ban công cuối hành lang để xem dấu vết tẩu thoát -> ban_cong_tang_hai
+* Xuống đại sảnh cùng mọi người trước khi gã sĩ quan điểm danh -> dai_sanh_phong_toa
+
+== ban_cong_tang_hai
+Bạn nép vào bóng tối cạnh chậu cây cảnh cuối hành lang, lách nhanh ra ban công gỗ hẹp nhìn ra rừng thông sương mù dày đặc. Kính cửa sổ phòng số 10 bị đập vỡ từ phía ngoài vào, nhưng nhiều mảnh kính lại vương rải rác ngược ra tận mép lan can gỗ.
+
+Dưới ánh trăng mờ, trên thanh gỗ lan can ướt đẫm sương in rõ một dấu đế giày tây cỡ 41 dính đầy đất đỏ bazan tươi mới!
+
+~ {not vet_giay_bun_do} +vet_giay_bun_do
+
+Đáng ngạc nhiên hơn: bạn liếc nhanh xuống đôi giày da bóng lộn của gã sĩ quan khi hắn bước xuống cầu thang — gót giày của hắn hoàn toàn sạch bong không một hạt bùn đất! Vậy kẻ đập kính ban công là một nhân vật khác đang ẩn mình ngay trong lữ quán để đánh lạc hướng hoặc cướp thẻ phòng!
+
+* Quay xuống đại sảnh cùng mọi người trước khi gã sĩ quan điểm danh -> dai_sanh_phong_toa
+
+== dai_sanh_phong_toa
+Đại sảnh lữ quán lúc này chẳng khác nào một chiếc lồng kính đóng kín. Hai tên lính gác mang súng trường từ ngoài cổng đã vào đứng canh hai đầu cửa chính theo lệnh gã sĩ quan, tuyên bố không ai được phép rời khỏi phòng trà trước nửa đêm.
+
+"Trong số các vị ở đây có kẻ tiếp tay cho gián điệp," gã sĩ quan đi qua đi lại giữa các bàn tiệc, ánh mắt dò xét dừng lại ở cây đàn dương cầm và chiếc va-li đồ nghề của bạn. "Tôi cho các vị ba mươi phút trước khi bắt đầu lục soát từng hành lý và khám người một!"
+
+Bạn chỉ còn đúng nửa giờ để tìm lại chiếc trục hộp nhạc chứa vi phim, giải mã nó và tìm đường thoát khỏi vòng vây trước khi cuộc khám xét bắt đầu!
+
+* Tiếp cận vị bác sĩ già có dấu phấn chữ thập trên va-li để trao đổi mật hiệu -> gap_bac_si_trong_goc
+* Quay lại cây đại dương cầm Pleyel kiểm tra kỹ phần hộc dưới ghế đàn -> kiem_tra_ghe_dan
+* Lại gần bàn của nghệ sĩ Bích Ngọc tìm cách hỏi nốt manh mối phòng 12 -> hoi_bich_ngoc_lan_hai
+* {vet_giay_bun_do and hoa_don_dien_bao ? Cần đủ: Dấu giày bùn đỏ + Bức điện tín đánh dở} Quan sát kỹ đôi giày của cậu tiếp tân sau quầy lễ tân -> chat_van_le_tan
+* Lẻn ra phía hành lang bếp tìm lối vòng lên phòng số 12 tầng trên -> hanh_lang_bep
+
+== chat_van_le_tan
+Bạn bình tĩnh tiến tới quầy gỗ lễ tân, mắt nhìn thẳng vào đôi giày tây đen giấu dưới gầm bàn thu ngân: gót giày dính đầy đất đỏ bazan còn tươi y hệt dấu giày trên ban công tầng hai!
+
+"Cậu tiếp tân, tôi thấy chiếc điện tín cậu đánh dở trên bàn rồi," bạn hạ giọng nói gọn lỏn. "Và dấu đất đỏ ngoài ban công tầng hai cũng vừa in cỡ giày cậu đấy."
+
+Cậu tiếp tân thoáng tái mặt đánh rơi cây bút máy xuống sàn, vội cúi xuống nhặt đồng thời với tay về phía ngăn kéo dưới quầy — rồi nhân lúc bàn tiệc bên cạnh xôn xao, hắn lủi phắt qua cánh cửa ngách trốn sang hành lang bếp!
+
+~ binh_tinh = min(100, binh_tinh + 5)
+
+* Kiểm tra hộc ghế đàn dương cầm trước khi đuổi theo vào bếp -> kiem_tra_ghe_dan
+* Bám sát ngay vào hành lang bếp bắt giữ cậu tiếp tân -> hanh_lang_bep
+
+== gap_bac_si_trong_goc
+Bạn ngồi xuống chiếc ghế trống cạnh lò sưởi, hạ giọng thật nhỏ khi gã sĩ quan đang quay lưng kiểm tra chốt cửa sổ: "Thưa bác sĩ, dấu chữ thập trên va-li của ngài... ngài cũng thuộc tuyến liên lạc phía Nam?"
+
+Vị bác sĩ già hơi nheo mắt nhìn bạn một thoáng rồi khẽ gật đầu, đưa tay vuốt râu che miệng: "Tôi nhận nhiệm vụ đón Chim Thông đêm nay, nhưng khi lên gác tìm phòng 12 thì bị một kẻ mặc áo khoác đen phục kích ở ban công phòng 10. Hắn lấy mất chiếc thẻ đồng phòng áp mái rồi chạy xuống bếp! Nếu cậu tìm được lối lên đó, hãy cầm lấy chiếc trục hộp nhạc tôi kịp giấu trong hộc ghế đàn dương cầm!"
+
+* [1 lần] Ghi nhận sự hỗ trợ của bác sĩ già và chuẩn bị kiểm tra ghế đàn ~ binh_tinh = min(100, binh_tinh + 10) -> kiem_tra_ghe_dan
+* Lẻn nhanh sang phía hành lang bếp truy tìm kẻ trộm thẻ phòng 12 -> hanh_lang_bep
+
+== kiem_tra_ghe_dan
+Bạn ngồi xuống trước phím đàn dương cầm, giả vờ kiểm tra lại độ căng dây thép để gã sĩ quan mất cảnh giác. Tay trái khéo léo luồn xuống nâng nhẹ lớp đệm da dưới mặt ghế đàn.
+
+Bên trong hộc gỗ hẹp có đặt một chiếc trục đồng hộp nhạc gắn 36 răng cưa siêu nhỏ — nặng hơn bình thường vì rỗng ruột — và một khẩu súng lục nhỏ gọn gài sẵn đạn phòng thân!
+
+~ {not truc_rang_dong} +truc_rang_dong; {not khau_luc_bac} +khau_luc_bac
+
+* {ban_nhac_dieu_son ? Cần vật phẩm: Bản nhạc Nocturne Số 9} Đối chiếu trục đồng 36 răng cưa với những dấu chấm chì trên bản nhạc Nocturne -> giai_ma_truc_dong
+* Giấu kỹ khẩu súng lục và trục đồng vào áo vest, rồi lẻn sang hành lang bếp -> hanh_lang_bep
+
+== giai_ma_truc_dong
+Đặt trục đồng lên mặt bản nhạc Nocturne Số 9, bạn nhận ra ba mươi sáu răng cưa được xếp theo đúng nhịp điệu của khúc nhạc, tạo thành mật mã số **2 - 4 - 9** để vặn mở lõi trục đồng!
+
+Bạn dùng đầu dẹt của chiếc chìa khóa lên dây đàn xoay nhẹ nắp đáy trục đồng theo đúng thứ tự. Một tiếng "tách" nhỏ vang lên — bên trong lõi rỗng nằm gọn một ống kim loại nhỏ chứa cuộn vi phim mật quý giá và một mảnh giấy mỏng viết bằng mực tàng hình!
+
+~ {not cuon_vi_phim} +cuon_vi_phim
+
+* Hơ nhẹ mảnh giấy bên ngọn đèn cầy cạnh phím đàn để đọc dòng chữ ẩn -> ho_den_doc_mat_thu
+* Cất ngay cuộn vi phim vào túi trong áo vest rồi tìm đường thoát ra ngoài -> hanh_lang_bep
+
+== ho_den_doc_mat_thu
+Đưa mảnh giấy lướt nhanh qua hơi nóng ngọn đèn cầy trên nắp đàn dương cầm, những nét chữ màu nâu nhạt dần hiện lên rõ mồn một: *"Kẻ chỉ điểm thật sự chính là cậu tiếp tân quầy gỗ! Hắn đã đánh điện báo tin cho sở mật vụ và lấy trộm thẻ phòng số 12 giấu trong phòng bếp!"*
+
+~ {not chan_tuong_ke_noi_gian} +chan_tuong_ke_noi_gian
+
+Bạn liếc nhanh sang quầy lễ tân — quả nhiên cậu tiếp tân trẻ vừa lén lút thu dọn sổ sách định rút lui qua cánh cửa ngách dẫn vào nhà bếp!
+
+* Bám theo cậu tiếp tân bước vào hành lang bếp để thu hồi thẻ phòng và cắt đường thoát -> hanh_lang_bep
+
+== hoi_bich_ngoc_lan_hai
+Bạn tiến lại bàn nghệ sĩ Bích Ngọc dưới cái cớ xin chữ ký xác nhận nghiệm thu chỉnh đàn lên tờ biên nhận. Cô ngước nhìn bạn với vẻ lo âu tột độ sau hàng mi dài: "Gã sĩ quan sắp ra lệnh lục soát hành lý từng người rồi. Nếu không lấy lại được thẻ phòng 12 trước lúc đó, toàn bộ kế hoạch rút lui qua tầng áp mái sẽ đổ bể!"
+
+Cô khẽ liếc mắt ra hiệu về phía ghế đàn dương cầm nơi chiếc trục đồng đang chờ được tháo mã.
+
+* Quay sang kiểm tra hộc dưới ghế đàn dương cầm -> kiem_tra_ghe_dan
+* Đi thẳng sang phía hành lang bếp tìm kẻ nội gián -> hanh_lang_bep
+
+== hanh_lang_bep
+Hành lang dẫn xuống khu bếp phía sau lữ quán tối om và sực mùi cà phê rang quyện mùi khói củi thông. Cửa gỗ thông ra sân sau đóng chốt trong bằng thanh gỗ ngang, nhưng ngay cạnh lò nấu nước sôi có một chiếc cầu thang phục vụ nhỏ xoắn ốc dẫn thẳng lên dãy phòng áp mái tầng trên!
+
+Bất ngờ, bóng cậu tiếp tân trẻ lao từ góc bếp ra, tay cầm chiếc thẻ đồng phòng số 12 và một con dao gọt hoa quả sáng loáng, định chạy ra cửa sau báo tin cho lính gác bên ngoài!
+
+* {khau_luc_bac ? Cần vật phẩm: Khẩu súng lục nhỏ} Rút nhanh khẩu súng lục khống chế gọn cậu tiếp tân trước khi hắn kịp kêu cứu -> khong_che_noi_gian
+* Lao tới khóa tay cậu tiếp tân bằng đòn cận chiến trong bóng tối -> vat_lon_trong_bep
+* {vo_boc >= 80 ? Cần: Độ kín vỏ bọc >= 80} Đánh lạc hướng cậu tiếp tân bằng câu hỏi về hành lý của gã sĩ quan để bất ngờ tước thẻ phòng -> danh_lac_huong_trong_bep
+
+== danh_lac_huong_trong_bep
+Bạn giữ vẻ điềm nhiên như vừa đi tìm nước sôi pha trà cho bà chủ: "Này cậu, gã sĩ quan ngoài kia bảo cậu mang giúp chìa khóa lên phòng 12 kiểm tra hành lý đấy!"
+
+Cậu tiếp tân thoáng ngẩn ra nửa giây, tay nắm thẻ phòng lỏng ra đúng khoảnh khắc bạn bước tới gạt ngang khuỷu tay hắn, giật gọn chiếc thẻ đồng phòng số 12 và đẩy mạnh hắn ngã nhào vào sọt củi thông rồi chốt chặt cánh cửa tủ kho bên ngoài!
+
+~ {not the_ra_vao_lau} +the_ra_vao_lau; vo_boc = min(100, vo_boc + 5)
+
+* Leo theo cầu thang phục vụ nhỏ lên phòng số 12 tầng áp mái -> phong_so_12_ap_mai
+* Mở chốt cửa hậu lữ quán, lợi dụng sương mù thoát thẳng ra rừng thông -> vuot_vong_vay_rung_thong
+
+== khong_che_noi_gian
+Nòng súng lạnh toát kề sát gáy khiến cậu tiếp tân đứng chôn chân tại chỗ, đánh rơi chiếc thẻ đồng phòng số 12 xuống sàn gạch hoa.
+
+"Khôn hồn thì giữ im lặng!" — bạn thì thầm, thu nhanh chiếc thẻ phòng và trói chặt tay chân hắn bằng sợi dây thừng buộc bao cà phê rồi nhét gọn vào gầm tủ bát. Giờ đây không còn ai kịp báo động cho lính gác ngoài sân sau nữa.
+
+~ {not the_ra_vao_lau} +the_ra_vao_lau; vo_boc = min(100, vo_boc + 10)
+
+* Leo theo cầu thang phục vụ nhỏ lên phòng số 12 tầng áp mái -> phong_so_12_ap_mai
+* Mở chốt cửa hậu lữ quán, lợi dụng sương mù thoát thẳng ra rừng thông -> vuot_vong_vay_rung_thong
+
+== vat_lon_trong_bep
+Bạn lao tới chộp cổ tay cầm dao của cậu tiếp tân. Trong bóng tối trơn trượt hơi nước, hai người giằng co dữ dội làm đổ cả khay ấm chén đồng xuống sàn đá đánh xoảng một tiếng chói tai!
+
+Dù cuối cùng bạn cũng đoạt được chiếc thẻ phòng số 12 và đánh ngất đối phương, tiếng động lớn đã khiến gã sĩ quan ở đại sảnh hô hoán lính gác ùa về phía hành lang bếp!
+
+~ {not the_ra_vao_lau} +the_ra_vao_lau; binh_tinh = max(0, binh_tinh - 25); vo_boc = max(0, vo_boc - 25)
+
+* Chạy vội lên cầu thang xoắn ốc trốn lên phòng số 12 tầng áp mái -> phong_so_12_ap_mai
+* Tung cửa hậu lao ra màn sương mù dày đặc ngoài rừng thông -> vuot_vong_vay_rung_thong
+
+== phong_so_12_ap_mai
+Bạn tra chiếc thẻ đồng khắc hình cành thông vàng vào ổ khóa phòng số 12 trên tầng áp mái. Căn phòng nhỏ ấm áp mùi gỗ thông, trên bàn viết đặt chiếc hộp nhạc gỗ mở nắp và một máy điện đài thu phát sóng ngắn giấu khéo léo trong hốc tủ tường!
+
+Bên khung cửa sổ áp mái nhìn xuống sườn đồi phủ sương trắng xóa là một đoạn dây thừng leo núi cột sẵn vào thanh xà gỗ lim — đường rút lui bí mật do Chim Thông chuẩn bị sẵn từ chiều. Ở dưới sảnh vọng lên tiếng bước chân gấp gáp của gã sĩ quan đang bắt đầu kiểm tra từng phòng một!
+
+* {cuon_vi_phim and chan_tuong_ke_noi_gian ? Cần đủ: Cuộn vi phim mật + Danh sách gián điệp} Gửi nhanh điện mật cảnh báo mạng lưới qua máy thu phát sóng ngắn rồi leo dây thoát thân -> ket_hoan_hao_cao_nguyen
+* {cuon_vi_phim and loi_khai_nghe_si and so_hieu_vali ? Cần đủ: Cuộn vi phim + Lời nhắn nghệ sĩ + Ký hiệu vali} Dùng vỏ bọc thợ đàn đánh lạc hướng quân cảnh, bàn giao điện đài cho bác sĩ già rút lui an toàn -> ket_danh_lac_huong_quan_canh
+* {cuon_vi_phim ? Cần vật phẩm: Cuộn vi phim mật} Bỏ qua máy điện đài, buộc chặt cuộn vi phim vào người rồi trượt dây qua cửa sổ áp mái -> ket_giai_thoat_vi_phim
+* Nghe tiếng bước chân đuổi theo rầm rập dưới cầu thang xoắn ốc, nấp vào hốc tủ tường tìm cơ hội -> ket_bi_vay_tren_ap_mai
+
+== vuot_vong_vay_rung_thong
+Bạn mở bật chốt cửa sau lữ quán, lao mình vào màn sương mù trắng đục đang cuồn cuộn trôi giữa những hàng thông già cao vút. Phía sau lưng, tiếng còi báo động của lính gác rít lên xé tan đêm yên tĩnh.
+
+* {cuon_vi_phim and vo_boc >= 60 ? Cần: Cuộn vi phim mật và Độ kín vỏ bọc >= 60} Lợi dụng sương dày cắt đuôi lính tuần tra, tìm tới điểm hẹn đón xe về Sài Gòn -> ket_giai_thoat_vi_phim
+* {not cuon_vi_phim} Chạy trốn tay không xuyên rừng thông về trạm liên lạc ngoài bìa rừng -> ket_rut_lui_tay_khong
+* Chạy lạc vào khe dốc trơn trượt giữa màn sương mù dày đặc không nhìn thấy lối -> ket_lac_trong_suong_cao_nguyen
+
+== ket_hoan_hao_cao_nguyen
+Ngón tay bạn gõ nhanh nhịp moóc trên máy điện đài sóng ngắn, truyền trọn vẹn tín hiệu báo động về danh sách kẻ nội gián giúp toàn bộ mạng lưới liên lạc viên cao nguyên kịp thời chuyển hướng an toàn. Sau đó, bạn đóng nắp tủ tường, thả mình theo sợi dây thừng từ cửa sổ áp mái trượt êm xuống triền dốc phủ đầy lá thông khô.
+
+Khi tiếng còi xe quân cảnh hú vang từ con đường đèo dẫn tới Lữ quán Hoàng Lan, bạn đã hòa vào màn sương trắng xóa trên đồi thông cùng cuộn vi phim nguyên vẹn trong túi áo vest, khép lại một điệp vụ hoàn hảo giữa đêm cao nguyên lộng gió.
+
+@ending: ket_1 | Tiếng Hạc Giữa Đêm Sương (Kết thúc Đích thực)
+
+== ket_danh_lac_huong_quan_canh
+Không vội trốn thoát một mình, bạn cất cuộn vi phim vào hộp đồ nghề sửa đàn có đáy hai lớp, gõ hiệu cho bác sĩ già qua cửa sổ rồi bình tĩnh mở cửa phòng số 12 bước ra cầu thang lớn đúng lúc gã sĩ quan dẫn lính tới nơi. Nhờ chứng từ sửa đàn hợp lệ và sự phối hợp nhịp nhàng của nghệ sĩ Bích Ngọc ngoài sảnh, gã sĩ quan buộc phải tập trung điều tra cậu tiếp tân đang bị trói dưới bếp.
+
+Sáng hôm sau khi lệnh phong tỏa vừa gỡ bỏ, cả bạn, bác sĩ già và nghệ sĩ Bích Ngọc đều rời khỏi cao nguyên Lâm Viên an toàn tuyệt đối, bảo toàn cả người lẫn mạng lưới liên lạc.
+
+@ending: ket_2 | Khúc Nhạc Đánh Lạc Hướng
+
+== ket_giai_thoat_vi_phim
+Giữa tiếng còi báo động vang dội khắp khu rừng thông già, bạn giữ chặt ống kim loại chứa cuộn vi phim mật trong túi áo trong, vượt qua hàng rào gỗ lữ quán và men theo lối mòn sườn đồi trốn thoát an toàn trước lúc rạng đông. Cuộn vi phim được giao tận tay đầu mối tại Sài Gòn vào trưa hôm sau, bảo toàn sinh mạng cho hàng chục cơ sở trên vùng cao nguyên Lâm Viên.
+
+@ending: ket_3 | Cuộn Vi Phim Xuyên Sương Mù
+
+== ket_rut_lui_tay_khong
+Dù bạn bảo toàn được tính mạng thoát khỏi vòng vây súng đạn tại Lữ quán Hoàng Lan, nhưng chiếc trục đồng chứa cuộn vi phim vẫn còn kẹt lại bên trong căn phòng trà bị phong tỏa. Trở về từ màn đêm cao nguyên với hai bàn tay trắng, bạn biết cuộc chiến thầm lặng để giải cứu Chim Thông và thu hồi mật thư chỉ mới vừa bắt đầu.
+
+@ending: ket_4 | Thoát Thân Trong Gang Tấc
+
+== ket_bi_vay_tren_ap_mai
+Cánh cửa gỗ phòng số 12 bị đạp tung chỉ vài giây sau khi bạn kịp giấu cuộn vi phim vào khe ván sàn. Ánh đèn pin chói lòa của gã sĩ quan mật vụ quét thẳng vào góc tủ tường. Không còn đường lùi trên tầng áp mái, bạn đành chấp nhận bị bắt giữ với vỏ bọc người thợ sửa đàn đi lạc để đánh lạc hướng, hy vọng một ngày đồng đội của Chim Thông sẽ tìm thấy tấm ván sàn mang bí mật đêm nay.
+
+@ending: ket_5 | Im Lặng Nơi Phòng Áp Mái
+
+== ket_lac_trong_suong_cao_nguyen
+Sương mù tháng Mười Một trên cao nguyên Lâm Viên đặc quánh đến mức chỉ cách một sải tay đã không còn thấy thân thông. Trong bước chạy vội vã tránh ánh đèn pha tuần tra, bạn trượt chân rơi xuống sườn dốc đầy đá tai mèo, ánh đèn pin lăn mất hút vào lòng khe suối lạnh buốt khi tiếng bước chân truy đuổi đang tiến lại gần từng giây.
+
+@ending: ket_6 | Dấu Chân Mất Tích Dưới Rặng Thông
