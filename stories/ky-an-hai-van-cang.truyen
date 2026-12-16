@@ -3,35 +3,35 @@ version: 0.1.0
 genre: Trinh thám - Hàng hải cổ điển
 author: meobeoiii
 disclaimer: Lấy bối cảnh không gian vùng vịnh phố cảng Hải Phòng mờ sương, nhưng bến neo Bạch Vân, tàu buôn Hải Âu, Hải Đồ Quần Đảo Ngọc Bích cùng toàn bộ nhân vật và tình tiết trong truyện đều hoàn toàn hư cấu.
-about: Ba giờ sáng giữa màn sương muối dày đặc ngoài vịnh Hải Phòng, tấm Hải Đồ Quần Đảo Ngọc Bích biến mất khỏi chiếc két sắt không một vết cạy trên con tàu buôn Hải Âu. Chỉ còn chưa đầy hai tiếng trước khi tiếng còi nhổ neo vang lên lúc bình minh, bạn phải lật mở từng lời khai ngoại phạm, giám định bản đồ mồi nhử và vạch trần kẻ chủ mưu.
+about: Ba giờ sáng giữa màn sương muối dày đặc ngoài vịnh Hải Phòng, tấm Hải Đồ Quần Đảo Ngọc Bích biến mất khỏi chiếc két sắt không một vết cạy trên con tàu buôn Hải Âu. Chỉ còn chưa đầy hai tiếng trước khi hồi còi nhổ neo vang lên theo con nước ròng lúc bình minh, bạn — điều tra viên hàng hải Đặng Vũ — phải bóc tách từng chứng cứ ngoại phạm, giám định cổ vật đáng ngờ và chặn đứng âm mưu hiểm độc ẩn sau làn sương biển.
 start: boong_tau
 stat: suy_luan | Điểm Suy Luận | 1
 stat: uy_tin | Uy Tín Điều Tra | 3
 var: da_mo_ruong_khang = false
 var: da_bay_xuong_lau = false
-item: den_bao_di_bien | Đèn bão đồng chống gió | Ngọn đèn dầu bọc lồng kính pha lê dày giúp soi sáng hầm xích mỏ neo và đáy khoang hàng tối đặc.
-item: kinh_lup_hai_do | Kính lúp đo hải đồ bằng đồng | Thấu kính phóng đại bảy lần của Thuyền trưởng dùng soi thớ giấy cổ, rãnh khóa và nét mực vi mô.
-item: chia_khoa_dong_thau | Chìa khóa Khoang Hàng số 3 | Chiếc chìa khóa đồng dính dầu máy và vảy sơn xám giấu dưới tấm bạt xuồng cứu sinh mạn phải.
-item: khuon_duc_chi | Nồi nấu chì và khuôn sáp đúc khóa | Muôi sắt nấu chì câu cá bị đem giấu dưới Hầm xích mỏ neo sau khi đúc chìa khóa két sắt giả.
-item: ong_hai_do_goc | Ống sơn mài Hải Đồ Ngọc Bích gốc | Báu vật hàng hải nguyên dấu sáp đỏ bị buộc vào phao gỗ gài nút muối hẹn giờ nơi lỗ thoát nước.
-clue: vet_sap_ca_voi | Vết sáp mỡ cá voi ở ổ khóa két | Mẩu sáp trắng đục mùi tanh đặc trưng kẹt sâu trong rãnh két sắt — loại sáp chống ẩm chỉ có ở Buồng Hoa Tiêu.
-clue: nhat_ky_hai_trinh | Vết hằn trong Nhật ký Hải trình | Trang giấy bị xé để lại nét bút hằn chuyện Thuyền phó Lân cãi gay gắt và ông Khang trả giá 500 đồng vàng.
-clue: chung_cu_ngoai_pham | Sổ trực áp suất Buồng Máy hơi nước | Chữ ký Thợ máy trưởng Cẩn xác nhận Thuyền phó Lân trực sửa van nồi hơi suốt từ 0h00 đến 2h30 sáng.
-clue: loi_khai_bep_tau | Lời khai của Phụ bếp Nhàn | Khẳng định lúc 1h45 có bóng người mặc áo vải dầu đi từ mũi tàu xuống khoang khách và mùi khét kim loại từ hầm neo.
-clue: ban_do_moi_nhu | Tấm hải đồ giả vẽ mực nang mới | Bản đồ trong rương ông Khang viết mực nang chưa khô hết, cố tình bỏ sót Rạn Huyết San Hô để dựng kẻ thế tội.
-clue: mat_ma_den_chop | Mảnh giấy mật mã đèn chớp đỏ | Quy ước nháy đèn đỏ "3 ngắn - 1 dài" hẹn xuồng máy buôn lậu vớt phao hàng ngoài phao số 0 lúc 4h45.
-clue: vet_bong_ngon_tay | Vết bỏng chì nóng trên tay Hoa tiêu Tùng | Vết phồng rộp hình giọt kim loại nóng chảy dưới lớp gạc ngón cái của Tùng khớp với vệt chì rơi ở hầm neo.
+item: den_bao_di_bien | Đèn bão đồng chống gió | Ngọn đèn dầu bọc lồng kính pha lê dày chắn gió biển, dùng soi sáng những khoang hầm tối đặc trên tàu.
+item: kinh_lup_hai_do | Kính lúp đo hải đồ bằng đồng | Thấu kính phóng đại bảy lần của Thuyền trưởng, chuyên dùng soi thớ giấy da, rãnh khóa và nét mực li ti.
+item: chia_khoa_dong_thau | Chìa khóa Khoang Hàng số 3 | Chiếc chìa khóa đồng cỡ lớn dập số 3 dính dầu máy và vài vảy sơn chống gỉ xám tro, giấu dưới bạt xuồng cứu sinh.
+item: khuon_duc_chi | Muôi nấu chì và khuôn sáp đúc khóa | Muôi sắt ám khói cùng hộp đất sét trộn sáp mỡ cá voi in hằn rãnh chìa khóa hai tầng, thu dưới Hầm xích mỏ neo.
+item: ong_hai_do_goc | Ống sơn mài Hải Đồ Ngọc Bích gốc | Ống trụ sơn mài đen còn nguyên dấu sáp đỏ của Thuyền trưởng, bọc túi da cá buộc phao bần sát cửa xả mạn phải.
+clue: vet_sap_ca_voi | Vết sáp mỡ cá voi ở ổ khóa két | Vảy sáp trắng ngà mùi tanh đặc trưng kẹt ở rãnh khóa két sắt — loại sáp bôi trơn la bàn cất tại Buồng Hoa Tiêu.
+clue: nhat_ky_hai_trinh | Vết bút hằn trên Nhật ký Hải trình | Trang giấy bị xé để lại vết hằn ghi chuyện Thuyền phó Lân tranh cãi gay gắt và ông Khang ngã giá 500 đồng vàng.
+clue: chung_cu_ngoai_pham | Sổ trực áp suất Buồng Máy hơi nước | Chữ ký Thợ máy trưởng Cẩn và hai thợ lò xác nhận Thuyền phó Lân trực sửa van nồi hơi suốt từ 0h00 đến 2h30 sáng.
+clue: loi_khai_bep_tau | Lời chứng của Phụ bếp Nhàn | Xác nhận lúc 1h00 có mùi sáp cháy từ hầm neo và lúc 1h45 có bóng người áo vải dầu quấn vải trắng ngón tay rời cửa phòng khách số 1.
+clue: ban_do_moi_nhu | Tấm hải đồ chép giả thiếu đá ngầm | Bản đồ trong rương ông Khang viết mực cá nang mới trên giấy không hình chìm, bỏ trống hoàn toàn cụm Rạn Huyết San Hô.
+clue: mat_ma_den_chop | Mảnh giấy mật mã đèn chớp đỏ | Quy ước nháy đèn đỏ "3 ngắn - 1 dài" hẹn xuồng máy Hắc Hải đón phao hàng trôi theo triều rút ngoài phao số 0 lúc 4h45.
+clue: vet_bong_ngon_tay | Vết bỏng kim loại trên tay Hoa tiêu Tùng | Vết phồng rộp tròn viền xám bạc do giọt kim loại nóng chảy bắn vào dưới lớp gạc quấn ngón cái tay phải của Tùng.
 
 == boong_tau
 HỒI I: KÉT SẮT KHÔNG VẾT CẠY GIỮA MÀN SƯƠNG BẠCH VÂN
 
-Sương muối tháng Chạp giăng trắng xóa mặt nước bến neo Bạch Vân ngoài khơi vùng vịnh Hải Phòng. Con tàu buôn gỗ sồi ba cột buồm kết hợp máy hơi nước mang tên **Hải Âu** khẽ chao mình theo từng con sóng ngầm vỗ bì bõm vào mạn gỗ, tiếng dây chằng cọt kẹt vang lên đơn độc giữa màn đêm đặc quánh hơi biển.
+Sương muối tháng Chạp giăng trắng xóa mặt nước bến neo Bạch Vân ngoài khơi vùng vịnh Hải Phòng. Con tàu buôn gỗ sồi ba cột buồm kết hợp máy hơi nước mang tên Hải Âu khẽ chao mình theo từng con sóng ngầm vỗ bì bõm vào mạn gỗ, tiếng dây chằng cọt kẹt vang lên đơn độc giữa màn đêm đặc quánh hơi biển.
 
-Bạn — điều tra viên hàng hải Đặng Vũ — vừa được Thuyền trưởng già Bách gõ cửa đánh thức khẩn cấp lúc 3 giờ sáng. Ngay trong phòng chỉ huy khóa kín, chiếc két sắt hai tầng khóa của Thuyền trưởng vẫn nguyên lành không một vết đục phá, nhưng ống trụ sơn mài chứa **Hải Đồ Quần Đảo Ngọc Bích** bên trong đã biến mất!
+Bạn — điều tra viên hàng hải Đặng Vũ — vừa được Thuyền trưởng già Bách gõ cửa đánh thức khẩn cấp lúc 3 giờ sáng. Ngay trong phòng chỉ huy khóa kín, chiếc két sắt hai tầng khóa của Thuyền trưởng vẫn nguyên lành không một vết đục phá, nhưng ống trụ sơn mài chứa Hải Đồ Quần Đảo Ngọc Bích bên trong đã biến mất!
 
-"Đúng 5 giờ sáng con nước ròng đạt đỉnh, tàu Hải Âu buộc phải kéo neo rời vịnh," Thuyền trưởng Bách trầm giọng bên ánh đèn dầu leo lét, chòm râu bạc đọng li ti hạt sương. "Từ nửa đêm qua cầu thang dây xuống xuồng bờ đã kéo cao và khóa xích. Kẻ trộm cùng tấm hải đồ chắc chắn vẫn đang nằm ngay trên con tàu này!"
+"Đúng 5 giờ sáng khi con nước ròng rút cạn luồng cửa vịnh, tàu Hải Âu buộc phải kéo neo xuất phát," Thuyền trưởng Bách trầm giọng bên ánh đèn dầu leo lét, chòm râu bạc đọng li ti hạt sương. "Từ nửa đêm qua cầu thang dây xuống xuồng bờ đã kéo cao và khóa xích sắt. Kẻ trộm cùng tấm hải đồ chắc chắn vẫn còn nằm ngay trên con tàu này!"
 
-Từ Boong chính giữa tàu, bạn có thể tỏa đi khắp các tầng boong trên và hầm dưới. Trên cột buồm chính có treo một chiếc đèn bão đồng đã châm đầy dầu hỏa. Điểm Suy Luận: {suy_luan} | Uy Tín Điều Tra: {uy_tin}.
+Từ Boong chính giữa tàu, bạn có thể tỏa đi khắp các tầng boong trên và hầm dưới. Trên giá sắt cột buồm chính có treo một chiếc đèn bão đồng đã châm đầy dầu hỏa. Điểm Suy Luận: {suy_luan} | Uy Tín Điều Tra: {uy_tin}.
 
 * [1 lần] Nhấc chiếc đèn bão đồng chống gió trên giá cột buồm chính ~ +den_bao_di_bien -> lay_den_bao
 * Bước vào Phòng Thuyền Trưởng khám nghiệm hiện trường vụ mất trộm -> phong_thuyen_truong
@@ -53,355 +53,356 @@ Phòng Thuyền Trưởng thoang thoảng mùi thuốc lá sợi, sáp ong và g
 Trên bàn hải đồ rộng giữa phòng là cuốn Nhật ký Hải trình bọc da cá nhám đang mở dở, trang ghi chép ngày hôm qua vừa bị kẻ nào đó xé phăng sát gáy chỉ còn trơ mẩu giấy răng cưa. Cạnh hộp thước đo lục phân của Thuyền trưởng Bách có đặt một chiếc kính lúp đồng chuyên dụng.
 
 * [1 lần] Hỏi mượn Kính lúp đo hải đồ và nghe Thuyền trưởng kể về dấu hiệu bảo mật của bản đồ gốc ~ +kinh_lup_hai_do -> muon_kinh_lup
-* [1 lần] {kinh_lup_hai_do ? Cần vật phẩm: Kính lúp đo hải đồ bằng đồng} Dùng kính lúp soi sâu vào rãnh khóa két sắt và vết bút hằn trên cuốn nhật ký ~ +vet_sap_ca_voi; +nhat_ky_hai_trinh; suy_luan += 1 -> soi_ket_sat
+* [1 lần] {kinh_lup_hai_do ? Cần vật phẩm: Kính lúp đo hải đồ bằng đồng} Dùng kính lúp soi sâu vào rãnh khóa két sắt và vết bút hằn trên cuốn nhật ký ~ +vet_sap_ca_voi; +nhat_ky_hai_trinh; suy_luan = min(12, suy_luan + 1) -> soi_ket_sat
 * Lách qua cửa ngách bên hông ra kiểm tra Xuồng cứu sinh mạn phải -> xuong_cuu_sinh
 * Trở ra Boong chính -> boong_tau
 
 == muon_kinh_lup
-Thuyền trưởng Bách mở hộp gỗ thông trao cho bạn chiếc **Kính lúp đo hải đồ bằng đồng** được mài thấu kính trong vắt, rồi hạ thấp giọng tiết lộ một bí mật sống còn:
+Thuyền trưởng Bách mở hộp gỗ thông trao cho bạn chiếc Kính lúp đo hải đồ bằng đồng được mài thấu kính trong vắt, rồi hạ thấp giọng tiết lộ một chi tiết nhận dạng tối mật:
 
-"Cậu Đặng Vũ nhớ kỹ cho: tấm Hải Đồ Quần Đảo Ngọc Bích bản gốc được tôi vẽ từ mười năm trước bằng mực hạt dẻ pha muối sắt trên giấy da dê có hình chìm con chim hải âu. Đặc biệt, ở kinh tuyến Đông Bắc có cụm đá ngầm **Rạn Huyết San Hô** hình lưỡi liềm — tôi chỉ chấm ký hiệu chữ thập nhỏ li ti bằng mực chu sa đỏ mà bất kỳ kẻ nào chép vội trong bóng tối cũng sẽ bỏ sót!"
+"Cậu Đặng Vũ nhớ kỹ cho: tấm Hải Đồ Quần Đảo Ngọc Bích bản gốc được tôi vẽ tay bằng mực hạt dẻ pha muối sắt trên giấy da dê có hình chìm con chim hải âu. Quan trọng nhất, chắn ngang cửa đầm nước sâu hướng Đông Bắc là dải đá ngầm tử địa Rạn Huyết San Hô — tôi chỉ điểm một chữ thập nhỏ li ti bằng mực chu sa đỏ đánh dấu khe lạch ngầm duy nhất lách qua rạn đá ấy. Kẻ nào không trực tiếp cầm lái cùng tôi hoặc chép vội trong bóng tối chắc chắn sẽ bỏ sót!"
 
 Thông tin quý giá ấy sẽ là thước đo không thể sai lệch nếu bạn bắt gặp bất kỳ tấm bản đồ đáng ngờ nào trên tàu!
 
 -> phong_thuyen_truong
 
 == soi_ket_sat
-Đưa chiếc kính lúp phóng đại bảy lần áp sát miệng ổ khóa két sắt dưới ánh đèn, bạn phát hiện ngay ở kẽ răng khóa thứ ba còn dính lại một vảy sáp mềm màu trắng ngà, tỏa mùi tanh nồng rất nhẹ khi di trên đầu ngón tay: **sáp mỡ cá voi**! Đây là loại sáp chuyên dụng dùng bôi trơn trục la bàn chống sương mặn chỉ được cất trong Buồng Hoa Tiêu. Kẻ gian không hề cạy két — hắn đã lén ép sáp lấy khuôn chiếc chìa khóa gốc của Thuyền trưởng từ trước để đúc ra một chiếc chìa phụ!
+Đưa chiếc kính lúp phóng đại bảy lần áp sát miệng ổ khóa két sắt dưới ánh đèn, bạn gẩy ra từ kẽ răng khóa thứ ba một vảy sáp mềm màu trắng ngà tỏa mùi tanh đặc trưng. Thuyền trưởng Bách ghé mắt nhìn rồi sầm mặt lại: đó là sáp mỡ cá voi tinh luyện chống sương mặn dùng bôi trơn trục la bàn lớn — thứ vật tư trên tàu Hải Âu chỉ cấp riêng một hộp thiếc đặt tại Buồng Hoa Tiêu!{khuon_duc_chi: Dấu vết này khớp hoàn toàn với chiếc khuôn đất sét trộn sáp mỡ cá voi bạn vừa thu được dưới Hầm xích mỏ neo!| Kẻ gian không hề cạy két — hắn đã lén ép sáp lấy khuôn chiếc chìa khóa gốc của Thuyền trưởng từ trước để đúc chìa phụ!}
 
 Xoay kính lúp sang trang giấy trắng nằm ngay bên dưới tờ nhật ký bị xé rách, những đường hằn lõm của ngòi bút thép chiều hôm qua hiện lên rõ mồn một:
 "16 giờ chiều: Thuyền phó Lân đập bàn phản đối dữ dội quyết định hiến tặng tấm hải đồ cho Hội Hàng Hải mà không chia tiền thưởng cho anh em. Một tiếng sau, hành khách Thương nhân Khang lại tìm gặp riêng, ngã giá tới năm trăm đồng vàng để mua đứt ống sơn mài..."
 
-Kẻ xé trang giấy hẳn muốn xóa đi dấu vết động cơ, hoặc cố tình khơi gợi sự chú ý của bạn vào cuộc tranh cãi ấy!
+Ai đã xé trang nhật ký này — kẻ muốn phi tang động cơ thật sự, hay kẻ muốn mượn vết hằn hướng mũi dùi nghi vấn sang người khác?
 
 -> phong_thuyen_truong
 
 == xuong_cuu_sinh
-Bạn bước ra lối hành lang hẹp mạn phải ngay bên ngoài cửa sổ tròn của Phòng Thuyền Trưởng, nơi hai chiếc xuồng cứu sinh gỗ thông treo lơ lửng trên giá cẩu sắt. Gió biển lạnh buốt thổi phần phật qua tấm bạt vải bố phủ trên lòng xuồng số 1; trên thành gỗ sơn trắng còn lưu lại nửa vết ủng dính bùn xám chưa khô hẳn.
+Bạn bước ra lối hành lang hẹp mạn phải ngay bên ngoài cửa sổ tròn của Phòng Thuyền Trưởng, nơi hai chiếc xuồng cứu sinh gỗ thông treo trên giá cẩu sắt. Gió biển lạnh buốt thổi phần phật qua tấm bạt vải bố phủ trên lòng xuồng số 1; trên thành gỗ sơn trắng còn lưu lại nửa vết ủng dính bùn xám chưa khô hẳn.
 
 * [1 lần] Lật tấm bạt vải bố, thò tay lục soát dưới sạp gỗ đáy xuồng cứu sinh số 1 ~ +chia_khoa_dong_thau -> luc_gam_xuong
 * Đi vòng về Phòng Thuyền Trưởng -> phong_thuyen_truong
 * Quay lại Boong chính -> boong_tau
 
 == luc_gam_xuong
-Lật tung mép bạt đọng đầy nước sương, bạn luồn tay xuống khe ván sạp dưới đáy xuồng cứu sinh và chạm ngay vào một vật kim loại lạnh ngắt! Đó là một chiếc **Chìa khóa đồng thau** cỡ lớn trên chuôi có dập chìm con số "3" — chìa khóa dự phòng của **Khoang Hàng số 3** vốn đang bị khóa chặt dưới đáy tàu.
+Lật tung mép bạt đọng đầy nước sương, bạn luồn tay xuống khe ván sạp dưới đáy xuồng cứu sinh và chạm ngay vào một vật kim loại lạnh ngắt! Đó là chiếc Chìa khóa đồng thau cỡ lớn trên chuôi dập chìm con số "3" — chìa khóa dự phòng mở cửa Khoang Hàng số 3 ở tầng lửng mạn phải.
 
-Lạ lùng hơn, quanh rãnh chìa khóa không chỉ bám dầu máy trơn nhẫy mà còn dính vài vảy sơn chống gỉ màu xám tro — thứ sơn chỉ quét trên các mắt xích sắt khổng lồ ở Hầm xích mỏ neo đằng mũi tàu! Kẻ nào đã mang chiếc chìa khóa này từ hầm neo về giấu tạm dưới xuồng cứu sinh ngay sát phòng chỉ huy?
+Quan sát kỹ dưới ánh đèn, quanh rãnh chìa khóa không chỉ bám dầu máy trơn nhẫy mà còn dính vài vảy sơn chống gỉ màu xám tro {luc_soat_ham_neo: giống hệt lớp sơn xám trên các cuộn xích sắt dưới Hầm xích mỏ neo mà bạn vừa kiểm tra!|— loại sơn chống ăn mòn muối biển thường chỉ quét dày trên các mắt xích mỏ neo đằng mũi tàu!} Vì sao chiếc chìa khóa khoang hàng lại được ai đó giấu tạm dưới xuồng cứu sinh ngay sát phòng chỉ huy?
 
 -> xuong_cuu_sinh
 
 == buong_hoa_tieu
-Hơi ấm từ chiếc lò sưởi than nhỏ trong Buồng Hoa Tiêu đối lập hẳn với cái lạnh cắt da ngoài mũi tàu. Bên cạnh bệ la bàn đồng lớn giữa phòng, **Thuyền phó Lân** — gã đàn ông vạm vỡ có vết sẹo gió biển ngang gò má — đang khoanh tay đứng tựa vách với vẻ mặt hầm hầm khó chịu.
+Hơi ấm từ chiếc lò sưởi than nhỏ trong Buồng Hoa Tiêu đối lập hẳn với cái lạnh cắt da ngoài mũi tàu. Bên cạnh bệ la bàn đồng lớn giữa phòng, Thuyền phó Lân — người đàn ông vạm vỡ có vết sẹo gió biển ngang gò má — đang khoanh tay đứng tựa vách với vẻ mặt hầm hầm bực bội.
 
-Ngồi quay lưng nửa vời bên bàn đo hải lý sát khung kính mũi tàu là **Hoa tiêu Tùng**, một người đàn ông gầy gò, trầm lặng, bàn tay phải đang quấn một miếng băng gạc vải trắng mới tinh quanh đầu ngón cái. Ngay trên kệ gỗ phía trên đầu Tùng là một hộp thiếc đựng sáp mỡ cá voi mở hé nắp, bề mặt sáp bị khoét lõm mất một mảng bằng hai đốt ngón tay! Một cầu thang sắt nhỏ ở góc phòng dẫn thẳng lên Đài đèn tín hiệu trên nóc buồng lái.
+Ngồi nghiêng bên bàn đo hải lý sát khung kính mũi tàu là Hoa tiêu Tùng, người đàn ông cao gầy trầm lặng mới đầu quân lên tàu Hải Âu sáu tháng trước; ngón cái bàn tay phải của anh ta đang quấn một lớp băng gạc vải trắng mới tinh. Trên kệ gỗ phía trên bàn hải lý đặt một hộp thiếc đựng sáp mỡ cá voi mở hé nắp, bề mặt sáp bị khoét lõm một vốc đáng kể, còn cạnh cửa sổ có dây giật chuông báo sương mù nối ra mũi tàu. Một cầu thang sắt nhỏ ở góc phòng dẫn lên Đài đèn tín hiệu trên nóc buồng lái.
 
-* Chất vấn Thuyền phó Lân về cuộc cãi vã nảy lửa với Thuyền trưởng chiều hôm qua -> chat_van_thuyen_pho
-* [1 lần] {vet_sap_ca_voi ? Cần manh mối: Vết sáp mỡ cá voi ở ổ khóa két} Đưa mẩu sáp ở két sắt ra hỏi Hoa tiêu Tùng về hộp sáp bị khoét và vết thương ngón cái ~ +vet_bong_ngon_tay; suy_luan += 1 -> soi_tay_hoa_tieu
+* {nhat_ky_hai_trinh: Chất vấn Thuyền phó Lân về cuộc tranh cãi gay gắt ghi trong Nhật ký Hải trình chiều qua|Thăm dò thái độ bực dọc của Thuyền phó Lân về vụ mất trộm tấm hải đồ} -> chat_van_thuyen_pho
+* [1 lần] {vet_sap_ca_voi ? Cần manh mối: Vết sáp mỡ cá voi ở ổ khóa két} Đưa chi tiết sáp mỡ cá voi ở két sắt ra hỏi Hoa tiêu Tùng về hộp sáp bị khoét và ngón tay băng gạc ~ +vet_bong_ngon_tay; suy_luan = min(12, suy_luan + 1) -> soi_tay_hoa_tieu
 * Leo cầu thang sắt góc phòng lên Đài đèn tín hiệu trên nóc buồng lái -> dai_den_tin_hieu
 * Quay trở lại Boong chính -> boong_tau
 
 == chat_van_thuyen_pho
-Nghe nhắc tới chuyện tấm hải đồ, Thuyền phó Lân thở mạnh một tiếng rồi đập bàn tay thô ráp xuống thành gỗ:
-"Tôi chẳng việc gì phải giấu! Ba năm trước chính tôi suýt bỏ mạng ngoài rạn đá ngầm để cùng Thuyền trưởng đo vẽ từng sải nước của Quần Đảo Ngọc Bích. Anh em thủy thủ ai cũng nghèo, ông ấy lại đem hiến không công thì tôi tức quá nói thẳng mặt! Nhưng Lân này sống ngay thẳng giữa sóng gió, thà cãi tay đôi chứ không bao giờ thèm làm cái trò trộm cắp đê hèn lúc nửa đêm!"
+{nhat_ky_hai_trinh: Nghe bạn nhắc thẳng tới cuộc đập bàn phản đối chiều hôm qua trong Nhật ký Hải trình,|Nghe bạn hỏi thẳng vì sao lại tỏ vẻ bất mãn ngay khi tấm hải đồ quý bị mất cắp,} Thuyền phó Lân thở mạnh một tiếng rồi vỗ bàn tay thô ráp xuống thành gỗ:
+"Tôi chẳng việc gì phải giấu! Ba năm trước, ngay sau vụ con tàu buôn lậu Hắc Hải đâm nát xác trên Rạn Huyết San Hô, chính tôi suýt bỏ mạng ngoài sóng dữ để cùng Thuyền trưởng Bách đo vẽ luồng lạch ngầm qua Quần Đảo Ngọc Bích. Anh em thủy thủ ai cũng túng thiếu, ông ấy lại đem hiến không công không lấy một đồng thưởng thì chiều qua tôi nóng mặt cãi thẳng với ông ấy đấy! Nhưng Lân này thà cãi trước mặt chứ không bao giờ làm trò đục khoét lén lút sau lưng!"
 
-Thấy bạn nhìn kỹ đôi bàn tay lấm vết muội than đen của anh ta, Lân nói thêm giọng chắc nịch:
-"Từ đúng nửa đêm đến hai giờ rưỡi sáng nay, van xả nồi hơi số 2 dưới Buồng Máy bị kẹt áp suất suýt nổ, tôi phải ở lì dưới đó phụ ông Cẩn thợ máy trưởng tháo van suốt hai tiếng rưỡi. Cậu cứ xuống Buồng Máy hỏi ông Cẩn khắc rõ!"
-
-Một lời khai ngoại phạm rất cụ thể cần được kiểm chứng tận nơi.
+Thấy bạn nhìn kỹ đôi bàn tay lấm đầy muội than và mỡ máy của anh ta, Lân nói chắc nịch:
+"Từ đúng nửa đêm đến hai giờ rưỡi sáng nay, gioăng đồng van xả nồi hơi số 2 dưới Buồng Máy bị xì áp suất suýt nổ, tôi phải ở lì dưới đó giữ cờ-lê phụ ông Cẩn thợ máy trưởng suốt hai tiếng rưỡi.{chung_cu_ngoai_pham: Chính cậu vừa kiểm tra sổ trực dưới Buồng Máy của ông Cẩn rồi thì biết tôi không nói sai nửa lời!| Cậu cứ xuống Buồng Máy kiểm tra sổ trực của ông Cẩn khắc rõ!}"
 
 -> buong_hoa_tieu
 
 == soi_tay_hoa_tieu
-Bạn bước sát lại bàn hải lý, bất ngờ đặt câu hỏi thẳng về lượng sáp mỡ cá voi vừa bị khoét mất trong hộp thiếc đúng vào đêm ổ khóa két sắt dính sáp trắng. Bàn tay phải của Hoa tiêu Tùng khẽ giật thót, theo phản xạ định rụt sâu vào túi áo vải dầu!
+Bạn bước sát lại bàn hải lý, bất ngờ hỏi thẳng về mảng sáp mỡ cá voi bị khoét sâu trong hộp thiếc đúng vào đêm rãnh khóa két sắt dính sáp trắng. Bàn tay phải của Hoa tiêu Tùng khẽ giật nhẹ, theo phản xạ định thu vào vạt áo khoác vải dầu!
 
-Nhanh mắt nhìn qua khe lớp gạc trắng vừa tuột mép trên ngón tay cái của hắn, bạn nhận ra một vết phồng rộp đỏ tía tròn xoe có viền xám bạc đặc trưng — **vết bỏng do giọt kim loại chì nóng chảy bắn vào da** mới chưa đầy vài tiếng đồng hồ!
+Nhanh mắt nhìn qua mép băng gạc trắng hơi xô lệch trên ngón cái của Tùng, bạn bắt gặp một vết phồng rộp đỏ tía tròn xoe có viền xám bạc đặc trưng — vết bỏng do một giọt kim loại nóng chảy bắn trực tiếp vào da chưa đầy vài tiếng đồng hồ!
 
-Gương mặt gầy của Tùng hơi tái đi dưới ánh đèn nhưng hắn vẫn cố gằn giọng bình thản:
-"Đêm sương ẩm làm kim la bàn kẹt trục nên tôi lấy chút sáp bôi ổ quay, tiện tay châm mỏ hàn thiếc sửa dây đèn bàn mới bị bỏng nhẹ. Điều tra viên đừng nhìn đâu cũng thấy kẻ trộm."
+Sắc mặt Tùng thoáng cứng lại nhưng hắn nhanh chóng lấy lại giọng điềm đạm lạnh lùng:
+"Đêm sương muối làm trục la bàn rít nên tôi lấy sáp bôi ổ đồng, tiện châm mỏ hàn thiếc nối lại dây đèn hải lý mới bị giọt thiếc bắn vào tay. Suốt từ nửa đêm tới giờ cứ đúng mỗi ba mươi phút tôi đều giật vang chuông báo sương mù ngoài mũi tàu cho cả boong nghe thấy, lấy đâu ra thời gian rời vị trí? Nếu tìm người thèm khát tấm hải đồ ấy, sao cậu không hỏi vị thương nhân mang cả rương đồ nghề giám định cổ vật dưới khoang hạng nhất kia?"
 
-Lời giải thích nghe trơn tru, nhưng mỏ hàn dây điện nhỏ xíu liệu có cần khoét tới cả vốc sáp mỡ cá voi lớn đến thế?
+Lời phản biện viện dẫn tiếng chuông báo sương mù đều đặn mỗi nửa tiếng nghe tưởng chừng kín kẽ — trừ phi có cách nào đó giật được chuông mũi tàu mà không cần đứng trong Buồng Hoa Tiêu!
 
 -> buong_hoa_tieu
 
 == dai_den_tin_hieu
 Leo hết mười bậc thang sắt dốc đứng, bạn bước ra Đài đèn tín hiệu nằm chênh vênh trên nóc buồng lái. Gió vịnh Hải Phòng thổi lồng lộng làm màn sương trắng cuộn qua lan can như khói đặc. Chính giữa đài cao là chiếc đèn chiếu tín hiệu cửa chớp bằng đồng hướng thẳng ra phía phao tiêu số 0 ở cửa luồng hàng hải.
 
-Lạ thay, khi bạn vừa đặt bàn tay lên vỏ đồng của chiếc đèn tín hiệu vốn không có lịch phát tin đêm nay, lớp kim loại vẫn còn âm ấm! Một tấm kính lọc màu đỏ sẫm vừa được ai đó tháo vội giấu dưới chân giá ba chân, và từ đằng xa ngoài màn sương phao số 0, bạn thoáng thấy một ánh chớp đỏ li ti vừa nháy đáp trả rồi tắt phụt!
+Lạ thay, khi bạn đặt bàn tay lên vỏ đồng của chiếc đèn tín hiệu vốn không có lịch phát tin đêm nay, lớp kim loại vẫn còn hơi ấm! Một tấm kính lọc màu đỏ sẫm vừa được ai đó tháo vội giấu dưới chân giá ba chân, và từ đằng xa ngoài màn sương phao số 0 thoáng lóe lên một đốm chớp đỏ li ti đáp trả rồi tắt phụt!
 
-* [1 lần] Kiểm tra tấm kính lọc đỏ còn ấm và mẩu giấy kẹp dưới đế đèn tín hiệu ~ +mat_ma_den_chop; suy_luan += 1 -> giai_ma_den_tin_hieu
-* [1 lần] {mat_ma_den_chop and ong_hai_do_goc and uy_tin >= 5 ? Cần: Mật mã đèn chớp + Ống Hải Đồ gốc + Uy Tín >= 5} Mật báo Thuyền trưởng phát tín hiệu đèn đỏ giả để giăng lưới bắt sống xuồng đồng bọn ngoài phao số 0! ~ da_bay_xuong_lau = true; uy_tin += 1 -> muu_ke_phao_so_khong
+* [1 lần] Kiểm tra tấm kính lọc đỏ còn ấm và mẩu giấy dầu kẹt dưới đế đèn tín hiệu ~ +mat_ma_den_chop; suy_luan = min(12, suy_luan + 1) -> giai_ma_den_tin_hieu
+* [1 lần] {mat_ma_den_chop and ong_hai_do_goc and uy_tin >= 5 ? Cần: Mật mã đèn chớp + Ống Hải Đồ gốc + Uy Tín >= 5} Mật báo Thuyền trưởng phát tín hiệu đèn đỏ giả để giăng lưới bắt sống xuồng đồng bọn ngoài phao số 0! ~ da_bay_xuong_lau = true; uy_tin = min(10, uy_tin + 1) -> muu_ke_phao_so_khong
 * Tụt thang sắt xuống lại Buồng Hoa Tiêu -> buong_hoa_tieu
 
 == giai_ma_den_tin_hieu
-Cậy nhẹ kẽ chân đế đèn chiếu bằng đầu ngón tay, bạn rút ra được một mẩu giấy dầu gấp tư bị gió thổi kẹt lại chưa kịp bay xuống biển. Trên mẩu giấy ghi vội dãy ký hiệu bằng bút chì than:
+Cậy nhẹ kẽ chân đế đèn chiếu, bạn rút ra được một mẩu giấy dầu gấp tư bị gió biển thổi kẹt vào khe ốc đồng chưa kịp bay mất. Trên giấy ghi vội dòng quy ước bằng chì than:
 
-"Đèn kính đỏ hướng Phao số 0: Nháy **3 ngắn - 1 dài** lúc 3h00 báo đã lấy được hàng. Đúng **4h45** trước lúc kéo neo, thả phao gỗ qua lỗ thoát nước đáy tàu theo dòng triều rút; xuồng máy Hắc Hải áp sát vớt phao rồi rút thẳng ra khơi!"
+"Đèn kính đỏ hướng Phao số 0: Nháy 3 ngắn - 1 dài lúc 3h00 báo đã lấy xong ống gốc và gài xong 'Con Dê Thế Mạng'. Đúng 4h45 khi nước ròng hạ thấp mớn nước lộ cửa xả mạn phải, phao hàng tự tuột chốt trôi ra luồng; xuồng máy Hắc Hải áp sát vớt phao rồi nhổ neo thẳng hướng Rạn Huyết San Hô!"
 
-Mọi chuyện lập tức sáng tỏ thêm một tầng nguy hiểm: kẻ trộm trên tàu Hải Âu không hành động đơn độc! Hắn là tay trong của băng buôn lậu hải đồ Hắc Hải, và hắn hoàn toàn không định giấu ống sơn mài trong hành lý cá nhân khi lên bờ, mà sắp thả trôi báu vật qua một lỗ thoát nước dưới đáy tàu ngay trước giờ nhổ neo!
+Bức tranh nguy hiểm lập tức lộ diện: kẻ trộm trên tàu Hải Âu là nội gián của băng buôn lậu đường biển Hắc Hải! Hắn không những đã dựng sẵn một "Con Dê Thế Mạng" trên tàu để đánh lạc hướng cuộc lục soát, mà còn cài cơ cấu tự động thả trôi ống hải đồ gốc qua cửa xả thoát nước mạn phải đúng lúc 4 giờ 45 phút sáng!
 
 -> dai_den_tin_hieu
 
 == hanh_lang_khoang_khach
-HỒI II: BẪY MỒI NHỬ & NHỮNG CHỨNG CỨ NGOẠI PHẠM DƯỚI BỤNG TÀU
+HỒI II: CÁI BẪY CON DÊ THẾ MẠNG & NHỮNG MẮT XÍCH DƯỚI HẦM TÀU
 
-Cầu thang gỗ đưa bạn xuống tầng boong giữa ấm áp hơn, nơi Hành lang Khoang khách lát ván lim bóng loáng chạy dọc theo thân tàu. Phía bên phải là cánh cửa chạm hoa văn của Phòng khách hạng nhất số 1 — nơi vị hành khách duy nhất của chuyến hải trình là **Thương nhân Khang** đang lưu trú.
+Cầu thang gỗ đưa bạn xuống tầng boong giữa kín gió, nơi Hành lang Khoang khách lát ván lim bóng loáng chạy dọc thân tàu. Phía bên phải là cánh cửa chạm hoa văn của Phòng khách hạng nhất số 1 — nơi hành khách duy nhất của chuyến đi là Thương nhân Khang đang nghỉ lại.
 
-Cuối hành lang phía đuôi tàu chia làm hai ngả: lối bậc sắt nồng mùi dầu mỡ và hơi nóng dẫn xuống **Buồng Máy hơi nước**, và cánh cửa gỗ thơm mùi nước gừng đun sôi dẫn sang **Bếp tàu & Phòng thủy thủ**.
+Cuối hành lang phía đuôi tàu chia làm hai lối: cầu thang sắt nồng mùi dầu nhờn và hơi nước nóng dẫn xuống Buồng Máy hơi nước, và cánh cửa gỗ thơm mùi trà gừng đun sôi dẫn sang Bếp tàu & Phòng thủy thủ.
 
-* [1 lần] {kinh_lup_hai_do ? Cần vật phẩm: Kính lúp đo hải đồ bằng đồng} Đưa kính lúp soi kỹ vệt bẩn lạ trên thảm gỗ ngay trước khe cửa phòng ông Khang ~ uy_tin += 1 -> vet_giay_hanh_lang
+* [1 lần] {kinh_lup_hai_do ? Cần vật phẩm: Kính lúp đo hải đồ bằng đồng} Đưa kính lúp soi kỹ vệt bẩn lạ trên ván sàn ngay trước ngưỡng cửa phòng ông Khang ~ uy_tin = min(10, uy_tin + 1) -> vet_giay_hanh_lang
 * Gõ cửa bước vào Phòng Thương nhân Khang để thẩm vấn -> phong_thuong_nhan_khang
 * Đi xuống bậc thang sắt vào Buồng Máy hơi nước kiểm tra ca trực đêm -> buong_may_hoi_nuoc
-* Ghé vào Bếp tàu & Phòng thủy thủ hỏi thăm những người thức khuya -> bep_tau_thuy_thu
+* Ghé vào Bếp tàu & Phòng thủy thủ hỏi thăm người thức trực đêm -> bep_tau_thuy_thu
 * Leo cầu thang trở lên Boong chính -> boong_tau
 
 == vet_giay_hanh_lang
-Bạn ngồi xổm trước ngưỡng cửa phòng số 1 của Thương nhân Khang, rọi kính lúp sát xuống mặt ván lim. Cách khe cửa chừng nửa gang tay có một vệt nước đen lẫn mạt gỉ sắt xám và một chấm sáp trắng bé bằng hạt vừng rơi ra từ gấu quần kẻ nào đó từng đứng rình ở đây!
+Bạn ngồi xổm trước ngưỡng cửa phòng số 1 của Thương nhân Khang, rọi kính lúp sát xuống khe ván lim. Cách mép thảm cửa nửa gang tay còn sót lại vệt bùn biển xám lẫn hai vảy sơn chống gỉ và một hạt sáp trắng đục bé bằng đầu tăm rơi ra từ gấu áo vải dầu của kẻ từng dừng chân trước cửa phòng này!
 
-Thuyền trưởng Bách đi theo quan sát cảnh bạn tỉ mỉ thu thập từng dấu vết nhỏ liền gật đầu nể phục — Uy Tín Điều Tra của bạn trước mắt chỉ huy tàu tăng lên mức {uy_tin}! Rõ ràng đã có một kẻ từ khu vực mũi tàu hoặc hầm xích lén mò tới trước cửa phòng ông Khang trong đêm nay.
+Thuyền trưởng Bách đi theo quan sát tác phong khám nghiệm tỉ mỉ của bạn liền gật đầu tán thưởng — Uy Tín Điều Tra của bạn tăng lên mức {uy_tin}! Rõ ràng trong đêm nay đã có người từ khu vực mũi tàu lén mò xuống tận cửa phòng ông Khang.
 
 -> hanh_lang_khoang_khach
 
 == phong_thuong_nhan_khang
-Cánh cửa vừa mở, **Thương nhân Khang** — một ông chủ buôn đồ cổ ngoài năm mươi tuổi vận áo choàng gấm sẫm màu — đã cuống quýt lùi lại nửa bước, hai bàn tay đeo nhẫn ngọc luống cuống che chắn trước chiếc rương gỗ đàn hương bọc đồng đặt trên giường ngủ.
+Cánh cửa vừa mở, Thương nhân Khang — ông chủ buôn cổ vật ngoài năm mươi tuổi mặc áo choàng gấm sẫm — đã hốt hoảng lùi lại nửa bước, hai bàn tay đeo nhẫn ngọc luống cuống che trước chiếc rương gỗ đàn hương bọc đồng đặt trên giường.
 
-"Ông điều tra viên nghe tôi nói đã!" Ông Khang lau mồ hôi trán bằng khăn lụa, giọng run run nhưng đầy vẻ ấm ức. "Tôi bỏ tiền mua vé hạng nhất đi nhờ tàu từ Hải Phòng vào Nam là khách đàng hoàng! Chiều qua tôi có ngỏ ý mua tấm hải đồ với giá năm trăm đồng vàng thật, nhưng ông Bách từ chối thì tôi cũng thôi, cớ sao nửa đêm lại nghi tôi đi cạy két sắt?"
+"Ông điều tra viên nghe tôi trình bày đã!" Ông Khang thấm mồ hôi trán bằng khăn lụa, giọng run run thanh minh. "{nhat_ky_hai_trinh: Hẳn Thuyền trưởng đã nói chuyện chiều qua tôi ngã giá năm trăm đồng vàng xin mua tấm hải đồ,|Chiều qua tôi quả có ngỏ ý mua lại tấm hải đồ cổ với giá năm trăm đồng vàng để sưu tầm,} nhưng ông Bách từ chối thì tôi đã về phòng nghỉ, đời nào một thương nhân có tên tuổi ở bến Hải Phòng như tôi lại đi cạy két ăn trộm!"
 
-* Tra hỏi kỹ ông Khang về những chuyện xảy ra quanh phòng ông từ nửa đêm tới giờ -> tham_van_khang
-* [1 lần] Yêu cầu Thương nhân Khang mở khóa chiếc rương gỗ đàn hương để kiểm tra ngay tại chỗ! ~ da_mo_ruong_khang = true -> mo_ruong_dan_huong
-* [1 lần] {kinh_lup_hai_do and da_mo_ruong_khang ? Cần: Đã mở rương ông Khang + Kính lúp đo hải đồ bằng đồng} Dùng kính lúp và ánh đèn giám định kỹ tấm hải đồ tìm thấy trong chiếc ống đồng! ~ +ban_do_moi_nhu; suy_luan += 2; uy_tin += 1 -> giai_ma_ban_do_gia
+* Gạn hỏi kỹ ông Khang về những động tĩnh bất thường quanh phòng ông lúc rạng sáng -> tham_van_khang
+* [1 lần] Yêu cầu Thương nhân Khang mở khóa chiếc rương gỗ đàn hương kiểm tra ngay tại chỗ! ~ da_mo_ruong_khang = true -> mo_ruong_dan_huong
+* [1 lần] {kinh_lup_hai_do and da_mo_ruong_khang ? Cần: Đã mở rương ông Khang + Kính lúp đo hải đồ bằng đồng} Dùng kính lúp đồng và ngọn đèn giám định kỹ tấm hải đồ tìm thấy trong ống đồng! ~ +ban_do_moi_nhu; suy_luan = min(12, suy_luan + 2); uy_tin = min(10, uy_tin + 1) -> giai_ma_ban_do_gia
 * Bước ra lại Hành lang Khoang khách -> hanh_lang_khoang_khach
 
 == tham_van_khang
-Thấy ánh mắt sắc lạnh không khoan nhượng của bạn, giọng Thương nhân Khang chùng xuống thấp thỏm:
-"Thú thật... tôi không ngủ được vì tiếc món cổ vật quý. Khoảng gần hai giờ sáng, bỗng có tiếng cạo nhẹ ngoài cửa rồi một mảnh giấy không ký tên luồn qua khe thảm..."
+Trước ánh mắt sắc bén không khoan nhượng của bạn, giọng Thương nhân Khang chùng xuống đầy hối hận:
+"Tôi xin thú thật... vì quá mê tấm cổ đồ ấy nên tôi trằn trọc mãi. Khoảng 1 giờ 45 phút sáng, có tiếng cạo nhẹ ngoài cửa rồi một mẩu giấy không ký tên luồn qua khe thảm..."
 
-Ông Khang nuốt nước bọt kể tiếp: "Trên giấy viết rằng nếu tôi đặt một túi đựng một trăm đồng vàng ra ngoài thảm cửa lúc 2 giờ đúng, năm phút sau sẽ có một bản sao tấm hải đồ đặt lại cho tôi! Tôi... tôi trót nổi lòng tham làm theo, nhưng người bán mặt mũi thế nào tôi hoàn toàn không kịp thấy vì vừa mở cửa ra chỉ thấy chiếc ống đồng nằm trên sàn, còn hành lang đã vắng tanh!"
+Ông Khang nuốt nước bọt kể tiếp: "Mẩu giấy bảo nếu tôi đặt túi một trăm đồng vàng ra ngoài cửa lúc 2 giờ đúng, năm phút sau sẽ có một bản sao chép chuẩn xác của tấm hải đồ để lại cho tôi, đôi bên cùng có lợi! Tôi trót nổi lòng tham làm theo, nhưng khi mở cửa ra nhặt chiếc ống đồng trên sàn thì hành lang đã vắng bóng người!"
 
-Nếu lời ông Khang là thật, vậy thứ nằm trong chiếc rương gỗ đàn hương kia rốt cuộc là bản sao, bản gốc, hay một cái bẫy độc địa?
+{ban_do_moi_nhu: Lời thú nhận mua lén lúc 2 giờ sáng của ông Khang khớp trọn vẹn với tấm hải đồ giả vẽ mực nang mà kẻ thủ ác dựng lên để biến ông thành kẻ chịu tội thay!|{da_mo_ruong_khang: Lời khai ấy lý giải vì sao trong rương ông Khang lại xuất hiện chiếc ống đồng chứa bản đồ — giờ bạn cần dùng kính lúp giám định xem tờ hải đồ ấy là thật hay giả!|Nếu lời ông Khang là thật, vậy thứ ông đang cất giấu trong chiếc rương gỗ đàn hương kia rốt cuộc là bản sao, bản gốc, hay một cái bẫy hiểm độc?}}
 
 -> phong_thuong_nhan_khang
 
 == mo_ruong_dan_huong
-Trước sự chứng kiến của bạn và Thuyền trưởng Bách vừa được mời xuống, Thương nhân Khang đành run rẩy tra chìa khóa bạc mở nắp rương gỗ đàn hương. Dưới lớp lụa đỏ hiện ra một chiếc ống đồng chạm mây sóng — không phải ống trụ sơn mài đen của Thuyền trưởng, nhưng khi rút cuộn giấy da bên trong ra trải lên bàn, ông Khang bỗng tái mét mặt mày:
+Trước sự chứng kiến của bạn và Thuyền trưởng Bách vừa bước xuống, Thương nhân Khang đành run rẩy mở khóa chiếc rương gỗ đàn hương. Dưới lớp lụa đỏ lộ ra một chiếc ống đồng chạm mây sóng — không phải ống trụ sơn mài đen của Thuyền trưởng, nhưng khi rút cuộn giấy da bên trong trải ra bàn, cả căn phòng chợt nín lặng:
 
-Trên tờ giấy da vàng sậm vẽ chi chít đường bờ biển và tọa độ của **Quần Đảo Ngọc Bích**, đóng cả con dấu đỏ ở góc phải! Thủy thủ đứng ngoài cửa xôn xao định ập vào bắt trói ông Khang, trong khi vị thương nhân quỳ sụp xuống lắp bắp kêu trời rằng mình chỉ nghĩ đó là bản chép tay chứ không hề trộm bản gốc!
+Trên tờ giấy da vàng sậm vẽ chi chít đường bờ biển và kinh vĩ độ của Quần Đảo Ngọc Bích, góc phải còn in dấu triện đỏ! Mấy thủy thủ hộ tống ngoài cửa xôn xao định ập vào bắt giữ ông Khang, trong khi vị thương nhân tái mặt lắp bắp thề độc rằng mình tưởng đó chỉ là bản chép lại!
 
-Khoan kết luận vội — bạn cần dùng công cụ chuyên môn để giám định tờ hải đồ này xem nó có thực sự là tấm bản đồ gốc mười năm tuổi của Thuyền trưởng Bách hay không!
+Khoan vội kết tội — bạn cần dùng Kính lúp đo hải đồ để giám định tận gốc tờ giấy da này xem nó có phải là tấm Hải Đồ gốc của Thuyền trưởng Bách hay không!
 
 -> phong_thuong_nhan_khang
 
 == giai_ma_ban_do_gia
-Bạn ra hiệu cho mọi người giữ yên lặng, nâng tờ hải đồ lên soi ngược trước ngọn đèn rồi áp sát **Kính lúp đo hải đồ bằng đồng** vào từng nét vẽ. Chỉ sau ba mươi giây, ba sơ hở chí mạng lập tức phơi bày dưới thấu kính phóng đại:
+Bạn giơ tay ngăn đám thủy thủ, nâng tờ hải đồ soi ngược trước ánh đèn rồi áp Kính lúp đo hải đồ bằng đồng kiểm tra từng thớ giấy và nét mực. Chỉ sau ba mươi giây, ba bằng chứng giả mạo hiện ra rành rành:
 
-Thứ nhất, giấy da dê hoàn toàn không có hình chìm chim hải âu, chỉ được hun khói trà cho ngả màu cũ giả tạo. Thứ hai, nét chữ viết bằng **mực túi cá nang** còn ẩm mùi tanh mới viết chưa đầy ba tiếng, khác hẳn mực muối sắt mười năm tuổi. Và đắt giá nhất: ở vùng biển Đông Bắc tờ bản đồ hoàn toàn trống trơn — **thiếu hẳn ký hiệu chữ thập chu sa của Rạn Huyết San Hô** mà chỉ Thuyền trưởng Bách mới biết!
+Thứ nhất, tờ giấy da không hề có hình chìm chim hải âu mà chỉ được quét nước trà đặc hơ lửa cho ngả màu cổ. Thứ hai, các đường kinh tuyến viết bằng mực túi cá nang vẫn còn tanh mùi biển mới khô chưa đầy hai tiếng, hoàn toàn khác mực muối sắt lâu năm. Và chí mạng nhất: tại tọa độ cửa đầm Đông Bắc, tờ bản đồ bị để trống hoàn toàn — mất hẳn dấu chữ thập chu sa cảnh báo dải đá ngầm Rạn Huyết San Hô!
 
-"Đây là tấm bản đồ giả vẽ làm mồi nhử!" Thuyền trưởng Bách vỗ bàn thốt lên kinh ngạc trước tài quan sát của bạn. "Kẻ trộm thật sự vừa lừa túi một trăm đồng vàng của ông Khang, vừa nhét tấm hải đồ giả này vào rương ông ấy để biến ông Khang thành con dê tế thần chịu tội thay, trong khi ống sơn mài bản gốc vẫn đang bị hắn giấu ở nơi khác chờ tuồn khỏi tàu!"
+"Một mũi tên trúng hai đích quá tàn độc!" Thuyền trưởng Bách lạnh sống lưng thốt lên. "Kẻ vẽ bản đồ này cực kỳ rành nghề hoa tiêu: nếu bị lục soát trên tàu, ông Khang sẽ thành kẻ thế tội để hắn rảnh tay tuồn bản gốc ra ngoài; còn nếu ông Khang mang tấm bản đồ thiếu Rạn Huyết San Hô này thuê tàu đi tìm đảo, con tàu ấy sẽ đâm toạc đáy trên rạn đá ngầm để làm mồi nhử kéo tàu cứu hộ cảng ra xa!"
 
-Thương nhân Khang thở phào thoát oan, còn Uy Tín Điều Tra của bạn tăng vọt lên {uy_tin}! Kẻ thủ ác quả thực là một tay am hiểu vẽ hải đồ chuyên nghiệp trên con tàu này!
+Thương nhân Khang rùng mình vái tạ bạn đã cứu cả danh dự lẫn mạng sống của ông, còn Uy Tín Điều Tra của bạn tăng vọt lên {uy_tin}!
 
 -> phong_thuong_nhan_khang
 
 == buong_may_hoi_nuoc
-Hơi nóng hầm hập quyện mùi dầu nhờn và than đá phả thẳng vào mặt khi bạn bước xuống Buồng Máy hơi nước dưới bụng tàu. Hai nồi hơi đồng khổng lồ đang rền vang nhả khói nhẹ để giữ áp suất chuẩn bị cho giờ nhổ neo lúc 5 giờ sáng.
+Hơi nóng hầm hập quyện mùi dầu máy và than đá phả thẳng vào mặt khi bạn bước xuống Buồng Máy hơi nước dưới bụng tàu. Hai nồi hơi đồng khổng lồ đang rền vang giữ áp suất chờ giờ kéo neo lúc 5 giờ sáng.
 
-**Thợ máy trưởng Cẩn** — một lão thợ già tóc hoa râm mặc yếm da lấm lem — đang cầm cờ-lê siết lại cụm van xả số 2, bên cạnh vách sắt treo cuốn sổ trực áp suất cùng giá đựng dụng cụ hàn chì, búa nguội của tổ máy.
+Bên cụm máy chính, Thợ máy trưởng Cẩn — lão thợ già tóc hoa râm mặc yếm da lấm lem — đang siết lại cụm van xả số 2, sát vách sắt bên cạnh treo cuốn sổ trực áp suất cùng bảng móc dụng cụ gò hàn, đúc chì của tổ máy.
 
-* [1 lần] Kiểm tra sổ trực nồi hơi xác minh lời khai của Thuyền phó Lân và hỏi về đồ nghề bị thiếu ~ +chung_cu_ngoai_pham; suy_luan += 1; uy_tin += 1 -> xac_minh_ngoai_pham_lan
+* [1 lần] {chat_van_thuyen_pho: Kiểm tra sổ trực nồi hơi đối chứng lời khai ngoại phạm của Thuyền phó Lân|Kiểm tra sổ trực ca đêm dưới Buồng Máy và rà soát bảng dụng cụ cơ khí} ~ +chung_cu_ngoai_pham; suy_luan = min(12, suy_luan + 1); uy_tin = min(10, uy_tin + 1) -> xac_minh_ngoai_pham_lan
 * Leo bậc sắt trở lên Hành lang Khoang khách -> hanh_lang_khoang_khach
 
 == xac_minh_ngoai_pham_lan
-Ông Cẩn lau tay vào giẻ vải rồi mở cuốn **Sổ trực áp suất Buồng Máy** chỉ cho bạn xem dòng ghi chép chi tiết từng mười lăm phút một từ 0h00 đến 2h30 sáng, có chữ ký đối chứng của cả hai thợ đốt lò:
+Ông Cẩn lau tay vào giẻ vải rồi mở cuốn Sổ trực áp suất Buồng Máy chỉ rõ từng cột ghi áp kế mỗi mười lăm phút từ 0h00 đến 2h30 sáng, có đủ chữ ký của ông và hai thợ đốt lò:
 
-"Chính xác trăm phần trăm đấy cậu điều tra viên ạ! Đúng nửa đêm gioăng đồng van số 2 bị xì hơi nóng bỏng, một mình tôi không giữ nổi tay quay nên phải gọi Thuyền phó Lân xuống giữ cờ-lê phụ suốt đến hai giờ rưỡi sáng mới thay xong. Cậu Lân nóng tính thật nhưng không rời mắt tôi lấy một phút trong khoảng thời gian két sắt bị mở đâu!"
+"{chat_van_thuyen_pho: Đúng y như lời cậu Lân nói trên buồng lái đấy cậu điều tra viên ạ!|Cậu xem sổ trực đêm nay thì rõ ngay:} Đúng nửa đêm gioăng đồng van số 2 bị xì hơi sôi bỏng rát, một mình tôi không ghì nổi tay quay nên phải gọi Thuyền phó Lân xuống giữ cờ-lê phụ liên tục tới tận hai giờ rưỡi sáng mới thay xong gioăng. Cậu Lân tính nóng như lửa nhưng suốt khoảng thời gian két sắt bị mở không hề rời Buồng Máy nửa bước!"
 
-Như vậy Thuyền phó Lân có chứng cứ ngoại phạm sắt đá! Ngay lúc định khép sổ, ông Cẩn chợt nhíu mày nhìn sang giá đồ nghề góc vách:
-"Mà quái lạ... Chiều tối qua trên móc kia còn treo chiếc muôi sắt nhỏ với hai thỏi chì mềm dùng đúc chì câu cá của anh em, sáng nay nhìn lại đã biến đi đằng nào mất rồi!"
+Thuyền phó Lân đã có chứng cứ ngoại phạm sắt đá! Vừa khép sổ lại, ông Cẩn chợt cau mày nhìn lên bảng giá đồ nghề trên vách:
+"Mà lạ thật... Chiều tối qua trên móc sắt kia còn treo chiếc muôi sắt cán dài với hai thỏi chì mềm để anh em đúc chì lưới, thế mà đêm nay ai đã lấy đi đằng nào mất rồi!"
 
-Muôi sắt và thỏi chì mềm biến mất ngay trong đêm ổ khóa két sắt bị in khuôn sáp! Mảnh ghép tội ác đang dần khép chặt.
+{khuon_duc_chi: Chiếc muôi sắt và thỏi chì mất tích ở đây chính là bộ dụng cụ ám khói bạn đã tìm thấy dưới Hầm xích mỏ neo!|Chiếc muôi sắt và hai thỏi chì mềm dễ nóng chảy biến mất đúng vào đêm két sắt bị mở không một vết cạy!}
 
 -> buong_may_hoi_nuoc
 
 == bep_tau_thuy_thu
-Căn bếp tàu nhỏ nhắn ấm sực mùi nước trà gừng đun trên bếp than tổ ong để phát cho thủy thủ ca đêm chống lạnh. Quanh chiếc bàn gỗ dài cạnh dãy võng thủy thủ, cậu **Phụ bếp Nhàn** chừng mười bảy tuổi vẫn đang thức canh ấm nước, đôi mắt nhanh nhẹn ánh lên vẻ tò mò xen lẫn rụt rè khi thấy điều tra viên bước vào.
+Căn bếp tàu nhỏ ấm sực mùi trà gừng đun trên bếp than hồng để phát cho thủy thủ trực đêm chống sương muối. Bên chiếc bàn gỗ cạnh dãy võng, cậu Phụ bếp Nhàn chừng mười bảy tuổi vẫn thức canh ấm nước, đôi mắt lanh lợi ánh lên vẻ hồi hộp khi thấy điều tra viên ghé vào.
 
-* [1 lần] Rót chén trà nóng trò chuyện, gạn hỏi Phụ bếp Nhàn về những động tĩnh lạ lúc rạng sáng ~ +loi_khai_bep_tau; suy_luan += 1 -> hoi_phu_bep_nhan
+* [1 lần] Rót chén trà gừng trò chuyện, hỏi Phụ bếp Nhàn về những điều lạ cậu bắt gặp lúc rạng sáng ~ +loi_khai_bep_tau; suy_luan = min(12, suy_luan + 1) -> hoi_phu_bep_nhan
 * Quay ra Hành lang Khoang khách -> hanh_lang_khoang_khach
 
 == hoi_phu_bep_nhan
-Được bạn trấn an nhẹ nhàng, cậu bé Nhàn hạ giọng kể rành rọt hai chi tiết cực kỳ đắt giá mà cậu chứng kiến khi bưng bình trà nóng đi châm dọc tàu:
+Được bạn hỏi han ôn tồn, cậu bé Nhàn hạ giọng kể rành mạch hai chuyện kỳ lạ cậu bắt gặp khi đi châm trà nóng giữ ấm cho ca trực đêm:
 
-"Khoảng một giờ sáng lúc cháu lên mũi tàu thu mớ cá khô phơi dở tránh sương, cháu ngửi thấy mùi khét lẹt như ai đốt sáp nến với nung kim loại bốc lên từ khe thông gió của **Hầm xích mỏ neo**, lại nghe tiếng rít khẽ như người bị bỏng tay dưới đó! Cháu tưởng bác thợ máy nào hàn xích nên không dám mở nắp nhìn."
+"Khoảng 1 giờ sáng lúc cháu lên mũi tàu cất mẻ cá khô tránh sương, cháu ngửi thấy mùi khét lẹt như mùi sáp cháy quyện hơi kim loại nóng bốc lên từ ống thông hơi Hầm xích mỏ neo, kèm tiếng xuýt xoa rất khẽ dưới đáy hầm! Lạ một nỗi đúng lúc ấy chiếc chuông báo sương mù treo ngay trên mũi tàu vẫn ngân vang đúng giờ, dù trong Buồng Hoa Tiêu chẳng có bóng người đứng cạnh dây giật!"
 
-Nhàn nhớ thêm: "Đến đúng **1 giờ 45 phút**, khi cháu vừa bưng khay trà ló ra đầu Hành lang Khoang khách thì thấy một bóng người cao gầy mặc áo khoác vải dầu dựng cao cổ che kín mặt, tay phải quấn khăn trắng, đi lùi vội từ cửa phòng ông Thương nhân Khang ngược lên cầu thang mũi tàu! Dáng đi hơi nghiêng vai phải ấy trên tàu mình chỉ có chú Hoa tiêu Tùng thôi ạ!"
+Nhàn nhớ tiếp: "Tới 1 giờ 45 phút, lúc cháu bưng khay trà ló lên đầu Hành lang Khoang khách thì thoáng thấy một bóng người cao gầy mặc áo vải dầu dựng cổ che khuất mặt, bàn tay phải quấn khăn trắng quanh ngón cái, lặng lẽ lùi từ cửa phòng khách số 1 của ông Khang rồi rẽ vội lên cầu thang mũi tàu!"
 
-Lời nhân chứng sống kết nối hoàn hảo giữa lò đúc chì dưới hầm neo, bức thư gạ bán bản đồ giả lúc 1h45 và bàn tay bị bỏng của Hoa tiêu Tùng!
+{soi_tay_hoa_tieu: Mọi chi tiết từ thời điểm 1 giờ sáng, thủ thuật chuông sương mù cho tới ngón tay cái quấn vải trắng đều khóa chặt vào lời khai gian dối của một kẻ trên mũi tàu!|Hai mốc thời gian 1h00 ở Hầm xích mỏ neo và 1h45 trước cửa phòng khách số 1 cùng đặc điểm ngón cái quấn khăn trắng là mắt xích nhân chứng vô giá!}
 
 -> bep_tau_thuy_thu
 
 == ham_xich_mo_neo
-Trở lên phía mũi tàu, bạn kéo nắp sập sắt nặng trịch dẫn xuống **Hầm xích mỏ neo** — khoang hẹp hình tam giác nằm sâu dưới mũi con tàu Hải Âu. Hơi lạnh ẩm ướt cùng mùi bùn biển và sơn chống gỉ xám tro xộc thẳng lên mũi.
+Trở lên phía mũi tàu ngay dưới giá chuông báo sương mù, bạn kéo nắp sập sắt nặng trịch dẫn xuống Hầm xích mỏ neo — khoang hẹp hình tam giác nằm khuất dưới mũi tàu Hải Âu. Hơi lạnh ẩm ướt cùng mùi bùn biển và sơn chống gỉ màu xám tro xộc thẳng lên mũi.
 
-{den_bao_di_bien: Ánh sáng vàng rực từ chiếc Đèn bão đồng chống gió xua tan bóng tối đặc quánh, soi rõ hàng trăm mắt xích sắt khổng lồ cuộn chồng chất quanh trục tời neo.|Dưới hầm neo hoàn toàn không có đèn điện; bóng tối đen kịt như hắc ín khiến bạn không tài nào nhìn thấy gì phía sau đống xích sắt khổng lồ nếu thiếu nguồn sáng!}
+{den_bao_di_bien: Ánh sáng vàng rực từ chiếc Đèn bão đồng chống gió xua tan bóng tối đặc quánh, soi rõ những cuộn xích sắt khổng lồ quét sơn chống gỉ xám tro xếp quanh trục tời neo.|Dưới hầm neo hoàn toàn không có đèn; bóng tối đen kịt như hắc ín khiến bạn không thể nhìn thấy gì phía sau đống xích sắt nếu thiếu nguồn sáng!}
 
-* [1 lần] {den_bao_di_bien ? Cần vật phẩm: Đèn bão đồng chống gió} Rọi đèn bão lục soát kỹ hốc ván khuất phía sau trục tời xích mỏ neo! ~ +khuon_duc_chi; suy_luan += 2 -> luc_soat_ham_neo
+* [1 lần] {den_bao_di_bien ? Cần vật phẩm: Đèn bão đồng chống gió} Rọi đèn bão lục soát kỹ hốc ván khuất phía sau trục tời xích mỏ neo! ~ +khuon_duc_chi; suy_luan = min(12, suy_luan + 2) -> luc_soat_ham_neo
 * Leo thang sắt trở lên Boong chính -> boong_tau
 
 == luc_soat_ham_neo
-Bạn giơ cao ngọn đèn bão lách qua cuộn xích neo sơn xám lạnh toát. Ngay trong hốc gỗ khuất sau chân tời sắt, ánh đèn chiếu thẳng vào một tang vật không thể chối cãi: chiếc **muôi sắt nhỏ bị ám khói đen** lấy cắp từ Buồng Máy đang nằm cạnh một hộp gỗ đựng đất sét trộn **sáp mỡ cá voi đã in hình rãnh chìa khóa hai tầng của két sắt Thuyền trưởng**!
+Bạn giơ cao ngọn đèn bão lách qua cuộn xích neo quét sơn xám tro. Ngay trong hốc ván khuất sau chân tời sắt, luồng sáng chiếu thẳng vào bộ tang vật chế tác khóa giả: một chiếc muôi sắt cán dài ám khói đen đặt cạnh hộp gỗ đựng đất sét nhào sáp mỡ cá voi vẫn còn in nguyên rãnh chìa khóa hai tầng zíc-zắc!
 
-Trên mặt ván gỗ bên cạnh còn vương lại ba giọt chì xám bạc đông cứng do tay người đúc bị giật mình làm sánh ra ngoài — khớp tới từng ly với vết bỏng tròn trên ngón cái của Hoa tiêu Tùng! Không những thế, trên nắp hộp gỗ còn vương đúng lớp sơn xám chống gỉ giống hệt vảy sơn bám trên chiếc chìa khóa đồng số 3 dưới xuồng cứu sinh! Bạn thu giữ toàn bộ bộ khuôn đúc khóa vào túi chứng cứ.
+Sát mép hộp gỗ còn đọng ba giọt chì xám bạc đông cứng do người đúc bị trượt tay làm kim loại sôi bắn ra ngoài {vet_bong_ngon_tay: — khớp tới từng ly với vết bỏng tròn viền xám dưới lớp băng gạc ngón cái của Hoa tiêu Tùng!|— chắc chắn đã để lại vết bỏng kim loại nóng chảy mới tinh trên bàn tay kẻ đúc khóa!} Nhìn lên lỗ luồn xích thông thẳng lên mũi tàu, bạn còn phát hiện một sợi cước câu cá buộc ngầm vào quả lắc chuông báo sương mù phía trên — giúp kẻ nấp dưới hầm neo lúc 1 giờ sáng vẫn giật vang chuông đúng giờ để tạo bằng chứng ngoại phạm giả!
+
+{chia_khoa_dong_thau: Lớp sơn xám tro quét trên nắp hộp gỗ và cuộn xích neo ở đây cũng trùng khớp hoàn toàn với vảy sơn bám trên chiếc Chìa khóa đồng số 3 bạn tìm thấy dưới xuồng cứu sinh!|Bạn còn nhận thấy lớp sơn chống gỉ xám tro dưới hầm neo rất dễ bám vào tay áo và đồ vật kim loại của kẻ vừa lẩn trốn ở đây.} Bạn thu giữ toàn bộ muôi chì và khuôn sáp vào túi chứng cứ.
 
 -> ham_xich_mo_neo
 
 == khoang_hang_so_ba
-HỒI III: ĐÁY KHOANG HÀNG SỐ 3 & CUỘC ĐỐI ĐẦU TRƯỚC GIỜ NHỔ NEO
+HỒI III: CỬA XẢ MẠN TÀU & CÚ LẬT MẶT TRƯỚC GIỜ NHỔ NEO
 
-Chiếc chìa khóa đồng số 3 xoay một vòng nặng nề mở bung ổ khóa dây xích cửa hầm hàng. Bạn bước từng bậc thang gỗ trơn trượt xuống **Khoang Hàng số 3** nằm sát sống đáy con tàu Hải Âu, nơi xếp hàng trăm kiện gỗ thông đựng gốm sứ và vỏ quế khô tỏa hương cay nồng giữa tiếng nước biển vỗ rì rầm ngay bên kia lớp ván mạn tàu.
+Chiếc chìa khóa đồng số 3 xoay một vòng mở bung ổ khóa xích cửa hầm hàng. Bạn bước xuống Khoang Hàng số 3 nằm ở tầng lửng mạn phải ngay sát đường mớn nước của tàu Hải Âu, nơi xếp hàng trăm kiện gốm sứ và vỏ quế khô tỏa hương cay nồng giữa tiếng sóng vỗ bập bềnh ngay sát ngoài vách gỗ.
 
-{den_bao_di_bien: Ngọn đèn bão đồng chiếu luồng sáng sắc nét xuyên qua lối đi hẹp giữa các chồng kiện hàng, hướng tới rãnh lỗ thoát nước mạn phải.|Không có đèn bão soi đường, bóng tối mênh mông giữa hàng trăm thùng hàng cao quá đầu người che khuất hoàn toàn khu vực vách mạn tàu!}
+{den_bao_di_bien: Ngọn đèn bão đồng chiếu luồng sáng sắc nét xuyên qua lối đi hẹp giữa các chồng kiện quế, rọi thẳng tới máng cửa xả thoát nước mạn phải.|Không có đèn bão soi đường, bóng tối mênh mông giữa hàng trăm kiện hàng cao quá đầu che khuất hoàn toàn lối ra vách mạn tàu!}
 
-* [1 lần] {den_bao_di_bien ? Cần vật phẩm: Đèn bão đồng chống gió} Rọi đèn bão tìm kiếm dọc rãnh lỗ thoát nước mạn phải sau chồng kiện quế khô! ~ +ong_hai_do_goc; suy_luan += 2 -> soi_lo_thoat_nuoc
-* {ong_hai_do_goc} Xem xét kỹ cơ cấu nút muối hẹn giờ nơi lỗ thoát nước trước khi trở lên boong -> go_day_phao_ngam
+* [1 lần] {den_bao_di_bien ? Cần vật phẩm: Đèn bão đồng chống gió} Rọi đèn bão kiểm tra dọc máng cửa xả thoát nước mạn phải sau chồng kiện quế khô! ~ +ong_hai_do_goc; suy_luan = min(12, suy_luan + 2) -> soi_lo_thoat_nuoc
+* {ong_hai_do_goc} Phân tích kỹ cơ cấu khóa dây hẹn giờ nơi máng cửa xả trước khi trở lên boong -> go_day_phao_ngam
 * Leo thang gỗ quay trở lên Boong chính -> boong_tau
 
 == soi_lo_thoat_nuoc
-Lách qua hai kiện quế lớn sát vách đáy tàu mạn phải, luồng sáng đèn bão của bạn dừng lại trước miệng ống thoát nước sàn tàu (lỗ thoát thông ra mặt biển có nắp van một chiều). Tim bạn đập thình thịch trước sự tinh vi của kẻ thủ ác:
+Lách qua hai kiện quế lớn sát vách mạn phải, luồng sáng đèn bão của bạn dừng lại trước máng cửa xả thoát nước sàn lửng — cửa van lá một chiều nằm ngay sát trên mặt nước khi thủy triều rút xuống. Tim bạn đập dồn trước thủ pháp tuồn hàng cực kỳ tinh quái:
 
-Nằm gọn ngay sát miệng ống xả là **Ống trụ sơn mài đen chứa Hải Đồ Quần Đảo Ngọc Bích bản gốc** vẫn còn nguyên dấu niêm phong sáp đỏ hình mỏ neo của Thuyền trưởng Bách! Ống sơn mài đã được bọc túi da cá chống thấm, buộc chặt bằng dây gai chuyên dụng của Buồng Hoa Tiêu vào một quả phao bần sơn tối màu, kèm theo cả **chiếc chìa khóa két sắt đúc bằng chì xám** mà kẻ gian định phi tang luôn thể!
+Đặt trên máng gỗ dốc sát cửa van là Ống trụ sơn mài đen chứa Hải Đồ Quần Đảo Ngọc Bích bản gốc vẫn còn nguyên dấu niêm sáp đỏ hình mỏ neo của Thuyền trưởng Bách! Ống sơn mài được bọc kín trong túi da cá chống thấm, buộc chặt vào một quả phao bần sơn đen kèm theo chiếc chìa khóa két sắt đúc bằng chì xám — trên cạnh chìa chì vẫn còn gờ ba-via trùng khít với vết nứt của khuôn sáp!
 
-Bạn nhanh tay tháo rời ống sơn mài bản gốc cùng chiếc chìa khóa chì cất an toàn vào áo khoác điều tra. Tang vật quan trọng nhất của vụ án đã được cứu thoát ngay trước mũi tên hòn đạn!
+Bạn lập tức tháo giữ ống sơn mài bản gốc cùng chiếc chìa khóa chì cất an toàn vào túi trong áo khoác điều tra. Báu vật hàng hải đã được cứu thoát ngay trước giờ định mệnh!
 
 -> khoang_hang_so_ba
 
 == go_day_phao_ngam
-Quan sát sợi dây giữ quả phao bần nơi miệng ống thoát nước, bạn không khỏi rùng mình trước tính toán lạnh lùng của Hoa tiêu Tùng: hắn không hề cần quay xuống khoang hàng lần thứ hai để thả phao! Sợi dây neo quả phao được chốt bằng một viên muối biển nén cỡ ngón cái nhúng nửa chừng trong rãnh nước rỉ đáy tàu — đúng khoảng 4 giờ 45 phút sáng khi viên muối tan đứt, quả phao sẽ tự động tuột chốt trôi tọt qua cửa xả ra mặt vịnh cho chiếc xuồng máy chờ sẵn ngoài phao số 0 vớt đi giữa lúc cả tàu đang bận rộn kéo neo!
+Soi đèn kiểm tra sợi dây giữ quả phao bần trên máng trượt cửa xả, bạn bóc trần thủ thuật hẹn giờ không cần người có mặt của kẻ thủ ác: đầu dây giữ phao được neo bằng một viên muối mỏ ép chặt đặt nằm trong rãnh nước ngưng tụ rỉ đều đặn! Đúng khoảng 4 giờ 45 phút sáng — thời điểm con nước ròng hạ mớn nước tàu để lộ trọn miệng cửa xả mạn phải ra ngoài mặt vịnh — viên muối mỏ cũng vừa tan đứt, giải phóng quả phao trượt qua cửa van một chiều trôi êm ra luồng biển mà kẻ chủ mưu vẫn đường hoàng đứng trên boong tàu ngoại phạm!
 
-{mat_ma_den_chop: Bạn chợt nảy ra một nước cờ cao tay: đã nắm trong tay Mật mã đèn chớp đỏ "3 ngắn - 1 dài" trên Đài đèn tín hiệu và giữ an toàn ống hải đồ gốc, nếu Uy Tín của bạn đủ cao (>= 5), bạn có thể lên Đài đèn tín hiệu bàn với Thuyền trưởng thả quả phao rỗng gài bẫy tóm sống luôn cả chiếc xuồng buôn lậu ngoài phao số 0 trước khi mở phiên vạch tội!|Bạn buộc lại quả phao gỗ rỗng tại chỗ để kẻ gian trên boong không mảy may nghi ngờ rằng báu vật đã đổi chủ.}
+{mat_ma_den_chop: Nắm trong tay cả Mật mã đèn chớp đỏ "3 ngắn - 1 dài" lẫn ống hải đồ gốc, bạn lóe lên kế sách phản kích hoàn hảo: nếu Uy Tín Điều Tra đạt từ 5 trở lên, bạn có thể lên Đài đèn tín hiệu bàn với Thuyền trưởng thả quả phao mồi rỗng và nháy đèn đỏ nhử chiếc xuồng băng Hắc Hải ngoài phao số 0 lọt vào ổ phục kích của tàu tuần tra cảng!|Bạn cài lại quả phao bần buộc thanh gỗ rỗng tại máng xả để kẻ gian trên boong không hề đánh hơi thấy báu vật đã bị thu hồi.}
 
 -> khoang_hang_so_ba
 
 == muu_ke_phao_so_khong
-Bạn bí mật mời Thuyền trưởng Bách và Thuyền phó Lân (người đã được minh oan) lên Đài đèn tín hiệu trên nóc buồng lái, trình chiếc ống sơn mài bản gốc vừa thu hồi cùng mảnh giấy mật mã đèn chớp. Thuyền trưởng Bách sáng rực mắt, lập tức hạ lệnh cho hai thủy thủ tin cậy thả quả phao gỗ buộc ống sắt rỗng ra lỗ thoát nước và cử ca-nô tuần tra cảng **Bạch Đằng 02** đang trực gần bến Bạch Vân tắt máy phục kích sát rìa sương mù!
+Bạn bí mật mời Thuyền trưởng Bách {chung_cu_ngoai_pham: cùng Thuyền phó Lân (người đã được sổ trực Buồng Máy chứng minh vô tội)|cùng hai thủy thủ cảnh vệ kỳ cựu của Thuyền trưởng} lên Đài đèn tín hiệu trên nóc buồng lái, trình ống sơn mài bản gốc vừa thu hồi và tờ mật mã đèn chớp. Thuyền trưởng Bách sáng rực mắt, lập tức truyền tin cờ hiệu cho ca-nô tuần tra cảng Bạch Đằng 02 đang trực chiến gần bến Bạch Vân tắt máy ém quân sát rìa sương mù, đồng thời cho thả quả phao bần buộc ống sắt rỗng qua cửa xả mạn phải!
 
-Đích thân bạn lắp tấm kính lọc đỏ vào đèn chiếu và bóp cần cửa chớp hướng ra phao tiêu số 0: **ba nhịp ngắn — một nhịp dài**!
+Đích thân bạn lắp tấm kính lọc đỏ vào đèn chiếu và bóp cần cửa chớp hướng ra phao tiêu số 0: ba nhịp ngắn — một nhịp dài!
 
-Chỉ bốn phút sau, từ màn sương trắng ngoài cửa vịnh vang lại tiếng còi hụ đanh thép cùng ánh đèn pha quét sáng rực mặt biển: chiếc xuồng máy của băng buôn lậu Hắc Hải vừa lao vào vớt quả phao mồi đã bị tàu tuần tra cảng quăng lưới khống chế gọn gàng cả người lẫn tang vật tiền vàng ứng trước! Giờ chỉ còn kẻ nội gián trên boong tàu Hải Âu đang hoàn toàn không biết lưới trời đã khép kín!
+Chỉ bốn phút sau, từ màn sương trắng ngoài cửa vịnh vang dội tiếng còi hụ đanh thép cùng ba luồng đèn pha quét rực mặt biển: chiếc xuồng máy cao tốc của băng Hắc Hải vừa lao vào vớt quả phao mồi đã bị ca-nô Bạch Đằng 02 quăng lưới sắt khóa chân vịt, bắt sống toàn bộ toán tiếp ứng cùng rương vàng giao dịch! Kẻ nội gián trên boong tàu Hải Âu hoàn toàn không biết đường rút cuối cùng của hắn đã bị chặt đứt!
 
 -> dai_den_tin_hieu
 
 == tap_hop_boong_tau
-Bốn tiếng chuông đồng ngân dài trên đài chỉ huy xé tan sự tĩnh mịch lúc 4 giờ 40 phút sáng. Sương mù ngoài vịnh Hải Phòng bắt đầu loãng dần dưới làn gió sớm se lạnh. Giữa Boong chính rực sáng bốn ngọn đèn bão treo quanh cột buồm, Thuyền trưởng Bách khoác lễ phục đứng uy nghiêm bên cạnh bạn.
+Bốn hồi chuông đồng ngân dài trên đài chỉ huy xé tan màn sương tĩnh mịch lúc 4 giờ 40 phút sáng. Sương muối ngoài vịnh Hải Phòng bắt đầu loãng dần trước gió sớm. Giữa Boong chính rực sáng bốn ngọn đèn bão treo quanh cột buồm cái, Thuyền trưởng Bách khoác lễ phục đứng uy nghiêm bên cạnh bạn.
 
-Trước mặt bạn là toàn bộ những người liên quan trên con tàu Hải Âu: **Thuyền phó Lân** khoanh tay đứng thẳng, **Thương nhân Khang** bồn chồn nắm vạt áo nhung, **Thợ máy trưởng Cẩn** cùng cậu **Phụ bếp Nhàn** đứng bên mạn trái, và **Hoa tiêu Tùng** đứng lặng lẽ nửa khuất trong bóng cột buồm với bàn tay phải đút sâu trong túi áo vải dầu.
+Trước mặt bạn là toàn bộ những người có mặt trên tàu Hải Âu: Thuyền phó Lân khoanh tay đứng thẳng, Thương nhân Khang thấp thỏm nắm vạt áo gấm, Thợ máy trưởng Cẩn cùng cậu Phụ bếp Nhàn đứng bên mạn trái, và Hoa tiêu Tùng đứng lặng lẽ nửa khuất trong bóng cột buồm với bàn tay phải đút hờ trong túi áo vải dầu.
 
-"Còn hai mươi phút nữa tàu Hải Âu kéo neo," Thuyền trưởng Bách dõng dạc tuyên bố. "Điều tra viên Đặng Vũ đã hoàn tất cuộc khám xét trên tàu. Xin mời cậu công bố chân tướng vụ trộm Hải Đồ Quần Đảo Ngọc Bích!"
+"Còn hai mươi phút nữa tàu Hải Âu kéo neo," Thuyền trưởng Bách dõng dạc tuyên bố. "Điều tra viên Đặng Vũ đã hoàn tất cuộc khám nghiệm. Xin mời cậu công bố chân tướng vụ trộm Hải Đồ Quần Đảo Ngọc Bích!"
 
-* Mở đầu bằng việc dựng lại thủ đoạn mở két sắt không vết cạy để thu hẹp diện nghi phạm -> doi_chat_vong_mot
+* Mở đầu bằng việc phân tích thủ pháp mở két sắt không vết cạy để bóc tách diện nghi phạm -> doi_chat_vong_mot
 * Đi thẳng vào phán quyết: chỉ tay buộc tội kẻ chủ mưu ngay trước toàn thể thủy thủ đoàn! -> chi_mat_hung_thu
 
 == doi_chat_vong_mot
-Bạn chậm rãi bước ra giữa vòng tròn ánh sáng đèn bão, cất giọng rõ từng lời:
-"Chiếc két sắt của Thuyền trưởng không hề bị cạy phá hay mở bằng mật khẩu may rủi. Thủ phạm là người có điều kiện tiếp cận phòng chỉ huy từ chiều hôm qua, dùng **sáp mỡ cá voi** ép lấy khuôn chiếc chìa khóa gốc của Thuyền trưởng, sau đó lén nấu kim loại mềm đúc ra một chiếc chìa khóa giả ngay trên con tàu này!"
+Bạn chậm rãi bước ra giữa vòng sáng đèn bão, giọng vang rõ từng lời giữa tiếng sóng vỗ mạn tàu:
+"Chiếc két sắt hai tầng khóa của Thuyền trưởng không hề bị cạy phá. Kẻ trộm là người nắm rõ sinh hoạt buồng chỉ huy, đã dùng sáp mỡ cá voi in trộm khuôn chiếc chìa khóa gốc, rồi lợi dụng lúc nửa đêm đem kim loại mềm xuống góc khuất dưới mũi tàu nấu đúc ra một chiếc chìa khóa giả để mở két êm thấm!"
 
-Đám đông thủy thủ ồ lên kinh ngạc. Bạn liếc nhìn phản ứng của từng người: Thuyền phó Lân cau mày ngạc nhiên thật sự, ông Khang ngơ ngác, còn bờ vai gầy của Hoa tiêu Tùng khẽ cứng đờ lại dưới lớp áo vải dầu.
+Cả boong tàu xôn xao kinh ngạc. Bạn quan sát sắc mặt từng người: Thuyền phó Lân trố mắt bất ngờ, ông Khang ngơ ngác nhìn quanh, còn bờ vai gầy của Hoa tiêu Tùng khẽ đanh lại dưới lớp áo vải dầu.
 
-* {chung_cu_ngoai_pham and ban_do_moi_nhu} Công khai minh oan cho Thuyền phó Lân và Thương nhân Khang bằng chứng cứ ngoại phạm và màn kịch bản đồ giả -> doi_chat_khang_lan
+* {chung_cu_ngoai_pham and ban_do_moi_nhu} Công khai rửa oan cho Thuyền phó Lân và vạch trần cái bẫy "Con Dê Thế Mạng" nhắm vào Thương nhân Khang -> doi_chat_khang_lan
 * Đã đến lúc gọi thẳng tên kẻ thủ ác ra trước ánh sáng! -> chi_mat_hung_thu
 
 == doi_chat_khang_lan
-Bạn quay sang Thuyền phó Lân và Thương nhân Khang trước tiên:
-"Nhiều người dễ nghi ngờ Thuyền phó Lân vì cuộc tranh cãi chiều qua, nhưng sổ trực nồi hơi dưới Buồng Máy của ông Cẩn đã chứng minh anh Lân sửa van hơi suốt từ nửa đêm tới 2 giờ 30 sáng — anh ấy hoàn toàn vô tội! Còn Thương nhân Khang tuy trót tham mua lén bản đồ lúc 2 giờ sáng, nhưng dưới kính lúp giám định, tờ hải đồ trong rương ông ấy chỉ là **bản chép tay giả bằng mực nang mới viết, thiếu hẳn Rạn Huyết San Hô** — một cái bẫy xảo quyệt nhằm biến ông Khang thành kẻ thế tội!"
+Bạn quay sang Thuyền phó Lân và Thương nhân Khang, bóc gỡ từng lớp mù sương nghi vấn:
+"Kẻ gian đã xé trang Nhật ký Hải trình một cách nửa vời để hướng sự nghi ngờ vào hai người từng tranh cãi hoặc hỏi mua bản đồ chiều qua! Nhưng cuốn sổ trực dưới Buồng Máy của ông Cẩn chứng minh Thuyền phó Lân đã sửa van hơi nóng bỏng suốt từ 0 giờ tới 2 giờ 30 sáng — anh ấy hoàn toàn ngoại phạm! Còn Thương nhân Khang tuy trót tham mua lén bản đồ lúc 2 giờ sáng, nhưng tờ giấy da trong rương ông ấy chỉ là bản đồ mồi nhử vẽ bằng mực cá nang mới tinh, cố tình bỏ trống dải đá ngầm Rạn Huyết San Hô — vừa để biến ông Khang thành kẻ thế tội trên tàu, vừa làm bẫy đắm tàu nếu có kẻ dám lần theo!"
 
-Thuyền phó Lân thở phào cảm kích, ông Khang chắp tay cúi đầu xấu hổ. Mọi ánh mắt trên boong tàu giờ đây tự động đổ dồn về phía bóng người cao gầy đang đứng sát bóng tối cột buồm mũi!
+Thuyền phó Lân thở phào cảm kích, ông Khang cúi đầu hổ thẹn mà nhẹ nhõm. Mọi ánh mắt trên boong tàu lập tức dồn chặt về bóng người cao gầy đứng nép bên cột buồm mũi!
 
 -> chi_mat_hung_thu
 
 == chi_mat_hung_thu
-Ánh lửa đèn bão hắt bóng bạn đổ dài trên mặt ván gỗ sồi đẫm sương. Giữa sự im lặng căng như dây đàn của toàn bộ thủy thủ đoàn tàu Hải Âu, bạn giơ tay chỉ thẳng vào người phải chịu trách nhiệm cho toàn bộ vụ án đêm nay:
+Ánh lửa đèn bão hắt bóng bạn đổ dài trên mặt sàn gỗ sồi đẫm sương. Giữa sự im lặng căng như dây đàn của toàn bộ thủy thủ đoàn tàu Hải Âu, bạn giơ tay chỉ thẳng vào người chịu trách nhiệm cho toàn bộ âm mưu đêm nay:
 
-* Chỉ mặt Thương nhân Khang: "Chính ông đã dùng tiền thuê người mở két lấy cắp tấm hải đồ!" -> ket_oan_thuong_nhan
+* Chỉ mặt Thương nhân Khang: "Chính ông đã dùng tiền vàng thuê người mở két lấy cắp tấm hải đồ!" -> ket_oan_thuong_nhan
 * Chỉ mặt Thuyền phó Lân: "Anh vì bất mãn chuyện tiền thưởng nên đã tự tay lấy trộm hải đồ của Thuyền trưởng!" -> ket_oan_thuyen_pho
-* Chỉ mặt Hoa tiêu Tùng: "Người đúc chìa khóa giả, dựng bẫy bản đồ mồi nhử và cấu kết với xuồng lạ ngoài phao số 0 chính là anh — Hoa tiêu Tùng!" -> tung_phan_bien
+* Chỉ mặt Hoa tiêu Tùng: "Người giật dây chuông sương mù tạo ngoại phạm giả, đúc chìa khóa chì và gài bẫy hải đồ mồi nhử chính là anh — Hoa tiêu Tùng!" -> tung_phan_bien
 
 == tung_phan_bien
-Bị gọi thẳng tên giữa boong tàu, Hoa tiêu Tùng chậm rãi bước ra khỏi bóng cột buồm, ánh mắt lạnh lẽo lướt qua đám đông rồi dừng lại trên gương mặt bạn:
+Bị gọi thẳng tên giữa vòng vây thủy thủ, Hoa tiêu Tùng chậm rãi bước ra khỏi bóng cột buồm. Hắn rút bàn tay phải quấn băng gạc ra khỏi túi áo, đôi mắt sâu lạnh băng xoáy thẳng vào bạn không chút hoảng loạn:
 
-"Điều tra viên nói nghe hay lắm, nhưng luật hàng hải trọng chứng cứ chứ không trọng lời suy đoán suông! Cậu bảo tôi đúc chìa khóa giả và giấu bản đồ thật — vậy khuôn đúc đâu? Và quan trọng nhất, tấm Hải Đồ Quần Đảo Ngọc Bích bản gốc của Thuyền trưởng đang nằm ở đâu mà cậu dám vu khống tôi?"
+"Cậu kể chuyện khéo lắm, điều tra viên Đặng Vũ ạ. Nhưng dù tôi có là Trần Hắc Tùng — hoa tiêu phó sống sót của con tàu Hắc Hải vỡ xác trên Rạn Huyết San Hô ba năm trước, xin lên tàu Hải Âu sáu tháng nay chỉ để lấy lại sơ đồ khe lạch trục vớt kho vàng chìm dưới đầm Ngọc Bích — thì luật hàng hải cũng chỉ kết án bằng vật chứng! Cậu bảo tôi lấy cắp tấm Hải Đồ gốc, vậy ống sơn mài của Thuyền trưởng đâu? Đồng hồ đã điểm 4 giờ 44 phút, nước ròng đã rút qua cửa xả... cậu lấy gì giữ tôi?"
 
-Ngay lúc tiến sát lên nửa bước đối diện bạn, Tùng khẽ nghiêng người thì thầm cực nhỏ chỉ đủ một mình bạn nghe thấy giữa tiếng gió biển: *"Cậu thông minh đấy... nhưng phao hàng dưới đáy tàu sắp tự tuột dây rồi. Chỉ cần cậu tuyên bố ống hải đồ đã rơi mất xuống biển không đủ tang chứng, ba trăm đồng vàng của hội Hắc Hải ở bến Cầu Đất ngày mai sẽ thuộc về cậu một nửa!"*
+Tiến sát lên nửa bước, Tùng nhếch môi thì thầm cực khẽ chỉ đủ mình bạn nghe giữa tiếng gió vịnh: "Phao hàng dưới đáy tàu sắp tuột dây trôi ra xuồng của anh em Hắc Hải rồi. Cậu chỉ cần lắc đầu bảo tang vật đã mất dưới biển không đủ chứng cứ buộc tội, một nửa rương vàng ba trăm đồng ở bến Cầu Đất sáng mai là của cậu!"
 
-* {ong_hai_do_goc and khuon_duc_chi and ban_do_moi_nhu and da_bay_xuong_lau ? Cần: Ống Hải Đồ gốc + Khuôn đúc chì + Bản đồ mồi nhử + Đã giăng bẫy xuồng lậu Phao số 0} Bác bỏ lời mua chuộc, trưng ra trọn bộ tang vật kèm tin xuồng đồng bọn Hắc Hải ngoài phao số 0 đã sa lưới! -> ket_pha_an_hoan_hao
-* {ong_hai_do_goc and vet_sap_ca_voi and (khuon_duc_chi or vet_bong_ngon_tay) ? Cần: Ống Hải Đồ gốc + Sáp mỡ cá voi + Khuôn đúc chì hoặc Vết bỏng tay} Đập tan lời ngụy biện: đặt Ống sơn mài Hải Đồ gốc cùng chiếc chìa khóa chì và bằng chứng đúc khóa ra trước toàn tàu! -> don_ket_lieu_bang_chung
-* {vet_sap_ca_voi and (vet_bong_ngon_tay or mat_ma_den_chop)} Vạch trần vết bỏng đúc chì và mật mã đèn chớp để bắt giữ Tùng ngay dù chưa kịp xuống Khoang Hàng số 3 thu hồi ống bản đồ! -> rung_chuong_canh_bao
-* Giả vờ lưỡng lự trước lời thì thầm ngã giá ba trăm đồng vàng, che giấu tang vật để trục lợi riêng trong bóng tối... -> ket_giao_dich_ngam
+* {ong_hai_do_goc and khuon_duc_chi and ban_do_moi_nhu and da_bay_xuong_lau ? Cần: Ống Hải Đồ gốc + Khuôn đúc chì + Bản đồ mồi nhử + Đã giăng bẫy xuồng lậu Phao số 0} Đập tan nụ cười đắc thắng của Trần Hắc Tùng: đặt trọn bộ tang vật ra giữa boong và chỉ thẳng ánh đèn tàu tuần tra vừa tóm gọn xuồng Hắc Hải ngoài phao số 0! -> ket_pha_an_hoan_hao
+* {ong_hai_do_goc and (khuon_duc_chi or (vet_sap_ca_voi and vet_bong_ngon_tay)) ? Cần: Ống Hải Đồ gốc + Khuôn đúc chì (hoặc Vết sáp cá voi + Vết bỏng tay)} Bác bỏ lời mua chuộc: rút Ống sơn mài Hải Đồ gốc cùng chiếc chìa khóa chì khớp khuôn đúc đặt thẳng ra trước toàn tàu! -> don_ket_lieu_bang_chung
+* {not ong_hai_do_goc and (khuon_duc_chi or vet_bong_ngon_tay or mat_ma_den_chop)} Đã vạch trần vết bỏng đúc chì và mật mã đèn đỏ để bắt giữ Tùng tại chỗ, dù chưa kịp xuống Khoang Hàng số 3 gỡ phao hàng! -> rung_chuong_canh_bao
+* {not ong_hai_do_goc and not khuon_duc_chi and not vet_bong_ngon_tay and not mat_ma_den_chop} Buộc tội theo linh cảm nhưng trong tay hoàn toàn chưa có vật chứng nào nối Tùng với két sắt hay hầm tàu... -> ket_oan_thuong_nhan
+* Giả vờ lưỡng lự trước lời ngã giá rương vàng Hắc Hải, tuyên bố tang vật đã mất để trục lợi ngầm trong bóng tối... -> ket_giao_dich_ngam
 
 == don_ket_lieu_bang_chung
-Bạn cười lạnh trước lời gạ gẫm tuyệt vọng của kẻ gian, rồi dõng dạc rút từ trong áo khoác điều tra ra **Ống trụ sơn mài đen còn nguyên dấu sáp đỏ của Thuyền trưởng Bách** cùng chiếc chìa khóa két sắt đúc bằng chì xám giơ cao dưới ánh đèn bão!
+"Thứ mà anh đinh ninh viên muối mỏ dưới Khoang Hàng số 3 sắp thả trôi ra vịnh cho đồng bọn Hắc Hải lúc 4 giờ 45 phút... đang nằm nguyên vẹn trên tay tôi đây, Trần Hắc Tùng!"
 
-"Tang vật mà anh chờ viên muối dưới Khoang Hàng số 3 tan đứt để thả trôi ra biển lúc 4 giờ 45 phút đang nằm nguyên vẹn trên tay tôi đây, Hoa tiêu Tùng!"
+Bạn dõng dạc rút từ trong áo khoác điều tra ra Ống trụ sơn mài đen nguyên dấu niêm sáp đỏ của Thuyền trưởng Bách cùng chiếc chìa khóa két đúc bằng chì xám giơ cao dưới ánh đèn bão làm sắc mặt Tùng cắt không còn một giọt máu!
 
-Giọng bạn đanh thép bóc trần từng mắt xích: "Anh lấy sáp mỡ cá voi trong buồng hoa tiêu in khuôn chìa khóa của Thuyền trưởng, trộm thỏi chì ở Buồng Máy đem xuống Hầm xích mỏ neo nấu đúc chìa giả lúc 1 giờ sáng và bị chì nóng bắn bỏng ngay ngón tay cái! Sau khi mở két lấy ống sơn mài gốc đem buộc vào phao gỗ gài nút muối ở lỗ thoát nước Khoang Hàng số 3, anh giấu chìa khóa khoang hàng dưới xuồng cứu sinh, rồi vẽ một tấm hải đồ giả thiếu Rạn Huyết San Hô đem lừa bán cho ông Khang lúc 2 giờ sáng để dựng kẻ chịu tội thay, trước khi lên Đài đèn tín hiệu nháy đèn đỏ báo cho đồng bọn ngoài phao số 0!"
+Giọng bạn đanh thép khép chặt từng mắt xích: "Anh luồn dây cước từ Hầm xích mỏ neo lên quả lắc chuông báo sương mù để vừa giật chuông tạo ngoại phạm giả lúc 1 giờ sáng, vừa nấu chì đúc chìa khóa két từ khuôn sáp mỡ cá voi — giọt chì sôi bắn ra đã in vết bỏng tròn ngay trên ngón cái tay phải của anh! Mở két xong, anh cài ống bản đồ gốc vào phao bần gắn viên muối hẹn giờ nơi cửa xả Khoang Hàng số 3, giấu chìa khóa khoang hàng dưới xuồng cứu sinh, rồi đem tấm bản đồ giả thiếu Rạn Huyết San Hô lừa bán cho ông Khang lúc 2 giờ sáng làm cả dê thế mạng lẫn bẫy đắm tàu!"
 
-Nhìn ống sơn mài bản gốc trên tay bạn, đôi chân Hoa tiêu Tùng khuỵu hẳn xuống mặt sàn gỗ, mọi sự ngoan cố sụp đổ hoàn toàn.
+Nhìn ống sơn mài bản gốc và chiếc chìa chì không kịp phi tang, đôi chân Hoa tiêu Tùng khuỵu hẳn xuống sàn gỗ sồi, mọi tính toán tàn độc sụp đổ hoàn toàn.
 
 -> bi_mat_quan_dao_ngoc_bich
 
 == bi_mat_quan_dao_ngoc_bich
-Hai thủy thủ lực lưỡng tiến lên khóa chặt tay Hoa tiêu Tùng giải về khoang giam chờ bàn giao cho cảnh sát đường thủy Hải Phòng. Trên boong chỉ huy, Thuyền trưởng già Bách xúc động mở nắp ống sơn mài kiểm tra: cuộn giấy da dê có hình chìm chim hải âu và dấu chữ thập đỏ Rạn Huyết San Hô vẫn khô ráo không sứt mẻ một góc nhỏ!
+Hai thủy thủ lực lưỡng lập tức lao lên khóa chặt hai tay Trần Hắc Tùng giải về buồng giam chờ bàn giao cho cảnh sát đường thủy Hải Phòng cùng hồ sơ truy nã tàu buôn lậu Hắc Hải ba năm trước. Trên đài chỉ huy, Thuyền trưởng già Bách xúc động mở nắp ống sơn mài kiểm tra: cuộn giấy da dê có hình chìm chim hải âu và dấu chữ thập chu sa Rạn Huyết San Hô vẫn khô ráo nguyên vẹn!
 
-"Cậu Đặng Vũ không chỉ cứu danh dự cho con tàu Hải Âu mà còn cứu hàng trăm sinh mạng ngư dân," Thuyền trưởng Bách siết chặt hai bàn tay bạn. "Nếu tấm hải đồ luồng lạch an toàn qua Quần Đảo Ngọc Bích này rơi vào tay bọn buôn lậu độc quyền, biết bao thuyền đánh cá nghèo sẽ còn va phải đá ngầm mỗi mùa giông bão!"
+"Cậu Đặng Vũ không chỉ giữ sạch danh dự cho con tàu Hải Âu mà còn chặn đứng cả một âm mưu gây đắm tàu máu lạnh," Thuyền trưởng Bách siết chặt bàn tay bạn. "Ngày mai tấm hải đồ luồng lạch này được giao tận tay Hội Hàng Hải khắc in công khai, dải đá ngầm Ngọc Bích sẽ không bao giờ còn là tử địa của ngư dân nghèo hay hang ổ của bọn buôn lậu nữa!"
 
 -> ket_pha_an_tren_tau
 
 == rung_chuong_canh_bao
-Bạn thẳng tay chỉ rõ hộp sáp mỡ cá voi bị khoét, vết bỏng giọt chì nóng chảy mới tinh dưới lớp băng gạc ngón cái của Tùng cùng tín hiệu đèn đỏ lén lút hướng ra phao số 0! Bị lột mặt nạ ngay trước đám đông, Hoa tiêu Tùng biến sắc định lao ra mạn tàu nhảy xuống biển nhưng đã bị Thuyền phó Lân quật ngã khóa chặt hai tay xuống sàn gỗ!
+Bạn thẳng tay lật lớp gạc chỉ rõ vết bỏng giọt chì nóng chảy mới tinh trên ngón cái của Tùng, sợi dây cước giả tiếng chuông sương mù cùng tín hiệu đèn đỏ hướng ra phao số 0! Bị lột trần thân phận nội gián Hắc Hải trước toàn tàu, Hoa tiêu Tùng biến sắc định lao qua lan can nhảy xuống biển nhưng đã bị Thuyền phó Lân quật ngã khóa chặt hai tay xuống sàn!
 
-Trong cơn tuyệt vọng, Tùng bật cười khàn đặc nhìn đồng hồ quả quýt vừa chỉ đúng 4 giờ 45 phút: "Muộn rồi! Viên muối khóa dây phao ở lỗ thoát nước dưới đáy Khoang Hàng số 3 vừa tan đứt rồi!"
+Bị ghì dưới ván gỗ, Tùng ngoái nhìn đồng hồ vừa điểm đúng 4 giờ 45 phút rồi bật cười khàn đặc: "Quá muộn rồi! Viên muối mỏ nơi cửa xả Khoang Hàng số 3 vừa tan đứt theo con nước ròng rồi!"
 
-Bạn cùng Thuyền trưởng Bách vội vã lao xuống mở cửa Khoang Hàng số 3 — nhưng từ miệng ống xả mạn phải chỉ còn nghe một tiếng *"tõm"* nhỏ giữa dòng nước triều đang rút mạnh ra vịnh sương mù!
+Bạn cùng Thuyền trưởng Bách vội vã lao xuống mở cửa Khoang Hàng số 3 — nhưng từ sau cánh van một chiều sát mặt biển chỉ còn vọng lại một tiếng "tõm" lạnh lẽo giữa dòng triều đang rút mạnh ra vịnh sương mù!
 
 -> ket_thu_hoi_dang_do
 
 == ket_oan_thuong_nhan
-Bạn khẳng định Thương nhân Khang chính là chủ mưu dùng vàng thuê người đánh cắp tấm hải đồ. Ông Khang kêu oan thảm thiết, còn thủy thủ đoàn lao vào tranh cãi hỗn loạn xem ai là kẻ đồng lõa trên tàu.
+Không đưa ra được bằng chứng vật lý khóa chặt kẻ nội gián, cuộc luận tội trên boong tàu rơi vào hỗn loạn khi nghi vấn dồn ngược về phía Thương nhân Khang và những lời phản bác gay gắt của đám thủy thủ.
 
-Đúng lúc đồng hồ điểm 4 giờ 45 phút giữa cuộc cãi vã ồn ào trên boong, dưới đáy Khoang Hàng số 3 không người canh giữ, viên muối hẹn giờ lặng lẽ tan đứt! Quả phao gỗ buộc ống sơn mài Hải Đồ Quần Đảo Ngọc Bích bản gốc âm thầm tuột qua lỗ thoát nước, trôi êm ru vào màn sương đặc cho chiếc xuồng máy chờ sẵn ngoài phao số 0 vớt gọn rồi rồ ga biến mất ra khơi xa trước khi bình minh kịp hé sáng.
+Đúng khoảnh khắc đồng hồ điểm 4 giờ 45 phút giữa tiếng cãi vã ồn ào trên boong chính, dưới tầng lửng Khoang Hàng số 3 không người canh gác, viên muối mỏ hẹn giờ lặng lẽ tan đứt! Quả phao bần buộc ống sơn mài Hải Đồ Quần Đảo Ngọc Bích bản gốc trượt êm qua cửa xả mạn phải, trôi thẳng ra làn sương mù cửa vịnh cho chiếc xuồng máy Hắc Hải chờ sẵn ngoài phao số 0 vớt gọn rồi rồ ga biến mất ra khơi xa trước lúc bình minh.
 
 @ending: ket_bong_xuong_khuat_suong | Bóng Xuồng Khuất Sau Màn Sương (Kết thúc Thất bại)
 
 == ket_oan_thuyen_pho
-Lời buộc tội nhắm thẳng vào Thuyền phó Lân khiến cả boong tàu chấn động! Ngay lập tức, Thợ máy trưởng Cẩn cùng hai thợ đốt lò bước ra giơ cuốn sổ trực nồi hơi phản bác gay gắt, khẳng định anh Lân đã ở dưới Buồng Máy suốt từ nửa đêm đến hai giờ rưỡi sáng để cứu nồi hơi khỏi nổ!
+Lời buộc tội nhắm thẳng vào Thuyền phó Lân khiến cả boong tàu chấn động! Ngay lập tức, Thợ máy trưởng Cẩn cùng hai thợ đốt lò bước ra giơ cuốn sổ trực áp suất nồi hơi phản bác dữ dội, khẳng định anh Lân đã ghì cờ-lê dưới Buồng Máy suốt từ nửa đêm đến hai giờ rưỡi sáng để cứu nồi hơi khỏi nổ!
 
-Cuộc điều tra sụp đổ trong sự phẫn nộ của thủy thủ đoàn. Lợi dụng lúc đám đông hỗn loạn vây quanh đài chỉ huy, kẻ trộm thật sự là Hoa tiêu Tùng đã kịp ném chiếc chìa khóa chì xuống đáy biển phi tang, còn báu vật hàng hải dưới khoang hàng theo con nước triều trôi tuột vào tay băng đảng buôn lậu không bao giờ tìm lại được nữa.
+Uy tín cuộc điều tra sụp đổ giữa cơn phẫn nộ của thủy thủ đoàn. Thừa lúc đám đông hỗn loạn quanh đài chỉ huy, kẻ nội gián thật sự là Hoa tiêu Tùng lặng lẽ mỉm cười nhìn đồng hồ qua mốc 4 giờ 45 phút — thời khắc viên muối hẹn giờ dưới khoang hàng tan đứt, thả trôi báu vật hàng hải vào tay băng buôn lậu Hắc Hải không bao giờ tìm lại được nữa.
 
 @ending: ket_noi_oan_boong_tau | Nỗi Oan Trên Boong Tàu Gỗ (Kết thúc Sai lầm)
 
 == ket_giao_dich_ngam
-Một thoáng tham niệm lạnh buốt lướt qua tâm trí bạn giữa màn sương đêm. Bạn khẽ hạ tay xuống, cất lời tuyên bố trước Thuyền trưởng Bách rằng kẻ trộm đã phi tang ống hải đồ qua mạn tàu từ lâu và hiện trường không còn đủ vật chứng kết tội bất kỳ ai trên tàu Hải Âu.
+Một thoáng tham niệm lạnh buốt lướt qua tâm trí bạn giữa màn sương muối. Bạn chậm rãi hạ tay xuống, cất giọng tuyên bố trước Thuyền trưởng Bách rằng kẻ gian đã ném phi tang ống hải đồ qua mạn tàu từ trước và hiện trường không còn đủ tang chứng để kết tội bất kỳ ai trên tàu Hải Âu.
 
-Ánh mắt Hoa tiêu Tùng lóe lên tia đắc thắng kín đáo. Hôm sau tại một quán trọ khuất nẻo gần bến cảng, một chiếc túi vải nặng trịch một trăm năm mươi đồng vàng được gửi tới phòng bạn. Thế nhưng danh tiếng lẫy lừng của điều tra viên Đặng Vũ từ đêm ấy cũng chìm dần vào u tối; mỗi khi nghe tiếng còi tàu rúc dài trong sương muối Hải Phòng, bạn lại thấy bóng mình lạc lõng như kẻ đã bán rẻ lương tri cho biển đêm.
+Đôi mắt sâu của Trần Hắc Tùng lóe lên tia đắc thắng kín đáo. Chiều hôm sau tại một quán trọ khuất nẻo gần bến Cầu Đất, một chiếc túi vải nặng trịch một trăm năm mươi đồng vàng được đặt trước cửa phòng bạn. Thế nhưng thanh danh lẫy lừng của điều tra viên Đặng Vũ từ đêm ấy chìm dần vào u tối; mỗi bận nghe tiếng còi tàu rúc dài trong sương đêm Hải Phòng, bạn lại gai người nhớ về dải đá ngầm đẫm máu mà mình đã nhắm mắt làm ngơ.
 
 @ending: ket_dong_vang_trong_suong | Túi Vàng Lạnh Giữa Màn Sương (Kết thúc Tha hóa)
 
 == ket_thu_hoi_dang_do
-Dù Hoa tiêu Tùng đã bị bắt trói tại trận và phải khai nhận toàn bộ âm mưu đúc chìa khóa chì, chiếc xuồng máy đồng bọn ngoài phao số 0 nghe tiếng chuông báo động trên tàu đã vội vớt nửa chừng dây phao rồi tháo chạy trong sương mù, làm sợi dây bị chân vịt chém đứt khiến ống sơn mài chìm xuống luồng bùn sâu cửa vịnh.
+Dù kẻ nội gián Trần Hắc Tùng đã bị bắt trói tại trận và phải nhận tội đúc chìa khóa chì, chiếc xuồng máy đồng bọn ngoài phao số 0 nghe tiếng chuông báo động trên tàu đã lao vội vào vớt dây phao rồi tăng ga tháo chạy trong sương mù, làm chân vịt chém đứt dây khiến ống sơn mài chìm sâu xuống lớp bùn cửa vịnh.
 
-Phải mất ròng rã ba ngày thuê thợ lặn trục vớt quanh bến Bạch Vân, đoàn tàu Hải Âu mới tìm lại được ống hải đồ — tiếc rằng lớp nắp va vào đá ngầm bị nứt làm nước biển thấm nhòe mất một góc tọa độ phía Nam. Kẻ gian đã phải đền tội trước pháp luật, song vết xước trên tấm hải đồ cổ vẫn là bài học khó quên về từng phút giây quý giá trong nghề phá án.
+Phải mất ròng rã ba ngày thuê đội thợ lặn trục vớt quanh luồng Bạch Vân, tàu Hải Âu mới tìm lại được ống hải đồ — tiếc rằng cú va đập vào chân vịt làm nứt vỏ sơn mài khiến nước mặn thấm nhòe mất một góc tọa độ phía Nam. Kẻ thủ ác đã đền tội trước pháp luật, song vết lem trên tấm cổ đồ vẫn là bài học xương máu về từng phút giây quý giá trong nghề phá án.
 
 @ending: ket_ke_gian_sa_luoi | Kẻ Gian Sa Lưới, Hải Đồ Trôi Sóng (Kết thúc Dang dở)
 
 == ket_pha_an_tren_tau
-Với bằng chứng sắt đá từ sáp mỡ cá voi, vết bỏng đúc chì cho tới chiếc ống sơn mài nguyên vẹn thu hồi dưới đáy Khoang Hàng số 3, vụ án mất trộm kỳ bí trên tàu Hải Âu đã được bạn khép lại gọn gàng chỉ trong chưa đầy hai tiếng đồng hồ!
+Với chuỗi chứng cứ vật lý không kẽ hở từ sáp mỡ cá voi, dây cước giả tiếng chuông sương mù, vết bỏng đúc chì cho tới chiếc ống sơn mài thu hồi nguyên vẹn trước cửa xả Khoang Hàng số 3, kỳ án két sắt khóa kín trên tàu Hải Âu đã được bạn phá giải xuất sắc chỉ trong chưa đầy hai tiếng đồng hồ!
 
-Dù chiếc xuồng máy lạ chờ ngoài phao tiêu số 0 thấy quá giờ hẹn không có phao trôi ra đã vội rồ máy lẩn trốn vào sương mù thoát lưới, báu vật **Hải Đồ Quần Đảo Ngọc Bích** đã trở về an toàn tuyệt đối trong két sắt của Thuyền trưởng Bách. Đúng 5 giờ sáng, tiếng còi hơi tàu Hải Âu ngân vang trầm hùng trên mặt vịnh Hải Phòng, rẽ sóng vươn mình ra khơi trong tiếng reo hò khâm phục của toàn thể thủy thủ đoàn dành cho điều tra viên Đặng Vũ.
+Dù chiếc xuồng máy của băng Hắc Hải chờ ngoài phao tiêu số 0 thấy quá giờ hẹn 4 giờ 45 không có phao trôi ra đã vội rồ máy lẩn vào sương mù thoát thân, báu vật Hải Đồ Quần Đảo Ngọc Bích đã trở về an toàn tuyệt đối trong tay Thuyền trưởng Bách. Đúng 5 giờ sáng, hồi còi hơi tàu Hải Âu ngân vang trầm hùng trên vịnh Hải Phòng, rẽ sóng vươn khơi trong tiếng vỗ tay khâm phục vang dội của toàn thể thủy thủ đoàn dành cho điều tra viên Đặng Vũ.
 
 @ending: ket_hai_au_vuon_bien | Tiếng Còi Tàu Xé Màn Sương Sớm (Phá án Thành công)
 
 == ket_pha_an_hoan_hao
-Bạn bước lên một bước, đanh giọng bác bỏ lời mua chuộc bỉ ổi và đặt trọn bộ vật chứng thép lên nắp thùng gỗ giữa boong tàu: **Ống sơn mài Hải Đồ Quần Đảo Ngọc Bích bản gốc**, chiếc chìa khóa két đúc bằng chì xám, bộ **muôi sắt cùng khuôn sáp mỡ cá voi** giấu dưới Hầm xích mỏ neo, và tấm **bản đồ giả thiếu Rạn Huyết San Hô** mà Hoa tiêu Tùng dùng lừa Thương nhân Khang làm kẻ thế tội!
+"Anh vẫn ngóng ra phao tiêu số 0 chờ đồng bọn Hắc Hải vớt phao hàng lúc 4 giờ 45 phút đấy ư, Trần Hắc Tùng?" Bạn lạnh lùng bác bỏ lời mua chuộc bỉ ổi rồi đặt trọn bộ vật chứng thép lên nắp thùng gỗ giữa boong tàu: Ống sơn mài Hải Đồ Quần Đảo Ngọc Bích bản gốc, chiếc chìa khóa két đúc bằng chì xám còn nguyên gờ khớp với khuôn đất sét sáp mỡ cá voi giấu dưới Hầm xích mỏ neo, cuộn dây cước giật chuông sương mù giả ngoại phạm, và tấm hải đồ mồi nhử thiếu Rạn Huyết San Hô gài bẫy Thương nhân Khang!
 
-"Không chỉ riêng mình anh sa lưới đâu, Hoa tiêu Tùng!" Bạn chỉ tay ra phía cửa luồng nơi ánh đèn pha của tàu tuần tra cảng vừa rọi sáng rực một góc trời. "Mười lăm phút trước, chính tôi đã dùng mật mã đèn đỏ *ba ngắn - một dài* của anh trên Đài tín hiệu để nhử chiếc xuồng máy băng Hắc Hải ngoài phao số 0 lao vào lưới phục kích của ca-nô tuần tra Bạch Đằng 02 rồi!"
+Khi Tùng tái xám mặt mày, bạn chỉ tay thẳng ra cửa vịnh nơi ba luồng đèn pha cao áp của tàu tuần tra cảng vừa bật sáng rực xé toạc màn sương: "Mười lăm phút trước, chính tôi đã dùng mật mã đèn đỏ ba ngắn - một dài của anh trên Đài tín hiệu để nhử chiếc xuồng máy Hắc Hải lao vào vớt quả phao rỗng ngay giữa vòng vây của ca-nô tuần tra Bạch Đằng 02! Cả kho vàng bẩn lẫn đường dây buôn lậu của anh đã bị xóa sổ trọn ổ rồi!"
 
-Hoa tiêu Tùng chết lặng như tượng đá, khuỵu gối cúi đầu nhận tội hoàn toàn trước tiếng vỗ tay vang dội cả boong tàu! Đúng 5 giờ sáng, mặt trời đỏ rực nhô lên khỏi đường chân trời xua tan lớp sương muối cuối cùng trên vịnh Hải Phòng. Đứng trên mũi con tàu Hải Âu đang căng buồm lướt sóng ra biển lớn cùng tấm hải đồ nguyên vẹn, bạn mỉm cười hít căng lồng ngực làn gió bình minh mặn mòi của phố cảng.
+Trần Hắc Tùng chết lặng như tượng đá, khuỵu gối cúi đầu nhận tội hoàn toàn giữa tiếng reo hò vang dội cả boong tàu! Đúng 5 giờ sáng, mặt trời đỏ rực nhô lên khỏi đường chân trời quét tan lớp sương muối cuối cùng trên vịnh Hải Phòng. Đứng nơi mũi tàu Hải Âu căng buồm lướt sóng ra biển lớn với Điểm Suy Luận ({suy_luan}) và Uy Tín ({uy_tin}) chói lọi, bạn mỉm cười hít căng lồng ngực làn gió bình minh mặn mòi của phố cảng.
 
 @ending: ket_binh_minh_pho_cang | Bình Minh Rực Rỡ Trên Vịnh Phố Cảng (Phá án Hoàn hảo)

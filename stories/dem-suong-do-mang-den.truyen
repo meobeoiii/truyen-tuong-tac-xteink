@@ -1,29 +1,29 @@
 title: Đêm Sương Đỏ Trên Đỉnh Đại Ngàn
-version: 0.1.0
+version: 0.2.0
 genre: Kỳ bí - Trinh thám tâm lý
 author: meobeoiii
 disclaimer: Truyện lấy cảm hứng không gian rừng thông cao nguyên Bắc Tây Nguyên, nhưng khu nhà gỗ Thông Đỏ, hồ Nguyệt Cảnh, đoàn làm phim và mọi nhân vật trong truyện hoàn toàn là hư cấu 100%.
-about: Giữa rừng thông già mưa lạnh vùng cao nguyên Bắc Tây Nguyên, bạn — kỹ sư phục dựng âm thanh — được mời tới khu nhà gỗ biệt lập Thông Đỏ bên hồ Nguyệt Cảnh để khôi phục cuộn băng từ của đoàn làm phim tài liệu mất tích bảy năm trước. Khi cây cầu treo độc đạo bị tháo chốt neo trong đêm sương dày và máy chiếu 16mm tự bật, bạn phải tìm ra kẻ đứng sau thảm kịch năm xưa đang ẩn mình giữa những vị khách bị cô lập.
+about: Giữa rừng thông già mưa lạnh vùng cao nguyên Bắc Tây Nguyên, bạn — kỹ sư phục dựng âm thanh — được mời tới khu nhà gỗ biệt lập Thông Đỏ bên hồ Nguyệt Cảnh để khôi phục cuộn băng từ của đoàn làm phim tài liệu mất tích bảy năm trước. Khi cây cầu treo độc đạo bị tháo chốt neo trong đêm sương dày và cầu dao điện bất ngờ bị ngắt giữa bóng tối, bạn phải bóc tách từng lớp lời khai giả dối để tìm ra chân tướng thảm kịch năm xưa.
 start: cong_thong_do
 stat: tinh_tao | Độ tỉnh táo | 80
 stat: niem_tin | Niềm tin nhóm | 60
-item: chia_khoa_dong_ho | Chìa khóa tủ đồng hồ | Chiếc chìa khóa đồng nhỏ đánh số 04 lấy từ hốc đồng hồ quả lắc ở phòng khách nhà gỗ.
-item: den_pin_doi | Đèn pin rọi xa | Đèn pin hợp kim chống nước chiếu xuyên sương mù đặc quánh.
-item: cuon_bang_goc | Cuộn băng từ 1/4 inch | Cuộn băng gốc ghi âm hiện trường của đoàn làm phim tài liệu năm xưa.
-item: cuon_phim_16mm | Cuộn phim nhựa 16mm | Cuộn phim dự phòng giấu trong hộp thiếc chống ẩm ở kho phim cũ.
-item: kim_cat_thep | Kìm cộng lực nhỏ | Dụng cụ sửa chữa tìm thấy trong nhà kho máy phát điện.
-item: bang_chot_cau | Chốt neo thép dự phòng | Thanh chốt thép chịu lực dùng để khóa tạm cáp cầu treo qua khe vực.
-clue: ve_sinh_thai | Vé kiểm lâm bảy năm trước | Tấm thẻ ra vào rừng đề ngày đoàn làm phim mất tích cùng chữ ký người dẫn đường bí ẩn.
-clue: vet_dau_cap | Vết dầu mỡ mới trên găng tay | Vết dầu máy tươi dính trên găng tay da chứng tỏ có người mới ra đầu cầu treo tối nay.
-clue: ban_ghi_am_thoi_loi | Đoạn ghi âm tiếng còi báo lũ | Âm thanh còi báo động đập thủy điện bị cắt bỏ khỏi bản dựng phim công bố bảy năm trước.
-clue: nhat_ky_dao_dien | Sổ tay của đạo diễn Trọng | Trang nhật ký ghi nghi ngờ về việc thay đổi lộ trình vào hẻm núi Đá Đỏ lúc nửa đêm.
-clue: hoa_don_thiet_bi | Biên nhận thuê máy quay dưới nước | Chứng từ cho thấy ai đó từng lặn xuống lòng hồ Nguyệt Cảnh vớt chiếc va-li thiết bị ngay sau vụ việc.
-clue: thu_tinh_nghich | Bức thư chưa gửi trong túi áo cũ | Lời thú nhận về khoản tiền đền bù giải phóng mặt bằng bị biển thủ bảy năm trước.
+item: chia_khoa_dong_ho | Chìa khóa đồng số 04 | Chiếc chìa khóa đồng nhỏ đánh số 04 treo khuất sau thanh gõ chuông trong tủ đồng hồ quả lắc.
+item: den_pin_doi | Đèn pin rọi xa | Đèn pin hợp kim chống nước chiếu xuyên màn sương mù đặc quánh.
+item: cuon_bang_goc | Cuộn băng từ 1/4 inch | Cuộn băng ghi âm hiện trường thu chồng hai kênh ngược pha tìm thấy ở hạ lưu hồ Nguyệt Cảnh.
+item: cuon_phim_16mm | Cuộn phim nhựa 16mm | Cuộn phim quay bằng máy phụ Bolex giấu trong hộp thiếc chống ẩm ở tủ hồ sơ số 04.
+item: kim_cat_thep | Kìm cộng lực nhỏ | Dụng cụ cơ khí chịu lực đặt cạnh thùng đồ nghề trong nhà kho máy phát điện.
+item: bang_chot_cau | Chốt neo thép dự phòng | Thanh chốt thép chịu lực còn nguyên ren, nằm khuất dưới khay giẻ lau trong nhà kho máy phát.
+clue: ve_sinh_thai | Vé kiểm lâm bảy năm trước | Tấm thẻ ra vào rừng đề ngày 14/10 cùng chữ ký người dẫn đường không thuộc biên chế hạt kiểm lâm.
+clue: vet_dau_cap | Đôi găng tay dính mỡ cáp | Đôi găng tay da nhét dưới đáy tủ đồng hồ còn vương mùi mỡ bảo dưỡng cáp thép ngoài trời rất mới.
+clue: ban_ghi_am_thoi_loi | Bản lọc âm mốc 02:14 | Tín hiệu tách pha từ cuộn băng gốc ghi rõ ba hồi còi xả đập và mệnh lệnh bộ đàm lúc rạng sáng.
+clue: nhat_ky_dao_dien | Sổ tay của đạo diễn Trọng | Những trang viết cuối cùng ghi lại mã hiệu "K - T - 74" và nghi vấn hộp phim chính bị tráo trước giờ bấm máy.
+clue: hoa_don_thiet_bi | Phiếu cọc thuê đồ lặn | Mẩu biên nhận đặt cọc bộ đồ lặn và đèn rọi dưới nước đề ngày đầu tuần này, ký tắt tên người thuê T.Đ.
+clue: thu_tinh_nghich | Tập chứng từ trục vớt | Bản sao bảng kê đền bù công trình 74 có chữ ký nghiệm thu bị làm giả kèm lời ghi chú minh oan mới viết ở mặt sau.
 
 == cong_thong_do
 Sương mù cuối thu phủ kín dãy thông già cao nguyên Bắc Tây Nguyên, nhuộm ánh đèn pha chiếc xe bán tải thành một quầng sáng đục ngầu khi chiều muộn vừa buông xuống. Bạn bước xuống trước cổng gỗ thông rêu phong của khu nghỉ dưỡng bỏ không mang tên Thông Đỏ, nằm cheo leo trên mỏm đồi đất đỏ bên bờ hồ Nguyệt Cảnh và chỉ nối với đường tỉnh lộ bên ngoài bằng một cây cầu treo dây văng bắc qua khe vực sâu hun hút.
 
-Không khí đại ngàn lạnh buốt mang theo mùi nhựa thông ướt và mùi đất đỏ bazan nồng ngái sau mưa. Người mời bạn tới đây bằng bức thư tay hỏa tốc là ông Khang — nhà sản xuất cũ từng đầu tư cho bộ phim tài liệu dở dang bảy năm trước — với lời nhắn ngắn gọn: "Bốn cuộn băng từ và hộp phim sót lại ở Thông Đỏ vừa được mở niêm phong. Chỉ có tai nghe của cậu mới lọc nổi tiếng người dưới lớp nhiễu bão."
+Không khí đại ngàn lạnh buốt mang theo mùi nhựa thông ướt và mùi đất đỏ bazan nồng ngái sau mưa. Người mời bạn tới đây bằng bức thư hỏa tốc là ông Khang — nhà sản xuất cũ từng đầu tư cho bộ phim tài liệu dở dang bảy năm trước — với lời nhắn ngắn gọn: "Cuộn băng từ ghi chồng hai kênh của đạo diễn Trọng vừa được tìm thấy ở hạ lưu trước ngày khu Thông Đỏ giải tỏa. Tôi cần cậu tách lớp nhiễu ngược pha ngay đêm nay trước khi bàn giao hồ sơ."
 
 Khi chiếc xe bán tải vừa quay đầu mất hút vào màn sương bên kia vực, cánh cửa gỗ lim nặng nề của ngôi nhà chính khẽ hé mở, hắt ra vệt sáng vàng ấm từ ngọn lửa lò sưởi.
 
@@ -31,370 +31,394 @@ Khi chiếc xe bán tải vừa quay đầu mất hút vào màn sương bên ki
 * [1 lần] Nán lại đầu cầu treo quan sát mặt đường đất ướt và dây cáp cầu ~ tinh_tao = min(100, tinh_tao + 5) -> quan_sat_cau_treo
 
 == quan_sat_cau_treo
-Bạn bật đèn điện thoại rọi dọc hai sợi cáp thép lớn neo vào trụ bê tông cốt thép ở đầu cầu treo. Lớp sương đêm đọng thành từng giọt li ti trên thép lạnh, nhưng ngay sát khớp chốt hãm bên trái, mùi dầu máy công nghiệp hăng hắc bốc lên rất mới — khác hẳn lớp gỉ sét nâu sẫm tự nhiên của phần dây cáp còn lại.
+Bạn bật đèn điện thoại rọi dọc hai sợi cáp thép lớn neo vào trụ bê tông cốt thép ở đầu cầu treo. Lớp sương đêm đọng thành từng giọt li ti trên thép lạnh, nhưng ngay sát khớp bu-lông hãm bên trái, mùi mỡ bảo dưỡng cáp công nghiệp hăng hắc bốc lên rất mới — khác hẳn lớp gỉ sét nâu sẫm tự nhiên của phần dây cáp còn lại.
 
-Cúi xuống soi kỹ mặt đất đỏ nhão nhoét trước cổng gỗ, ngoài hai vệt lốp xe bán tải vừa đưa bạn tới, bạn nhận ra hai dấu giày đế răng cưa đi ngược từ phía đầu cầu trở vào sân nhà gỗ cách đây chưa đầy nửa giờ. Đáng chú ý hơn, ai đó đã dùng cành thông khô quét sơ qua khoảng đất quanh trụ bê tông như muốn xóa bớt dấu vết sửa soạn. Một linh cảm bất an thoáng gợn lên dọc sống lưng bạn trước khi bước vào trong.
+Cúi xuống soi kỹ mặt đất đỏ nhão nhoét trước cổng gỗ, ngoài hai vệt lốp xe bán tải vừa đưa bạn tới, bạn nhận ra hai dấu ủng cao su đế răng cưa đi ngược từ phía đầu cầu trở vào sân nhà gỗ cách đây chưa đầy nửa giờ. Ai đó còn dùng cành thông khô quét sơ qua khoảng đất quanh trụ bê tông như muốn xóa vệt chân tì lực. Một linh cảm bất an thoáng gợn lên dọc sống lưng bạn trước khi bước vào trong.
 
 * Khép ô, bước qua hiên gỗ vào đại sảnh -> dai_sanh_lo_suoi
 
 == dai_sanh_lo_suoi
-Bên trong đại sảnh trần cao ốp gỗ pơ-mu, ngọn lửa trong lò sưởi đá hắt bóng dài lên bốn gương mặt đang ngồi quây quần quanh chiếc bàn gỗ dài. Ngoài ông Khang tóc điểm bạc giữ vẻ điềm tĩnh đến lạnh lùng trong chiếc áo len cổ lọ đen, còn có chị Hà — nữ quay phim từng sống sót rời khỏi đoàn bảy năm trước, anh Tùng — kỹ thuật viên âm thanh hiện tại của khu nhà, và bác Sáu — người trông coi khu Thông Đỏ suốt mười năm nay.
+Bên trong đại sảnh trần cao ốp gỗ pơ-mu, ngọn lửa trong lò sưởi đá hắt bóng dài lên bốn gương mặt đang quây quần quanh chiếc bàn gỗ dài. Ngoài ông Khang tóc điểm bạc giữ vẻ điềm tĩnh lạnh lùng trong chiếc áo len cổ lọ đen, còn có chị Hà — nữ quay phim chính từng thoát nạn bảy năm trước, anh Tùng — kỹ thuật viên âm thanh hiện trường năm ấy nay quay lại phụ dọn kho thiết bị, và bác Sáu — người trông coi khu Thông Đỏ suốt mười năm qua.
 
-"Kỹ sư Minh tới đúng lúc lắm," ông Khang gật đầu chào, chỉ nhẹ về phía hành lang tối dẫn sang dãy phòng dựng phim cũ. "Áp thấp nhiệt đới đang kéo mây mù về dày đặc cả đỉnh đồi. Đêm nay chúng ta có đủ mặt những người từng liên quan tới chuyến ghi hình năm ấy — trừ đạo diễn Trọng vẫn nằm lại đâu đó dưới hẻm núi."
+"Kỹ sư Minh tới đúng giờ lắm," ông Khang gật đầu chào, chỉ nhẹ về phía hành lang tối dẫn sang dãy phòng dựng phim cũ. "Áp thấp nhiệt đới đang kéo mây mù phủ kín đỉnh đồi. Trước khi đội giải tỏa tháo dỡ khu nhà gỗ này vào tuần tới, đêm nay chúng ta có đủ mặt những người từng gắn bó với chuyến ghi hình năm ấy — trừ đạo diễn Trọng vẫn nằm lại dưới hẻm Đá Đỏ."
 
-Chị Hà khẽ run tay khi đặt tách trà gừng bốc khói xuống mặt bàn gỗ, ánh mắt lướt nhanh qua chiếc cặp da đen đặt bên chân ông Khang. Ngoài khung cửa sổ kính rộng, gió rừng bỗng rít lên một hồi dài qua kẽ lá thông như tiếng thở gấp của người sắp chạy trốn.
+Chị Hà khẽ run tay khi đặt tách trà gừng bốc khói xuống mặt bàn, ánh mắt lướt nhanh đầy bất an qua chiếc cặp da đen đặt sát chân ông Khang rồi lại né tránh cái nhìn trầm mặc của anh Tùng đang đứng thu dây điện ở đầu hành lang.
 
-* [1 lần] Trò chuyện với ông Khang về lý do mở lại hồ sơ phim sau bảy năm ~ niem_tin = min(100, niem_tin + 5) -> hoi_ong_khang
-* [1 lần] Bắt chuyện riêng với chị Hà, người quay phim duy nhất từng trở về -> hoi_chi_ha
-* [1 lần] Hỏi thăm bác Sáu đang ngồi châm củi bên góc lò sưởi -> hoi_bac_sau
-* Đi thẳng sang phòng dựng phim cũ để kiểm tra dàn máy phát lại -> phong_dung_phim
-* Kiểm tra chiếc đồng hồ quả lắc cổ đứng im ở góc đại sảnh -> dong_ho_dai_sanh
+* {not hoi_ong_khang} [1 lần] Trò chuyện với ông Khang về cuộn băng vừa tìm thấy và lý do triệu tập gấp ~ niem_tin = min(100, niem_tin + 5) -> hoi_ong_khang
+* {not hoi_chi_ha} [1 lần] Bắt chuyện riêng với chị Hà, nữ quay phim duy nhất không xuống hẻm núi đêm ấy -> hoi_chi_ha
+* {not hoi_bac_sau} [1 lần] Hỏi thăm bác Sáu đang ngồi châm củi thông bên góc lò sưởi -> hoi_bac_sau
+* {not mo_tu_dong_ho} Kiểm tra chiếc đồng hồ quả lắc cổ đứng im ở góc tối đại sảnh -> dong_ho_dai_sanh
+* Đi dọc hành lang sang phòng dựng phim cũ để kiểm tra dàn máy băng từ -> phong_dung_phim
 
 == hoi_ong_khang
-Ông Khang chậm rãi xoay chiếc cốc gốm men nâu trong lòng bàn tay, ánh mắt không rời ngọn lửa đỏ rực trong lò sưởi: "Tháng trước, người ta nạo vét một nhánh suối cạn phía hạ lưu hồ Nguyệt Cảnh và tìm thấy vỏ máy ghi âm bọc chống nước mang số hiệu của Trọng. Trước khi mất tích vào đêm bão, Trọng từng gọi điện từ trạm bưu điện huyện báo cho tôi rằng cậu ấy vừa quay được một sự thật lớn hơn cả câu chuyện thủy điện và rừng thông."
+Ông Khang chậm rãi xoay chiếc cốc gốm men nâu trong lòng bàn tay, ánh mắt không rời ngọn lửa đỏ rực trong lò sưởi: "Tháng trước, đội nạo vét nhánh suối cạn phía hạ lưu hồ Nguyệt Cảnh vớt được hộp băng chống nước mang số hiệu của Trọng. Cuộn băng từ 1/4 inch bên trong bị Trọng thu bằng chế độ khóa pha hai kênh để chống nghe lén, mở trên máy thường chỉ toàn tiếng rít bão và tiếng sấm."
 
-Ông ngừng một nhịp, liếc nhìn ra cửa sổ tối om rồi hạ giọng: "Tôi không mời báo chí, cũng chưa báo chính quyền vội vì sợ tin đồn thổi bùng làm tổn hại danh dự những người đã khuất. Cậu chỉ cần lọc sạch đoạn âm thanh gốc trong phòng dựng. Nếu tất cả chỉ là tai nạn sạt lở tự nhiên năm xưa, tôi trả thù lao gấp đôi và đóng vĩnh viễn hồ sơ này ngay rạng sáng mai."
+Ông ngừng một nhịp, rút trong túi áo ra một tấm ảnh in ra từ khung phim nhựa 16mm đã ố nước nhưng vẫn thấy rõ bóng vách đá hẻm Đá Đỏ trong đêm mưa, rồi hạ giọng: "Hai hôm trước, có kẻ nặc danh nhét tấm ảnh này dưới khe cửa phòng khách sạn của tôi trên thị trấn. Điều đó có nghĩa cuộn phim nhựa quay đêm đó chưa hề mất tích hoàn toàn. Tôi mời cả nhóm cũ quay lại đây và thuê cậu tách pha cuộn băng ngay tối nay để xem rốt cuộc đêm ấy còn ai có mặt dưới hẻm núi."
 
-Cách ông nhấn mạnh cụm từ "đóng vĩnh viễn hồ sơ" khiến bạn tự hỏi ông thực sự muốn trả lại công bằng cho người bạn cũ, hay chỉ muốn chắc chắn không còn giọng nói nào trong băng tố cáo mình trước khi hủy nó.
+Cách ông Khang kẹp chặt chiếc cặp da bên chân và sốt sắng muốn nghe bản lọc âm trước khi báo cho cơ quan điều tra khiến bạn nhận ra ông ta đang vừa săn lùng kẻ gửi ảnh, vừa lo sợ một bí mật nào đó trong băng bị phơi bày ngoài tầm kiểm soát.
 
-* Quay sang hỏi chuyện chị Hà bên cạnh lò sưởi -> hoi_chi_ha
-* Sang hỏi bác Sáu về sinh hoạt ở khu nhà gỗ những ngày qua -> hoi_bac_sau
-* Đi sang phòng dựng phim bắt tay vào kiểm tra thiết bị -> phong_dung_phim
-* Xem xét chiếc đồng hồ quả lắc cổ trong đại sảnh -> dong_ho_dai_sanh
+* {not hoi_chi_ha} Quay sang bắt chuyện riêng với chị Hà bên bàn trà -> hoi_chi_ha
+* {not hoi_bac_sau} Sang góc lò sưởi hỏi bác Sáu về những ngày chuẩn bị vừa qua -> hoi_bac_sau
+* {not mo_tu_dong_ho} Xem xét chiếc đồng hồ quả lắc cổ ở góc đại sảnh -> dong_ho_dai_sanh
+* Đi sang phòng dựng phim cũ bắt tay vào kiểm tra thiết bị -> phong_dung_phim
 
 == hoi_chi_ha
-Chị Hà ngước nhìn bạn bằng đôi mắt thâm quầng vì nhiều đêm mất ngủ. Lợi dụng lúc ông Khang quay sang bàn bạc với bác Sáu về lượng dầu máy phát điện, chị khẽ nghiêng người thì thầm rất nhanh qua mép tách trà nóng:
+Chị Hà ngước nhìn bạn bằng đôi mắt thâm quầng vì mất ngủ. Lợi dụng lúc ông Khang quay sang trao đổi với bác Sáu về thùng dầu chạy máy phát điện, chị nghiêng người thì thầm rất nhanh qua làn khói trà nóng:
 
-"Đừng tin hoàn toàn những gì ông Khang vừa kể, kỹ sư Minh à. Đêm xảy ra sạt lở bảy năm trước, tôi bị trật cổ chân nên phải ở lại lán trạm dưới chân đồi — đó không phải ngẫu nhiên, chính tay anh Tùng lúc đó đã pha nhầm thuốc ngủ vào bình trà của tôi rồi hôm sau lại bảo đó là do tôi mệt. Khi ba lô thiết bị của tôi được chuyển về, cuộn băng chính không hề bị ngấm nước như báo cáo mà có dấu vết bị ai đó tháo lõi thay thế ngay giữa rừng!"
+"{hoi_ong_khang: Đừng tin vẻ điềm tĩnh và câu chuyện đi tìm sự thật mà ông Khang vừa rào đón với anh, kỹ sư Minh à.|Đừng để vẻ điềm tĩnh của ông Khang đánh lừa anh, kỹ sư Minh à.} Đêm xảy ra lũ quét bảy năm trước, tôi bị trật cổ chân nên phải nằm lại lán trạm dưới chân đồi — mà trước đó chính Tùng là người pha bình trà thảo mộc khiến tôi ngủ li bì suốt bốn tiếng liền! Sáng hôm sau khi ba lô máy quay phụ được vớt về, tôi phát hiện hộp phim chính đã bị ai đó mở chốt ngay từ chiều hôm trước."
 
-Chị nhét vội vào lòng bàn tay bạn một tấm thẻ nhựa ép dẻo đã ố vàng và sờn mép: "Đây là vé kiểm lâm đoàn chúng tôi ký nhận chiều hôm ấy. Người dẫn đường đêm đó không hề có trong danh sách kiểm lâm huyện. Tối nay ở đây không chỉ có một người đang nói dối đâu."
+Chị nhét vội vào lòng bàn tay bạn một tấm thẻ nhựa ép dẻo đã ố vàng và sờn mép: "Đây là vé kiểm lâm đoàn chúng tôi ký nhận chiều 14/10 năm ấy. Người dẫn đường đêm đó ký tên giả, hoàn toàn không có trong danh sách hạt kiểm lâm huyện. Đêm nay ở ngôi nhà này không ai vô can đâu."
 
 ~ {not ve_sinh_thai} +ve_sinh_thai
 
+* {not hoi_ong_khang} Quay sang hỏi chuyện ông Khang về nguồn gốc cuộn băng -> hoi_ong_khang
+* {not hoi_bac_sau} Tới góc lò sưởi hỏi bác Sáu về người ra vào khu nhà mấy hôm nay -> hoi_bac_sau
+* {not mo_tu_dong_ho} Kiểm tra chiếc đồng hồ quả lắc ở góc đại sảnh -> dong_ho_dai_sanh
 * Đi sang phòng dựng phim cũ để xem hiện trạng thiết bị -> phong_dung_phim
-* Kiểm tra chiếc đồng hồ quả lắc ở góc đại sảnh -> dong_ho_dai_sanh
-* Lắng nghe một tiếng động bất thường vọng từ phía cổng chính -> tieng_dong_cau_treo
 
 == hoi_bac_sau
-Bác Sáu khẽ gõ thanh cời lửa vào thành đá lò sưởi, những tàn than đỏ rực bắn lên lách tách rồi tắt lịm. Khi bạn hỏi về tình hình khu Thông Đỏ suốt mấy ngày chuẩn bị đón đoàn, ông lão da mồi nheo mắt nhìn lướt qua anh Tùng đang đứng gần cửa hành lang:
+Bác Sáu khẽ gõ thanh cời lửa vào thành đá lò sưởi, những tàn than đỏ rực bắn lên lách tách rồi tắt lịm. Khi bạn hỏi về tình hình khu Thông Đỏ mấy ngày trước khi đoàn tới, ông lão da mồi nheo mắt nhìn lướt về cuối hành lang nơi anh Tùng vừa khuất bóng:
 
-"Chỗ này bảy năm nay vắng như tờ, chỉ có tôi quét dọn mỗi tuần chờ chủ đầu tư thanh lý. Thế mà hai hôm trước cậu Tùng lại tự ý lên trước xin ở lại dọn phòng dựng, ban đêm còn hay cầm đèn pin đi bộ một mình xuống tận bến xuồng bên hồ Nguyệt Cảnh. Tôi hỏi thì cậu ta bảo đi thử độ vọng âm mặt nước, nhưng sáng ra tôi thấy đôi ủng cao su của cậu ta dính đầy bùn đỏ đặc quánh dưới đáy lòng hồ."
+"Chỗ này bảy năm nay đóng cửa im ỉm chờ thanh lý, mỗi tuần tôi chỉ ghé quét lá thông một bận. Thế mà hai hôm trước cậu Tùng lại xin giấy ông Khang lên trước để lau dọn phòng dựng, nửa đêm còn xách bao đồ nặng đi bộ một mình xuống bến xuồng hồ Nguyệt Cảnh. Tôi hỏi thì cậu ta bảo đi đo tiếng vọng mặt hồ, nhưng sáng ra đôi ủng cao su dựng ngoài hiên dính đặc thứ bùn sét đỏ chỉ có ở dưới đáy lòng hồ sâu."
 
-Bác Sáu hạ thanh sắt xuống, nói khẽ đủ một mình bạn nghe: "Cầu treo ngoài kia tối nay gió nhẹ hều, vậy mà lúc chạng vạng tôi thoáng thấy ai mặc áo khoác tối màu loay hoay gần trụ neo bên trái. Cậu trẻ người cẩn thận một chút vẫn hơn."
+Bác Sáu hạ thanh sắt xuống, nói khẽ đủ một mình bạn nghe: "{quan_sat_cau_treo: Lúc chạng vạng trước khi xe cậu tới, tôi cũng thoáng thấy một bóng áo khoác sẫm màu loay hoay ngay trụ cáp bên trái cầu treo đúng chỗ cậu vừa đứng soi đèn đấy.|Cầu treo ngoài kia tối nay gió nhẹ hều, vậy mà lúc chạng vạng trước khi xe cậu tới, tôi thoáng thấy ai mặc áo khoác sẫm màu loay hoay khá lâu gần trụ cáp bên trái.} Cậu trẻ người mới tới, làm gì cũng nên để chừng sau lưng."
 
-~ tinh_tao = min(100, tinh_tao + 5)
+~ {hoi_bac_sau == 1} tinh_tao = min(100, tinh_tao + 5)
 
-* Đi kiểm tra chiếc đồng hồ quả lắc cổ ở góc đại sảnh -> dong_ho_dai_sanh
-* Sang phòng dựng phim cũ kiểm tra máy băng từ -> phong_dung_phim
-* Quay lại đại sảnh trò chuyện với chị Hà -> hoi_chi_ha
+* {not hoi_ong_khang} Trò chuyện với ông Khang về mục đích buổi phục dựng đêm nay -> hoi_ong_khang
+* {not hoi_chi_ha} Quay lại bàn trà nói chuyện riêng với chị Hà -> hoi_chi_ha
+* {not mo_tu_dong_ho} Đi kiểm tra chiếc đồng hồ quả lắc cổ ở góc đại sảnh -> dong_ho_dai_sanh
+* Sang phòng dựng phim cũ kiểm tra máy phát băng từ -> phong_dung_phim
 
 == dong_ho_dai_sanh
-Chiếc đồng hồ quả lắc bằng gỗ mun cao quá đầu người đứng im lìm ở góc tối đại sảnh, hai kim đồng bằng đồng thau chỉ đúng mười một giờ bốn mươi lăm phút. Lớp bụi mỏng bám trên mặt kính tròn cho thấy không ai đụng vào máy chạy giờ từ rất lâu, nhưng mép gỗ quanh ổ khóa thân tủ phía dưới lại có một vết trầy xước sáng màu kim loại còn mới tinh.
+Chiếc đồng hồ quả lắc bằng gỗ mun cao quá đầu người đứng im lìm ở góc khuất đại sảnh, hai kim đồng thau dừng chết ở đúng mười một giờ bốn mươi lăm phút. Lớp bụi dày bám trên mặt kính tròn cho thấy bộ máy lên cót đã ngừng chạy từ nhiều năm, nhưng sát khe hẹp của cánh tủ gỗ phía dưới lại hằn một vệt xước mới tinh cùng vết bùn đỏ quệt nhẹ trên gờ ván.
 
-Thấy bạn dừng lại ngắm nhìn chiếc đồng hồ, bác Sáu đang ngồi cạnh lò sưởi khẽ hắng giọng nhắc chừng với vẻ cảnh giác: "Cái đồng hồ đó chết máy từ trận bão bảy năm trước rồi, dây cót bên trong mục hết cả. Khách lạ đừng mở cánh tủ dưới kẻo dây tạ nặng rơi vào chân."
+Thấy bạn dừng lại ngắm nhìn chiếc đồng hồ, bác Sáu đang ngồi cạnh lò sưởi khẽ hắng giọng nhắc chừng với vẻ bồn chồn thấy rõ: "Cái đồng hồ đó chết máy đúng đêm mưa bão ngày 14/10 bảy năm trước rồi. Dây cáp treo tạ bên trong rỉ mục cả, cậu đừng mở cánh tủ dưới kẻo tạ chì rơi trúng chân."
 
-* [1 lần] Lợi dụng lúc bác Sáu quay lưng ra hiên ôm củi thông, mở nhẹ thân dưới đồng hồ ~ +chia_khoa_dong_ho -> mo_tu_dong_ho
-* Sang phòng dựng phim cũ kiểm tra máy băng từ -> phong_dung_phim
-* Quay lại nói chuyện với nhóm người quanh lò sưởi -> dai_sanh_lo_suoi
+* [1 lần] Đợi lúc bác Sáu quay ra hiên ôm thêm củi thông, mở nhẹ hốc tủ đồng hồ kiểm tra ~ {not chia_khoa_dong_ho} +chia_khoa_dong_ho -> mo_tu_dong_ho
+* Sang phòng dựng phim cũ kiểm tra dàn máy băng từ -> phong_dung_phim
+* Quay lại chỗ chiếc bàn dài cạnh lò sưởi -> dai_sanh_lo_suoi
 
 == mo_tu_dong_ho
-Bạn khẽ xoay chốt đồng bên hông thân tủ đồng hồ gỗ mun. Cánh cửa mở ra êm ru không một tiếng cót két — rõ ràng bản lề đồng vừa được tra dầu gần đây. Bên trong không chỉ có hai quả tạ chì bám đầy mạng nhện, mà trên gờ gỗ khuất tầm mắt đặt gọn một chiếc chìa khóa đồng nhỏ đánh số 04 buộc dây dù đen và một đôi găng tay da dính vết dầu mỡ máy còn ướt bóng!
+Bạn khẽ xoay chốt gài đồng bên hông thân tủ gỗ mun. Cánh cửa dưới mở hé ra êm ru. Ngay dưới đáy hốc tủ tối om, ai đó vừa nhét vội một đôi găng tay bảo hộ bằng da dày còn bóng ướt vết mỡ máy đen sẫm!
 
-Đưa đôi găng tay lên ngang mũi, bạn nhận ra ngay mùi dầu công nghiệp hăng hắc y hệt mùi vừa ngửi thấy ngoài chốt neo cầu treo lúc chập tối! Ai đó đã tháo lỏng hoặc chuẩn bị sẵn mọi thứ trước giờ bạn đặt chân tới đây.
+{quan_sat_cau_treo: Đưa đôi găng tay lên ngang mũi, bạn nhận ra ngay mùi mỡ bảo dưỡng cáp thép hăng hắc trùng khớp hoàn toàn với mùi mỡ mới ngoài khớp bu-lông cầu treo lúc chập tối!|Đưa đôi găng tay lên ngang mũi, bạn ngửi thấy mùi mỡ bảo dưỡng cáp thép chịu lực nồng hắc còn rất mới — thứ mỡ chuyên dụng ngoài trời chứ tuyệt nhiên không phải dầu tra máy đồng hồ!} Khi rọi đèn điện thoại ngược lên phía trên hai quả tạ chì phủ đầy mạng nhện bảy năm chưa ai đụng tới, bạn bất ngờ phát hiện một chiếc chìa khóa đồng nhỏ khắc số 04 buộc dây dù mục treo khuất ngay sau thanh gõ chuông!
 
-Vừa kịp cất chiếc chìa khóa vào túi trong áo khoác và khép nhẹ cánh tủ đồng hồ lại, bạn nghe tiếng bước chân nặng nề của bác Sáu quay trở vào hiên nhà cùng mùi gỗ thông ẩm.
+Vừa kịp cất chiếc chìa khóa số 04 vào túi áo và khép êm cánh tủ đồng hồ lại, bạn nghe tiếng bước chân của bác Sáu ôm bó củi thông quay trở vào hiên nhà.
 
 ~ {not vet_dau_cap} +vet_dau_cap
 
-* Sang ngay phòng dựng phim cũ kiểm tra dàn máy -> phong_dung_phim
-* Ra phía cửa chính lắng nghe tiếng gió và kiểm tra cầu treo -> tieng_dong_cau_treo
+* Đi ngay sang phòng dựng phim cũ kiểm tra thiết bị và tìm ổ khóa số 04 -> phong_dung_phim
+* Quay lại đại sảnh trao đổi thêm với mọi người trước khi làm việc -> dai_sanh_lo_suoi
 
 == phong_dung_phim
-Phòng dựng phim cũ nằm ở cuối hành lang gỗ dài, cửa khóa bằng ổ khóa số cơ học vừa được anh Tùng mở sẵn trước đó. Trên chiếc bàn thao tác dài bốn mét đặt một đầu phát băng từ chuyên dụng hiệu Studer phủ vải bạt chống bụi và một máy chiếu phim 16mm cổ kính hướng về mảng tường vôi trắng đối diện.
+Phòng dựng phim cũ nằm ở cuối hành lang gỗ dài, sực mùi nhựa phim axetat lâu năm lẫn mùi ẩm lạnh của rừng thông sau mưa. Trên chiếc bàn thao tác dài bốn mét đặt một đầu phát băng từ chuyên dụng hiệu Studer hai kênh, một bộ lọc tách pha âm thanh analog và chiếc máy chiếu phim nhựa 16mm cổ kính hướng về mảng tường vôi trắng đối diện.
 
-Anh Tùng đang loay hoay kiểm tra dây nguồn nối từ máy phát điện dự phòng ngoài sân, ngẩng lên nhún vai: "Nguồn điện ở đây chập chờn lắm, còn cuộn băng tìm thấy ở hạ lưu suối thì vỏ ngoài kẹt bùn khô nên tôi phải tháo sơ lớp vỏ bảo vệ mới lắp vừa trục. Nhưng tủ hồ sơ sắt bên góc phòng thì mất chìa khóa từ lâu rồi, bên trong nghe nói vẫn còn mấy cuộn phim quay dự phòng."
+Anh Tùng đang cúi người kiểm tra ổ cắm nối từ máy phát điện diesel ngoài sân, ngẩng lên nhìn bạn với vẻ dè dặt; khi anh ta đưa tay trái vén dây cáp nguồn, bạn thoáng thấy một vết sẹo dài trắng bệch chạy dọc cổ tay trái dưới gấu áo sơ-mi xắn cao. "Nguồn điện máy phát ngoài kho hơi yếu nhưng đủ chạy bàn lọc âm," Tùng nói ngắn gọn. "Cuộn băng vớt dưới hạ lưu tôi đã sấy khô sơ bộ trên giá kia. Còn chiếc tủ hồ sơ sắt đánh số 04 ở góc phòng thì thất lạc chìa khóa từ đêm đoàn phim gặp nạn bảy năm trước rồi."
 
-Bất thình lình, từ phía khe vực trước cổng nhà gỗ vang lên một tiếng "RẦM!" chát chúa chấn động cả khung cửa kính dày, tiếp theo là tiếng cáp thép căng đứt quất rít vào vách đá và tiếng gỗ gãy răng rắc!
+Đúng lúc bạn vừa bước tới bên bàn máy, từ phía khe vực trước cổng nhà gỗ bỗng nổ vang một tiếng "RẦM!" chát chúa làm rung bần bật cả khung cửa kính, tiếp theo là tiếng cáp thép quất rít vào vách đá và tiếng ván gỗ gãy vụn răng rắc!
 
-* Chạy ngay ra cổng kiểm tra chuyện gì vừa xảy ra với cầu treo -> tieng_dong_cau_treo
-* {chia_khoa_dong_ho ? Cần vật phẩm: Chìa khóa tủ đồng hồ} Tranh thủ mở nhanh tủ hồ sơ sắt trước khi chạy ra đại sảnh -> mo_tu_ho_so_sat
+* Lao ngay ra cổng chính cùng mọi người kiểm tra xem chuyện gì vừa xảy ra -> tieng_dong_cau_treo
 
 == tieng_dong_cau_treo
-Mọi người ùa ra hiên gỗ giữa màn sương đỏ rực ánh đèn pha sân, rồi chết lặng trước cảnh tượng kinh hoàng nơi đầu vực. Hai chốt neo chịu lực chính bên đầu cầu treo phía khu nhà gỗ đã rời khỏi trụ bê tông, khiến cả nhịp cầu gỗ dài bốn mươi mét đổ nghiêng chúc đầu xuống lòng khe vực sâu hun hút!
+Cả năm người từ trong nhà ùa ra hiên gỗ dưới ánh đèn pha sân nhuộm đỏ màn sương mù đặc quánh, rồi cùng chết lặng trước cảnh tượng nơi đầu vực. Hai cụm bu-lông chốt neo chịu lực chính bên đầu cầu treo phía khu nhà gỗ đã tuột hẳn khỏi bệ bê tông, khiến cả nhịp cầu gỗ dài bốn mươi mét đổ nghiêng chúc thẳng xuống lòng khe vực sâu hun hút!
 
-"Không thể nào! Mới cách đây chưa đầy một tiếng xe chở kỹ sư Minh còn chạy qua đây bình thường!" — chị Hà hốt hoảng thốt lên, hai tay ôm chặt lấy vai áo len mỏng giữa cơn gió rét buốt.
+"Trời đất ơi! Mới chưa đầy một tiếng trước xe bán tải chở kỹ sư Minh còn chạy qua cầu bình thường kia mà!" — chị Hà thất sắc thốt lên, hai tay bấu chặt lấy lan can hiên gỗ lạnh buốt.
 
-Ánh đèn pin của anh Tùng quét dọc xuống chân trụ neo trơ trụi giữa bóng tối. Cả năm người giờ đây hoàn toàn bị cô lập trong khu nhà gỗ giữa đỉnh thông già, không sóng di động, điện thoại bàn đứt dây từ tuần trước, và không còn bất kỳ lối đường bộ nào quay ra đường tỉnh lộ.
+Ánh đèn pin của anh Tùng quét dọc xuống bệ trụ neo trơ trụi giữa màn sương. Khu nhà gỗ Thông Đỏ giờ đây hoàn toàn trở thành một ốc đảo cô lập giữa đỉnh thông già: sóng điện thoại bị núi cao và mây mù che khuất, đường dây điện thoại cố định đã cắt từ ngày đóng cửa khu nghỉ dưỡng, và lối độc đạo duy nhất sang đường tỉnh lộ vừa biến mất dưới vực sâu.
 
-* [1 lần] Quan sát kỹ vị trí chốt neo bị tháo và nền đất quanh trụ cầu ~ tinh_tao = min(100, tinh_tao + 5) -> kham_nghiem_tru_cau
-* Quay vào nhà gỗ đề nghị mọi người kiểm tra bộ đàm và dầu phát điện -> hop_mat_dai_sanh
+* [1 lần] Tiến sát bệ bê tông đầu vực soi xét vết tháo chốt neo ~ tinh_tao = min(100, tinh_tao + 5) -> kham_nghiem_tru_cau
+* Quay vào đại sảnh họp khẩn với cả nhóm để kiểm soát tình hình -> hop_mat_dai_sanh
 
 == kham_nghiem_tru_cau
-Bạn cúi sát xuống chân trụ bê tông ướt đẫm sương đêm, dùng đèn pin soi thẳng vào lỗ bu-lông trơ nhẵn. Không hề có một vết nứt hay gãy kim loại do gió bão hay tải trọng — những chiếc bu-lông cỡ lớn đã được vặn mở gọn ghẽ bằng cờ-lê chuyên dụng ngay tối nay, sau khi chiếc xe bán tải chở bạn quay đầu đi khỏi!
+Bạn cúi sát xuống bệ trụ bê tông ướt đẫm sương đêm, rọi đèn điện thoại thẳng vào các lỗ ren bu-lông còn bóng lớp mỡ cáp. Không hề có vết gãy xé kim loại do quá tải hay rỉ mục — toàn bộ đai ốc hãm đã bị ai đó dùng cờ-lê lực vặn nới đến ren cuối cùng từ lúc chập tối, chỉ chờ gió núi giật mạnh sau khi chiếc xe bán tải rời đi là bung rời khỏi bệ!
 
-Ngay dưới chân trụ neo, mắc kẹt vào bụi dương xỉ ướt sương là một mẩu giấy biên nhận nhàu nát còn nhìn rõ dấu mực xanh của một công ty cho thuê thiết bị lặn và máy quay dưới nước tại thành phố biển cách đây hai năm, đứng tên một người thuê mang chữ viết tắt **T.Đ.**
+{quan_sat_cau_treo: Dấu ủng cao su đế răng cưa và mùi mỡ cáp bạn phát hiện lúc mới xuống xe nay đã có lời giải đáp rõ ràng.|Quanh chân bệ bê tông vẫn còn hằn dấu ủng cao su đế răng cưa tì mạnh xuống lớp đất đỏ nhão.} Ngay sát bụi dương xỉ gai bên hông trụ cầu, một mẩu giấy biên nhận bằng giấy than xanh bị cành gai móc rách khỏi túi áo ai đó khi cúi người vặn chốt: đó là phiếu đặt cọc thuê bộ đồ lặn kín nước và đèn rọi ngầm tại một cửa hàng thể thao dưới phố núi đề ngày đầu tuần này, phần người thuê ký tắt hai chữ T.Đ.
 
 ~ {not hoa_don_thiet_bi} +hoa_don_thiet_bi
 
-* Giấu kỹ mảnh biên nhận vào túi áo rồi quay vào đại sảnh -> hop_mat_dai_sanh
+* Cất kỹ mẩu phiếu đặt cọc vào túi áo trong rồi quay vào đại sảnh -> hop_mat_dai_sanh
 
 == hop_mat_dai_sanh
-Cả năm người quay trở lại đại sảnh trong bầu không khí đặc quánh sự nghi kỵ và ngột ngạt. Ông Khang đứng chắn trước lò sưởi, gương mặt tối sầm lại dưới ánh lửa lập lòe: "Đừng ai hoảng loạn. Cầu gãy thì sáng mai đội tiếp tế không thấy xe tôi về sẽ báo kiểm lâm đi bộ theo đường mòn vào tìm. Nhưng rõ ràng trong năm người có mặt ở đây, có kẻ đã cố tình cắt đường rút lui ngay trong đêm nay."
+Cả năm người quay vào đại sảnh trong bầu không khí đặc quánh sự nghi kỵ. Ông Khang đứng chắn trước lò sưởi, sắc mặt sầm tối dưới ánh lửa bập bùng: "Đừng ai tự gây rối. Sáu giờ sáng mai đội hậu cần không thấy tôi ra điểm hẹn bên kia vực sẽ dẫn kiểm lâm cắt rừng theo lối mòn sườn đông vào ứng cứu. Nhưng rõ ràng ngay trong căn nhà này đang có kẻ cố tình giam lỏng tất cả chúng ta lại qua đêm nay."
 
-Bác Sáu hừ lạnh một tiếng, ánh mắt sắc lẻm liếc qua cả anh Tùng lẫn ông Khang: "Bảy năm nay cái trạm này vắng tanh, chỉ có tối nay đủ mặt cả đoàn cũ lẫn kỹ sư mới tới thì cầu rụng chốt ngay trước mặt. Thùng dầu chạy máy phát điện ngoài sân cũng chỉ đủ thắp sáng thêm chừng hai tiếng nữa thôi."
+Bác Sáu hừ trầm một tiếng, ánh mắt sắc lẻm quét qua từng người: "Cắt cầu giữa đêm mưa lạnh thế này hoặc là muốn bịt đầu mối, hoặc là không muốn ai ôm cuộn băng rời khỏi Thông Đỏ trước khi trời sáng. Tôi nói trước: can dầu diesel ngoài nhà kho chỉ đủ nuôi máy phát điện chừng vài tiếng nữa thôi."
 
-"Chúng ta không thể ngồi chờ tới sáng khi kẻ phá hoại vẫn đang đi lại tự do trong ngôi nhà này," bạn đứng dậy nói dứt khoát. "Tôi sẽ kiểm tra từng khu vực và khôi phục cuộn băng từ ngay đêm nay."
+Anh Tùng lặng lẽ lùi về phía hành lang, còn chị Hà ngồi sụp xuống ghế gỗ với gương mặt tái nhợt. Bạn biết mình không thể ngồi yên chờ sáng khi sự thật bảy năm trước và kẻ tháo cầu vẫn đang ở ngay quanh đây.
 
-* Trở lại phòng dựng phim tìm cách mở tủ hồ sơ và nghe cuộn băng -> phong_dung_phim_dem
-* Xuống nhà kho máy phát điện và bến thuyền nhỏ bên hồ Nguyệt Cảnh -> nha_kho_may_phat
-* Lên tầng áp mái nơi lưu giữ đồ đạc cá nhân cũ của đoàn làm phim -> tang_ap_mai
+* Trở lại phòng dựng phim để khôi phục cuộn băng gốc và mở tủ sắt số 04 -> phong_dung_phim_dem
+* Đi xuống nhà kho máy phát điện và lối ra bến xuồng hồ Nguyệt Cảnh -> nha_kho_may_phat
+* Leo cầu thang gỗ lên tầng áp mái kiểm tra phòng làm việc cũ của đạo diễn Trọng -> tang_ap_mai
 
 == phong_dung_phim_dem
-Trở lại phòng dựng phim, bạn đóng kín cánh cửa gỗ dày để chắn tiếng gió rít dọc hành lang. Ánh đèn sợi đốt vàng vọt trên trần rung nhẹ theo nhịp nổ đều đặn của máy phát điện ngoài sân. Trên bàn thao tác, chiếc đầu phát băng từ Studer đã được nối nguồn sẵn sàng, còn tủ hồ sơ sắt sơn xám đứng im lìm sát góc tường ẩm.
+Trở lại phòng dựng phim cuối hành lang, bạn khép chặt cánh cửa gỗ dày để ngăn luồng gió lạnh lùa vào. {bat_lai_cau_dao: Nhờ bạn đã đóng lại cầu dao tổng ngoài kho, bóng đèn sợi đốt trên trần sáng ổn định theo nhịp nổ giòn giã của máy phát diesel.|Bóng đèn sợi đốt vàng vọt trên trần rung nhẹ theo nhịp nổ đều đặn của máy phát điện ngoài sân.} Phòng dựng hiện không có bóng người — anh Tùng đã rời đi từ lúc mọi người tản ra sau cuộc họp ngắn ở đại sảnh.
 
-Không khí trong căn phòng đóng kín sực mùi nhựa phim cũ kỹ và hóa chất tráng rửa. Bạn nhận ra trên nắp kim loại đầu băng từ có dán một mẩu băng keo giấy đánh dấu đoạn thời gian `02:14` viết bằng nét mực đỏ đã nhòe đi theo năm tháng.
+Trên bàn thao tác, cuộn băng từ 1/4 inch đã khô ráo nằm cạnh đầu phát Studer, trên vỏ nhựa vẫn còn mẩu băng keo đánh dấu mốc thời gian `02:14` bằng nét bút đỏ nhòe nước. Ở góc phòng, chiếc tủ hồ sơ sắt sơn xám gắn thẻ đồng số 04 đứng im lìm trong bóng tối.
 
-* {chia_khoa_dong_ho ? Cần vật phẩm: Chìa khóa tủ đồng hồ} Dùng chìa khóa số 04 mở tủ hồ sơ sắt -> mo_tu_ho_so_sat
-* [1 lần] Lắp cuộn băng trên bàn vào máy để chạy thử đoạn 02:14 ~ +cuon_bang_goc -> chay_bang_tu_lan_mot
-* Đi ra hành lang, rẽ sang hướng nhà kho máy phát điện -> nha_kho_may_phat
-* Leo cầu thang gỗ hẹp lên tầng áp mái kiểm tra khu ở cũ -> tang_ap_mai
+* {chia_khoa_dong_ho and not cuon_phim_16mm ? Cần vật phẩm: Chìa khóa đồng số 04} Tra chìa khóa đồng số 04 mở chiếc tủ hồ sơ sắt ở góc phòng -> mo_tu_ho_so_sat
+* {cuon_phim_16mm and not nhat_ky_dao_dien} Mở cuốn sổ tay bìa da đen của đạo diễn Trọng tìm thấy trong tủ số 04 -> doc_nhat_ky_trong
+* {not ban_ghi_am_thoi_loi} Lắp cuộn băng từ 1/4 inch lên máy Studer và gạt mạch tách pha ở mốc 02:14 ~ {not cuon_bang_goc} +cuon_bang_goc -> chay_bang_tu_lan_mot
+* {cuon_phim_16mm and not chieu_phim_16mm ? Cần vật phẩm: Cuộn phim nhựa 16mm} Lắp cuộn phim nhựa 16mm vào máy chiếu cổ để xem cảnh quay đêm -> chieu_phim_16mm
+* {not nha_kho_may_phat} Đi vòng ra lối hông xuống nhà kho máy phát điện và bến hồ -> nha_kho_may_phat
+* {nha_kho_may_phat and not doc_thu_trong_ba_lo and den_pin_doi} Cầm đèn pin rọi xa xuống bến xuồng hồ Nguyệt Cảnh kiểm tra kỹ -> ben_thuyen_ho
+* Leo cầu thang gỗ hẹp lên tầng áp mái kiểm tra phòng cũ của đoàn phim -> tang_ap_mai
+* {ban_ghi_am_thoi_loi or chieu_phim_16mm} Quay ra đại sảnh quan sát động tĩnh của ông Khang và nhóm người bên lò sưởi -> mat_dien_dai_sanh
 
 == mo_tu_ho_so_sat
-Chiếc chìa khóa đồng số 04 tra vào ổ khóa tủ sắt phát ra một tiếng "cách" dứt khoát. Bên trong tủ xếp ngay ngắn những hộp thiếc đựng phim nhựa 16mm ghi nhãn theo từng ngày quay của bảy năm trước, nhưng riêng ngăn giữa hoàn toàn trống trơn — chỉ còn sót lại một hộp thiếc bẹp méo giấu dưới lớp giấy báo cũ cùng cuốn sổ tay bìa da đen sờn rách của đạo diễn Trọng.
+Chiếc chìa khóa đồng số 04 xoay gọn trong ổ khóa tủ sắt, phát ra một tiếng "cách" khô khốc. Bên trong tủ xếp hàng chục hộp thiếc đựng phim tư liệu cảnh rừng thông ban ngày, nhưng riêng ngăn dưới cùng được chèn kín bằng vách gỗ phụ — nơi cất giấu một hộp thiếc chống ẩm dán sáp kín mít và cuốn sổ tay bìa da đen sờn gáy của đạo diễn Trọng!
 
-Bạn bật nắp hộp thiếc chống ẩm: bên trong cuộn tròn dải phim nhựa 16mm mang nhãn *Cảnh Quay Đêm - Hồ Nguyệt Cảnh (Bản Cắt)* vẫn còn nguyên vẹn không chút ẩm mốc!
+Bạn cạy lớp sáp niêm phong hộp thiếc: bên trong là cuộn phim nhựa 16mm còn nguyên vẹn mang dòng nhãn viết tay của chính Trọng: "Máy phụ Bolex - Đêm 14/10 - Hẻm Đá Đỏ (Không qua bàn dựng)".
 
-~ {not cuon_phim_16mm} +cuon_phim_16mm; {not nhat_ky_dao_dien} +nhat_ky_dao_dien
+~ {not cuon_phim_16mm} +cuon_phim_16mm
 
-* [1 lần] Đọc nhanh những trang cuối trong sổ tay của đạo diễn Trọng ~ tinh_tao = min(100, tinh_tao + 5) -> doc_nhat_ky_trong
-* Lắp cuộn phim 16mm vừa tìm được vào máy chiếu trên bàn -> chieu_phim_16mm
-* Rời phòng dựng phim đi xuống nhà kho máy phát điện -> nha_kho_may_phat
+* Đọc ngay những trang ghi chép cuối cùng trong sổ tay đạo diễn Trọng -> doc_nhat_ky_trong
+* {not chay_bang_tu_lan_mot} Quay sang bàn máy Studer khôi phục cuộn băng âm thanh 1/4 inch trước ~ {not cuon_bang_goc} +cuon_bang_goc -> chay_bang_tu_lan_mot
+* {not chieu_phim_16mm} Lắp ngay cuộn phim 16mm vào máy chiếu để xem những khung hình bí mật -> chieu_phim_16mm
 
 == doc_nhat_ky_trong
-Bạn lật vội những trang giấy ố vàng thấm mùi ẩm mốc trong sổ tay đạo diễn Trọng. Nét chữ viết vội bằng bút bi xanh ngay trong đêm cuối cùng trước khi mất tích hiện lên rõ mồn một dưới ánh đèn bàn:
+Bạn mở trang cuối cùng được đánh dấu bằng cuống lá thông khô trong sổ tay đạo diễn Trọng. Dưới ánh đèn bàn, nét bút bi xanh viết gấp gáp lúc 23 giờ 40 đêm 14/10 hiện lên sắc lạnh:
 
-*"Ngày 14/10: Cả đoàn bị đánh lạc hướng về giờ xả đập thử nghiệm thượng nguồn. Không phải thiên tai — có kẻ đã cố tình mở van phụ đập chứa đúng lúc chúng tôi quay cảnh dưới lòng hẻm Đá Đỏ để chôn vùi chiếc cặp tài liệu ghi số liệu sụt lún gian dối. Hà bị giữ lại dưới trạm không phải ngẫu nhiên, và chiếc va-li thiết bị nếu chìm xuống hồ chắc chắn sẽ nằm cạnh cửa cống số 2..."*
+— "23h40 ngày 14/10: Chiều nay mình phát hiện hộp phim chính trong ba lô của Hà đã bị ai đó tráo sang phôi phim trắng. Hà đột ngột báo trật cổ chân xin ở lại lán trạm dưới đồi và có vẻ hoảng sợ không dám nhìn thẳng vào mắt mình — chắc chắn có kẻ đã mua chuộc hoặc ép cô ấy làm hỏng buổi quay đêm nay để bảo vệ hồ sơ sụt lún móng đập phụ! Mình đã âm thầm nạp cuộn phim dự phòng vào máy quay tay Bolex, giấu chìa tủ 04 vào đồng hồ lớn ngoài sảnh và chỉ gọi Tùng đi theo mang hộp chứng từ gốc K - T - 74 xuống kiểm tra cống xả số 2. Nếu van xả bị mở trộm để xóa vết nứt bê tông, mọi thứ sẽ nằm cả trong cuộn băng khóa pha..."
 
-Trang cuối cùng bị xé mất một góc, chỉ còn lại ba ký tự viết tắt gạch chân hai lần: **"K - T - 74"**.
+Trang giấy dừng lại ở dòng chữ gạch chân hai lần: "K - T - 74: Chữ ký chú Thái bị giả mạo".
 
-* Lắp cuộn phim 16mm vào máy chiếu xem có hình ảnh gì trùng khớp -> chieu_phim_16mm
-* Mang sổ tay xuống nhà kho máy phát điện tìm thêm manh mối -> nha_kho_may_phat
-* Lên tầng áp mái kiểm tra khu phòng ở cũ của đoàn phim -> tang_ap_mai
+~ {not nhat_ky_dao_dien} +nhat_ky_dao_dien
+~ {doc_nhat_ky_trong == 1} tinh_tao = min(100, tinh_tao + 5)
+
+* {not chay_bang_tu_lan_mot} Lắp cuộn băng từ 1/4 inch vào máy Studer để tách pha đoạn ghi âm 02:14 ~ {not cuon_bang_goc} +cuon_bang_goc -> chay_bang_tu_lan_mot
+* {not chieu_phim_16mm} Lắp cuộn phim Bolex 16mm vào máy chiếu để đối chiếu hình ảnh dưới hẻm Đá Đỏ -> chieu_phim_16mm
+* Trở lại bàn dựng phim chuẩn bị bước điều tra tiếp theo -> phong_dung_phim_dem
 
 == chay_bang_tu_lan_mot
-Bạn cẩn thận luồn dải băng từ 1/4 inch qua trục đọc kim loại của máy Studer rồi bấm nút chạy ở tốc độ chậm nhất. Ban đầu loa kiểm âm chỉ phát ra tiếng rào rào nặng hạt của mưa rừng hòa cùng tiếng gió va vào micro hiện trường.
+Bạn luồn dải băng từ 1/4 inch qua hệ đầu từ máy Studer, bật mạch đảo pha kênh trái 180 độ để triệt tiêu lớp nhiễu sấm rền thu cố ý ở kênh ngoài. Ngay khi hai sóng nhiễu vừa triệt tiêu nhau trên màn hình dao động ký, giọng nói thật dưới đáy hẻm Đá Đỏ bảy năm trước bỗng bật lên sống động đến lạnh sống lưng!
 
-Khi vặn bộ lọc tần số thấp và gạt cần cân bằng pha để tách tạp âm, giọng nói hốt hoảng của đạo diễn Trọng bỗng vang lên rõ nét đến rợn người: *"Khoan đã! Nước từ cống xả số 2 đang dâng ngược lên hẻm Đá Đỏ! Ai đó đã mở khóa van xả đêm nay bất chấp lịch báo!"* Tiếp theo là tiếng còi báo động chói tai kéo dài ba hồi rồi cắt bụp giữa tiếng đá lở ầm ầm!
+Tiếng nước suối gầm rú vang lên sát micro cài áo của Trọng: "Tùng! Giữ chặt chiếc cặp chứng từ leo lên thang sắt vách đông đi! Cống xả phụ số 2 trên đỉnh đập vừa mở hết cỡ chứ không phải xả rỉ dọa hỏng máy đâu — chúng muốn dìm chết cả đoàn dưới hẻm này!" Ngay sau đó là ba hồi còi báo lũ muộn màng rú chói tai, tiếng đá lở ầm ầm, và xuyên qua tần số nhiễu sóng vô tuyến VHF lọt vào đầu thu của Trọng là một giọng đàn ông trầm khàn quen thuộc quát lớn qua bộ đàm từ trạm điều hành trên đập:
 
-Ở giây cuối cùng trước khi dải băng đứt đoạn, sau tiếng bước chân trượt đá, bạn nghe loáng thoáng một giọng nói quen thuộc ra lệnh qua bộ đàm phải thu hồi chiếc cặp đen bằng mọi giá.
+— "Mở hết cửa van số 74 trong mười lăm phút cho nước cuốn sạch vết nứt mố đập! Đừng lo cho thằng dẫn đường và con bé quay phim — tôi đã giữ con Hà ở lại dưới trạm và bảo chỉ xả nước làm ướt máy rồi!"
+
+Giọng nói lạnh lùng phát ra từ bộ đàm trên đập thượng nguồn đêm ấy không ai khác chính là ông Khang!
 
 ~ {not ban_ghi_am_thoi_loi} +ban_ghi_am_thoi_loi
 
-* {cuon_phim_16mm ? Cần vật phẩm: Cuộn phim nhựa 16mm} Lắp tiếp cuộn phim 16mm vào máy chiếu để đối chiếu hình ảnh với âm thanh -> chieu_phim_16mm
-* Đi xuống nhà kho máy phát điện để kiểm tra nguồn điện và dụng cụ -> nha_kho_may_phat
-* Quay lại đại sảnh kiểm tra thái độ của mọi người quanh lò sưởi -> mat_dien_dai_sanh
+* {cuon_phim_16mm and not chieu_phim_16mm ? Cần vật phẩm: Cuộn phim nhựa 16mm} Lắp tiếp cuộn phim 16mm vào máy chiếu để xem trọn vẹn hình ảnh đêm đó -> chieu_phim_16mm
+* {chia_khoa_dong_ho and not cuon_phim_16mm} Dùng chìa khóa đồng số 04 mở tủ sắt tìm cuộn phim đối chiếu -> mo_tu_ho_so_sat
+* {not nha_kho_may_phat} Đi xuống nhà kho máy phát điện và bến hồ Nguyệt Cảnh tìm thêm vật chứng -> nha_kho_may_phat
+* Quay về giao diện phòng dựng phim để chọn hướng di chuyển -> phong_dung_phim_dem
 
 == chieu_phim_16mm
-Bạn tắt đèn sợi đốt trong phòng dựng, xỏ dải phim nhựa 16mm qua bánh răng máy chiếu cổ rồi gạt công tắc. Tiếng máy lạch cạch đều đặn vang lên trong bóng tối đặc quánh, hắt lên bức tường vôi trắng những thước phim đen trắng rung nhẹ theo bước chân người quay đêm.
+Bạn tắt đèn trần phòng dựng, xỏ dải phim nhựa 16mm quay bằng máy Bolex của đạo diễn Trọng qua bánh răng máy chiếu rồi gạt công tắc. Tiếng cơ khí lạch cạch đều đặn vang lên trong bóng tối, hắt lên mảng tường vôi trắng những thước phim đen trắng sắc nét quay dưới ánh đèn pha mỏm đá.
 
-Khung hình hiện ra cảnh lòng hẻm Đá Đỏ mờ sương dưới ánh đèn pha công suất lớn. Bất ngờ, ống kính lia sang bên trái vách đá — nơi một bóng người mặc áo mưa măng-tô tối màu đang đứng quay lưng nói chuyện qua bộ đàm, tay xách chiếc cặp da đen đựng hồ sơ dự án. Khi người đó hơi nghiêng cổ tay đưa máy liên lạc lên miệng, ánh đèn pin lóe lên trên mặt đồng hồ dây da vuông và một vết sẹo dài chạy dọc cổ tay trái!
+Khung hình hiện ra lòng hẻm Đá Đỏ mưa quất tơi tả trước thời điểm lũ ập xuống vài phút. Ở góc trái vách đá, một thanh niên mặc áo mưa sẫm màu đang ôm chặt chiếc cặp da đựng hồ sơ leo lên thang sắt theo hiệu lệnh của người cầm máy; khi cậu ta vươn tay trái bám vào bậc sắt, ánh đèn rọi rõ vết sẹo dài dọc cổ tay trái — chính là anh Tùng năm hai mươi tuổi đang cố cứu chiếc cặp tài liệu chứ không phải kẻ rình rập ám hại! Còn ở góc cao phía bờ đập phụ trên đỉnh vách đá, ống kính tele của Trọng kịp zoom sát vào trạm gác van số 74: bóng một người đàn ông khoác măng-tô cổ lọ cầm bộ đàm đứng ngay cạnh vô-lăng mở cống xả dưới biển hiệu "CÔNG TRÌNH PHỤ 74", phía dưới chân dốc là bóng người dẫn đường mặc áo kiểm lâm đang hoảng hốt vẫy tay ra hiệu có người còn kẹt dưới hẻm nhưng kẻ trên đập vẫn lạnh lùng quay lưng!
 
-Vừa đúng lúc cuộn phim sắp chạy hết đoạn cuối, dãy đèn đại sảnh ngoài hành lang bỗng tắt phụt, máy chiếu ngừng quay cái rụp trong bóng tối mịt mùng!
+{bat_lai_cau_dao: Ngay khi khung hình cuối cùng vừa chạy tuột khỏi trục cuốn phim với tiếng lạch phạch khô khốc, bạn nghe tiếng ván gỗ ngoài cầu thang hông dẫn lên tầng áp mái bỗng cót két gấp gáp giữa tiếng gió bão!|Vừa đúng lúc khung hình cuối cùng trên đỉnh đập phụ hiện rõ nhất, bóng đèn hành lang lẫn máy chiếu trong phòng bỗng tắt phụt cái rụp — tiếng máy phát điện ngoài sân im bặt trong bóng tối mịt mùng!}
 
-* Rút đèn pin điện thoại lần theo hành lang chạy ra nhà kho máy phát điện -> nha_kho_may_phat
-* Đẩy cửa lao thẳng ra đại sảnh kiểm tra xem ai vừa ngắt cầu dao -> mat_dien_dai_sanh
+* {not nha_kho_may_phat} Bật đèn điện thoại lần theo lối hông xuống ngay nhà kho máy phát điện kiểm tra -> nha_kho_may_phat
+* {bat_lai_cau_dao and not doc_thu_trong_ba_lo and den_pin_doi} Cầm đèn pin rọi xa xuống bến xuồng hồ Nguyệt Cảnh kiểm tra trước -> ben_thuyen_ho
+* {bat_lai_cau_dao} Lần theo tiếng bước chân leo lên tầng áp mái kiểm tra phòng cũ của Trọng -> tang_ap_mai
+* Đẩy cửa bước nhanh ra đại sảnh xem phản ứng của ông Khang và mọi người -> mat_dien_dai_sanh
 
 == nha_kho_may_phat
-Con đường lát đá sỏi dẫn từ hông nhà gỗ xuống nhà kho máy phát điện ngập chìm trong màn sương đỏ đục như khói bếp. Tiếng máy nổ diesel đã im bặt hoàn toàn từ lúc nào, chỉ còn tiếng nước hồ Nguyệt Cảnh vỗ ì oạp lạnh lẽo vào bờ đá sát vách kho.
+Con đường lát đá sỏi dẫn từ hông nhà gỗ xuống nhà kho máy phát điện chìm trong màn sương đỏ quạch như khói bếp. Tiếng máy nổ diesel đã tắt lịm, chỉ còn tiếng sóng hồ Nguyệt Cảnh vỗ ì oạp lạnh buốt vào kè đá sát vách kho.
 
-Cửa nhà kho hé mở một khe hẹp. Vừa bước vào trong, ánh đèn điện thoại chiếu thẳng vào bảng điện: cần gạt cầu dao tổng đã bị kéo xuống bằng tay chứ không phải do hết nhiên liệu hay chập mạch! Trên bàn thợ gần ô cửa sổ có một chiếc đèn pin rọi xa chuyên dụng còn đầy pin và một cây kìm cộng lực nhỏ đặt cạnh thùng đồ nghề mở tung.
+Cánh cửa gỗ nhà kho khép hờ. Vừa rọi đèn điện thoại bước vào trong, bạn thấy ngay cần gạt cầu dao tổng trên bảng điện đã bị ai đó kéo sập xuống bằng tay chứ máy phát hoàn toàn chưa hết dầu! Trên bàn nguội sát cửa sổ đặt một chiếc đèn pin hợp kim rọi xa còn đầy điện và một cây kìm cộng lực nhỏ nằm cạnh thùng đồ nghề cơ khí đang mở nắp. Dưới nền xi-măng in rõ vệt bùn đỏ dẫn từ cửa sau nhà kho hướng thẳng xuống bến xuồng bên bờ hồ.
 
-* [1 lần] Lấy chiếc đèn pin rọi xa và kìm cộng lực phòng thân ~ +den_pin_doi; +kim_cat_thep -> lay_do_nha_kho
-* Đẩy mạnh cần gạt cầu dao tổng lên để khôi phục ánh sáng cho khu nhà -> bat_lai_cau_dao
-* {den_pin_doi ? Cần vật phẩm: Đèn pin rọi xa} Soi đèn lần theo dấu chân bùn đi ra bến thuyền hồ Nguyệt Cảnh -> ben_thuyen_ho
+* [1 lần] Thu lấy đèn pin rọi xa và cây kìm cộng lực, đồng thời lục soát gầm bàn thợ ~ {not den_pin_doi} +den_pin_doi; {not kim_cat_thep} +kim_cat_thep -> lay_do_nha_kho
+* {not bat_lai_cau_dao} Đẩy mạnh cần gạt cầu dao tổng lên để cấp điện trở lại cho khu nhà -> bat_lai_cau_dao
+* {den_pin_doi ? Cần vật phẩm: Đèn pin rọi xa} Bật đèn pin rọi xa lần theo vệt bùn đỏ xuống bến xuồng hồ Nguyệt Cảnh -> ben_thuyen_ho
+* {bat_lai_cau_dao and (not ban_ghi_am_thoi_loi or not cuon_phim_16mm)} Quay về phòng dựng phim hoàn tất việc khôi phục băng và phim -> phong_dung_phim_dem
 
 == lay_do_nha_kho
-Bạn thu nhanh chiếc đèn pin hợp kim vào túi áo khoác và kẹp cây kìm cộng lực gọn gàng bên thắt lưng. Khi bật thử quầng sáng trắng của đèn pin quét ngang gầm bàn máy phát điện, bạn phát hiện một thanh chốt neo thép dự phòng nằm lẫn dưới khay giẻ lau dính dầu!
+Bạn cài cây kìm cộng lực vào đai thắt lưng và bật thử chiếc đèn pin hợp kim rọi xa. Khi luồng sáng trắng sắc lẹm quét qua gầm bàn máy phát điện, bạn phát hiện một thanh chốt neo thép chịu lực dự phòng của cầu treo được bọc kỹ trong tấm giẻ sạch giấu sâu dưới gầm kệ sắt, bên cạnh còn đặt sẵn bộ đai ốc hãm vừa tháo từ ngoài đầu vực!
 
-Chính bác Sáu từng khẳng định toàn bộ phụ tùng sửa cầu treo đều được khóa kỹ trong kho riêng mà không ai giữ chìa ngoài ông Khang — vậy mà thanh chốt chịu lực này lại bị giấu sẵn ở đây!
+Chi tiết ấy khiến bạn chợt hiểu ra một điểm cực kỳ quan trọng: kẻ tháo chốt cầu treo tối nay không hề ném bộ đai ốc và chốt neo xuống vực sâu để phá hủy vĩnh viễn cây cầu, mà cất giấu cẩn thận ngay tại đây như thể dự định sẽ lắp trả lại sau khi đêm nay kết thúc!
 
 ~ {not bang_chot_cau} +bang_chot_cau
 
-* Gạt cầu dao tổng để bật lại điện cho ngôi nhà -> bat_lai_cau_dao
-* Soi đèn pin theo dấu bùn ướt dẫn thẳng ra bến thuyền bên hồ -> ben_thuyen_ho
+* {not bat_lai_cau_dao} Gạt cầu dao tổng để bật lại điện cho toàn bộ khu nhà gỗ -> bat_lai_cau_dao
+* Soi đèn pin rọi xa lần theo dấu bùn đỏ ra thẳng bến xuồng bên hồ -> ben_thuyen_ho
+* {bat_lai_cau_dao and (not ban_ghi_am_thoi_loi or not cuon_phim_16mm)} Quay lại phòng dựng phim kiểm tra cuộn băng và tủ sắt số 04 -> phong_dung_phim_dem
 
 == bat_lai_cau_dao
-Bạn dùng hết sức kéo mạnh cần gạt cầu dao tổng lên vị trí đóng mạch. Động cơ diesel ngoài mái hiên khục khặc vài tiếng rồi gầm lên đều đặn, thắp sáng trở lại dãy đèn vàng dọc hành lang nhà gỗ Thông Đỏ.
+Bạn nắm chặt tay cầm cách điện, dứt khoát đẩy cần cầu dao tổng đóng mạch trở lại. Động cơ diesel ngoài mái che khục khặc vài nhịp rồi nổ giòn đều đặn, thắp sáng bừng dãy đèn vàng dọc hành lang nhà gỗ Thông Đỏ.
 
-Ngay khi ánh sáng qua ô cửa kính nhà kho vừa bừng lên rọi sáng khoảng sân thông ướt sương, một bóng người cao gầy mặc áo khoác tối màu thoắt lẩn nhanh từ bụi cây phía sau nhà kho hướng về phía cầu thang hông dẫn lên tầng áp mái!
+Đúng khoảnh khắc ánh đèn sân sau vừa hắt sáng qua ô cửa kính nhà kho, bạn thoáng thấy một bóng người cao gầy mặc áo khoác tối màu lách nhanh từ rặng thông sau hiên nhà lên cầu thang gỗ bên hông dẫn thẳng tới tầng áp mái!
 
-* Soi đèn ra bến thuyền bên hồ trước khi quay vào nhà -> ben_thuyen_ho
-* Chạy nhanh vào nhà gỗ, leo thẳng lên tầng áp mái đuổi theo bóng đen -> tang_ap_mai
+* {den_pin_doi ? Cần vật phẩm: Đèn pin rọi xa} Chưa vội đuổi theo, rọi đèn pin xuống bến xuồng bên hồ kiểm tra dấu bùn đỏ trước -> ben_thuyen_ho
+* {not den_pin_doi} Quay lại bàn nguội lấy đèn pin rọi xa và kìm cộng lực trước khi đi tiếp ~ {not den_pin_doi} +den_pin_doi; {not kim_cat_thep} +kim_cat_thep -> lay_do_nha_kho
+* {(not ban_ghi_am_thoi_loi or not cuon_phim_16mm)} Tranh thủ lúc có điện quay về phòng dựng phim giải mã cuộn băng và mở tủ sắt -> phong_dung_phim_dem
+* Chạy nhanh theo lối cầu thang hông lên thẳng tầng áp mái truy đuổi bóng người kia -> tang_ap_mai
 
 == ben_thuyen_ho
-Ánh đèn pin rọi xa xuyên qua màn sương đặc quánh trên mặt hồ Nguyệt Cảnh phẳng lặng như một tấm gương đen kịt. Bến thuyền gỗ bên bờ đã mục nát một nửa theo năm tháng, nhưng chiếc xuồng máy vỏ nhôm buộc hờ bên cọc gỗ lại mới được lau rửa sạch sẽ và dưới sàn xuồng còn đọng nước hồ mới tát cạn.
+Luồng sáng đèn pin rọi xa đâm xuyên màn sương mù đặc quánh trên mặt hồ Nguyệt Cảnh đen thẳm và phẳng lặng như gương. Cầu tàu gỗ đã mục ruỗng một nửa theo năm tháng, nhưng chiếc xuồng nhôm buộc bên cọc lim lại vừa được ai đó chùi rửa bùn đất, dưới lòng xuồng vẫn đọng vũng nước hồ lạnh ngắt mới tát dở.
 
-Nằm khuất dưới băng ghế mũi xuồng là một chiếc ba lô lặn bọc cao su kín nước vẫn còn ẩm sương lạnh, bên trong chứa một ống kính máy quay cũ phủ đầy tảo hồ và một phong thư bọc túi ni-lông dán kín chưa kịp gửi! Ai đó đã thực sự lặn xuống hẻm ngập nước dưới lòng hồ Nguyệt Cảnh để trục vớt bằng chứng bảy năm trước!
+Giấu kỹ dưới hộc ghế mũi xuồng là một túi lặn cao su chống nước in logo cửa hàng thể thao phố núi{hoa_don_thiet_bi: — trùng khớp hoàn toàn với mẩu phiếu đặt cọc mang chữ ký tắt T.Đ. bạn nhặt được dưới chân trụ cầu treo|}. Bên trong túi lặn, ngoài chiếc mặt nạ kính còn tanh mùi tảo đáy hồ và thân máy ghi âm Nagra rỗng ruột đã rỉ sét, còn có một túi ni-lông ép nhiệt hai lớp bảo quản tập giấy tờ vừa được trục vớt từ chiếc cặp da chìm dưới cửa cống số 2!
 
-* [1 lần] Mở phong thư niêm phong trong ba lô lặn để đọc nội dung ~ +thu_tinh_nghich -> doc_thu_trong_ba_lo
-* Quay trở lại khu nhà gỗ, lên tầng áp mái kiểm tra khu phòng ở cũ -> tang_ap_mai
-* Chạy thẳng vào đại sảnh triệu tập mọi người đối chất -> mat_dien_dai_sanh
+* [1 lần] Mở lớp bao chống nước đọc tập tài liệu vừa được trục vớt dưới lòng hồ ~ {not thu_tinh_nghich} +thu_tinh_nghich -> doc_thu_trong_ba_lo
+* {(not ban_ghi_am_thoi_loi or not cuon_phim_16mm)} Quay vào phòng dựng phim đối chiếu với cuộn băng gốc và tủ hồ sơ 04 -> phong_dung_phim_dem
+* Vòng theo cầu thang hông lên tầng áp mái kiểm tra phòng cũ của đạo diễn Trọng -> tang_ap_mai
+* Mang những gì phát hiện được vào thẳng đại sảnh đối chất với mọi người -> mat_dien_dai_sanh
 
 == doc_thu_trong_ba_lo
-Bạn rạch lớp túi ni-lông chống ẩm, rút ra bức thư viết bằng mực tím đã nhòe đôi chỗ nhưng chữ ký và con số ở cuối trang vẫn rõ nét. Đó là bản sao bảng kê tiền đền bù giải phóng mặt bằng thủy điện bị rút ruột hàng tỷ đồng của công ty tư vấn cũ — nơi ông Khang giữ vai trò giám đốc điều hành, còn chữ ký xác nhận nghiệm thu giả mạo bên dưới lại mang tên kỹ thuật viên âm thanh kỳ cựu... vốn là chú ruột của anh Tùng!
+Bạn mở chốt kẹp túi chống nước, rút ra tập hồ sơ in dấu mộc đỏ đã nhòe viền nhưng phần chữ số và chữ ký vẫn còn nguyên vẹn. Đó là bảng quyết toán gia cố địa chất và đền bù sạt lở công trình đập phụ số 74 do công ty tư vấn của ông Khang lập bảy năm trước, nâng khống khối lượng bê tông chống thấm lên gấp bốn lần thực tế; bên dưới mục kỹ sư khảo sát nghiệm thu là chữ ký mang tên Trần Đình Thái — kèm bản giám định bút tích tư nhân do đạo diễn Trọng thuê làm chứng minh chữ ký ấy đã bị đồ lại giả mạo!
 
-Ở mặt sau trang giấy có nét bút ghi chú thêm bằng mực xanh mới hơn rất nhiều: *"Chú tôi trước khi mất vì uất ức đã thề không tự nguyện ký tờ giấy này. Tôi sẽ tìm cho ra bản gốc để minh oan cho chú và đạo diễn Trọng."* Hóa ra vụ sạt lở bảy năm trước chôn vùi cả hai hồ sơ cùng lúc!
+Ở tờ giấy lót mới kẹp thêm bên ngoài bằng nét mực xanh viết đầu tuần này, bạn đọc thấy những dòng chữ run lên vì nén giận của chủ nhân chiếc túi lặn: "Chú Thái uất ức mang tiếng ký khống công trình sụt lún đến lúc nhắm mắt vẫn không rửa được nỗi oan. Hai đêm lặn dưới cửa cống số 2 cuối cùng cháu cũng vớt được chiếc cặp của anh Trọng. Đêm nay cháu nhất định không để ông Khang mang cuộn băng gốc rời khỏi Thông Đỏ phi tang thêm một lần nữa!" — Ký tên tắt: Trần Đạt Tùng (T.Đ.).
 
-* Mang toàn bộ bằng chứng chạy ngay lên tầng áp mái kiểm tra phòng cũ -> tang_ap_mai
-* Trở lại đại sảnh đối mặt trực tiếp với những người đang chờ bên lò sưởi -> mat_dien_dai_sanh
+* {(not ban_ghi_am_thoi_loi or not cuon_phim_16mm)} Trở về phòng dựng phim hoàn tất việc tách pha cuộn băng và xem phim 16mm -> phong_dung_phim_dem
+* Mang tập chứng từ chạy ngay lên tầng áp mái tìm gặp anh Tùng -> tang_ap_mai
+* Đi thẳng vào đại sảnh đối mặt với ông Khang và những người quanh lò sưởi -> mat_dien_dai_sanh
 
 == tang_ap_mai
-Cầu thang gỗ hẹp dẫn lên tầng áp mái kẽo kẹt nặng nề dưới từng bước chân. Không khí trên này ngột ngạt mùi gỗ thông cũ kỹ và mùi ẩm mốc của hàng chục thùng các-tông đựng trang phục, dây cáp và đạo cụ làm phim bị bỏ quên suốt bảy năm trời.
+Cầu thang gỗ hẹp dẫn lên tầng áp mái kẽo kẹt dưới từng bước chân. Không khí sát mái ngói ngột ngạt mùi gỗ thông ẩm và mùi bụi bặm của hàng chục thùng đạo cụ, chân máy gãy cùng phông bạt làm phim nằm im suốt bảy năm ròng.
 
-Ở cuối dãy hành lang áp mái là căn phòng từng được đạo diễn Trọng dùng làm phòng làm việc riêng trong suốt thời gian bấm máy. Cánh cửa gỗ hiện đang khép hờ, nhưng thanh khoen ổ khóa ngoài đã bị cắt đứt ngọt xớt bằng kìm sắc. Từ khe cửa tối om thoảng ra mùi thuốc lá sợi khét lẹt và tiếng lật giấy sột soạt rất khẽ bên trong.
+Ở cuối dãy hành lang áp mái là căn phòng từng được đạo diễn Trọng dùng làm chỗ nghỉ và cất bản nháp kịch bản. Cánh cửa gỗ hiện đang khép hờ, bản lề khoen khóa sắt gỉ sét bên ngoài vừa bị ai đó dùng thanh sắt dẹt bẩy bung khỏi khung gỗ. Qua khe cửa hẹp hắt ra ánh lửa đèn dầu leo lét và tiếng sột soạt lục tìm các tập bìa hồ sơ bên trong.
 
-* Đẩy bật cửa bước vào phòng làm việc cũ của đạo diễn Trọng -> phong_dao_dien_ap_mai
-* {den_pin_doi ? Cần vật phẩm: Đèn pin rọi xa} Tắt đèn hành lang, rọi đèn pin qua ô cửa kính nhỏ bên vách để quan sát trước -> nhin_trom_ap_mai
+* Đẩy thẳng cánh cửa gỗ bước vào căn phòng áp mái -> phong_dao_dien_ap_mai
+* {den_pin_doi ? Cần vật phẩm: Đèn pin rọi xa} Tắt đèn hành lang, soi luồng sáng hẹp qua ô kính thông gió bên vách để quan sát trước -> nhin_trom_ap_mai
 
 == nhin_trom_ap_mai
-Bạn nhẹ nhàng áp sát ô cửa kính nhỏ bám bụi bên vách gỗ và bật luồng sáng hẹp của chiếc đèn pin rọi xa lướt qua khe rèm vải. Bên trong phòng, anh Tùng đang quỳ bên chiếc rương gỗ mở tung, tay phải cầm bật lửa soi sát vào xấp ảnh phim âm bản đặt trong khay sắt như đang tìm kiếm một khuôn mặt cụ thể!
+Bạn nép sát vách gỗ, hướng tia sáng mảnh của đèn pin qua khe ô kính thông gió bám bụi. Giữa căn phòng ngổn ngang thùng gỗ, anh Tùng đang quỳ một gối bên chiếc rương sắt cũ vừa bị cạy nắp, tay phải cầm thanh sắt dẹt, tay trái nâng dải phim âm bản chụp hiện trường vết nứt mố đập số 74 lên soi trước ngọn đèn dầu!
 
-Khi anh ta giơ cổ tay trái lên che bớt ánh đèn dầu tù mù trước mắt, ánh sáng phản chiếu rõ mồn một vết sẹo dài chạy dọc xuống mu bàn tay — hoàn toàn trùng khớp với bóng người mặc áo măng-tô trên cuộn phim 16mm năm nào!
+Khi ống tay áo khoác của anh ta tụt xuống khuỷu tay, vết sẹo dài chạy dọc cổ tay trái hiện ra rõ mồn một dưới ánh đèn — {chieu_phim_16mm: khớp hoàn toàn với chàng trợ lý hai mươi tuổi đã liều mạng ôm chiếc cặp chứng từ leo thang sắt thoát lũ trong cuộn phim Bolex 16mm bạn vừa xem!|một vết sẹo sâu do kim loại cứa mạnh để lại từ nhiều năm trước.} Tùng không hề đốt phá chứng cứ; ngược lại, anh ta đang cẩn thận cho từng dải phim âm bản vào ống nhựa chống ẩm để cất giữ!
 
-~ tinh_tao = min(100, tinh_tao + 10)
+~ {nhin_trom_ap_mai == 1} tinh_tao = min(100, tinh_tao + 10)
 
-* Đạp bật cửa xông vào giật lấy khay ảnh trước khi ngọn lửa bén tới -> xung_dot_voi_tung
-* Khẽ lùi xuống tầng dưới gọi chị Hà và bác Sáu cùng lên vây bắt -> goi_nguoi_vay_bat
+* Gõ nhẹ rồi đẩy cửa bước vào nói chuyện thẳng thắn để thuyết phục Tùng phối hợp -> doi_thoai_voi_tung
+* Đạp bật cửa lao vào khống chế Tùng ngay tại chỗ để tra hỏi -> xung_dot_voi_tung
+* Lặng lẽ rút xuống cầu thang gọi chị Hà và bác Sáu cùng lên vây chặn lối ra -> goi_nguoi_vay_bat
 
 == phong_dao_dien_ap_mai
-Bạn đẩy mạnh cánh cửa gỗ bước thẳng vào căn phòng áp mái tối om. Bóng người bên chiếc rương gỗ giật mình quay phắt lại, hất đổ chiếc đèn dầu phụ làm xấp ảnh âm bản trên bàn trượt rơi xuống gầm tủ gỗ.
+Bạn đẩy mạnh cánh cửa gỗ bước vào căn phòng áp mái lờ mờ ánh đèn dầu. Bóng người bên chiếc rương sắt giật mình quay phắt lại, vội nhét ống nhựa đựng phim âm bản vào túi áo ngực rồi nắm chặt thanh sắt nạy rương chắn trước ngực.
 
-Đó chính là anh Tùng! Gương mặt điềm đạm thường ngày giờ đanh lại dưới ánh đèn hắt từ khe cửa. Trong tay anh ta lăm lăm thanh sắt nặng dùng để cậy rương gỗ, đứng chắn ngay lối thoát duy nhất dẫn ra cầu thang.
+Đó chính là anh Tùng! Vẻ trầm lặng thường ngày biến mất, thay bằng ánh mắt căng thẳng tột độ dưới quầng sáng leo lét: "Kỹ sư Minh... cậu làm việc cho ông Khang hay thực sự muốn tìm ra kẻ đã giết anh Trọng? Tôi khuyên cậu đừng cản tôi đêm nay — sáu giờ sáng mai khi kiểm lâm tới nơi, mọi thứ mới được phép rời khỏi đỉnh đồi này!"
 
-"Kỹ sư Minh... cậu đi quá giới hạn công việc thuê mướn rồi đấy," Tùng gằn giọng, hơi thở dồn dập. "Chú tôi không tự ký giấy nghiệm thu khống ấy, và tôi không thể để ông Khang đốt sạch mọi dấu vết trước khi sáng mai trời hửng nắng!"
-
-* Lùi sát mép bàn, vừa nói chuyện kéo dài thời gian vừa quan sát khoảng trống xung quanh -> doi_thoai_voi_tung
-* {kim_cat_thep ? Cần vật phẩm: Kìm cộng lực nhỏ} Rút nhanh cây kìm cộng lực thủ thế và áp sát khống chế Tùng -> xung_dot_voi_tung
+* Giữ khoảng cách an toàn, bình tĩnh mở lời trao đổi để làm rõ động cơ của Tùng -> doi_thoai_voi_tung
+* {kim_cat_thep ? Cần vật phẩm: Kìm cộng lực nhỏ} Rút cây kìm cộng lực áp sát gạt thanh sắt để khống chế Tùng trước -> xung_dot_voi_tung
 
 == xung_dot_voi_tung
-Không để Tùng kịp vung thanh sắt xuống, bạn bước sải tới dùng thân cây kìm cộng lực gạt ngang cổ tay trái anh ta rồi ép sát đối phương vào vách gỗ áp mái. Thanh sắt rơi xuống sàn gỗ đánh xoảng một tiếng vang dội khắp tầng lầu.
+Không để Tùng kịp lùi lại chốt cửa sau, bạn bước sải tới dùng thân thép cây kìm cộng lực gạt mạnh thanh sắt khỏi tay anh ta rồi khóa chặt cánh tay đối phương vào vách gỗ áp mái. Thanh sắt rơi xuống sàn gỗ vang lên một tiếng choang chát chúa khắp khu nhà.
 
-Nghe tiếng động mạnh, ông Khang, chị Hà và bác Sáu hối hả chạy ùa lên cầu thang. Dưới ánh đèn pin sáng choang, Tùng thở dốc nhìn trân trối vào xấp ảnh âm bản rơi vương vãi dưới sàn: "Các người tưởng tôi muốn hủy phim để che giấu tội cho ông Khang sao? Chính tay tôi năm xưa từng bị ông ta ép mang cặp tài liệu xuống hẻm Đá Đỏ rồi suýt mất mạng cùng Trọng khi ông ta mở van xả phụ! Hai năm trước tôi tự thuê đồ lặn xuống lòng hồ vớt lại chứng cứ để đòi công lý cho chú mình!"
+Nghe tiếng động lớn trên lầu, ông Khang, chị Hà và bác Sáu vội vã cầm đèn chạy ùa lên cầu thang. Dưới ánh đèn chiếu chéo, Tùng nghiến răng nhìn thẳng vào mặt ông Khang: "Ông tưởng thuê kỹ sư về lọc băng trước để kiểm tra xem giọng ông trên bộ đàm có bị thu dính không rồi tiêu hủy hết là xong ư? Bảy năm trước ông mở cống xả 74 dìm chết anh Trọng để giấu hồ sơ móng đập rút ruột mang chữ ký giả của chú Thái tôi! Tuần này tôi lặn xuống đáy hồ vớt lại chứng cứ và tháo tạm chốt cầu tối nay chính là để giữ chân ông lại chờ công an!"
 
-* Yêu cầu tất cả xuống đại sảnh đối chất công khai với đầy đủ vật chứng -> dai_sanh_doi_chat_cuoi
-* {niem_tin >= 65 and ban_ghi_am_thoi_loi ? Cần: Niềm tin nhóm >= 65 và Đoạn ghi âm tiếng còi báo lũ} Trấn an Tùng và đề nghị hợp tác vạch mặt kẻ chủ mưu thực sự -> hop_tac_cung_tung
+* Yêu cầu tất cả xuống ngay đại sảnh, bày toàn bộ vật chứng ra bàn để đối chất công khai -> dai_sanh_doi_chat_cuoi
+* {niem_tin >= 65 and ban_ghi_am_thoi_loi ? Cần: Niềm tin nhóm >= 65 và Bản lọc âm mốc 02:14} Buông tay cởi trói cho Tùng, xác nhận lời Tùng khớp với bản lọc âm 02:14 và liên thủ vạch mặt ông Khang -> hop_tac_cung_tung
 
 == doi_thoai_voi_tung
-Bạn giơ hai tay giữ khoảng cách an toàn, giọng điềm tĩnh vang lên giữa căn phòng áp mái: "Tôi không tới đây để bao che cho ai cả, Tùng. Tôi đã nghe đoạn còi báo lũ trong cuộn băng gốc và đọc bức thư giấu dưới chiếc xuồng máy bên hồ Nguyệt Cảnh rồi."
+Bạn giơ hai tay mở rộng tỏ ý không thù địch, giọng nói điềm tĩnh vang lên giữa căn phòng áp mái: "{ban_ghi_am_thoi_loi and thu_tinh_nghich: Tôi không bao che cho ông Khang đâu, Tùng. Tôi đã tách pha nghe rõ mệnh lệnh mở cống 74 của ông ta ở mốc 02:14, cũng đã đọc tập hồ sơ minh oan cho chú Thái của anh dưới mũi xuồng rồi.|{ban_ghi_am_thoi_loi: Tôi không làm tay sai cho ông Khang đâu, Tùng. Tôi vừa tách pha cuộn băng 02:14 và nghe rõ chính giọng ông ta ra lệnh mở hết cửa van số 74 trên bộ đàm đêm đó rồi.|{thu_tinh_nghich: Tôi không đứng về phía ông Khang đâu, Tùng. Tôi đã xuống bến xuồng và đọc tập hồ sơ giám định chữ ký giả của chú Trần Đình Thái mà anh vừa trục vớt dưới cửa cống số 2 rồi.|Tôi được thuê phục dựng âm thanh, nhưng tôi chỉ phục vụ sự thật chứ không giúp ai xóa dấu vết cả. Anh tháo chốt cầu tối nay là để giữ ông Khang không thể mang cuộn băng tẩu thoát trước bình minh, đúng không?}}}"
 
-Tùng thoáng khựng lại, thanh sắt trên tay hơi hạ xuống một tấc, ánh mắt dao động dữ dội: "Cậu... đã xuống tận bến xuồng? Vậy cậu hiểu vì sao đêm đó chính tôi bị đẩy xuống vực làm vật thế mạng chứ? Khi Trọng quay được cảnh ông Khang chỉ đạo xả van phụ để xóa dấu vết sạt lở móng đập, tôi đã bị ông ta uy hiếp bằng khoản nợ thuốc men của chú mình. Hai năm trước tôi quay lại đây lặn tìm chứng cứ, và đêm nay tôi tháo chốt cầu treo vì sợ ông Khang mang hết cuộn băng trốn khỏi rừng trước lúc trời sáng!"
+Đôi vai căng cứng của Tùng chùng xuống, thanh sắt trên tay hạ hẳn xuống sàn gỗ. Anh thở hắt ra một hơi nghẹn đắng: "Vậy là cậu đã nhìn thấu rồi. Đêm 14/10 năm ấy anh Trọng phát hiện hộp phim của chị Hà bị tráo nên chỉ gọi riêng tôi mang cặp tài liệu gốc xuống hẻm Đá Đỏ. Khi lũ từ cống 74 ập xuống, tôi bám được vào thang sắt nên sống sót nhưng cổ tay toạc một đường dài và chiếc cặp rơi tuột xuống cửa cống ngập nước. Suốt bảy năm ông Khang lấy danh dự người chú đang hấp hối ra đe dọa tôi vì tôi không có bằng chứng. Mãi đầu tuần này tôi mới thuê đồ lặn mò được chiếc cặp dưới đáy hồ, gửi nặc danh một khung ảnh 16mm ép ông ta lộ diện tại đây, rồi tháo tạm chốt cầu giấu dưới nhà kho để giam ông ta lại tới sáng mai!"
 
-* Đề nghị Tùng buông thanh sắt, cùng xuống đại sảnh đối chất trực tiếp với ông Khang -> hop_tac_cung_tung
-* Lợi dụng lúc Tùng mất cảnh giác, lao tới đoạt thanh sắt rồi gọi mọi người lên -> bat_giu_tung_that_bai
+* Cùng Tùng mang ống phim âm bản xuống đại sảnh vạch trần toàn bộ chân tướng -> hop_tac_cung_tung
+* {not ban_ghi_am_thoi_loi or not cuon_phim_16mm} Bảo Tùng canh giữ rương phim âm bản, còn bạn xuống phòng dựng phim hoàn tất nốt băng và phim 16mm -> phong_dung_phim_dem
+* Nghi ngờ Tùng vẫn đang đánh lạc hướng, bất ngờ lao tới giật thanh sắt bắt trói anh ta -> bat_giu_tung_that_bai
 
 == bat_giu_tung_that_bai
-Bạn lao tới chộp lấy cổ tay Tùng, nhưng anh ta phản xạ nhanh hơn hẳn trong bóng tối chật hẹp. Một cú húc vai mạnh khiến bạn ngã văng vào đống thùng các-tông cũ, đầu đập mạnh xuống sàn gỗ choáng váng.
+Bạn bất ngờ vọt tới chộp cổ tay Tùng để tước thanh sắt, nhưng người kỹ thuật viên quen leo trèo rừng núi phản xạ cực nhanh trong không gian hẹp. Anh ta lách vai gạt mạnh khiến bạn mất đà ngã nhào vào chồng thùng đạo cụ mục, thái dương va sượt cạnh bàn gỗ đau điếng.
 
-Khi bạn ôm trán gượng dậy được bên khung cửa, tiếng bước chân nặng nề của Tùng đã chạy biến xuống cầu thang sau hướng ra rừng thông đêm bão!
+"Tôi không thể để cậu giao ống phim âm bản cuối cùng này vào tay lão Khang!" — Tùng gằn giọng, chộp lấy ống nhựa chống ẩm rồi lao vọt qua lối cầu thang phụ phía sau, biến mất vào màn mưa rừng tối sẫm!
 
 ~ tinh_tao = max(0, tinh_tao - 30); niem_tin = max(0, niem_tin - 15)
 
-* Ôm đầu gượng đứng dậy chạy xuống đại sảnh báo động cho mọi người -> mat_dien_dai_sanh
+* Nén cơn choáng váng đứng dậy, đi xuống đại sảnh kiểm tra tình hình mọi người -> mat_dien_dai_sanh
 
 == goi_nguoi_vay_bat
-Bạn lặng lẽ rút xuống cầu thang, gọi nhỏ chị Hà và bác Sáu mang theo đèn pin cùng lên tầng áp mái vây chặn lối ra, đồng thời để ông Khang đi sau cùng nhằm quan sát phản ứng của ông ta.
+Bạn lặng lẽ lùi khỏi hành lang áp mái, xuống tầng dưới gọi nhỏ chị Hà và bác Sáu cầm đèn pin cùng lên chặn đầu cầu thang, cố ý để ông Khang đi sau cùng nhằm quan sát từng biểu cảm trên gương mặt vị nhà sản xuất.
 
-Khi cả nhóm ập vào căn phòng cũ, Tùng không còn đường thoát đành buông thanh sắt xuống sàn, nhưng ánh mắt anh ta xoáy thẳng vào ông Khang với vẻ căm phẫn tột độ: "Ông mời kỹ sư Minh tới đây không phải để tìm sự thật, mà để kiểm tra xem giọng ông trong cuộn băng còn nhận ra được không trước khi ông ném tất cả vào lò sưởi!"
+Khi cả nhóm đẩy cửa ập vào, Tùng không hề chống cự mà đặt ngay thanh sắt xuống sàn, giơ cao ống nhựa đựng phim âm bản vết nứt mố đập số 74 và chỉ thẳng vào mặt ông Khang: "Tốt lắm, có đủ nhân chứng ở đây cả rồi! Ông Khang, ông dám để kỹ sư Minh mở to bản băng tách pha lúc 02 giờ 14 phút đêm 14/10 cho chị Hà và bác Sáu cùng nghe xem ai đã ra lệnh xả ngập hẻm Đá Đỏ không?!"
 
-* Yêu cầu cả nhóm giữ nguyên hiện trường, xuống đại sảnh đối chất toàn bộ hồ sơ -> dai_sanh_doi_chat_cuoi
+* Yêu cầu tất cả giữ nguyên vật chứng, xuống bàn lớn đại sảnh đối chất dứt điểm -> dai_sanh_doi_chat_cuoi
 
 == hop_tac_cung_tung
-Nghe bạn phân tích rành mạch từng chi tiết khớp nhau giữa sổ tay đạo diễn Trọng, cuộn phim 16mm và bức thư dưới bến thuyền, Tùng từ từ buông thanh sắt xuống sàn gỗ, thở phào một hơi dài nhẹ nhõm.
+{ban_ghi_am_thoi_loi and cuon_phim_16mm: Khi nghe bạn xác nhận cả đoạn băng tách pha 02:14 lẫn cuộn phim máy phụ Bolex trong tủ sắt số 04 đều đã nằm gọn trong tay mình, ánh mắt Tùng bừng sáng niềm nhẹ nhõm sau bảy năm đằng đẵng mang nỗi oan cho người chú đã khuất.|Nghe bạn cam kết sẽ đưa toàn bộ chứng cứ ra ánh sáng pháp luật chứ không giao riêng cho ông Khang, Tùng gật đầu thật mạnh, cất kỹ ống phim âm bản vết nứt mố đập vào túi ngực.}
 
-"Được, nếu cậu thực sự đứng về phía sự thật, tôi sẽ đưa cậu xem nốt vết sẹo trên cổ tay tôi đêm bị đuổi giết năm xưa và giúp cậu lắp lại thanh chốt cầu treo để sáng mai chúng ta đưa toàn bộ vật chứng giao công an huyện," Tùng nói, giọng kiên quyết trở lại.
+"Thanh chốt cầu treo và bộ đai ốc tôi vẫn cất nguyên dưới gầm bàn nhà kho máy phát, chỉ cần cây kìm cộng lực xiết hãm lại một sợi cáp chính là người nhẹ cân có thể vượt vực ra trạm kiểm lâm bất cứ lúc nào," Tùng dứt khoát nói. "Giờ chúng ta xuống đại sảnh buộc cả ông Khang lẫn những người từng im lặng năm xưa phải nói hết sự thật!"
 
-Hai người cùng đi xuống cầu thang gỗ tiến thẳng vào đại sảnh nơi ông Khang đang đứng đợi cạnh lò sưởi.
+~ {hop_tac_cung_tung == 1} niem_tin = min(100, niem_tin + 20)
 
-* [1 lần] Cùng Tùng xuống đại sảnh đối chất trực tiếp với ông Khang trước mặt chị Hà và bác Sáu ~ niem_tin = min(100, niem_tin + 20) -> dai_sanh_doi_chat_cuoi
+* {not ban_ghi_am_thoi_loi or not cuon_phim_16mm} Ghé qua phòng dựng phim lấy nốt bản lọc âm và cuộn phim 16mm trước khi ra đại sảnh -> phong_dung_phim_dem
+* Cùng Tùng bước thẳng xuống đại sảnh mở cuộc đối chất cuối cùng bên lò sưởi -> dai_sanh_doi_chat_cuoi
 
 == mat_dien_dai_sanh
-Bạn chạy xuống đại sảnh khi bầu không khí bên lò sưởi căng như dây đàn. Ngoài khung cửa sổ kính rộng, mưa rừng bắt đầu trút xuống xối xả, quất rào rào lên mái ngói gỗ thông.
+Bạn bước vào đại sảnh khi bầu không khí quanh lò sưởi căng như dây đàn sắp đứt. Ngoài khung cửa kính lớn, mưa rừng cao nguyên bắt đầu trút xuống xối xả, quất rào rào lên mái gỗ thông.
 
-Ông Khang đứng cạnh cửa sổ tối om, một tay giữ chặt chiếc va-li da đen bên chân, còn chị Hà đang cố dò sóng trên chiếc máy bộ đàm cũ phát ra tiếng rè rè vô vọng. "Cậu tìm được gì trên gác hay trong phòng dựng rồi, kỹ sư Minh?" — ông Khang hỏi, giọng lạnh băng như nước hồ đêm. "Thằng Tùng vừa chạy qua hành lang sau rồi. Chính cậu ta là kẻ tháo chốt cầu treo và ngắt cầu dao điện để bịt đầu mối bảy năm trước!"
+Ông Khang đứng tựa mép bàn dài, bàn tay đặt đè lên chiếc cặp da đen, còn chị Hà ngồi co rúm bên chiếc máy bộ đàm cũ chỉ phát ra tiếng sôi nhiễu trắng. "Kỹ sư Minh, cậu kiểm tra được đến đâu rồi?" — ông Khang nheo mắt hỏi, giọng trầm lạnh như gió khe vực. "{bat_giu_tung_that_bai: Tôi vừa thấy bóng thằng Tùng lao ra phía rừng thông sau nhà. Chính nó là kẻ tháo chốt cầu treo tối nay để cướp hồ sơ tống tiền tôi đấy!|{nha_kho_may_phat or chieu_phim_16mm: Vừa rồi điện chập chờn tắt phụt, lại chẳng thấy mặt thằng Tùng đâu — rõ ràng cậu ta đang giở trò mờ ám quanh phòng dựng và đầu cầu treo!|Thằng Tùng nãy giờ biến đi đâu không rõ mặt. Cậu đã lọc xong tạp âm cuộn băng 1/4 inch cho tôi kiểm tra chưa?}}"
 
-* {ban_ghi_am_thoi_loi and nhat_ky_dao_dien and thu_tinh_nghich ? Cần đủ: Đoạn ghi âm còi lũ + Nhật ký đạo diễn + Thư trong xuồng} Phơi bày toàn bộ chứng cứ chống lại ông Khang ngay trước mặt chị Hà và bác Sáu -> dai_sanh_doi_chat_cuoi
-* {ve_sinh_thai and hoa_don_thiet_bi ? Cần đủ: Vé kiểm lâm + Biên nhận thuê thiết bị lặn} Hỏi thẳng chị Hà và bác Sáu về vai trò người dẫn đường đêm xưa trước khi quyết định -> doi_thoai_nhom_cuoi
-* {not ban_ghi_am_thoi_loi} Thừa nhận mình chưa kịp nghe trọn cuộn băng và đề nghị cả nhóm cố thủ bên lò sưởi chờ trời sáng -> ket_co_thu_cho_sang
-* Ra đầu cầu treo trong mưa bão kiểm tra xem có thể tự sửa cầu thoát ra ngoài ngay trong đêm -> sua_cau_trong_dem
+* {ban_ghi_am_thoi_loi and nhat_ky_dao_dien and thu_tinh_nghich ? Cần đủ: Bản lọc âm 02:14 + Sổ tay đạo diễn + Tập chứng từ trục vớt} Đặt thẳng toàn bộ bằng chứng lên bàn, vạch trần tội ác của ông Khang trước mặt mọi người -> dai_sanh_doi_chat_cuoi
+* {ve_sinh_thai and (hoa_don_thiet_bi or nhat_ky_dao_dien) ? Cần: Vé kiểm lâm + (Phiếu cọc đồ lặn hoặc Sổ tay đạo diễn)} Chất vấn chị Hà và bác Sáu về hộp phim bị tráo cùng người dẫn đường giả năm xưa -> doi_thoai_nhom_cuoi
+* {not ban_ghi_am_thoi_loi or not cuon_phim_16mm} Lấy cớ cần tinh chỉnh thêm đầu từ để quay lại phòng dựng phim thu thập nốt chứng cứ -> phong_dung_phim_dem
+* {not nha_kho_may_phat} Ra ngoài kiểm tra nhà kho máy phát điện và bến xuồng bên hồ -> nha_kho_may_phat
+* {not ban_ghi_am_thoi_loi} Giấu nhẹm tiến độ, đề nghị cả nhóm khóa chặt cửa cố thủ bên lò sưởi chờ tới sáng -> ket_co_thu_cho_sang
+* Khoác áo mưa ra thẳng đầu cầu treo tìm cách khôi phục dây cáp vượt vực ngay trong đêm -> sua_cau_trong_dem
 
 == doi_thoai_nhom_cuoi
-Bạn rút tấm vé kiểm lâm bảy năm trước và tờ biên nhận thuê thiết bị lặn đặt lên mặt bàn gỗ dưới ánh lửa lò sưởi: "Không chỉ mình Tùng có bí mật. Bác Sáu, người dẫn đường không có tên trong danh sách kiểm lâm đêm đó chính là người em họ của bác phải không? Và ông Khang đã trả tiền để đưa đoàn làm phim rẽ nhầm xuống hẻm Đá Đỏ đúng giờ xả van phụ!"
+Bạn rút tấm vé kiểm lâm đề ngày 14/10 đặt mạnh xuống mặt bàn gỗ dưới ánh lửa lò sưởi, mắt nhìn thẳng vào bác Sáu rồi chuyển sang chị Hà: "Trước khi kết tội anh Tùng, hai người hãy nói thật đi. Bác Sáu, người dẫn đường ký tên giả trên tấm vé này chính là người nhà của bác được ông Khang thuê dẫn đoàn rẽ xuống khe cạn dưới cống số 2, phải không? Và chị Hà — anh Tùng không hề bỏ thuốc ngủ vào trà của chị; năm đó chính ông Khang đã trả tiền bảo chị giả vờ trật cổ chân ở lại trạm dưới và tráo phôi phim trắng vào ba lô để làm hỏng cảnh quay mố đập nứt!"
 
-Bác Sáu khẽ cúi đầu run rẩy, hai bàn tay chai sạn siết chặt vào nhau: "Tôi không biết ông Khang định xả nước thật... Ông ta chỉ bảo muốn dọa đoàn phim bỏ cuộc để giữ yên công trình..."
+Bác Sáu rùng mình cúi gầm mặt, đôi bàn tay già nua run bắn: "Ông Khang thề với tôi và thằng em họ rằng chỉ mở hé van rỉ nước làm ướt máy móc cho đoàn phim bỏ về... Nào ngờ nửa đêm ông ta xả trắng cửa cống cuốn phăng cả anh Trọng lẫn thằng em tôi bị thương tật suốt đời..."
 
-Chị Hà sững sờ lùi lại một bước, ánh mắt bàng hoàng nhìn ông Khang đang lùi dần về phía cửa gỗ.
+Chị Hà bật khóc nức nở, hai tay bưng mặt gục xuống bàn: "Tôi nợ viện phí cho mẹ nên nghe lời ông ấy tráo hộp phim để đổi lấy khoản tiền ứng trước... Suốt bảy năm nay đêm nào tôi cũng mơ thấy tiếng nước lũ, tôi đổ cho Tùng chỉ vì sợ cậu ấy quay lại phơi bày chuyện tôi đã tiếp tay giữ chân máy quay chính! Tôi không hề biết ông Khang định giết người!"
 
-~ niem_tin = min(100, niem_tin + 10)
+~ {doi_thoai_nhom_cuoi == 1} niem_tin = min(100, niem_tin + 15)
 
-* {ban_ghi_am_thoi_loi and cuon_phim_16mm ? Cần đủ: Đoạn ghi âm còi lũ + Cuộn phim 16mm} Buộc ông Khang phải đối mặt với toàn bộ sự thật ngay tại đại sảnh -> dai_sanh_doi_chat_cuoi
-* Cho phép bác Sáu chuộc lỗi bằng cách ra đầu vực hỗ trợ lắp lại cầu treo -> sua_cau_trong_dem
+* {ban_ghi_am_thoi_loi and cuon_phim_16mm ? Cần đủ: Bản lọc âm 02:14 + Cuộn phim nhựa 16mm} Mở ngay bản ghi âm 02:14 và trưng cuộn phim Bolex dự phòng để kết thúc vở kịch của ông Khang -> dai_sanh_doi_chat_cuoi
+* {not ban_ghi_am_thoi_loi or not cuon_phim_16mm} Bảo bác Sáu và chị Hà giữ chân ông Khang tại sảnh, chạy vào phòng dựng lấy nốt băng và phim -> phong_dung_phim_dem
+* Đề nghị bác Sáu chuộc lỗi bằng cách dẫn đường ra đầu vực phụ lắp lại chốt cầu treo báo công an -> sua_cau_trong_dem
 
 == dai_sanh_doi_chat_cuoi
-Bạn đặt từng vật chứng lên chiếc bàn gỗ dài dưới ánh lửa lò sưởi bập bùng: cuộn băng từ ghi lại tiếng còi xả đập đêm bão, cuốn sổ tay của đạo diễn Trọng với mã số **"K - T - 74"**, tờ biên nhận thuê thiết bị lặn và bức thư vạch trần hồ sơ nghiệm thu giả mạo.
+Giữa tiếng mưa gõ dồn dập lên mái ngói gỗ thông, bạn đặt các vật chứng quyết định lên mặt bàn dài trước ánh lửa lò sưởi rực đỏ: {ban_ghi_am_thoi_loi: đầu máy phát lại đoạn âm thanh tách pha mốc `02:14`|cuộn băng từ gốc hai kênh},{cuon_phim_16mm: hộp phim nhựa 16mm quay từ máy phụ Bolex của đạo diễn Trọng,|} {nhat_ky_dao_dien: cuốn sổ tay ghi mã hiệu "K - T - 74",|} và {thu_tinh_nghich: tập hồ sơ quyết toán giả mạo chữ ký kỹ sư Trần Đình Thái vừa vớt từ cửa cống số 2|những manh mối không thể chối cãi kết nối trực tiếp tới công trình đập phụ 74}.
 
-"Số 74 chính là mã hiệu công trình đập phụ thượng nguồn hồ Nguyệt Cảnh, còn K và T là Khang và chú của Tùng," bạn nói rành mạch từng chữ giữa tiếng mưa gõ mái ngói. "Bảy năm trước ông lợi dụng đêm bão mở van xả nước để hủy hiện trường sạt lở móng đập, vô tình cuốn mất đoàn làm phim của đạo diễn Trọng. Đêm nay ông lại mời tôi tới đây để kiểm chứng xem băng gốc có còn nhận ra giọng nói của ông không trước khi cho tất cả chìm nghỉm cùng cây cầu đứt chốt!"
+"Ván bài kết thúc rồi, ông Khang," bạn cất giọng đanh thép vang khắp đại sảnh. "Bảy năm trước, để che giấu vụ rút ruột bê tông chống thấm ở đập phụ số 74 và chữ ký nghiệm thu giả mạo chú của Tùng, ông đã mua chuộc chị Hà tráo hộp phim chính và thuê người dẫn đoàn vào lòng hẻm Đá Đỏ. Nhưng đạo diễn Trọng đã nhìn thấu cái bẫy ấy: anh ấy âm thầm quay bằng máy phụ Bolex 16mm, giấu chìa khóa tủ 04 trong đồng hồ quả lắc lúc 11 giờ 45 trước khi đi, và thu chồng hai kênh ngược pha toàn bộ mệnh lệnh mở hết cửa van số 74 của ông qua bộ đàm lúc 02 giờ 14 phút! Hai hôm trước nhận được tấm ảnh 16mm cảnh cáo của Tùng, ông cuống cuồng thuê tôi tới đây tách pha cuộn băng vì sợ vẫn còn bản sao thứ hai nằm lại Thông Đỏ trước ngày tháo dỡ!"
 
-Sắc mặt ông Khang tái nhợt như sáp trong giây lát, rồi ông bất ngờ chộp lấy chiếc đèn bão trên bàn hất mạnh về phía kệ hồ sơ gỗ thông nhằm tạo đám cháy thoát thân giữa đêm bão!
+Trước ánh mắt sững sờ rồi bùng lên phẫn uất của chị Hà và bác Sáu khi nghe chính giọng nói lạnh máu phát ra từ đoạn băng, gương mặt ông Khang co giật trắng bệch. Trong cơn túng quẫn cùng đường, ông ta bất ngờ vung tay quật đổ cây đèn bão dầu hỏa trên kệ sang đống rèm vải và hộp phim trên bàn nhằm phóng hỏa tiêu hủy bằng chứng để mở đường máu chạy ra rừng!
 
-* {vet_dau_cap and hoa_don_thiet_bi and cuon_phim_16mm ? Cần đủ: Vết dầu găng tay + Biên nhận thuê đồ lặn + Cuộn phim 16mm} Chặn đứng ông Khang cùng chị Hà và bác Sáu, bảo vệ nguyên vẹn cuộn phim & băng gốc -> ket_chan_tuong_tron_ven
-* Lao tới dập tắt ngọn lửa đèn bão để cứu cuộn băng gốc mặc cho ông Khang chạy thoát ra rừng -> ket_cuu_bang_hung_thu_thoat
-* {bang_chot_cau and kim_cat_thep ? Cần đủ: Chốt neo dự phòng + Kìm cộng lực} Bắt giữ ông Khang rồi ra đầu vực lắp lại chốt cầu treo báo tin ngay trong đêm -> ket_vuot_vuc_bao_tin
-* Đề nghị với ông Khang một thỏa thuận im lặng để đổi lấy an toàn cho tất cả mọi người đến sáng -> ket_thoa_hiep_bong_toi
+* {vet_dau_cap and hoa_don_thiet_bi and cuon_phim_16mm and ban_ghi_am_thoi_loi ? Cần đủ: Đôi găng mỡ cáp + Phiếu cọc đồ lặn + Cuộn phim 16mm + Bản lọc âm 02:14} Phối hợp ăn ý cùng cả nhóm dập lửa ngay lập tức, khóa chặt ông Khang và bảo toàn trọn vẹn hồ sơ -> ket_chan_tuong_tron_ven
+* Lao mình chụp tấm thảm dập lửa cứu cuộn băng và hộp phim mặc cho ông Khang xô cửa chạy thoát vào rừng -> ket_cuu_bang_hung_thu_thoat
+* {bang_chot_cau and kim_cat_thep ? Cần đủ: Chốt neo dự phòng + Kìm cộng lực} Khống chế ông Khang giao cho mọi người canh giữ rồi mang chốt thép ra sửa cầu vượt vực gọi công an ngay trong đêm -> ket_vuot_vuc_bao_tin
+* Lợi dụng lúc hỗn loạn trước ngọn lửa, gạt đèn sang bên và ép ông Khang ký thỏa thuận bồi thường ngầm để đổi lấy sự im lặng -> ket_thoa_hiep_bong_toi
 
 == sua_cau_trong_dem
-Không muốn ngồi yên chờ đợi trong ngôi nhà đầy rẫy âm mưu khi mưa lũ mỗi lúc một nặng hạt, bạn khoác áo mưa đi ra phía đầu cầu treo đổ nghiêng bên bờ vực thẳm. Tiếng nước suối réo ầm ầm dưới đáy khe sâu vọng lên lạnh buốt xương sống.
+Không muốn ngồi chờ bị động giữa ngôi nhà gỗ chất chồng bí mật khi mưa nguồn mỗi lúc một xối xả, bạn khoác áo mưa cầm đèn lao ra đầu cầu treo đang đổ nghiêng bên bờ vực sương đỏ. Dưới đáy khe sâu bốn mươi mét, dòng suối lũ mới dâng gầm réo ầm ầm lạnh buốt sống lưng.
 
-* {bang_chot_cau and kim_cat_thep and tinh_tao >= 60 ? Cần: Chốt neo thép + Kìm cộng lực + Độ tỉnh táo >= 60} Cố định lại dây cáp chính bên trụ trái để men theo cầu sang đường tỉnh lộ -> ket_vuot_vuc_bao_tin
-* Bước thử lên nhịp cầu gỗ đang nghiêng giữa gió bão để tìm đường vượt vực bằng tay không -> ket_sa_xuong_vuc_sau
+* {bang_chot_cau and kim_cat_thep and tinh_tao >= 60 ? Cần: Chốt neo dự phòng + Kìm cộng lực + Độ tỉnh táo >= 60} Lắp thanh chốt thép dự phòng vào bệ trụ trái, dùng kìm cộng lực khóa cứng đai ốc để men theo cáp chính vượt vực -> ket_vuot_vuc_bao_tin
+* Liều lĩnh bám tay không vào sợi cáp phụ và lan can gỗ đang nghiêng chúi giữa gió giật để bò sang bờ bên kia -> ket_sa_xuong_vuc_sau
+* Nhận thấy quá nguy hiểm khi thiếu dụng cụ neo cáp, quay trở vào đại sảnh tìm hướng khác -> mat_dien_dai_sanh
 
 == ket_chan_tuong_tron_ven
-Ngay khi chiếc đèn bão vừa văng ra, bạn kịp dùng áo khoác dày trùm lên ngọn lửa dập tắt đám cháy trước khi bén sang đống giấy tờ. Cùng lúc đó, bác Sáu vung cây gậy sắt chặn ngang cửa gỗ, còn anh Tùng và chị Hà khóa chặt hai tay ông Khang ngay giữa đại sảnh.
+Ngay khoảnh khắc cây đèn bão vừa vỡ tung làm lửa dầu bén lên mép bàn, bạn đã phản xạ cực nhanh hất tấm chăn len dày cạnh ghế trùm kín ngọn lửa, bảo vệ nguyên vẹn máy Studer, cuộn băng 1/4 inch và hộp phim Bolex 16mm không sứt mẻ một khung hình. Cùng tích tắc ấy, bác Sáu vung thanh cời sắt chắn ngang chốt cửa chính, {bat_giu_tung_that_bai: còn chị Hà lao tới giằng chặt chiếc cặp da khiến ông Khang loạng choạng ngã khụy đúng lúc anh Tùng khoác áo mưa ướt sũng từ hiên sau ập vào khóa cứng hai tay kẻ chủ mưu|còn anh Tùng và chị Hà đồng loạt ập tới khóa chặt hai tay ông Khang ép sát xuống sàn gỗ đại sảnh}.
 
-Suốt phần còn lại của đêm mưa bão trên đỉnh đại ngàn, không còn ai phải trốn chạy hay che giấu bí mật nào nữa. Rạng sáng hôm sau, khi sương tan trên mặt hồ Nguyệt Cảnh và đội kiểm lâm theo đường mòn bên sườn núi tiếp cận khu nhà gỗ Thông Đỏ, toàn bộ cuộn băng từ 1/4 inch, cuộn phim 16mm gốc và lời khai của cả bốn nhân chứng được bàn giao nguyên vẹn. Bảy năm oan khuất của đạo diễn Trọng và đoàn làm phim tài liệu cuối cùng cũng được đưa ra ánh sáng.
+Suốt những giờ còn lại của đêm mưa bão trên đỉnh đại ngàn, không còn lời nói dối nào có thể che chắn cho tội ác. Rạng sáng hôm sau, khi ánh bình minh xé tan màn sương đỏ trên mặt hồ Nguyệt Cảnh và đội kiểm lâm cùng công an huyện men theo đường mòn sườn đông tiếp cận khu nhà gỗ Thông Đỏ, toàn bộ bản lọc âm 02:14, cuộn phim 16mm chưa từng qua cắt dựng, tập hồ sơ chữ ký giả công trình 74 cùng lời thú tội làm chứng của chị Hà và bác Sáu được lập biên bản bàn giao đầy đủ. Sau bảy năm vùi sâu dưới đáy nước lạnh, danh dự của kỹ sư Trần Đình Thái và linh hồn đạo diễn Trọng cuối cùng đã được trả lại trọn vẹn dưới ánh mặt trời.
 
 @ending: ket_1 | Tiếng Vọng Dưới Lòng Hồ Nguyệt Cảnh (Kết thúc Đích thực)
 
 == ket_vuot_vuc_bao_tin
-Giữa màn sương đỏ đục và tiếng gió rít bên bờ vực sâu, bạn dùng cây kìm cộng lực xiết chặt thanh chốt neo thép dự phòng vào trụ bê tông cầu treo, kéo căng lại sợi cáp chính đủ sức chịu tải cho một người vượt qua.
+Giữa màn sương đỏ quạch và từng đợt gió lạnh quất rát mặt bên bờ vực sâu, bạn tì chắc đầu gối xuống bệ bê tông, luồn thanh chốt neo thép dự phòng xuyên qua khuyết cáp chính rồi dùng kìm cộng lực xiết chặt bộ đai ốc hãm đến từng vòng ren cuối cùng. Sợi cáp thép chủ lực căng bật trở lại, nâng mặt sàn cầu gỗ thoát khỏi thế trượt tự do.
 
-Từng bước một bám chắc dây văng giữa cơn mưa lạnh buốt, bạn vượt sang bờ bên kia khe vực và chạy bộ hơn hai cây số ra trạm kiểm lâm ngoài đường tỉnh lộ. Chỉ chưa đầy một giờ sau, ánh đèn pha của xe chuyên dụng đã rọi sáng lối vào khu nhà gỗ Thông Đỏ, kịp thời giải cứu nhóm người mắc kẹt và thu giữ toàn bộ chứng cứ của vụ án bảy năm trước.
+Từng bước một ghì chặt dây văng giữa cơn mưa rừng tầm tã, bạn vượt qua bốn mươi mét khe vực sang bờ tỉnh lộ và chạy bộ một mạch hơn hai cây số tới trạm kiểm lâm trực ban. Chưa đầy một giờ sau, đoàn xe chuyên dụng của công an huyện và lực lượng cứu hộ đã mở đường rừng vào thẳng khu Thông Đỏ, kịp thời bắt giữ kẻ chủ mưu và niêm phong nguyên vẹn toàn bộ tang vật của kỳ án bảy năm trước.
 
 @ending: ket_2 | Nhịp Cầu Xuyên Đêm Bão
 
 == ket_cuu_bang_hung_thu_thoat
-Bạn lao người qua bàn gỗ, dùng tấm thảm len phủ kín ngọn lửa đang bén vào hộp thiếc đựng phim nhựa và cuộn băng từ. Khi ngọn lửa vừa tắt lịm trong làn khói khét, cánh cửa hông nhà gỗ đã bật mở — ông Khang ôm chiếc va-li chạy biến vào màn rừng thông đặc quánh sương đêm.
+Không một giây chần chừ trước lưỡi lửa dầu hỏa đang táp thẳng vào cuộn băng từ và hộp thiếc phim 16mm, bạn lao người qua mặt bàn, dùng chính chiếc áo khoác dạ ướt mưa của mình dập tắt ngọn lửa ngay trước khi nhựa phim kịp bốc cháy. Khi làn khói khét vừa tan đi, cánh cửa hông đại sảnh đã bật tung — ông Khang bỏ lại chiếc cặp da rỗng, liều mạng lao mình vào màn rừng thông mịt mùng sương đêm.
 
-Dù kẻ chủ mưu kịp bỏ trốn vào rừng sâu trước khi trời sáng, nhưng toàn bộ cuộn băng ghi âm tiếng còi xả đập và thước phim 16mm vẫn được bạn bảo vệ nguyên vẹn. Chưa đầy hai ngày sau khi chứng cứ được công bố, lệnh truy nã toàn quốc đã khép lại vòng vây quanh bóng tối bảy năm ở Thông Đỏ.
+Dù kẻ chủ mưu kịp lợi dụng địa hình rừng già thoát thân trong đêm mưa bão, nhưng toàn bộ bản ghi âm tách pha 02:14, cuộn phim Bolex 16mm và tập chứng từ trục vớt dưới đáy hồ đều được bạn giữ sạch sẽ không mất một tờ. Chỉ bốn mươi tám giờ sau khi lệnh truy nã đặc biệt được phát đi trên toàn quốc, ông Khang đã bị bắt giữ tại một bến xe liên tỉnh, khép lại vĩnh viễn bóng ma bảy năm ám ảnh hồ Nguyệt Cảnh.
 
 @ending: ket_3 | Bảo Toàn Chứng Cứ Giữa Biển Lửa
 
 == ket_thoa_hiep_bong_toi
-Giữa cơn mưa gào thét ngoài vách gỗ và ngọn lửa chập chờn của lò sưởi, bạn hạ giọng đề xuất một thỏa thuận kín đáo với ông Khang: cuộn băng từ sẽ được coi là hỏng hoàn toàn do ngấm nước, đổi lại mọi người ở Thông Đỏ được bình an rời núi vào sáng mai cùng một quỹ bồi thường bí mật gửi gia đình đạo diễn Trọng.
+Ngay khi ngọn lửa vừa bùng lên ở góc bàn, bạn nhanh chân giẫm tắt vệt dầu cháy rồi lạnh lùng ấn tay giữ chặt nắp hộp phim, ra hiệu cho những người xung quanh lùi lại và buộc ông Khang phải nghe một điều kiện duy nhất trong đêm tối: bản băng tách pha sẽ được tuyên bố là nhiễu hỏng không thể phục hồi, đổi lại ông ta phải chuyển ngay khoản tiền bồi thường lớn vào quỹ ẩn danh cho gia đình đạo diễn Trọng cùng thân nhân kỹ sư Thái, đồng thời đảm bảo mọi người rời núi an toàn vào sáng mai.
 
-Rạng sáng hôm sau khi màn sương đỏ tan dần trên đỉnh thông già, chiếc xe tiếp tế đưa bạn quay lại thành phố với khoản thù lao gấp ba lần giao kèo. Thế nhưng suốt nhiều năm về sau, mỗi khi nghe tiếng gió rít qua cửa sổ những đêm mưa cao nguyên, bạn vẫn chẳng thể quên được giọng nói tuyệt vọng của đạo diễn Trọng trong đoạn băng 02:14 chưa từng được công bố.
+Khi nắng sớm làm tan lớp sương đỏ trên ngọn thông già, chuyến xe giải tỏa đưa bạn rời cao nguyên với khoản thù lao vượt xa mọi hợp đồng từng ký. Thế nhưng suốt nhiều năm về sau, mỗi khi nghe tiếng mưa đêm gõ nhịp trên mái tôn thành phố, bạn vẫn giật mình tỉnh giấc bởi {ban_ghi_am_thoi_loi: tiếng kêu cứu nghẹt thở của đạo diễn Trọng ở mốc 02:14 trong cuộn băng bị chính tay bạn khóa kín|cảm giác lạnh buốt của cuộn băng từ ẩm nước chưa bao giờ được cất lên tiếng nói thật sự của người đã khuất}.
 
 @ending: ket_4 | Bản Giao Ước Trong Màn Sương
 
 == ket_co_thu_cho_sang
-Nhận thấy chứng cứ trong tay chưa đủ kết nối toàn bộ đường dây, bạn chọn cách giữ im lặng, cùng chị Hà và bác Sáu chia ca thức canh bên lò sưởi chờ qua đêm mưa bão.
+Nhận thấy trong tay vẫn chưa có bản lọc âm quyết định để kết tội bất kỳ ai giữa lúc lòng người ly tán, bạn chọn giải pháp an toàn nhất là đóng chặt cửa đại sảnh, đề nghị mọi người gom chung về ngồi canh quanh lò sưởi chờ đội tiếp tế sáng mai tìm vào.
 
-Thế nhưng khi bình minh ló dạng trên ngọn thông và đội tiếp tế tìm vào tới nơi, phòng dựng phim cũ đã trống trơn: đầu phát băng từ bị tháo mất bo mạch và cuộn phim 16mm biến mất không dấu vết. Kẻ đứng sau bi kịch bảy năm trước một lần nữa dùng tiền bạc và màn sương núi che lấp tất cả, chỉ để lại trong bạn nỗi day dứt khôn nguôi về một sự thật bị bỏ lỡ trong gang tấc.
+Thế nhưng giữa tiếng mưa gào suốt nửa đêm về sáng, cơn mệt mỏi rã rời khiến cả nhóm chợp mắt lúc nào không hay bên đống than tàn. Khi tiếng còi xe kiểm lâm vang lên bên kia bờ vực lúc bình minh, cánh cửa sổ phòng dựng phim đã bị cạy bung từ phía ngoài: bộ đầu từ máy Studer bị tháo rời ném xuống suối, cuộn băng 1/4 inch cháy thành tro đen trong chậu sắt, còn ông Khang lạnh lùng phủi tay báo cáo mọi tư liệu cũ đã hư hỏng do chập điện đêm bão. Bạn rời Thông Đỏ bình an vô sự, nhưng biết rõ mình đã để vụt mất cơ hội duy nhất đòi lại công bằng cho những linh hồn nằm dưới đáy hồ Nguyệt Cảnh.
 
 @ending: ket_5 | Bình Minh Trong Màn Sương Kín
 
 == ket_sa_xuong_vuc_sau
-Không có chốt neo dự phòng và kìm xiết cáp, bạn liều mình bám vào thanh lan can gỗ trơn trượt của nhịp cầu đang nghiêng hẳn sang một bên để tìm đường vượt vực trong đêm tối.
+Không có thanh chốt neo thép dự phòng cũng chẳng đủ dụng cụ khóa hãm đầu cáp, bạn vẫn đánh liều bước chân lên tấm ván đầu cầu đang nghiêng chúi bốn mươi lăm độ, hai tay bấu chặt sợi cáp phụ trơn nhẫy mỡ máy và nước mưa lạnh cóng để dò dẫm sang bờ bên kia.
 
-Đúng lúc bạn đi tới giữa nhịp cầu, một cơn gió giật ngang hẻm núi thổi bạt màn sương đỏ, làm sợi cáp phụ bên phải tuột khỏi ròng rọc với tiếng rít chói tai. Nhịp cầu gỗ vặn xoắn trong tích tắc, nuốt chửng ánh đèn pin le lói xuống lòng vực sâu thẳm của đại ngàn Bắc Tây Nguyên.
+Đúng lúc bạn nhích tới lưng chừng khe vực sâu hun hút, một luồng gió lốc xoáy dọc hẻm núi bất ngờ quật ngang mặt cầu, bẻ tuột nốt vòng ren cuối cùng của sợi cáp phụ còn lại với một tiếng rít chói tai! Cả giàn ván thông vặn xoắn rơi sập vào khoảng không đặc quánh, cuốn theo ánh đèn nhỏ bé của bạn chìm nghỉm xuống đáy vực sương đỏ đại ngàn.
 
 @ending: ket_6 | Lạc Lối Giữa Vực Sương Đỏ

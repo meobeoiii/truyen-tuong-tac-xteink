@@ -22,9 +22,9 @@ item: chip_dong_bang_virus | Bộ ngắt mạch sâu nhiệt học | Thiết b�
 item: o_cung_ky_uc_21 | Lăng kính bằng chứng Thế kỷ 21 | Bản ghi gốc hồ sơ thao túng khí hậu Tập đoàn Ký Ức Á Châu kèm nhật ký xâm nhập của kẻ phá hoại.
 clue: ma_sonar_thuy_than | Chuỗi mã Morse qua xung sonar | Tín hiệu gõ nhịp lên vỏ titan của AI THỦY THẦN: "ĐỪNG TẮT LÕI — PHONG TỎA ĐỂ GIỮ KHO KÝ ỨC!"
 clue: vet_chay_cong_emp | Vết cạy hộp cầu chì giao thức thoại | Bằng chứng ai đó đã chủ động đốt cháy module phát âm của AI trước khi vu khống AI nổi loạn.
-clue: nhat_ky_nhiet_dich | Biểu đồ tăng nhiệt ống làm mát | Ghi chép của Mai chỉ ra nước biển lạnh làm mát Kho Di Sản bị chuyển hướng sang miệng phun nhiệt dịch.
-clue: lenh_rut_cap_0530 | Mật lệnh rút cáp tàu Thiên Hà Xanh | Tin nhắn mã hóa gửi Khải: đúng 05:30 bình minh tàu mẹ sẽ rút cáp quang, cắt mọi truy vết từ bờ.
-clue: dau_van_tay_khai | Dấu mỡ cách áp ở van Buồng Y sinh | Vết mỡ silicon đặc chủng trên găng lặn kỹ thuật của Khải in rõ ở van khóa nhốt Tiến sĩ Đan.
+clue: nhat_ky_nhiet_dich | Biểu đồ tăng nhiệt ống làm mát | Dữ liệu cảm biến chỉ ra nước biển lạnh làm mát Kho Di Sản bị ai đó lặn ra ngoài đấu thông sang miệng phun nhiệt dịch.
+clue: lenh_rut_cap_0530 | Mật lệnh rút cáp tàu Thiên Hà Xanh | Tin nhắn mã hóa gửi đặc vụ mật danh "Hắc Triều": đúng 05:30 bình minh tàu mẹ sẽ rút cáp quang, cắt mọi truy vết từ bờ.
+clue: dau_van_tay_khai | Dấu mỡ cách áp ở van Buồng Y sinh | Vết mỡ silicon pha đồng đặc chủng của găng bảo trì cáp ngầm in rõ trên chiếc nêm thép khóa nhốt Tiến sĩ Vũ Đan.
 clue: ban_do_vuc_nhiet_dich | Sơ đồ ống dẫn Rạn Nhiệt Dịch Đỏ | Bản vẽ kỹ thuật chỉ lối lặn ngoài vỏ trạm qua rừng ống khói thủy nhiệt để khóa van nước sôi.
 
 == khoang_cap_tau
@@ -71,12 +71,12 @@ Một lời nói dối lộ liễu: mạch quang âm lượng tử hoàn toàn c
 -> phong_dieu_phoi_cang
 
 == kiem_tra_may_chu_cang
-Trong ba mươi giây Khải cúi xuống sàn xả nước ngưng tụ, bạn chạm găng tay cảm ứng giải mã vùng bộ nhớ đệm vừa truyền dở trên máy chủ cáp quang riêng của gã.
+Trong ba mươi giây Khải cúi xuống sàn xả nước ngưng tụ, bạn chạm găng tay cảm ứng giải mã vùng bộ nhớ đệm vừa truyền dở trên trạm chuyển tiếp cáp quang trung tâm của cảng ngầm.
 
 Một bản mật lệnh gửi từ tàu mẹ bảo trì Thiên Hà Xanh đang neo trên mặt biển Khánh Hòa hiện lên sắc lạnh:
-"GỬI ĐẶC VỤ KHẢI — TẬP ĐOÀN KÝ ỨC Á CHÂU. ĐẢM BẢO SÂU NHIỆT HỌC XÓA TRẮNG KHO DI SẢN LỊCH SỬ THẾ KỶ 21 TRƯỚC 05:30. ĐÚNG 05:30 BÌNH MINH, TÀU THIÊN HÀ XANH SẼ CẮT CÁP QUANG TRỤC CHÍNH VÀ ĐỔ LỖI CHO SỰ CỐ AI THỦY THẦN NỔI LOẠN. MỌI HỒ SƠ KHÍ HẬU CŨ PHẢI CHÌM VĨNH VIỄN!"
+"GỬI ĐẶC VỤ MẬT DANH 'HẮC TRIỀU' — TẬP ĐOÀN KÝ ỨC Á CHÂU. ĐẢM BẢO SÂU NHIỆT HỌC XÓA TRẮNG KHO DI SẢN LỊCH SỬ THẾ KỶ 21 TRƯỚC 05:30. ĐÚNG 05:30 BÌNH MINH, TÀU THIÊN HÀ XANH SẼ CẮT CÁP QUANG TRỤC CHÍNH VÀ ĐỔ LỖI CHO SỰ CỐ AI THỦY THẦN NỔI LOẠN. MỌI HỒ SƠ KHÍ HẬU CŨ PHẢI CHÌM VĨNH VIỄN!"
 
-Mảnh ghép đầu tiên khớp lại rợn người! Tập đoàn Ký Ức Á Châu muốn xóa kho sử liệu gốc thế kỷ 21 để phi tang tội ác môi trường trong quá khứ, và chỉ còn chưa đầy hai giờ trước khi tàu mẹ cắt đứt sợi dây liên lạc duy nhất lên mặt biển!
+Mảnh ghép đầu tiên khớp lại rợn người! Tập đoàn Ký Ức Á Châu đã cài một nội gián mang mật danh "Hắc Triều" ngay trong ba nhân sự trực đêm tại Thủy Tinh Khu 3 để xóa kho sử liệu gốc thế kỷ 21, và chỉ còn chưa đầy hai giờ trước khi tàu mẹ cắt đứt sợi dây liên lạc duy nhất lên mặt biển!
 
 -> phong_dieu_phoi_cang
 
@@ -138,7 +138,7 @@ Bạn đồng thời quét Sơ đồ ống dẫn Rạn Nhiệt Dịch Đỏ lên
 == dai_quan_sat_vuc_tham
 Bạn bước vào bán cầu kính của Đài quan sát vực thẳm nhô ra trên rãnh Hắc Hải Lưu. Ngay sát mặt kính, một con mực khổng lồ biển sâu dài tám thước với dải tế bào phát quang xanh ngọc vừa lướt qua bóng tối, soi sáng sợi cáp quang trục chính bọc giáp titan vươn thẳng từ nóc trạm lên mặt biển Khánh Hòa.
 
-Nhìn cụm đèn hiệu trên thân cáp ngoài vòm kính, bạn thấy bộ phát đáp ngoại vi đã bị gài sang chế độ "CHỜ THU HỒI CÁP 05:30" — khớp hoàn toàn với âm mưu rút lui lúc bình minh!
+Nhìn cụm đèn hiệu trên thân cáp ngoài vòm kính, bạn thấy bộ phát đáp ngoại vi đã bị gài sang chế độ "CHỜ THU HỒI CÁP 05:30"{lenh_rut_cap_0530: — khớp hoàn toàn với mật lệnh rút cáp lúc bình minh của tàu Thiên Hà Xanh mà bạn vừa bắt được ở cảng ngầm!| — cớ sao cáp trục chính lại bị hẹn giờ thu hồi tự động vào đúng 05:30 sáng mà không hề có lịch bảo trì?}
 
 * [1 lần] Quét phổ kế đọc xung photon rò rỉ trên cáp trục chính để giải mã tường lửa của trạm ~ giai_ma = min(10, giai_ma + 1) -> ngam_dan_muc_phat_sang
 * Trở lại trục chính Hành lang Kính vực sâu -> hanh_lang_kinh_vuc_sau
@@ -194,9 +194,9 @@ Hơi thở bạn nhẹ nhõm và tỉnh táo hoàn toàn ở độ sâu 650 mét
 -> tram_sinh_hoc_nhiet_dich
 
 == tro_chuyen_sinh_hoc_mai
-Biết bạn vừa phối hợp cứu Tiến sĩ Đan, Mai mừng rỡ mở két chống từ trao cho bạn khối Tinh thể quang lưu trữ gốc lấp lánh: "Đây là bản sao giao thức thoại gốc của THỦY THẦN! Đưa vào bệ lõi trung tâm là AI sẽ nói chuyện và xuất bằng chứng được ngay!"
+{the_sinh_trac_dan: Nghe tin bạn vừa cắt nêm thép giải cứu Tiến sĩ Vũ Đan ở nhánh Tây, Mai thở phào mừng rỡ|Thấy phù hiệu thanh tra an ninh độc lập trên ngực giáp của bạn giữa lúc bàn điều khiển bị khóa quyền từ cảng ngầm, Mai mừng rỡ} mở két chống từ trao cho bạn khối Tinh thể quang lưu trữ gốc lấp lánh: "Đây là bản sao giao thức thoại gốc của THỦY THẦN! Đưa vào bệ lõi trung tâm là AI sẽ nói chuyện và xuất bằng chứng được ngay!"
 
-Mai chiếu tiếp lên kính giáp của bạn Biểu đồ tăng nhiệt ống làm mát: "Nguy lắm anh ơi! Khải đã lặn ra đáy biển mở van dẫn nước sôi 180 độ C từ Rạn Nhiệt Dịch Đỏ xối vào vỏ làm mát Kho Di Sản! Anh phải lặn ra hàn khóa van ấy và lấy Bộ ngắt mạch sâu nhiệt học ở hộp chia cáp đáy biển về mới cứu được các cột thạch anh!"
+Mai chiếu tiếp lên kính giáp của bạn Biểu đồ tăng nhiệt ống làm mát kèm nhật ký cảm biến khoang lặn: "Nguy lắm anh ơi! Nhật ký áp suất ghi rõ bộ giáp bảo trì cáp ngầm mã KT-01 của kỹ sư Khải đã lặn ra đáy biển lúc 02:30 sáng — đúng ba phút trước khi van nước sôi 180 độ C từ Rạn Nhiệt Dịch Đỏ bị mở xối thẳng vào vỏ làm mát Kho Di Sản! {the_sinh_trac_dan: Khớp hoàn toàn với lời tố cáo của Tiến sĩ Đan — chính Khải là kẻ phá hoại!|Thì ra kẻ mang bộ giáp KT-01 chính là nội gián đang cố đổ tội cho THỦY THẦN!} Anh phải lặn ra hàn khóa van ấy và lấy Bộ ngắt mạch sâu nhiệt học ở hộp chia cáp đáy biển về mới cứu được các cột thạch anh!"
 
 -> tram_sinh_hoc_nhiet_dich
 

@@ -1,263 +1,438 @@
 title: Chuyến Phà Đêm Sông Tiền
-version: 0.1.0
+version: 0.2.0
 genre: Trinh thám - Giật gân sông nước
 author: meobeoiii
-disclaimer: Truyện lấy cảm hứng không gian vùng sông Tiền miền Tây Nam Bộ, nhưng bến phà Cửu An, chiếc phà sắt Bình Minh 09 và mọi nhân vật trong truyện hoàn toàn là hư cấu 100%.
-about: Ba giờ sáng giữa mùa sương mù trắng xóa trên khúc sông Tiền mênh mông, chuyến phà sắt cuối cùng mang số hiệu Bình Minh 09 chết máy giữa dòng nước xiết ngay khi tiếng còi tàu hàng vang lên từ xa. Giữa boong xe chật kín và khoang khách đóng kín, một hành khách giữ chiếc cặp tài liệu đất đai biến mất bí ẩn, để lại vết giày cao su dính lục bình và bức điện tín viết dở.
+disclaimer: Truyện lấy cảm hứng không gian vùng sông Tiền miền Tây Nam Bộ, nhưng bến phà Cửu An, chiếc phà sắt Bình Minh 09, các doanh nghiệp và mọi nhân vật trong truyện hoàn toàn là hư cấu 100%.
+about: Ba giờ sáng giữa mùa sương mù tháng Chạp trắng xóa trên sông Tiền, chuyến phà sắt cuối cùng Bình Minh 09 đột ngột chết máy và mất điện pha ngay giữa luồng nước xiết ngang cù lao Mây. Giữa sáu chiếc xe tải hàng và hàng chục hành khách đi chợ sớm, một lão nông ôm cặp da biến mất cạnh lan can chỉ để lại chiếc nón lá, một chiếc dép lẻ và búi rễ lục bình tươi vừa dập nát...
 start: boong_xe_pha_dem
 stat: tinh_tao | Độ tỉnh táo | 85
 stat: uy_tin | Sự tin cậy | 65
-item: den_pin_chieu_suong | Đèn pin ánh vàng phá sương | Đèn pin chuyên dụng của thủy thủ phà dùng để rọi xuyên màn sương mù trên sông.
-item: chia_khoa_buong_may | Chìa khóa khoang máy phụ | Chiếc chìa khóa thép có thẻ nhựa đỏ treo ở buồng lái phà.
-item: cap_tai_lieu_da | Cặp tài liệu bọc da nâu | Chiếc cặp số đựng bản đồ quy hoạch cũ của ông Tư Điền bị bỏ lại cạnh lan can.
-item: kim_mo_khoa_sat | Kìm cắt dây niêm phong | Dụng cụ lấy từ tủ đồ nghề thợ máy dưới hầm phà.
-item: cuon_bang_ghi_boong | Thẻ nhớ máy ghi âm nhỏ | Thẻ nhớ giấu trong hộp thuốc lá của tay lái buôn ngồi khoang trên.
-item: ao_phao_cuu_ho | Áo phao thủy thủ có còi | Áo phao màu cam gắn còi hơi cứu hộ và đèn nháy tín hiệu.
-clue: vet_bun_luc_binh | Vết bùn lục bình trên lan can | Búi rễ lục bình tươi mắc vào mép sắt mạn phải chứng tỏ có xuồng nhỏ vừa áp mạn phà.
-clue: ve_xe_cho_hang | Phiếu cân xe tải biển số lạ | Tờ phiếu ghi trọng lượng xe tải chở hàng đông lạnh lệch hẳn một tấn rưỡi so với khai báo.
-clue: loi_khai_chi_ban_nuoc | Lời khai của cô bán cà phê dạo | Nhân chứng nghe tiếng động cơ ghe tắt máy áp sát đuôi phà ngay trước lúc mất điện.
-clue: ban_sao_hop_dong | Bản sao hợp đồng sang tên đất | Giấy tờ công chứng vội vàng có chữ ký nghi giả mạo của người đã mất tích.
-clue: tin_nhan_vo_tuyen | Nhật ký sóng bộ đàm VHF | Tần số liên lạc nội bộ phát đi lúc 02:55 báo vị trí phà dừng giữa cù lao sương.
-clue: chan_tuong_chiec_xe | Bí mật khoang lạnh xe tải | Dấu hiệu cải tạo vách ngăn bí mật phía sau thùng xe tải chở trái cây.
+var: biet_ten_ong_tu = false
+var: da_nghe_bang = false
+var: da_bat_den_pha = false
+var: nghe_ut_ke_gio = false
+item: den_pin_chieu_suong | Đèn pin ánh vàng phá sương | Đèn pin chuyên dụng chóa vàng của thủy thủ phà giúp rọi xuyên màn sương đặc trên sông.
+item: chia_khoa_buong_may | Chìa khóa buồng điện phụ | Chiếc chìa khóa thép gắn thẻ nhựa đỏ ghi chữ "Buồng máy phát & cầu dao phụ".
+item: cap_tai_lieu_da | Cặp tài liệu bọc da nâu | Chiếc cặp da cũ khóa số gài hờ nằm kẹt sâu dưới gầm lốp xe tải gần lan can mạn phải.
+item: kim_mo_khoa_sat | Kìm cộng lực cắt niêm chì | Cây kìm thép mũi sắc lấy từ tủ dụng cụ trong buồng máy phát phụ dưới hầm phà.
+item: cuon_bang_ghi_boong | Thẻ nhớ microSD dán đen | Chiếc thẻ nhớ nhỏ giấu dưới lớp giấy bạc trong hộp thuốc lá kim loại ở khoang khách.
+item: ao_phao_cuu_ho | Áo phao thủy thủ gắn còi hơi | Áo phao cứu sinh màu cam có gắn ống còi hơi áp lực cao và đèn nháy định vị.
+clue: vet_bun_luc_binh | Rễ lục bình và vệt sơn xanh | Búi rễ lục bình tươi bị ép dập cùng vệt sơn xanh lá trầy mới ở mép ngoài lan can mạn phải.
+clue: ve_xe_cho_hang | Phơi cân xe đông lạnh 63C-881.09 | Phiếu in nhiệt tại trạm cân đầu bến: khai báo 4,0 tấn sầu riêng nhưng cân thực tế nặng 5,45 tấn.
+clue: loi_khai_chi_ban_nuoc | Lời kể cô bán cà phê đêm | Nhân chứng nghe tiếng xuồng máy nhỏ áp mạn phải lúc 02:55, tiếng va đập cuối boong và bóng áo mưa thủy thủ.
+clue: ban_sao_hop_dong | Hồ sơ đất và sơ đồ rạch Mù U | Bản dự thảo sang tên đất bị gạch chéo của ông Tư Điền kèm tờ ghi chép lịch ghe lạ cập rạch đêm.
+clue: tin_nhan_vo_tuyen | Dấu vết bộ đàm cầm tay số 2 | Bộ đàm phụ trên cabin còn ấm pin, lưu kênh nội bộ 08 phát đi lúc 02:48 từ cự ly ngay trên phà.
+clue: ao_mua_dinh_dau | Áo mưa thủy thủ vương dầu và bùn | Áo mưa xanh đen nhét sau tủ cứu hỏa hành lang cabin, cổ tay dính dầu diesel lẫn xơ lục bình tươi.
+clue: chan_tuong_chiec_xe | Vách ngăn giả dưới thùng lạnh | Dãy đinh tán mới đóng thêm vách tôn bí mật dài hơn một mét và van thông khí bị chêm gỗ dưới gầm xe.
 
 == boong_xe_pha_dem
-Sương mù tháng Chạp từ mặt sông Tiền dâng lên trắng xóa như bông gòn, nuốt chửng cả hai bờ phù sa rậm rạp dừa nước lẫn ánh đèn đường xa tít tắp bên kia bến Cửu An. Đúng ba giờ sáng, con phà sắt cũ mang số hiệu *Bình Minh 09* đang ì ạch rẽ dòng nước xiết ra tới giữa cù lao Mây thì tiếng động cơ diesel dưới hầm bỗng khục khặc hai tiếng rồi tắt lịm hoàn toàn!
+Sương mù tháng Chạp từ mặt sông Tiền dâng lên trắng đục như bông gòn, nuốt chửng cả hai bờ dừa nước lẫn ánh đèn vàng xa tít bên phía bến Cửu An. Đúng 03:00 sáng, con phà sắt Bình Minh 09 đang rẽ dòng nước xiết ra ngang mũi cù lao Mây thì cỗ máy diesel dưới hầm bỗng khục khặc hai nhịp khô khốc như hụt hơi dầu rồi tắt lịm!
 
-Toàn bộ đèn pha trên nóc phà tắt phụt, chỉ còn mấy bóng đèn ắc-quy dự phòng vàng vọt hắt xuống mặt boong sắt ẩm ướt chật kín sáu chiếc xe tải hàng và vài chục người dân đi chợ sớm. Nước sông mùa cạn chảy xiết kéo thân phà nặng hàng trăm tấn trôi ngang giữa màn sương đặc quánh.
+Cùng tích tắc ấy, giàn đèn pha cao áp trên nóc phà phụt tắt. Chỉ còn vài bóng đèn ắc-quy khẩn cấp leo lét hắt xuống mặt boong sắt ướt đẫm sương đêm, nơi sáu chiếc xe tải hàng và gần ba mươi bà con đi chợ sớm đang nhốn nháo nhìn nhau. Với tấm thẻ kiểm định viên an toàn đường thủy trong túi áo sau chuyến công tác cuối năm, bạn lập tức nhận ra sự nguy hiểm: thân phà hàng trăm tấn mất lực đẩy đang trôi ngang ra giữa luồng tàu hàng lớn!
 
-Bỗng từ cầu thang sắt dẫn xuống khoang khách mạn phải, một người phụ nữ bế con nhỏ hốt hoảng kêu lên: "Chú Tư ơi! Cái ông mặc áo bà ba đen ôm cặp da mới đứng đây hút thuốc đâu mất tiêu rồi! Chỉ còn cái nón lá với đôi dép rơi sát lan can thôi!"
+Chợt từ chân cầu thang sắt mạn phải vang lên tiếng hét thất thanh của một phụ nữ bồng con nhỏ: "Bớ người ta! Cái bác mặc áo bà ba đen ôm cặp da mới đứng hút thuốc cạnh lan can đâu mất tiêu rồi! Chỉ còn cái nón lá với chiếc dép rớt lại sát mép sông thôi!"
 
-* Tiến ngay tới lan can mạn phải nơi hành khách vừa biến mất -> lan_can_man_phai
-* [1 lần] Ghé quầy cà phê dạo sát cầu thang hỏi chuyện cô bán nước vừa đứng gác đêm ~ uy_tin = min(100, uy_tin + 5) -> hoi_chi_ban_nuoc
-* Leo cầu thang sắt lên thẳng cabin lái gặp thuyền trưởng Ba Sông -> cabin_lai_pha
+* Lao ngay tới lan can mạn phải kiểm tra hiện trường nơi hành khách vừa biến mất -> lan_can_man_phai
+* [1 lần] Ghé sạp cà phê dạo dưới chân cầu thang hỏi cô bán nước thức gác suốt chuyến ~ uy_tin = min(100, uy_tin + 5) -> hoi_chi_ban_nuoc
+* Bước về bốt kiểm vé ở mũi phà xem sổ phơi tải trọng các xe lên chuyến cuối -> tram_kiem_ve_mui_pha
+* Leo cầu thang sắt lên thẳng buồng lái trên nóc phà nắm tình hình -> cabin_lai_pha
 
 == hoi_chi_ban_nuoc
-Cô bán cà phê đá thức đêm thu gọn phích nước nóng vào giỏ nhựa, giọng miền Tây pha vẻ lo âu vẫn còn run rẩy: "Chú công an hay nhà báo gì đó nghe tôi kể nè: chừng năm phút trước khi phà tắt máy, tôi đang lau ly ở đuôi phà thì nghe tiếng máy ghe đuôi tôm nổ nhỏ xíu áp sát mạn phải rồi tắt phụt!"
-
-"Ngay sau đó điện phà tắt cái rụp, tôi nghe tiếng giằng co ngắn ngủi với tiếng bịch nặng nề phía sau thùng chiếc xe tải đông lạnh đậu cuối hàng! Rồi có người xô mạnh cửa khoang hàng bước lên cabin."
-
-Cô gái dúi vào tay bạn một chiếc đèn pin ánh vàng chống sương mù mà thuyền phó hay bỏ quên ở sạp nước: "Cậu cầm lấy mà rọi cho rõ, sương sông Tiền dày lắm!"
-
 ~ {not loi_khai_chi_ban_nuoc} +loi_khai_chi_ban_nuoc; {not den_pin_chieu_suong} +den_pin_chieu_suong
+Cô Út Lành bán cà phê dạo trên phà vội xếp bình thủy vào sọt nhựa, bàn tay lành lạnh nắm chặt lấy vạt áo khi thấy bạn đưa thẻ kiểm định viên và trấn an bằng giọng điềm tĩnh.
 
-* Ra ngay lan can mạn phải kiểm tra đôi dép và mép sắt -> lan_can_man_phai
-* Leo lên cabin lái báo cáo tình hình cho thuyền trưởng Ba Sông -> cabin_lai_pha
+"Anh coi giúp chứ chuyện này kỳ lắm!" — Út Lành hạ giọng nói nhanh. "Chừng năm phút trước khi máy phà tắt, khoảng 02:55, tôi đang tráng ly ở cuối boong thì nghe tiếng máy xuồng đuôi tôm giảm ga áp sát mạn phải rồi tắt phụt. Chưa đầy một phút sau tôi nghe tiếng dép quệt gấp gáp, tiếng bịch nặng nề phía đuôi dãy xe tải hàng, rồi một bóng người trùm áo mưa thủy thủ màu xanh đen lách vội lên cầu thang nội bộ dẫn về phía cabin!"
+
+Cô mở ngăn kéo sạp nước, lấy ra chiếc đèn pin vỏ thép chóa vàng trao cho bạn, cạnh sạp còn đặt chiếc đài thẻ nhớ nhỏ cô hay mở nghe cải lương đêm: "Đèn phá sương của tổ lái để quên chỗ tôi hồi tối đó, anh cầm rọi cho tỏ đường!"
+
+* Ra ngay lan can mạn phải soi đèn kiểm tra chiếc dép lẻ và thành sắt -> lan_can_man_phai
+* {cuon_bang_ghi_boong and not da_nghe_bang} Mượn chiếc đài nhỏ của cô Út Lành cắm nghe thử thẻ nhớ microSD vừa nhặt được -> nghe_the_nho_ghi_am
+* Đi xuống cuối boong kiểm tra khu vực đuôi dãy xe tải nơi phát ra tiếng động -> hang_xe_tai_tren_boong
+* Leo cầu thang nội bộ lên kiểm tra hành lang và{cabin_lai_pha: gặp lại thuyền trưởng Ba Sông| buồng lái trên nóc phà} -> cabin_lai_pha
 
 == lan_can_man_phai
-Bạn rọi ánh sáng qua hàng rào người đang bàn tán xôn xao quanh mạn phải boong xe. Sát thanh sắt lan can gỉ sét vứt chỏng chơ một chiếc nón lá cũ và một chiếc dép tổ ong màu trắng, còn chiếc cặp da màu nâu của người mất tích — ông Tư Điền, một lão nông vừa bán đất ở miệt vườn về tỉnh — vẫn nằm kẹt khuất dưới gầm bánh xe tải kế bên!
-
-Nhìn kỹ mép ngoài thanh lan can sắt ướt sương, bạn phát hiện một búi rễ lục bình tươi nguyên vừa bị kẹp dập và hai vệt sơn xanh lá mới trầy xước do mạn xuồng máy va quệt mạnh từ phía sông! Rõ ràng không phải tự tử: có một chiếc xuồng nhỏ hoặc có người trên phà đã dàn dựng cảnh rơi xuống sông để đánh lạc hướng mọi người!
-
 ~ {not vet_bun_luc_binh} +vet_bun_luc_binh
+Bạn lách qua đám đông đang xôn xao chỉ trỏ ngoài mặt nước tối đen để tiếp cận đoạn lan can mạn phải. Trên sàn sắt gợn vân chống trượt nằm chỏng chơ một chiếc nón lá sờn và duy nhất một chiếc dép tổ ong bên trái; thế nhưng khi quét mắt xuống khe tối dưới gầm trục trước chiếc xe tải đậu kế bên, bạn phát hiện một chiếc cặp da màu nâu bị đá văng sâu vào sát má lốp!
 
-* [1 lần] Cúi xuống gầm xe tải kéo chiếc cặp da nâu ra kiểm tra ~ +cap_tai_lieu_da -> mo_cap_tai_lieu
-* Đi dọc hàng xe tải đậu trên boong xem kỹ chiếc xe đông lạnh cuối hàng -> hang_xe_tai_tren_boong
-* Leo thang sắt lên cabin lái gặp thuyền trưởng để kiểm tra bộ đàm và điện phà -> cabin_lai_pha
-* Tin rằng ông Tư vừa ngã sông thật, huy động mọi người rọi đèn tìm dọc mặt nước tới sáng -> ket_bo_lo_thung_lanh
+Soi kỹ mép ngoài thanh sắt lan can cao ngang ngực, bạn nhận ra một búi rễ lục bình còn tươi nguyên nhựa vừa bị ép dập nát trên gờ thép, đè lên vệt sơn xanh lá cây trầy mới toanh từ phía mặt sông quệt ngược lên! Một người trượt chân ngã xuống sông không bao giờ làm móp sơn xanh từ mặt ngoài lan can hay văng cặp ngược vào gầm xe — rõ ràng vừa có một mũi xuồng gỗ sơn xanh áp sát mạn phà, và hiện trường rơi xuống sông chỉ là màn kịch đánh lạc hướng!
+
+* [1 lần] {not cap_tai_lieu_da} Cúi xuống gầm xe kéo chiếc cặp da màu nâu ra kiểm tra ~ +cap_tai_lieu_da -> mo_cap_tai_lieu
+* {loi_khai_chi_ban_nuoc or ve_xe_cho_hang: Đi thẳng về cuối boong kiểm tra chiếc xe tải đông lạnh đậu sát dốc sau|Đi dọc dãy sáu chiếc xe tải trên boong rà soát dấu vết bất thường} -> hang_xe_tai_tren_boong
+* Sang bốt kiểm vé đầu mũi phà đối chiếu danh sách phương tiện chuyến 02:40 -> tram_kiem_ve_mui_pha
+* {cabin_lai_pha: Quay lên buồng lái bàn với thuyền trưởng Ba Sông|Leo thang sắt lên buồng lái trên nóc phà kiểm tra sự cố} -> cabin_lai_pha
+* Cho rằng {biet_ten_ong_tu: ông Tư Điền|hành khách nọ} đã trượt chân rơi xuống sông thật, hô hào mọi người rọi đèn dọc mạn phà tìm kiếm -> tim_kiem_mat_song
 
 == mo_cap_tai_lieu
-Bạn lôi chiếc cặp da nâu dính bụi đường ra khỏi gầm lốp xe tải. Khóa số hai bên chỉ gài hờ chứ chưa bấm khóa. Mở nhẹ nắp cặp, bên trong ngoài mấy bộ quần áo bà ba còn có một tập hồ sơ nhà đất bọc bìa ni-lông dày cộp.
+~ biet_ten_ong_tu = true; {not ban_sao_hop_dong} +ban_sao_hop_dong
+Bạn kéo chiếc cặp da nâu ẩm sương ra khỏi gầm lốp xe. Hai chốt khóa số bằng đồng chỉ khép hờ như chủ nhân vừa mở ra xem giấy tờ ít phút trước khi gặp nạn. Bên trong ngoài chiếc áo ấm bà ba gấp gọn là một bìa hồ sơ nhựa dày cộp mang tên chủ đất: Nguyễn Văn Điền (Tư Điền, 62 tuổi, ấp Cồn Mây).
 
-Nổi bật nhất trên cùng là bản sao một hợp đồng chuyển nhượng ba công đất vườn ven quốc lộ mới đóng dấu công chứng vội vào chiều tối qua, kèm ghi chú bằng bút bi đỏ của ông Tư Điền: *"Kiên quyết không ký sang tên phần đất hương hỏa cho công ty môi giới Hoàng Long. Hẹn gặp luật sư sáng mai tại bến Cửu An."* Nhưng ở dòng chữ ký bên dưới lại có một nét ký giả mạo còn rất mới!
+Tờ trên cùng là bản dự thảo hợp đồng chuyển nhượng ba công đất bãi bồi sát rạch Mù U — cách bến phà Cửu An chưa đầy cây số — do Công ty Môi giới Hoàng Long soạn sẵn hôm qua, nhưng phần chữ ký bên bán đã bị ông Tư Điền gạch chéo bằng bút bi đỏ kèm dòng chữ dứt khoát: "Không bán đất hương hỏa cho cò Long! Sáng mai 07:00 đem sổ này nộp thẳng cho Thanh tra tỉnh!"
 
-~ {not ban_sao_hop_dong} +ban_sao_hop_dong
+Đáng chú ý hơn cả: kẹp dưới đáy bìa nhựa là một tờ giấy kẻ ô viết tay ghi chi tiết suốt ba đêm ròng: "02:15–02:40 rạng ngày 24, 25, 26 Chạp: hai xuồng đuôi tôm sơn xanh chở các kiện bọc bạt đen từ rạch Mù U sang xếp lên xe tải lạnh chờ sẵn ở đầu bến phà đêm..." Hóa ra mảnh đất của ông Tư Điền nằm ngay họng con rạch kín mà một đường dây buôn lậu đang dùng làm điểm tập kết hàng trước giờ phà chạy!
 
-* Kiểm tra chiếc xe tải đông lạnh đậu sát cuối boong phà -> hang_xe_tai_tren_boong
-* Lên cabin lái kiểm tra tình trạng chết máy và bộ đàm liên lạc -> cabin_lai_pha
+* {loi_khai_chi_ban_nuoc or ve_xe_cho_hang: Tiến ngay về cuối boong kiểm tra chiếc xe tải đông lạnh 63C-881.09|Đi dọc hàng xe trên boong tìm chiếc xe tải lạnh nhắc tới trong sổ tay ông Tư} -> hang_xe_tai_tren_boong
+* Ghé bốt kiểm vé mũi phà tra cứu biển số và trọng lượng xe tải lạnh trên chuyến này -> tram_kiem_ve_mui_pha
+* Lên khoang hành khách tầng giữa quan sát xem gã "cò Long" có mặt trên chuyến phà không -> khoang_hanh_khach
+* {cabin_lai_pha: Lên cabin lái báo tin cho thuyền trưởng Ba Sông|Leo cầu thang sắt lên buồng lái trên nóc phà} -> cabin_lai_pha
 
-== cabin_lai_pha
-Trong buồng lái bằng kính bao quanh chật hẹp trên nóc phà, thuyền trưởng Ba Sông đang bực bội đập mạnh vào bảng đồng hồ điện tối om, còn cậu phụ lái thì mồ hôi nhễ nhại quay liên tục tay quay bộ đàm VHF cổ lỗ sĩ.
+== tram_kiem_ve_mui_pha
+Bốt kiểm vé nhỏ bằng tôn sơn xanh đặt sát dốc mũi phà hiện bỏ trống vì nhân viên thu vé đã ở lại trạm bờ bên kia sau khi phà nhổ neo lúc 02:40. Trên bàn gỗ gắn kẹp sắt vẫn lưu lại tập phơi kiểm soát tải trọng liên 2 của sáu chiếc xe tải qua chuyến phà cuối cùng trong đêm.
 
-"Đứt mạch kích bình với gãy ống dầu cao áp cùng một lúc, vô lý hết sức!" — thuyền trưởng Ba Sông quay sang nhìn bạn khi thấy bạn bước lên cầu thang. "Tàu hàng lớn chạy tuyến Mỹ Tho - Cần Thơ sắp đi ngang luồng giữa trong sương mù mà cái phà này trôi ngang giữa dòng thế này thì nguy to!"
+Bạn lật nhanh từng tờ phiếu dưới ánh đèn vàng yếu ớt: năm chiếc xe đầu đều là xe tải mui bạt chở cam sành, bưởi da xanh và lúa giống quen thuộc của thương lái địa phương, giờ qua trạm cân từ 02:05 đến 02:25 với tải trọng khớp khít mức khai báo. Riêng tờ phiếu in nhiệt cuối cùng nằm dưới đáy kẹp sắt lại ghi giờ lên phà trễ sát nút 02:38 — đúng hai phút trước khi phà kéo dốc rời bến!
 
-Trên chiếc móc sắt sau lưng ghế lái treo lủng lẳng chiếc chìa khóa thép gắn thẻ nhựa đỏ ghi chữ "Khoang máy phụ" và một chiếc áo phao thủy thủ còn gắn còi hơi cứu hộ sáng màu.
-
-* [1 lần] Xin phép thuyền trưởng lấy chiếc chìa khóa khoang máy phụ và áo phao phòng sự cố ~ +chia_khoa_buong_may; +ao_phao_cuu_ho -> lay_do_cabin
-* [1 lần] Hỏi cậu phụ lái xem bộ đàm VHF vừa bắt được tín hiệu lạ nào lúc 02:55 không ~ +tin_nhan_vo_tuyen -> hoi_bo_dam_vhf
-* Quay xuống khoang khách tầng trên quan sát những hành khách khả nghi -> khoang_hanh_khach
-* Mặc kệ sự cố động cơ và đèn pha, rời cabin xuống boong đứng hóng gió sương -> ket_troi_dat_song_tien
-
-== lay_do_cabin
-Thuyền trưởng Ba Sông gật đầu ngay tắp lự: "Cậu xuống hầm máy phụ xem thằng Út thợ máy sửa tới đâu rồi, tiện thể kiểm tra coi có kẻ nào phá ống dầu không! Tôi ở trên này bấm đèn chớp tay và rúc còi hơi báo hiệu tàu hàng!"
-
-Bạn cầm chặt chìa khóa khoang máy phụ và khoác chiếc áo phao gọn nhẹ vào tay, chuẩn bị xuống thăm dò hầm máy và khoang hành khách.
-
-* Xuống thẳng hầm máy phụ dưới lòng phà -> ham_may_pha
-* Ghé qua khoang hành khách tầng giữa trước khi xuống hầm -> khoang_hanh_khach
-
-== hoi_bo_dam_vhf
-Cậu phụ lái chỉnh lại núm vặn tần số rồi chỉ lên bảng ghi nhật ký vô tuyến bên cạnh: "Lạ lắm anh ơi, đúng 02:55 trước khi máy nổ cái bụp hai giây, tần số nội bộ của bến phà tự nhiên bắt được một câu ngắn ngủi từ khoảng cách rất gần: *'Hàng đã vào thùng lạnh, xuồng mồi rời mạn sau khi qua cù lao'*!"
-
-Vậy kẻ bắt cóc ông Tư Điền không hề ném ông xuống sông — ông ấy vẫn có thể đang bị giam giữ ngay trên chuyến phà này, rất có thể là bên trong một chiếc xe tải hàng!
-
-~ tinh_tao = min(100, tinh_tao + 5)
-
-* Xuống khoang hành khách tầng giữa tìm chủ chiếc xe tải đông lạnh -> khoang_hanh_khach
-* {chia_khoa_buong_may ? Cần vật phẩm: Chìa khóa khoang máy phụ} Đi thẳng xuống hầm máy kiểm tra nguyên nhân phà chết máy -> ham_may_pha
-
-== khoang_hanh_khach
-Khoang hành khách kín gió nằm dọc hai bên sườn phà lúc này ồn ào tiếng trẻ nhỏ quấy khóc và tiếng bàn tán xôn xao của hai chục bà con đi chợ sớm về chuyện ông Tư Điền mất tích. Ánh đèn ắc-quy yếu ớt soi rõ từng dãy ghế nhựa xanh sậm màu.
-
-Ngồi tách biệt ở dãy ghế cuối sát cầu thang lên cabin là một gã thanh niên mặc áo khoác da bóng lộn — tay lái buôn đất tên Long thường xuyên qua lại bến Cửu An — đang bồn chồn gõ nhịp ngón tay lên bao thuốc lá rỗng, mắt không rời đồng hồ đeo tay. Ngồi đối diện hắn bên cửa sổ là tài xế chiếc xe tải đông lạnh biển số lạ đang giả vờ gục đầu ngủ nhưng đôi bốt cao su lại ướt đẫm nước sông và dính bùn lục bình!
-
-* [1 lần] Bắt chuyện thăm dò tên lái buôn áo khoác da ở dãy ghế cuối ~ tinh_tao = min(100, tinh_tao + 5) -> hoi_ten_lai_buon
-* Quan sát kỹ tên tài xế xe tải đông lạnh và bao thuốc lá trên bàn -> kiem_tra_tai_xe_va_ban
-* Đi xuống kiểm tra dãy xe tải đậu sát đuôi phà trên boong chính -> hang_xe_tai_tren_boong
-
-== hoi_ten_lai_buon
-Bạn ngồi xuống chiếc ghế trống cạnh cửa sổ, mở lời thăm dò về mảnh đất miệt vườn đang lên giá bên kia sông Tiền. Tên lái buôn Long thoáng nhếch mép cười khẩy, phủi nhẹ tàn thuốc xuống sàn phà:
-
-"Ông già Tư Điền đó cứng đầu lắm, cầm hợp đồng công chứng sẵn rồi mà vẫn đòi hủy kèo phút chót. Chắc đêm nay đi phà buồn ngủ quá nên bước hụt chân xuống sông rồi cũng nên, khỏi mất công ra tòa tranh chấp!"
-
-Khi hắn vung tay đứng dậy định bỏ đi ra boong gió, chiếc hộp thuốc lá kim loại rơi khỏi túi áo khoác xuống gầm ghế tạo tiếng lạch cạch bất thường — bên trong nặng hơn hẳn những điếu thuốc thông thường!
-
-* [1 lần] Lợi dụng lúc hắn quay lưng ra hành lang, nhặt ngay chiếc thẻ nhớ rơi từ hộp thuốc lá ~ +cuon_bang_ghi_boong -> lay_the_nho_boong
-* Rời khoang khách xuống thẳng boong xe tải xem xét chiếc xe đông lạnh -> hang_xe_tai_tren_boong
-
-== lay_the_nho_boong
-Bạn nhanh tay nhặt chiếc hộp thuốc lá dưới gầm ghế đặt trả lên mặt bàn, nhưng kịp rút gọn chiếc thẻ nhớ máy ghi âm nhỏ xíu giấu khéo dưới lớp giấy bạc! Có lẽ đây chính là bản ghi âm cuộc cãi vã ép ký hợp đồng mà tên lái buôn cố ý giấu nhẹm trước khi phi tang.
-
-* Xuống kiểm tra dãy xe tải đậu trên boong phà chính -> hang_xe_tai_tren_boong
-* {chia_khoa_buong_may ? Cần vật phẩm: Chìa khóa khoang máy phụ} Xuống hầm máy phụ xem tình hình sửa chữa động cơ -> ham_may_pha
-
-== kiem_tra_tai_xe_va_ban
-Bạn liếc xuống đôi bốt cao su của tên tài xế xe đông lạnh đang giả vờ ngủ: ngoài lớp bùn lục bình tươi mới, mũi giày bên phải còn dính một vết dầu diesel đặc sệt màu đen nhánh — y hệt loại dầu nhớt trong hầm máy tàu thủy!
-
-Khi thấy bạn đứng nhìn chăm chú quá lâu, tên tài xế bất ngờ mở bừng mắt, vội vã đứng dậy lách qua đám đông hành khách chuồn nhanh về phía cầu thang dẫn xuống hầm máy phà!
-
-* Bám theo tên tài xế xuống kiểm tra hầm máy phụ ngay lập tức -> {chia_khoa_buong_may ? Cần vật phẩm: Chìa khóa khoang máy phụ} ham_may_pha
-* Chặn xuống boong xe để lục soát chiếc xe tải đông lạnh của hắn -> hang_xe_tai_tren_boong
-
-== ham_may_pha
-Bạn mở ổ khóa thép cửa hầm máy phụ nằm khuất dưới boong xe, bước xuống bậc thang sắt dốc đứng sực mùi dầu mỡ nóng hổi và khói diesel khét lẹt. Dưới lòng phà ồn ã tiếng nước sông vỗ ầm ầm vào vỏ thép, cậu Út thợ máy đang ôm cờ-lê loay hoay bên hai cỗ máy nổ khổng lồ với vẻ mặt mếu máo.
-
-"Anh ơi, không phải hỏng bình thường đâu! Ống dẫn dầu cao áp số 1 bị ai dùng kìm siết gãy cổ dê rồi tháo mất cầu chì bảng điện tổng! Tôi tìm mãi không thấy hộp phụ tùng để đâu cả!"
-
-Ánh đèn pin vàng quét xuống gầm sàn sắt lênh láng nước sông: nằm cạnh tủ đồ nghề bị cạy khóa là một cây kìm cắt dây niêm phong sáng loáng và một tấm phiếu cân hàng xe tải bị vò nát!
-
-~ {not kim_mo_khoa_sat} +kim_mo_khoa_sat; {not ve_xe_cho_hang} +ve_xe_cho_hang
-
-* [1 lần] Phụ cậu Út nối tạm dây cầu chì dự phòng trong tủ đồ nghề ~ uy_tin = min(100, uy_tin + 10) -> sua_may_pha
-* [1 lần] Đọc kỹ tờ phiếu cân xe tải vò nát dưới sàn hầm máy ~ tinh_tao = min(100, tinh_tao + 5) -> doc_phieu_can_xe
-* Leo ngược cầu thang lên boong xe kiểm tra thùng xe tải đông lạnh ngay lập tức -> hang_xe_tai_tren_boong
-
-== sua_may_pha
-Bạn soi đèn pin rọi sát hộp cầu chì phụ sau vách máy cho cậu Út cắt đoạn dây đồng dày nối tắt mạch kích bình ắc-quy. Chỉ sau ba phút, cỗ máy phụ nổ rền vang trở lại, thắp sáng bừng toàn bộ dãy đèn pha trên boong phà *Bình Minh 09* xuyên qua màn sương trắng!
-
-Dưới ánh sáng chói lòa vừa bật lên, tiếng còi tàu hàng ngoài luồng sông Tiền vang lên một hồi dài ở phía thượng lưu — chiếc phà đã kịp bật đèn báo vị trí tránh được thảm họa va chạm thảm khốc giữa sông! Tuy nhiên động cơ chân vịt chính vẫn chưa chạy lại được do thiếu chốt ống dầu.
-
-* Xem tờ phiếu cân hàng nếu chưa đọc, rồi leo thẳng lên boong xe tải -> hang_xe_tai_tren_boong
+* [1 lần] Rút tờ phiếu cân xe cuối cùng lúc 02:38 ra soi kỹ từng con số ~ tinh_tao = min(100, tinh_tao + 5) -> doc_phieu_can_xe
+* Đi ngược về cuối boong xe để quan sát các phương tiện đậu sát dốc sau -> hang_xe_tai_tren_boong
+* Leo lên khoang hành khách tầng giữa rà soát những tài xế đi trên chuyến phà -> khoang_hanh_khach
+* {cabin_lai_pha: Lên buồng lái gặp thuyền trưởng Ba Sông|Leo thang sắt lên buồng lái trên nóc phà} -> cabin_lai_pha
 
 == doc_phieu_can_xe
-Ánh đèn rọi rõ dòng chữ in nhiệt trên tờ phiếu cân hàng tại trạm thu phí đầu bến: *"Xe tải đông lạnh 63C-881.09: hàng khai báo sầu riêng đóng thùng 4 tấn. Trọng lượng thực tế qua cân: 5,45 tấn."*
+~ {not ve_xe_cho_hang} +ve_xe_cho_hang
+Bạn nghiêng mặt giấy in nhiệt còn thơm mùi mực mới dưới luồng sáng:
 
-Chênh lệch tới gần một tấn rưỡi — hoặc là hàng lậu giấu sau vách giả, hoặc bên trong khoang lạnh ấy đang chứa người hoặc vật nặng bất hợp pháp!
+"Trạm cân Bến Bắc — 02:38. Phương tiện: Xe tải thùng bảo ôn đông lạnh biển số 63C-881.09. Hàng khai báo: Sầu riêng đóng thùng xốp (4,00 tấn). Tổng tải thực tế trừ xác xe: 5,45 tấn — Ghi chú: Tài xế nộp phụ phí quá tải, xếp vị trí cuối cùng sát dốc đuôi phà."
 
-* Mang theo kìm và chứng cứ chạy nhanh lên boong xe tải cuối hàng -> hang_xe_tai_tren_boong
+Chênh lệch ròng tới 1,45 tấn! Với một xe tải lạnh vừa lên phà cuối cùng để chiếm đúng vị trí sát mép nước đuôi phà nhất, 1,45 tấn dôi ra ấy không thể là sai số bàn cân. {ban_sao_hop_dong: Đối chiếu với tờ ghi chép rạch Mù U của ông Tư Điền, gần như chắc chắn 1,45 tấn kiện hàng bọc bạt đen từ xuồng xanh đã được tuồn lên chính chiếc xe 63C-881.09 này trước giờ phà chạy!|Bên trong thùng bảo ôn của chiếc xe 63C-881.09 đậu sát đuôi phà chắc chắn đang cất giấu một lượng hàng nặng bất minh!}
+
+* Tiến thẳng về đuôi phà kiểm tra chiếc xe tải đông lạnh 63C-881.09 -> hang_xe_tai_tren_boong
+* Lên khoang hành khách tầng giữa tìm tài xế chiếc xe 63C-881.09 -> khoang_hanh_khach
+* {cabin_lai_pha: Lên buồng lái hỏi thuyền trưởng Ba Sông về sự cố tắt máy|Leo lên buồng lái nóc phà tìm hiểu vì sao phà chết máy đúng lúc này} -> cabin_lai_pha
+
+== cabin_lai_pha
+Trong buồng lái lồng kính trên tầng cao nhất của phà Bình Minh 09, người thuyền trưởng già ngoài năm mươi tuổi mang bảng tên Ba Sông đang lo lắng ghì chặt bánh lái gỗ đã mất trợ lực, mắt căng ra nhìn màn sương trắng đục phía thượng lưu nơi tiếng còi tàu hàng trọng tải lớn vừa rền vang trầm đục. Cạnh bàn hải đồ, gã phụ lái trẻ tên Tâm — đeo sợi dây chỉ đỏ tết mỏ neo ở cổ tay trái — mồ hôi túa ướt đẫm trán dù gió sông lạnh buốt, tay liên tục vặn chuyển núm kênh chiếc bộ đàm VHF bàn.
+
+"Hồi nãy 02:58 máy chính đang êm ru tự dưng hụt áp dầu tắt cái rụp, kéo sập luôn cả cầu dao giàn đèn pha nóc phà!" — thuyền trưởng Ba Sông sốt ruột nói khi xem thẻ kiểm định của bạn. "Không có đèn pha phá sương giữa luồng Cồn Mây này, sà lan cát hay tàu hàng Mỹ Tho đổ xuống mà không thấy mình là tông chìm cả phà! Thằng Út thợ máy đang ở dưới hầm máy chính, còn buồng máy phát phụ với tủ cầu dao đèn pha thì khóa riêng."
+
+Sau vách ghế lái treo chiếc chìa khóa thép gắn thẻ nhựa đỏ và một chiếc áo phao thủy thủ màu cam gắn còi hơi cứu hộ. Ngay lối hành lang nội bộ dẫn ra khỏi cabin còn có một tủ vòi cứu hỏa khép hờ.
+
+* [1 lần] Xin thuyền trưởng Ba Sông giao chìa khóa buồng điện phụ và áo phao còi hơi để xuống hầm hỗ trợ ~ +chia_khoa_buong_may; +ao_phao_cuu_ho; uy_tin = min(100, uy_tin + 5) -> lay_do_cabin
+* [1 lần] Tiến lại bàn bộ đàm VHF nơi phụ lái Tâm đang luống cuống vặn núm tần số để kiểm tra ~ tinh_tao = min(100, tinh_tao + 5) -> kiem_tra_bo_dam_vhf
+* [1 lần] Soi xét chiếc tủ cứu hỏa khép hờ ở hành lang nội bộ ngay sau cửa buồng lái -> tu_cuu_hoa_hanh_lang
+* Bước xuống khoang hành khách tầng giữa rà soát những người có mặt trên phà -> khoang_hanh_khach
+* Xuống thẳng hầm máy chính gặp thợ máy Út tìm nguyên nhân hụt dầu -> ham_may_chinh
+* {biet_ten_ong_tu and ao_mua_dinh_dau and tin_nhan_vo_tuyen and nghe_ut_ke_gio} Kéo riêng thuyền trưởng Ba Sông ra góc bàn hải đồ, chỉ rõ bằng chứng phụ lái Tâm chính là nội gián -> vach_mat_noi_gian_tam
+* Bỏ mặc chuyện đèn pha và động cơ chưa sửa, xuống đầu mũi phà đứng chờ sương tan -> ket_troi_dat_song_tien
+
+== lay_do_cabin
+Thuyền trưởng Ba Sông không ngần ngại tháo ngay chùm chìa khóa thẻ đỏ cùng chiếc áo phao gắn ống còi hơi trao tận tay bạn:
+
+"Cậu rành kỹ thuật tàu sông thì quý quá! Buồng máy phát phụ nằm sát vách hầm máy chính, chỉ có tôi với thằng Tâm trên cabin này biết chỗ móc chìa thôi. Cậu mở cửa kiểm tra coi cầu dao đèn pha bị chập hay đứt cầu chì để bật sáng giàn đèn nóc lên gấp giùm tôi! Tôi phải bám bánh lái canh tiếng còi tàu hàng trên này!"
+
+Bạn thoáng thấy ánh mắt của phụ lái Tâm khẽ giật nhẹ khi bạn cầm chiếc chìa khóa thẻ đỏ bỏ vào túi.
+
+* {not tin_nhan_vo_tuyen} Kiểm tra ngay bàn bộ đàm VHF của phụ lái Tâm trước khi rời cabin -> kiem_tra_bo_dam_vhf
+* {not ao_mua_dinh_dau} Ghé kiểm tra tủ cứu hỏa khép hờ ở hành lang nội bộ sau cabin -> tu_cuu_hoa_hanh_lang
+* Đi theo cầu thang nội bộ xuống hầm máy chính và buồng điện phụ -> ham_may_chinh
+* Rẽ qua khoang hành khách tầng giữa quan sát động tĩnh -> khoang_hanh_khach
+
+== kiem_tra_bo_dam_vhf
+~ {not tin_nhan_vo_tuyen} +tin_nhan_vo_tuyen
+Thấy bạn bước sát lại bàn vô tuyến, phụ lái Tâm vội rút tay khỏi núm xoay, cười gượng gạo: "Sương dày quá nên sóng VHF nhiễu xẹt xẹt suốt anh ơi, hồi 02:55 tôi chỉ nghe loáng thoáng tạp âm của ghe cá nào ngoài luồng thôi, không gọi được về bến Cửu An!"
+
+Thế nhưng bằng nghiệp vụ kiểm định hàng hải, bạn liếc thấy màn hình bộ đàm cố định đang bị vặn sang kênh trống 72 để giả tiếng sôi nhiễu, còn trong hốc sạc góc bàn là chiếc bộ đàm cầm tay dự phòng số 2 có thân pin vẫn còn ấm nóng! Nhấn nút gọi lại bộ nhớ kênh trực canh trên máy cầm tay số 2, màn hình hiện rõ lịch sử phát sóng ra (TX - công suất thấp 1W) trên kênh nội bộ 08 lúc 02:48 — nghĩa là trước khi phà chết máy đúng mười hai phút, một người đứng ngay trên cabin này đã chủ động bấm bộ đàm phát tín hiệu mật ra ngoài sông cho một chiếc xuồng ở cự ly gần!
+
+Phụ lái Tâm tái mặt nuốt khan, lắp bắp bảo chắc hồi nãy mình tì khuỷu tay cấn nhầm nút phát. Bạn lặng lẽ ghi nhớ chi tiết bất thường ấy mà chưa vội đánh động.
+
+* [1 lần] {not ao_mua_dinh_dau} Ra hành lang sau cửa cabin kiểm tra chiếc tủ cứu hỏa khép hờ -> tu_cuu_hoa_hanh_lang
+* [1 lần] {not chia_khoa_buong_may} Xin thuyền trưởng Ba Sông chìa khóa buồng điện phụ và áo phao cứu hộ ~ +chia_khoa_buong_may; +ao_phao_cuu_ho; uy_tin = min(100, uy_tin + 5) -> lay_do_cabin
+* Xuống hầm máy chính đối chiếu mốc giờ 02:48–03:00 với thợ máy dưới hầm -> ham_may_chinh
+* Xuống khoang hành khách tầng giữa kiểm tra các đối tượng tình nghi -> khoang_hanh_khach
+
+== tu_cuu_hoa_hanh_lang
+~ {not ao_mua_dinh_dau} +ao_mua_dinh_dau; tinh_tao = min(100, tinh_tao + 5)
+Bước ra hành lang hẹp nối từ buồng lái xuống cầu thang nội bộ của thủy thủ đoàn, bạn dừng lại trước hộp tủ sắt đựng cuộn vòi cứu hỏa đang khép lệch ngàm vì bị thứ gì đó cộm bên trong.
+
+Kéo nhẹ cánh tủ sắt, bạn lôi ra một chiếc áo mưa thủy thủ màu xanh đen còn ướt sũng sương đêm vừa bị ai đó cuộn vội nhét giấu sau cuộn ống vải! Khi rọi sáng vào hai ống tay áo cao su, bạn phát hiện hai dấu vết tưởng chừng không thể nằm chung một chỗ: mép cổ tay phải dính vệt dầu diesel đen đặc mùi khét nồng của hầm máy, còn gấu áo và khuỷu tay trái lại vương xơ rễ lục bình tươi cùng một vảy sơn xanh lá cây trùng khớp với vết trầy ở lan can!
+
+{loi_khai_chi_ban_nuoc: Lời kể của cô Út Lành bán cà phê lập tức khớp như in: bóng người mặc áo mưa thủy thủ xanh đen lách từ đuôi boong xe lên cầu thang nội bộ lúc 02:56 đã trút bỏ chiếc áo mưa tang chứng ngay trước khi bước vào cabin lái!|Ai đó thuộc diện thông thuộc lối đi nội bộ của thủy thủ vừa có mặt dưới hầm máy, lại vừa tiếp xúc với mạn xuồng lục bình chỉ vài phút trước!}
+
+* Quay vào buồng lái{not chia_khoa_buong_may: xin chìa khóa buồng điện phụ hoặc|} quan sát lại thái độ trên cabin -> cabin_lai_pha
+* Theo cầu thang nội bộ đi thẳng xuống hầm máy chính gặp thợ máy Út -> ham_may_chinh
+* Rẽ vào khoang hành khách tầng giữa quan sát hành khách và tài xế -> khoang_hanh_khach
+
+== tim_kiem_mat_song
+Bạn bước ra sát lan can mạn phải, hô gọi mấy thanh niên trên boong gom đèn pin điện thoại rọi xuống dòng nước đục ngầu đang cuộn xoáy trôi về hạ lưu. Màn sương tháng Chạp dày đến mức luồng sáng chỉ xuyên qua mặt sông được vài sải tay rồi tản mát trắng xóa, chẳng thấy bóng dáng ai chới với dưới dòng nước lạnh.
+
+Trong lúc đám đông dồn cả về mạn phải mũi phà ngóng xuống sông, bạn thoáng nghe ở tít phía dốc sắt đuôi phà có tiếng xích sắt khua nhẹ và tiếng máy xuồng nhỏ rồ nhẹ trong sương như đang chờ bốc dỡ thứ gì đó! Một linh cảm sắc lạnh mách bảo bạn: nếu đây là hiện trường giả mà bạn cứ đứng nhìn mặt nước tới sáng, kẻ gian phía đuôi phà sẽ cao chạy xa bay.
+
+* Tỉnh táo dừng ngay việc tìm dưới sông, quay về cuối boong kiểm tra dãy xe tải -> hang_xe_tai_tren_boong
+* Vẫn khăng khăng giữ mọi người đứng rọi đèn dọc mặt sông chờ tới lúc trời sáng -> ket_bo_lo_thung_lanh
+
+== khoang_hanh_khach
+Khoang hành khách kín gió nằm ở tầng giữa hai bên mạn phà lúc này xôn xao tiếng trẻ con thức giấc và tiếng bàn tán lo âu của hơn hai mươi bà con đi chợ sớm quanh chuyện {biet_ten_ong_tu: ông Tư Điền|vị khách áo bà ba đen} mất tích ngoài lan can. Ánh đèn ắc-quy vàng đục hắt bóng dài qua những dãy ghế nhựa xanh.
+
+Tách hẳn khỏi đám đông nông dân ở dãy ghế cuối sát cửa cầu thang có hai kẻ mang dáng vẻ rất khác thường. Bên trái là một gã thanh niên diện áo khoác da bóng lộn, cổ đeo dây chuyền vàng — dáng dấp điển hình của dân môi giới đất vùng ven — đang bồn chồn gõ ngón tay lên chiếc hộp thuốc lá kim loại, mắt liếc đồng hồ liên hồi. Ngồi chéo bên kia lối đi là một gã đàn ông vạm vỡ mặc áo gió in dòng chữ mờ "Vận tải lạnh", kéo sụp mũ lưỡi trai giả vờ khoanh tay ngủ nhưng hai ống bốt cao su dưới gầm ghế lại ướt sũng nước sông và bết bùn rễ lục bình tươi!
+
+* [1 lần] Kéo ghế ngồi gần gã thanh niên áo khoác da để bắt chuyện thăm dò ~ tinh_tao = min(100, tinh_tao + 5) -> hoi_ten_lai_buon
+* Tiến lại quan sát kỹ đôi bốt cao su và bàn tay của gã tài xế áo gió vận tải lạnh -> kiem_tra_tai_xe_khanh
+* {cuon_bang_ghi_boong and loi_khai_chi_ban_nuoc and not da_nghe_bang} Xuống sạp cà phê của cô Út Lành mượn đài cắm nghe thử chiếc thẻ nhớ microSD -> nghe_the_nho_ghi_am
+* Đi xuống boong chính kiểm tra trực tiếp dãy xe tải đậu cuối phà -> hang_xe_tai_tren_boong
+* Leo lên tầng trên{cabin_lai_pha: trở lại buồng lái của thuyền trưởng Ba Sông| kiểm tra khu vực buồng lái phà} -> cabin_lai_pha
+
+== hoi_ten_lai_buon
+~ biet_ten_ong_tu = true
+Bạn ngồi xuống băng ghế cạnh cửa sổ lùa, giả vờ than thở chuyện phà chết máy làm trễ giờ giao dịch đất bãi bồi bên bến Cửu An. Gã áo khoác da quay phắt sang, tự xưng là Hoàng Long — chuyên gom đất vườn ven sông — rồi nhếch mép cười nhạt nhưng giọng không giấu nổi vẻ chột dạ:
+
+"Ông già Tư Điền ở ấp Cồn Mây cứng đầu hết thuốc chữa! Chiều tối qua bên công ty tôi đặt cọc tận nơi để mua đứt ba công đất sát rạch Mù U mà ổng gạch nát hợp đồng, còn dọa sáng nay đem sổ ghi chép gì đó lên tỉnh tố cáo! Giờ ổng bước hụt chân xuống sông Tiền thì coi như số ổng vắn, chứ liên quan gì tới tôi mà thiên hạ nhìn tôi dữ vậy!"
+
+Nói đoạn gã Long đứng phắt dậy định lách ra hành lang hút thuốc cho đỡ ngộp. Trong tích tắc vạt áo khoác da quệt mạnh vào thành ghế, chiếc hộp thuốc lá bằng thiếc rơi cộp xuống sàn sắt bật tung nắp — phát ra tiếng kim loại nặng bất thường chứ không chỉ có mấy điếu thuốc!
+
+* [1 lần] Lợi dụng lúc gã Long bước ra cửa chắn gió, cúi nhặt hộp thuốc kiểm tra vật giấu bên dưới ~ +cuon_bang_ghi_boong -> lay_the_nho_boong
+* Quay sang xét nét gã tài xế mặc áo vận tải lạnh đang ngồi im bất động đối diện -> kiem_tra_tai_xe_khanh
+* Rời khoang khách xuống boong chính kiểm tra dãy xe tải hàng -> hang_xe_tai_tren_boong
+
+== lay_the_nho_boong
+Bạn nhanh tay nhặt hộp thuốc lá thiếc dưới gầm ghế: dưới lớp giấy bạc lót đáy bị cạy hở có dán băng keo đen giấu một chiếc thẻ nhớ microSD rút ra từ máy ghi âm bỏ túi! Bạn khéo léo lột gọn chiếc thẻ nhớ kẹp vào lòng bàn tay rồi đặt trả chiếc hộp thiếc lên mặt ghế đúng lúc gã Long ngoái đầu lại lấy hộp thuốc bỏ đi.
+
+Tại sao một gã cò đất hung hăng như Hoàng Long lại phải tháo thẻ nhớ máy ghi âm giấu kỹ để chuẩn bị phi tang xuống sông ngay sau khi nghe tin ông Tư Điền biến mất? Muốn biết bên trong chứa đoạn thu âm gì, bạn cần một thiết bị đọc được khe thẻ nhớ TF/microSD — chẳng hạn chiếc đài nhỏ ở sạp cà phê đêm dưới chân cầu thang!
+
+* {loi_khai_chi_ban_nuoc} Xuống ngay sạp cà phê của cô Út Lành mượn chiếc đài thẻ nhớ nghe đoạn ghi âm -> nghe_the_nho_ghi_am
+* {not loi_khai_chi_ban_nuoc} Xuống chân cầu thang ghé sạp cà phê dạo hỏi chuyện và tìm thiết bị đọc thẻ -> hoi_chi_ban_nuoc
+* Chuyển sang kiểm tra gã tài xế đi bốt dính bùn lục bình ở ghế đối diện -> kiem_tra_tai_xe_khanh
+* Xuống thẳng boong xe kiểm tra khu vực đuôi phà -> hang_xe_tai_tren_boong
+
+== nghe_the_nho_ghi_am
+~ da_nghe_bang = true; tinh_tao = min(100, tinh_tao + 10)
+Dưới ánh đèn vàng kín đáo ở sạp nước chân cầu thang, cô Út Lành cắm chiếc thẻ nhớ microSD vào khe đọc chiếc đài bỏ túi rồi vặn nhỏ âm lượng hết cỡ để chỉ hai người áp tai nghe rõ. Sau vài giây tiếng gió bến sông rào rào, giọng gã cò đất Hoàng Long vang lên gay gắt từ lúc 22:30 tối qua tại quán nước đầu bến Bắc:
+
+"Chú Tư nghĩ kỹ đi! Ông chủ đứng sau lưng con trả gấp đôi giá thị trường cho ba công đất rạch Mù U rồi, chú ký đại đi kẻo đụng vô chuyện làm ăn ban đêm của người ta là mang họa!"
+
+Ngay sau đó là giọng nói sang sảng, đanh thép của ông Tư Điền đập bàn đáp trả: "Mày về nói với thằng chủ giấu mặt của mày: tao rình ba đêm nay thấy rõ xuồng sơn xanh tuồn kiện hàng lậu điện tử từ rạch đất nhà tao lên xe đông lạnh chuyến phà ba giờ sáng rồi! Tao còn thấy rõ mặt thằng người của nhà tàu đứng trên cabin phà ra hiệu đèn pin nhận tiền bảo kê! Sáng mai qua tới Cửu An tao nộp hết biển số xe với tên thằng nội gián trên phà cho công an!"
+
+Đoạn ghi âm tắt phụt ở đó! Mọi nút thắt bỗng lật ngược làm bạn lạnh sống lưng: gã cò đất Hoàng Long chỉ là tên môi giới tay sai được thuê đi mua đất bịt đầu mối và sợ liên lụy khi ông Tư mất tích, còn kẻ chủ chốt điều phối chuyến hàng lậu đêm nay lại là một kẻ nội gián đứng ngay trên cabin lái của phà Bình Minh 09!
+
+* Lên ngay hầm máy và buồng điện phụ kiểm tra xem kẻ trên cabin đã phá máy phà bằng cách nào -> ham_may_chinh
+* Lên thẳng cabin lái kiểm tra bộ đàm VHF và hành lang nội bộ của tổ lái -> cabin_lai_pha
+* Chạy ngay về cuối boong kiểm tra chiếc xe tải đông lạnh để tìm cứu ông Tư Điền -> hang_xe_tai_tren_boong
+
+== kiem_tra_tai_xe_khanh
+Bạn bước chầm chậm tới dừng ngay trước mũi giày của gã tài xế mặc áo vận tải lạnh. Dưới ánh đèn gần, ngoài lớp bùn non và cọng rễ lục bình tươi còn ướt nước sông Tiền bám quanh đế bốt cao su, trên mu bàn tay phải đang khoanh trước ngực của hắn còn hằn hai vết cào rớm máu mới tinh — dấu vết điển hình của một cuộc vật lộn bịt miệng nạn nhân từ phía sau!
+
+Cảm nhận được ánh mắt sắc lạnh của bạn đang soi thẳng vào vết cào trên tay và đôi bốt bùn, gã tài xế tên Khanh giật bắn người mở trừng mắt! Không nói một lời, hắn bật dậy xô ghế nhựa đổ kềnh ra lối đi rồi lao thốc xuống cầu thang sắt hướng về phía boong xe tải dưới đuôi phà!
+
+* Rượt theo hắn xuống ngay khu vực dãy xe tải cuối boong phà -> hang_xe_tai_tren_boong
+* Rẽ xuống hầm máy chính kiểm tra sự cố động cơ trước khi ra boong sau -> ham_may_chinh
+
+== ham_may_chinh
+~ nghe_ut_ke_gio = true
+Bạn bước xuống cầu thang sắt dốc đứng dẫn vào hầm máy chính dưới đáy phà, nơi hơi nóng hầm hập và mùi dầu diesel sống phả lên nồng nặc giữa tiếng sóng sông Tiền vỗ ình ịch vào vỏ thép. Cậu Út thợ máy trẻ măng, mặt mũi lấm lem dầu mỡ đang cầm cờ-lê tháo bầu lọc nhiên liệu của cỗ máy chính với vẻ bứt rứt khó hiểu.
+
+"Kỳ cục hết sức anh ơi!" — cậu Út ngước lên lau mồ hôi kể ngay khi thấy bạn. "Lúc 02:52, anh Tâm phụ lái từ trên cabin bước xuống đây bảo nghe tiếng xích neo mũi phà va lạch cạch bất thường, sai tôi chạy tuốt lên hầm mũi kiểm tra xích neo mất chừng hai phút. Tới lúc tôi quay lại thì anh Tâm đã leo về cabin rồi, máy vẫn nổ đều... vậy mà đúng sáu phút sau tới ngang Cồn Mây thì bọt khí ở đâu lọt đầy vào ống dầu cao áp làm máy hụt hơi tắt lịm!"
+
+Bạn cúi nhìn con ốc xả gió bằng đồng trên đỉnh bầu lọc dầu diesel: trên cạnh ốc vẫn còn vết cờ-lê vặn nới lỏng đúng nửa vòng! Một thủ thuật cực kỳ ranh mãnh của dân rành máy tàu: chỉ cần nới ốc xả gió nửa vòng lúc 02:53, không khí sẽ rỉ từ từ vào đường hút nhiên liệu để đúng 6–7 phút sau máy mới tự tắt ngúm giữa cù lao, tạo bằng chứng ngoại phạm hoàn hảo cho kẻ lúc 03:00 đã đứng chễm chệ trên buồng lái cạnh thuyền trưởng!
+
+Ngay vách thép bên phải hầm máy chính là cánh cửa sắt sơn xám của Buồng máy phát phụ & Tủ cầu dao đèn pha đang khóa chặt bằng ổ khóa đồng.
+
+* {chia_khoa_buong_may ? Cần vật phẩm: Chìa khóa buồng điện phụ} Dùng chìa khóa thẻ đỏ mở cửa Buồng máy phát phụ kiểm tra cầu dao đèn pha -> buong_may_phu
+* {not chia_khoa_buong_may} Leo nhanh lên buồng lái nóc phà xin thuyền trưởng Ba Sông chìa khóa buồng điện phụ -> cabin_lai_pha
+* Quay lên boong chính kiểm tra ngay chiếc xe tải đông lạnh ở đuôi phà -> hang_xe_tai_tren_boong
+
+== buong_may_phu
+~ {not kim_mo_khoa_sat} +kim_mo_khoa_sat
+Tra chiếc chìa khóa thép gắn thẻ đỏ vào ổ, bạn mở tung cánh cửa buồng máy phát phụ. Không gian hẹp bên trong im lìm khác hẳn tiếng ồn ngoài hầm chính — và chỉ cần rọi đèn lướt qua bảng điện tổng, toàn bộ màn kịch "chập điện ngẫu nhiên" đã phơi bày trần trụi!
+
+Cầu dao tổng của giàn đèn pha phá sương không hề cháy đứt: thỏi cầu chì sứ công suất lớn đã bị một bàn tay đeo găng dính dầu tháo rời ra khỏi ngàm đồng rồi đặt giấu ngay trên gờ sắt sau lưng tủ điện! Kẻ phá hoại không muốn làm hỏng phà thật — hắn chỉ muốn phà Bình Minh 09 mất lực đẩy và tắt toàn bộ đèn pha trôi mù giữa màn sương Cồn Mây trong khoảng mười phút để che mắt mọi tàu thuyền xung quanh!
+
+Trên giá đồ nghề gắn sát vách buồng phụ có một cây kìm cộng lực mũi sắc chuyên dùng cắt dây thép và niêm phong chì. Bạn nhấc ngay cây kìm chắc nặng cầm vào tay.
+
+* [1 lần] {not da_bat_den_pha} Gọi cậu Út vào phụ xả bọt khí bầu dầu và lắp lại cầu chì khôi phục điện đèn pha toàn phà ~ uy_tin = min(100, uy_tin + 15) -> khoi_phuc_dien_pha
+* Cầm kìm cộng lực lao ngay lên boong xe phía đuôi phà kiểm tra thùng xe tải lạnh -> hang_xe_tai_tren_boong
+* {biet_ten_ong_tu and ao_mua_dinh_dau and tin_nhan_vo_tuyen} Lên thẳng buồng lái vạch trần thủ đoạn hẹn giờ tắt máy của phụ lái Tâm trước mặt thuyền trưởng -> vach_mat_noi_gian_tam
+
+== khoi_phuc_dien_pha
+~ da_bat_den_pha = true
+Bạn ấn chặt thỏi cầu chì sứ trở lại ngàm đồng tủ điện tổng, trong khi cậu Út nhanh tay bơm tay xả hết bọt khí trong bầu lọc nhiên liệu rồi siết cứng con ốc đồng vừa bị nới trộm, đoạn giật nổ cỗ máy phát phụ!
+
+Một tiếng nổ giòn giã rung chuyển sàn thép. Ngay tức khắc, bốn chùm đèn pha vàng phá sương công suất cao trên nóc phà Bình Minh 09 bừng sáng rực rỡ, xé toạc màn sương trắng đục trên mặt sông Tiền! Chưa đầy mười giây sau, từ phía thượng lưu cách mũi phà chưa tới ba trăm mét, chiếc sà lan chở hàng khổng lồ kéo một hồi còi dài đáp lễ rồi bẻ lái lách qua luồng bên trái an toàn — cả chuyến phà vừa thoát khỏi tai nạn đâm va thảm khốc trong gang tấc!
+
+Cậu Út thở phào lau mồ hôi: "Ơn trời có anh mở buồng phụ kịp! Để tôi xả nốt khí đường dầu máy chính chừng năm phút nữa là chân vịt chạy lại được liền! Còn thằng cha nào nới ốc gió lúc 02:53 thì ngoài anh Tâm xuống đây lúc đó ra không còn ai khác đâu!"
+
+* Cầm kìm cộng lực chạy thẳng lên đuôi boong xe giải cứu người trong xe đông lạnh -> hang_xe_tai_tren_boong
+* {biet_ten_ong_tu and ao_mua_dinh_dau and tin_nhan_vo_tuyen} Lên cabin báo thẳng cho thuyền trưởng Ba Sông bắt giữ tên nội gián phụ lái Tâm -> vach_mat_noi_gian_tam
 
 == hang_xe_tai_tren_boong
-Boong phà rộng lớn lúc này mờ ảo trong hơi sương sông lạnh buốt. Chiếc xe tải đông lạnh màu trắng mang biển số 63C-881.09 đậu sát mép đuôi phà gần đường dốc sắt nhất. Thùng xe đóng kín mít, máy làm lạnh đã tắt từ lâu, nhưng ổ khóa cửa sau lại bị kẹp chặt bằng một sợi dây niêm phong chì mới tinh!
+{da_bat_den_pha: Dưới ánh đèn pha vàng rực vừa bừng sáng từ nóc phà xuyên qua lớp sương mù, khu vực cuối boong xe hiện ra rõ mồn một.|Giữa ánh đèn ắc-quy mờ đục và màn sương sông Tiền lạnh buốt trườn qua mặt boong sắt, bạn lần bước dọc hai hàng xe tải về sát đuôi phà.} Đậu ở vị trí cuối cùng ngay sát tấm dốc sắt hạ bến là chiếc xe tải thùng bảo ôn màu trắng mang biển số 63C-881.09.
 
-Ghé tai áp sát vào vách tôn lạnh toát bên hông thùng xe, bạn thoáng nghe một tiếng gõ rất khẽ... "cộc... cộc... cộc..." vọng ra từ sâu phía trong vách ngăn! Có người còn sống đang bị nhốt ngạt bên trong thùng xe đông lạnh!
+Điều kỳ lạ đập ngay vào mắt bạn: dù khai báo chở bốn tấn sầu riêng đông lạnh, cụm lốc máy làm lạnh trên trán thùng xe đã bị tắt ngắt tự bao giờ, trong khi tay chốt cửa thép phía sau lại vừa được bấm khóa bằng một sợi dây niêm phong chì mới sáng loáng!
 
-* {den_pin_chieu_suong ? Cần vật phẩm: Đèn pin ánh vàng phá sương} Kiểm tra kỹ lớp bùn dưới gầm thùng xe và cửa hông phụ trước khi phá khóa -> kiem_tra_gam_thung_xe
-* {kim_mo_khoa_sat ? Cần vật phẩm: Kìm cắt dây niêm phong} Dùng kìm cắt phăng dây chì niêm phong và giật mở cửa thùng xe đông lạnh -> mo_thung_xe_dong_lanh
-* Quay lên cabin báo thuyền trưởng cho người bao vây trước khi hành động -> bao_thuyen_truong_vay_bat
+Khi bạn áp sát tai vào tấm vách tôn lạnh toát bên hông thùng xe, xuyên qua tiếng sóng vỗ ì oạp dưới gầm phà bỗng vang lên ba nhịp gõ yếu ớt nhưng dồn dập từ bên trong: "Cộc... cộc... cộc..." — có người đang bị nhốt sống và cạn dần dưỡng khí bên trong thùng bảo ôn kín mít!
+
+* [1 lần] {den_pin_chieu_suong ? Cần vật phẩm: Đèn pin ánh vàng phá sương} Rọi đèn phá sương soi kỹ kết cấu gầm thùng xe và khe thông gió trước khi cắt khóa -> kiem_tra_gam_thung_xe
+* [1 lần] Bước nhẹ ra mép dốc sắt sau đuôi xe 63C-881.09 dò xét mặt nước khuất dưới gầm dốc -> duoi_pha_doc_sat
+* {kim_mo_khoa_sat ? Cần vật phẩm: Kìm cộng lực cắt niêm chì} Dùng kìm cộng lực cắt phăng dây niêm chì, giật mở cửa thùng xe 63C-881.09 ngay lập tức -> mo_thung_xe_dong_lanh
+* {not kim_mo_khoa_sat} Chạy gấp xuống hầm máy dưới lòng phà tìm dụng cụ cắt sắt mở khóa thùng xe -> ham_may_chinh
+* Chạy lên cabin gọi thuyền trưởng Ba Sông cùng tổ lái xuống vây quanh đuôi xe trước -> bao_thuyen_truong_vay_bat
 
 == kiem_tra_gam_thung_xe
-Bạn cúi sát xuống gầm xe tải bật đèn pin ánh vàng rọi xuyên qua lớp khói sương sát mặt sàn sắt. Ngay bên dưới trục bánh sau có một van xả khí khẩn cấp của khoang lạnh bị đóng cứng bằng thanh gỗ chêm, đồng thời phát hiện một khe vách ngăn giả bằng tôn mỏng ghép bằng ốc vít mới!
+~ {not chan_tuong_chiec_xe} +chan_tuong_chiec_xe; tinh_tao = min(100, tinh_tao + 5)
+Bạn quỳ một gối xuống sàn sắt ướt, bật luồng sáng vàng sắc lẹm của chiếc đèn pin phá sương rọi dọc khung sắt xi dưới gầm xe 63C-881.09.
 
-"Không chỉ nhốt người... bên trong vách giả còn giấu đầy hàng lậu điện tử trốn thuế vượt phà đêm!" — bạn thầm kêu lên. Việc kéo dài thời gian trong thùng lạnh kín khí sẽ khiến ông Tư Điền nguy hiểm tới tính mạng từng phút!
+Hai phát hiện quan trọng hiện rõ ngay dưới gầm thùng: thứ nhất, ống van thông áp khẩn cấp dưới đáy khoang lạnh đã bị ai đó nhét giẻ và đóng chêm một nêm gỗ mới tinh để tiếng kêu cứu bên trong không lọt ra ngoài — đồng nghĩa lượng oxy trong thùng đang cạn kiệt từng phút! Bạn lập tức giật mạnh rút phăng chiếc nêm gỗ để không khí tươi lùa vào ống van cho nạn nhân thở!
 
-~ {not chan_tuong_chiec_xe} +chan_tuong_chiec_xe
+Thứ hai, đo dọc dầm chịu lực sát sau cabin đầu kéo, bạn thấy một hàng đinh tán nhôm mới đóng cách vách trước đúng 1,2 mét, tạo thành một khoang vách ngăn giả độc lập không có cửa mở từ bên ngoài — chính là nơi cất giấu gần một tấn rưỡi kiện hàng điện tử lậu khiến tờ phiếu cân vọt lên 5,45 tấn!
 
-* {kim_mo_khoa_sat ? Cần vật phẩm: Kìm cắt dây niêm phong} Cắt ngay dây niêm phong giật mở cửa thùng xe giải cứu ông Tư Điền -> mo_thung_xe_dong_lanh
-* Gọi lớn thuyền trưởng Ba Sông và hành khách tới chứng kiến trước khi phá khóa -> bao_thuyen_truong_vay_bat
+* {kim_mo_khoa_sat ? Cần vật phẩm: Kìm cộng lực cắt niêm chì} Dùng ngay kìm cộng lực cắt dây niêm chì cửa sau giải cứu người bị nhốt -> mo_thung_xe_dong_lanh
+* [1 lần] Ghé sát mép dốc sắt đuôi phà kiểm tra xem chiếc xuồng nhận hàng lậu đã áp sát chưa -> duoi_pha_doc_sat
+* {not kim_mo_khoa_sat} Lao xuống hầm máy tìm kìm cắt thép để phá niêm khóa cửa thùng -> ham_may_chinh
 
-== bao_thuyen_truong_vay_bat
-Bạn chạy nhanh lên cầu thang báo ngắn gọn cho thuyền trưởng Ba Sông và cậu phụ lái mang theo xà beng sắt cùng năm sáu người dân khỏe mạnh tiến xuống bao vây đuôi chiếc xe tải đông lạnh.
+== duoi_pha_doc_sat
+Bạn nép người sau trụ dây cáp nâng dốc sắt ở tận cùng đuôi phà, khẽ nhô đầu nhìn xuống khoảng nước tối khuất ngay dưới lưỡi dốc cách mặt sông chỉ hơn một gang tay.
 
-Thấy đám đông cầm đèn và thanh sắt vây kín đầu xe, tên tài xế và gã lái buôn Long nấp gần lan can lập tức lùi sát mép sắt định nhảy xuống chiếc xuồng máy trốn theo đường sông!
+Ẩn mình dưới màn sương đặc sệt sát gờ cao su giảm chấn đuôi phà là một chiếc xuồng đuôi tôm gỗ sơn màu xanh lá cây dài chừng tám mét, mũi xuồng trầy xước còn vương đám lục bình dạt! Hai gã đàn ông bịt khẩu trang kín mặt đang giữ dây buộc hờ vào khoen sắt đuôi phà, mắt ngước chằm chằm lên nóc buồng lái như đang đợi hiệu lệnh đèn chớp an toàn để tài xế mở thùng xe trượt ba mươi kiện hàng lậu xuống xuồng tẩu tán trước khi phà vào bến Cửu An!
 
-* {kim_mo_khoa_sat ? Cần vật phẩm: Kìm cắt dây niêm phong} Cắt khóa mở ngay cửa thùng xe đông lạnh cứu ông Tư Điền trước mặt mọi người -> mo_thung_xe_dong_lanh
-* Lao tới chặn tên tài xế trước khi hắn kịp mở dây buộc xuồng máy sau đuôi phà -> chan_xuong_duoi_pha
+Thì ra toàn bộ vụ chết máy tắt đèn giữa cù lao Mây và màn kịch "người rơi xuống sông ở mạn phải" đều nhằm dồn hết hành khách về mũi phà để bọn chúng ung dung bốc hàng lậu ngay tại dốc đuôi này!
+
+* {kim_mo_khoa_sat ? Cần vật phẩm: Kìm cộng lực cắt niêm chì} Lùi êm lại sau thùng xe 63C-881.09, bấm đứt niêm chì cứu người bên trong trước khi chúng bốc hàng -> mo_thung_xe_dong_lanh
+* {not kim_mo_khoa_sat} Chạy gấp xuống hầm máy lấy kìm cắt thép lên mở thùng xe -> ham_may_chinh
+* Lên cabin gọi thuyền trưởng xuống vây bắt ngay toán xuồng lậu đuôi phà -> bao_thuyen_truong_vay_bat
 
 == mo_thung_xe_dong_lanh
-Một tiếng "tách!" giòn tan vang lên khi lưỡi kìm thép cắt đứt sợi dây niêm phong chì. Bạn giật mạnh tay nắm sắt đẩy tung hai cánh cửa thùng xe đông lạnh nặng nề.
+~ biet_ten_ong_tu = true
+Một tiếng "tách!" gọn lẹ vang lên khi hai lưỡi thép của cây kìm cộng lực nghiến đứt sợi dây niêm phong chì. Bạn xoay mạnh thanh khóa gài dọc, kéo bật hai cánh cửa dày cộp của thùng xe bảo ôn 63C-881.09!
 
-Làn hơi lạnh ngắt tràn ra ngoài, soi rõ hàng chục thùng xốp trái cây xếp giả làm tường chắn. Đẩy lùi hai chồng thùng xốp đầu tiên, bạn bắt gặp ông Tư Điền đang ngồi tựa vào vách tôn, tay chân bị trói bằng dây rút nhựa và miệng bị dán băng keo kín, hơi thở đã yếu ớt vì thiếu dưỡng khí nhưng vẫn còn tỉnh táo!
+Giữa bốn chồng thùng xốp sầu riêng xếp ngụy trang ngoài cửa, một cụ già mặc bộ bà ba đen — chính là ông Tư Điền — đang nằm co quắp trên sàn nhôm gợn sóng, hai cổ tay bị siết bằng dây rút nhựa trắng và miệng dán chặt băng keo bản rộng! Mặt ông lão tái nhợt vì ngộp thở nhưng đôi mắt sáng quắc mở choàng dậy khi luồng gió sông mát lạnh ùa vào khoang!
 
-Bạn vội vàng gỡ băng keo và cắt dây trói cho ông lão, cùng lúc tiếng bước chân rầm rập của tên tài xế và gã lái buôn Long lao tới cửa thùng xe hòng bịt miệng cả hai người!
+Bạn dùng mũi kìm bấm đứt phăng dây rút nhựa ở tay chân và bóc lớp băng keo cho ông lão hít một hơi dài. Vừa nuốt được ngụm khí sống, ông Tư Điền đã bấu chặt lấy cổ tay bạn, run giọng cảnh báo một bí mật động trời!
 
-* {ban_sao_hop_dong and cuon_bang_ghi_boong ? Cần đủ: Bản sao hợp đồng + Thẻ nhớ ghi âm} Hô vang phơi bày hợp đồng giả mạo và tội bắt cóc ngay trước hàng chục hành khách trên boong -> doi_chat_tren_boong_pha
-* {ao_phao_cuu_ho ? Cần vật phẩm: Áo phao thủy thủ có còi} Thổi liên hồi chiếc còi hơi cứu hộ báo động toàn phà và dìu ông Tư Điền lùi vào góc xe -> thoi_coi_bao_dong_pha
-* Nhảy xuống sàn boong đối đầu trực tiếp với hai kẻ bắt cóc giữa màn sương đặc -> xung_dot_boong_sau
+* Đỡ ông Tư Điền ngồi tựa vách thùng, lắng nghe ngay lời cảnh báo khẩn cấp của ông -> loi_ke_ong_tu_dien
 
-== doi_chat_tren_boong_pha
-Dưới ánh đèn pha trên boong phà vừa bật sáng rực, bạn giơ cao tập hợp đồng công chứng giả mạo và chiếc thẻ nhớ vừa thu được từ hộp thuốc lá của gã lái buôn Long:
+== loi_ke_ong_tu_dien
+"Đừng... đừng gọi bừa lên buồng lái cậu ơi!" — ông Tư Điền thở gấp nhưng từng chữ rành mạch sắc lẻm. "Hồi 02:54 tôi đứng hút thuốc bên cầu thang mạn phải, chính mắt tôi thấy thằng tài xế xe lạnh này đang khom lưng kéo dây cho chiếc xuồng sơn xanh áp mạn, đứng sát sau lưng nó chỉ huy là một thằng mặc áo mưa thủy thủ của phà!"
 
-"Mọi người nhìn cho kỹ! Ông Tư Điền không hề rơi xuống sông tự tử! Hai tên này đánh ngất ông nhét vào thùng lạnh để ép điểm chỉ sang tên ba công đất vườn, đồng thời cắt ống dầu phà cho chiếc xuồng hàng lậu cập mạn bốc hàng giữa sông Tiền!"
+Ông lão chỉ thẳng vào cổ tay trái của mình, giọng lạc đi vì phẫn uất: "Lúc thằng áo mưa lao tới bụp khăn ướt bịt miệng tôi phụ thằng tài xế khiêng nhét vô thùng lạnh này, ống tay áo mưa của nó tốc lên — tôi nhìn rõ mồn một trên cổ tay trái nó đeo sợi chỉ đỏ tết hình mỏ neo đồng! Chính là cái thằng đứng trên cabin chớp đèn nhận hối lộ ở rạch Mù U mấy đêm trước! Nó với thằng tài xế bàn nhau ném nón dép tôi ra lan can đánh lạc hướng cả phà, đợi sang dốc sau tuồn hết kiện hàng lậu sau vách tôn xuống xuồng xong là bỏ mặc tôi ngạt chết!"
 
-Cả ba chục bà con đi chợ và tổ thủy thủ phà phẫn nộ ùa tới vây chặt không cho hai kẻ gian thoát thân! Tên lái buôn Long tái mét mặt mày lùi về phía mép phà, bất ngờ xô ngã thùng hàng lao thẳng qua lan can nhảy xuống chiếc xuồng máy đậu sát đuôi phà!
+{cabin_lai_pha: Cả sống lưng bạn rợn lạnh: sợi chỉ đỏ tết mỏ neo ở cổ tay trái — đó chính là phụ lái Tâm, kẻ nãy giờ vẫn giả bộ toát mồ hôi lo lắng đứng ngay sát lưng thuyền trưởng Ba Sông trên buồng lái!|Sợi chỉ đỏ tết mỏ neo ở cổ tay trái của một người trong tổ lái trên cabin — kẻ nội gián nguy hiểm nhất vẫn đang nắm quyền điều khiển trên nóc phà!} Đúng lúc ấy, tiếng bước chân rầm rập của tài xế Khanh và cả tiếng gọi người từ phía cầu thang cabin đã dội tới sát đầu xe tải!
 
-* {vet_bun_luc_binh and chan_tuong_chiec_xe ? Cần đủ: Vết bùn lục bình + Bí mật khoang lạnh} Phóng dây neo móc trúng mũi chiếc xuồng máy không cho chúng nổ máy bỏ chạy -> ket_chan_tuong_song_tien
-* Giữ chặt tên tài xế và bảo vệ ông Tư Điền an toàn trong lúc thuyền trưởng báo công an đường thủy -> ket_cuu_song_ong_tu
+* {tin_nhan_vo_tuyen and (ao_mua_dinh_dau or nghe_ut_ke_gio) ? Cần: Dấu vết bộ đàm số 2 + (Áo mưa dính dầu hoặc Lời kể thợ máy Út)} Đón đầu ngay trước đám đông và thuyền trưởng Ba Sông, tung đủ chứng cứ lột mặt nạ tên nội gián phụ lái Tâm -> vach_mat_noi_gian_tam
+* {ao_phao_cuu_ho ? Cần vật phẩm: Áo phao thủy thủ gắn còi hơi} Bấm vang còi hơi cứu hộ triệu tập thuyền trưởng Ba Sông và ba chục hành khách vây kín đuôi phà -> thoi_coi_bao_dong_pha
+* {(ban_sao_hop_dong or da_nghe_bang) and cuon_bang_ghi_boong ? Cần: Thẻ nhớ ghi âm + Hồ sơ đất (hoặc đã nghe băng)} Đưa ông Tư Điền ra ánh sáng đối chất trực diện với tài xế Khanh và cò đất Hoàng Long -> doi_chat_tren_boong_pha
+* Cầm chắc kìm cộng lực lao ra đầu xe nghênh chiến trực diện với gã tài xế đang ập tới -> xung_dot_boong_sau
 
-== thoi_coi_bao_dong_pha
-Tiếng còi hơi cứu hộ rúc lên chói tai vang dội cả một khúc sông Tiền yên tĩnh giữa màn sương trắng! Ngay lập tức, thuyền trưởng Ba Sông rọi thẳng đèn pha cầm tay từ cabin lái xuống đuôi chiếc xe tải, còn đám thanh niên trên boong ùa tới chặn kín lối đi giữa hai hàng xe.
+== bao_thuyen_truong_vay_bat
+Bạn chạy sải bước lên cầu thang sắt lên buồng lái, báo tin khẩn cho thuyền trưởng Ba Sông rằng chiếc xe tải đông lạnh 63C-881.09 ở đuôi phà có dấu hiệu giấu người mất tích và hàng lậu. Thuyền trưởng Ba Sông biến sắc, lập tức rút cây xà beng sắt dưới gầm ghế lái, hô phụ lái Tâm cùng năm sáu thanh niên khỏe mạnh trong khoang khách rầm rập kéo xuống bao vây đuôi boong xe!
 
-Bị ánh đèn rọi thẳng vào mặt không kịp trở tay, tên tài xế vứt cây tuýp sắt đầu hàng tại chỗ, còn gã lái buôn Long bị thủy thủ khóa tay ngay trước cửa khoang khách!
+Thế nhưng khi đám đông vừa áp sát đầu xe tải, một tình huống tréo ngoe bỗng xảy ra: trong khi tài xế Khanh lùi sát về mép dốc sắt và cò đất Hoàng Long tái mặt thanh minh rối rít, thì phụ lái Tâm — cổ tay trái lộ rõ sợi dây chỉ đỏ tết mỏ neo — lại sốt sắng chen lên trước:
 
-* {ban_sao_hop_dong and tin_nhan_vo_tuyen ? Cần đủ: Bản sao hợp đồng + Nhật ký bộ đàm VHF} Bàn giao đầy đủ bằng chứng cho thuyền trưởng gọi tàu tuần tra đường thủy tới áp giải -> ket_chan_tuong_song_tien
-* Dìu ông Tư Điền lên khoang ấm uống nước gừng nóng chờ phà sửa xong cập bến -> ket_cuu_song_ong_tu
+"Chú Ba cứ để con cầm chìa chạy lên bẻ lái tấp đại mũi phà vô bãi cạn Cồn Mây đằng kia cho an toàn, rồi mình mở thùng xe sau!"
+
+* {tin_nhan_vo_tuyen and (ao_mua_dinh_dau or nghe_ut_ke_gio) ? Cần: Dấu vết bộ đàm số 2 + (Áo mưa dính dầu hoặc Lời kể thợ máy Út)} Quát dừng lại! Chặn ngay âm mưu cho phà mắc cạn bãi bồi và vạch trần phụ lái Tâm là nội gián -> bay_noi_gian_cabin
+* {kim_mo_khoa_sat ? Cần vật phẩm: Kìm cộng lực cắt niêm chì} Chưa kịp xét thái độ của Tâm, dùng ngay kìm cắt đứt niêm chì mở tung cửa thùng xe cứu người trước -> mo_thung_xe_dong_lanh
+* Lao vòng ra sau đuôi xe chặn tên tài xế Khanh đang lăm le rút dao cắt dây xuồng máy -> chan_xuong_duoi_pha
+* Nghe lời phụ lái Tâm hợp lý, gật đầu để hắn chạy lên cabin cho phà ủi vào bãi cát Cồn Mây -> ket_troi_dat_song_tien
+
+== bay_noi_gian_cabin
+"Khoan đã chú Ba! Tuyệt đối không được giao bánh lái cho phụ lái Tâm — nếu phà ủi cạn bãi bồi Cồn Mây trong sương mù lúc này, cả toán xuồng buôn lậu phục sẵn dưới rặng dừa nước sẽ tràn lên cướp hàng tẩu thoát ngay!"
+
+Tiếng hô đanh thép của bạn giữa boong sắt khiến thuyền trưởng Ba Sông khựng đứng lại, còn bàn tay vừa chạm lan can cầu thang của phụ lái Tâm cứng đờ! Không để hắn kịp chối cãi, bạn chỉ thẳng vào sợi dây tết mỏ neo trên cổ tay trái của Tâm và xâu chuỗi rành mạch từng mốc giờ: từ cuộc phát sóng bộ đàm cầm tay số 2 kênh 08 lúc 02:48 báo động có chốt kiểm tra ở bến Cửu An, tới màn kịch sai cậu Út đi kiểm tra xích mũi lúc 02:52 để nới lỏng ốc xả gió bầu dầu hẹn giờ tắt máy đúng giữa luồng Cồn Mây!
+
+{kim_mo_khoa_sat: Ngay lúc ấy bạn vung kìm cộng lực bấm đứt dây niêm chì giật tung cánh cửa thùng xe 63C-881.09, đỡ ông Tư Điền vẫn còn sống bước ra chỉ thẳng mặt tên phụ lái đeo dây chỉ đỏ đã bịt miệng nhốt ông vào thùng!|Thuyền trưởng Ba Sông sững sờ vung ngay xà beng đập gãy khóa niêm chì thùng xe 63C-881.09, kéo ông Tư Điền đang bị trói bên trong ra ánh sáng — và ông lão lập tức chỉ thẳng vào sợi dây chỉ đỏ trên cổ tay phụ lái Tâm!}
+
+-> tam_tro_mat_cuong_pha
+
+== vach_mat_noi_gian_tam
+{da_bat_den_pha: Dưới luồng đèn pha vàng rực chiếu thẳng xuống mặt boong sắt, bạn bước ra chặn giữa thuyền trưởng Ba Sông và tên phụ lái trẻ đang định lùi về phía cầu thang.|Giữa vòng vây căng thẳng của thủy thủ và bà con hành khách trên boong phà mờ sương, bạn giơ cao đèn pin rọi thẳng vào gương mặt tái xám cùng sợi dây chỉ đỏ tết mỏ neo trên cổ tay trái của phụ lái Tâm!}
+
+"Chú Ba Sông và bà con nghe cho rõ!" — giọng bạn vang dội át cả tiếng sóng sông Tiền. "Kẻ điều phối toàn bộ vụ chết máy đêm nay không phải gã cò đất Hoàng Long ngoài kia, mà chính là phụ lái Tâm đứng ngay trong cabin lái! Lúc 02:48, nhận tin bến Cửu An lập chốt kiểm tra đột xuất, Tâm đã dùng bộ đàm phụ số 2 phát sóng mật kênh 08 gọi xuồng sơn xanh ra đón hàng ở Cồn Mây. Đúng 02:52, chính Tâm xuống hầm sai cậu Út đi mũi phà rồi nới nửa vòng ốc xả gió bầu lọc dầu để sáu phút sau phà tự hụt dầu chết máy, đồng thời rút trộm cầu chì đèn pha trong buồng điện phụ mà chỉ cabin mới có chìa!"
+
+{ao_mua_dinh_dau: Bạn tung chiếc áo mưa thủy thủ xanh đen lôi từ tủ cứu hỏa ra trước mặt mọi người: "Cổ tay phải dính dầu diesel hầm máy, tay trái dính bùn lục bình mạn xuồng khi cùng tài xế Khanh bắt cóc ông Tư Điền lúc 02:55 để bịt miệng nhân chứng rạch Mù U!"|Ông Tư Điền vừa được cứu khỏi thùng xe đông lạnh run lên vì căm phẫn, chỉ thẳng vào cổ tay trái đeo chỉ đỏ của Tâm xác nhận chính hắn là kẻ mặc áo mưa nhà tàu đã bịt miệng nhốt ông vào khoang kín!}
+
+Thuyền trưởng Ba Sông chết lặng một giây rồi gầm lên giận dữ: "Thằng Tâm! Tao coi mày như cháu ruột dạy nghề lái phà, mà mày bán rẻ cả tính mạng ba chục con người giữa luồng tàu hàng hả?!"
+
+-> tam_tro_mat_cuong_pha
+
+== tam_tro_mat_cuong_pha
+Bị lột trần toàn bộ kế hoạch hẹn giờ tắt máy lẫn đường dây tuồn 1,45 tấn hàng điện tử lậu sau vách giả xe 63C-881.09, phụ lái Tâm hoàn toàn trơ mặt! Hắn gạt phăng thùng hàng cạnh cầu thang, vớ lấy cây cờ-lê sắt trên nắp capô xe tải hét lớn gọi đồng bọn:
+
+"Khanh! Nổ máy xuồng đuôi phà rút lẹ! Đứa nào cản đường tao đập nát sọ!"
+
+Từ gầm dốc sắt phía sau xe đông lạnh, tiếng máy xuồng đuôi tôm sơn xanh lập tức giật nổ phành phạch vang động màn sương! Tài xế Khanh và phụ lái Tâm cùng lao thốc về phía mép dốc sắt đuôi phà hòng cắt dây neo phóng xuống xuồng tẩu thoát vào rạch dừa nước Cồn Mây, trong khi gã cò đất Hoàng Long sợ hãi quỳ thụp xuống góc boong ôm đầu chịu trói!
+
+* {da_bat_den_pha and (chan_tuong_chiec_xe or vet_bun_luc_binh) ? Cần: Đã khôi phục đèn pha + (Vách ngăn giả hoặc Vết rễ lục bình)} Rọi đèn pha khóa mục tiêu, quăng móc sắt dây chằng xe quấn cứng trục chân vịt chiếc xuồng đuôi tôm -> chan_xuong_duoi_pha
+* {ao_phao_cuu_ho ? Cần vật phẩm: Áo phao thủy thủ gắn còi hơi} Thổi vang còi hơi báo hiệu luồng tàu tuần tra và cùng thuyền trưởng Ba Sông khóa tay hai tên tại dốc sắt -> ket_chan_tuong_song_tien
+* Giữ chặt tài xế Khanh và bảo vệ ông Tư Điền an toàn trên boong, để mặc chiếc xuồng nhỏ lao vào sương -> ket_cuu_song_ong_tu
 
 == chan_xuong_duoi_pha
-Bạn chạy sải chân vượt qua hai chiếc xe tải lao thẳng xuống dốc sắt đuôi phà đúng lúc tên tài xế đang rút dao cắt sợi dây neo nối chiếc xuồng đuôi tôm ẩn trong màn sương!
+Bạn lao sải chân qua hông chiếc xe tải đông lạnh ra sát gờ dốc sắt đuôi phà đúng lúc tài xế Khanh vừa vung dao gọt đứt sợi dây thừng buộc mũi chiếc xuồng sơn xanh!
 
-Dùng thanh sắt chêm lốp gần chân dốc gạt mạnh vào cổ tay hắn, bạn khiến con dao văng xuống dòng nước chảy xiết. Tuy nhiên trong lúc giằng co ngay sát mép nước trơn trượt, gã lái buôn Long từ phía sau lao tới đạp mạnh vào bả vai khiến bạn ngã nhào xuống sàn sắt choáng váng!
+{biet_ten_ong_tu and tin_nhan_vo_tuyen and (ao_mua_dinh_dau or nghe_ut_ke_gio): Không lao bừa xuống mép sắt trơn nhớt, bạn giật ngay cuộn dây cáp lụa chằng bánh xe tải có gắn móc thép chữ U trên thành dốc, canh đúng vệt bọt trắng chân vịt dưới ánh đèn vàng rồi quăng mạnh xuống lòng sông! Sợi cáp thép quấn chặt cứng vào trục chân vịt đuôi tôm đang quay tít khiến cỗ máy xuồng khực lên một tiếng chát chúa rồi chết đứng tại chỗ, hất cả phụ lái Tâm lẫn hai tên lái xuồng ngã nhào trong lòng ghe giữa vòng vây xà beng của thuyền trưởng Ba Sông và đám thanh niên trên boong!|Bạn dùng thanh sắt chêm bánh xe gạt văng con dao khỏi tay tài xế Khanh, khóa gập tay hắn xuống sàn boong sắt. Tuy nhiên ngay khoảnh khắc ấy một bóng người từ phía sau xô mạnh vào vai bạn làm bạn choáng váng trượt ngã xuống mặt dốc ướt sương, chỉ kịp nhìn chiếc xuồng đuôi tôm sơn xanh rồ ga lẩn khuất vào màn sương đặc phía cù lao Mây!}
 
-~ tinh_tao = max(0, tinh_tao - 30)
+-> {biet_ten_ong_tu and tin_nhan_vo_tuyen and (ao_mua_dinh_dau or nghe_ut_ke_gio)} ket_chan_tuong_song_tien
+-> ket_qua_chan_xuong
 
-* Gượng dậy giữ chặt lấy sợi dây neo của xuồng không cho chúng chạy thoát -> ket_giu_duoc_xe_mat_hung_thu
-* Chạy vội lên mở cửa thùng xe cứu ông Tư Điền trước khi quá muộn -> ket_cuu_song_ong_tu
+== ket_qua_chan_xuong
+~ tinh_tao = max(0, tinh_tao - 25)
+Cơn đau nhói ở bả vai khiến bạn không thể ngăn chiếc xuồng đuôi tôm gầm rú rẽ sương lao về phía rặng dừa nước Cồn Mây, nhưng trên mặt boong phà, tài xế Khanh đã bị thủy thủ đoàn ghì chặt không kịp nhảy theo, còn chiếc xe tải đông lạnh 63C-881.09 cùng toàn bộ tang vật vẫn nằm gọn trên phà.
+
+* Quay lại cửa thùng xe bảo ôn đỡ ông Tư Điền vào khoang ấm kiểm tra sức khỏe -> ket_cuu_song_ong_tu
+* Giữ nguyên hiện trường niêm phong vách ngăn chiếc xe tải chờ phà cập bến giao công an -> ket_giu_duoc_xe_mat_hung_thu
+
+== doi_chat_tren_boong_pha
+{da_bat_den_pha: Dưới ánh đèn pha trên nóc phà vừa khôi phục sáng rực cả một góc sông, bạn dìu ông Tư Điền bước thẳng ra đầu xe tải đông lạnh.|Giữa ánh đèn pin và đèn ắc-quy dồn tụ về cuối boong phà mờ sương, bạn dìu ông Tư Điền bằng xương bằng thịt bước ra khỏi cửa thùng xe 63C-881.09 trước sự kinh ngạc của ba chục hành khách!}
+
+Bạn giơ cao {ban_sao_hop_dong: tập hồ sơ đất rạch Mù U bị gạch chéo|bằng chứng thu được} cùng chiếc thẻ nhớ microSD tháo từ hộp thuốc lá của Hoàng Long: "Bà con chứng kiến cho! Ông Tư Điền không hề nhảy sông! Bọn chúng bắt trói nhốt sống ông vào thùng xe đông lạnh 63C-881.09 để bịt miệng chuyện tuồn hàng lậu từ rạch Mù U và ép chiếm đất bãi bồi!"
+
+Hàng chục người dân phẫn nộ ùa tới vây chặt lấy tài xế Khanh và gã cò đất Hoàng Long! Hoàng Long mặt cắt không còn giọt máu lắp bắp khai mình chỉ đi ép mua đất chứ không hề trói người, trong khi tài xế Khanh cố xô ngã thùng xốp định phóng về phía dốc đuôi phà!
+
+* {tin_nhan_vo_tuyen and (ao_mua_dinh_dau or nghe_ut_ke_gio) ? Cần: Dấu vết bộ đàm số 2 + (Áo mưa dính dầu hoặc Lời kể thợ máy Út)} Lật tiếp tầng bí mật cuối cùng: chỉ mặt phụ lái Tâm đeo dây chỉ đỏ chính là kẻ nội gián phá máy phà -> vach_mat_noi_gian_tam
+* Cùng bà con khống chế gọn tài xế Khanh và Hoàng Long, bảo vệ ông Tư Điền chờ phà vào bến -> ket_cuu_song_ong_tu
+
+== thoi_coi_bao_dong_pha
+Bạn đưa ống còi hơi cứu hộ trên chiếc áo phao màu cam lên miệng bấm mạnh ba hồi dài liên tiếp! Tiếng còi áp lực cao rúc lên đanh gọn, vang dội xuyên qua màn sương đặc quánh trên sông Tiền khiến cả khoang khách lẫn buồng lái lập tức bừng tỉnh!
+
+Chỉ hai mươi giây sau, thuyền trưởng Ba Sông cầm đèn rọi công suất lớn dẫn đầu đám thanh niên khỏe mạnh từ cầu thang sắt ùa xuống chặn kín lối đi hai bên sườn xe tải 63C-881.09. Bị vây gọn ngay trước cửa thùng xe đang mở toang với ông Tư Điền còn nguyên vết băng keo và dây rút nhựa bên trong, tài xế Khanh buông tuýp sắt đầu hàng tại chỗ!
+
+* {tin_nhan_vo_tuyen and (ao_mua_dinh_dau or nghe_ut_ke_gio) ? Cần: Dấu vết bộ đàm số 2 + (Áo mưa dính dầu hoặc Lời kể thợ máy Út)} Ngay khi phụ lái Tâm vừa chạy xuống giả vờ phụ trói tài xế, chỉ thẳng vào cổ tay hắn vạch trần kẻ nội gián -> vach_mat_noi_gian_tam
+* Bàn giao tài xế Khanh cho thuyền trưởng canh giữ và dìu ông Tư Điền vào khoang khách ủ ấm -> ket_cuu_song_ong_tu
 
 == xung_dot_boong_sau
-Không chần chừ một giây, bạn lao ra khỏi cửa thùng xe dùng thanh kìm sắt gạt đỡ cú vung gậy của tên tài xế, rồi quét ngang chân khiến hắn ngã sóng soài xuống mặt sàn boong trơn nhớt nước sông. Thế nhưng gã lái buôn Long đã nhanh chân phóng qua lan can nhảy xuống chiếc xuồng đuôi tôm buộc sẵn bên mạn phải, giật máy nổ ầm ầm rẽ màn sương biến mất về phía cù lao!
-
 ~ tinh_tao = max(0, tinh_tao - 20)
+Không kịp gọi viện binh từ khoang trên, bạn nắm chặt cây kìm cộng lực bước chắn ngay cửa thùng xe bảo ôn đúng lúc tài xế Khanh vung thanh sắt chêm lốp bổ ngang trong màn sương!
 
-* Chạy ngay tới đỡ ông Tư Điền ra khoang thoáng khí để kiểm tra sức khỏe -> ket_cuu_song_ong_tu
-* Nhảy sang lan can ném sợi dây móc cứu hộ theo chiếc xuồng đang tăng ga -> ket_giu_duoc_xe_mat_hung_thu
-* {not den_pin_chieu_suong} Lao vội ra mép dốc sắt trơn trượt trong bóng tối để bám theo ánh đèn xuồng máy -> ket_mat_dau_giua_dong
+Một tiếng kim loại va nhau tóe lửa vang lên chát chúa! Bạn gạt chệch cú đánh rồi quét mạnh mũi giày vào cổ chân khiến gã tài xế trượt ngã sóng soài trên sàn boong ướt đẫm. Thế nhưng từ bóng tối cầu thang nội bộ, một bóng đen trùm áo mưa bỗng lao vọt qua dốc sau cắt đứt dây neo chiếc xuồng đuôi tôm sơn xanh, giật máy nổ ầm ầm rẽ màn sương biến mất về phía cù lao Mây trước khi mọi người kịp chạy tới!
+
+* Quay lại đỡ ngay ông Tư Điền ra khỏi thùng lạnh lên khoang ấm chăm sóc -> ket_cuu_song_ong_tu
+* Khóa chặt gã tài xế đang nằm dưới sàn và giữ nguyên chiếc xe tải tang vật 63C-881.09 -> ket_giu_duoc_xe_mat_hung_thu
+* {not den_pin_chieu_suong} Lao vội ra mép dốc sắt tối om không đèn phá sương để nhảy theo giữ mũi xuồng máy -> ket_mat_dau_giua_dong
 
 == ket_chan_tuong_song_tien
-Khi cậu Út thợ máy sửa xong khớp nối ống dầu cao áp và tiếng máy phà *Bình Minh 09* lại nổ giòn giã giữa sông Tiền, hai xuồng cao tốc của lực lượng cảnh sát đường thủy theo tín hiệu vô tuyến từ thuyền trưởng Ba Sông đã kịp thời áp sát đón đầu!
+Đúng 03:35 sáng, dưới hầm phà vang lên tiếng nổ trầm hùng quen thuộc khi cậu Út thợ máy xả sạch khí đường dầu và khởi động lại động cơ chân vịt chính. Dưới ánh đèn pha vàng rực của phà Bình Minh 09 chiếu sáng mặt nước, hai ca-nô cao tốc của Đội Cảnh sát đường thủy nhận tín hiệu báo án từ thuyền trưởng Ba Sông đã rẽ sương cập mạn kịp thời!
 
-Toàn bộ đường dây ép giá chiếm đất, bắt cóc hành khách và buôn lậu hàng hóa giấu sau vách xe đông lạnh bị bóc trần trọn vẹn với đầy đủ nhân chứng, vật chứng từ thẻ nhớ ghi âm, phiếu cân hàng tới bản hợp đồng giả mạo. Lúc bình minh ló dạng nhuộm hồng mặt nước sông Tiền và bến phà Cửu An tấp nập trở lại, ông Tư Điền nắm chặt tay bạn rưng rưng cảm ơn trước khi bước lên bờ an toàn tuyệt đối.
+Không một mắt xích nào lọt lưới: từ tài xế Khanh với khoang vách giả giấu 1,45 tấn linh kiện điện tử lậu trên xe 63C-881.09, hai tên lái xuồng sơn xanh bị cáp quấn chết chân vịt ở đuôi phà, gã cò đất Hoàng Long mang thẻ nhớ ghi âm ép mua đất rạch Mù U, cho tới kẻ chủ mưu giấu mặt nguy hiểm nhất — phụ lái Tâm, gã nội gián dùng thủ thuật nới ốc xả gió hẹn giờ tắt máy giữa luồng Cồn Mây!
+
+Khi rạng đông tháng Chạp nhuộm hồng mặt nước sông Tiền và chuyến phà Bình Minh 09 hạ dốc sắt cập bến Cửu An an toàn tuyệt đối, ông Tư Điền cùng thuyền trưởng Ba Sông siết chặt tay bạn hồi lâu giữa làn gió sớm mai trong lành của miền châu thổ.
 
 @ending: ket_1 | Bình Minh Trên Bến Cửu An (Kết thúc Đích thực)
 
 == ket_cuu_song_ong_tu
-Nhờ được kéo ra khỏi thùng xe đông lạnh kịp thời giữa đêm sương giá, ông Tư Điền dần hồi tỉnh lại trong khoang khách ấm áp bên ly trà gừng nóng cô bán nước pha tặng. Tuy tên lái buôn chủ mưu kịp nhảy lên xuồng nhỏ lẩn vào rặng dừa nước bên cù lao Mây trước khi tàu tuần tra tới, nhưng toàn bộ chiếc xe tải tang vật cùng tên tài xế và cặp hồ sơ đất đai của ông Tư vẫn được giữ lại nguyên vẹn trên boong phà *Bình Minh 09*.
+Nhờ được bạn phá khóa thùng bảo ôn giải cứu kịp thời trước khi cạn dưỡng khí, ông Tư Điền nhanh chóng hồi sức bên ly trà gừng nóng hổi trong khoang khách giữa sự đùm bọc của bà con đi chợ sớm. Toàn bộ chiếc xe tải đông lạnh 63C-881.09 chứa 1,45 tấn hàng lậu sau vách ngăn giả cùng gã tài xế Khanh và gã môi giới Hoàng Long đều bị giữ gọn giao cho công an bến Cửu An.
 
-@ending: ket_2 | Giải Cứu Trong Màn Sương
+Tuy nhiên lúc phà cập bến kiểm đếm lại quân số, thuyền trưởng Ba Sông mới bàng hoàng phát hiện gã phụ lái Tâm đeo sợi chỉ đỏ trên cổ tay trái đã lợi dụng lúc hỗn loạn nhảy xuống chiếc xuồng đuôi tôm sơn xanh tẩu thoát vào rặng dừa nước Cồn Mây cùng chiếc bộ đàm cầm tay số 2. Dù ông Tư Điền đã bình an giữ trọn mảnh đất hương hỏa, bóng dáng kẻ nội gián nhà tàu biến mất trong sương vẫn để lại một cuộc truy nã gắt gao dọc tuyến sông Tiền.
+
+@ending: ket_2 | Kẻ Nội Gián Thoát Trong Sương
 
 == ket_giu_duoc_xe_mat_hung_thu
-Cơn choáng váng sau cú va đập mạnh khiến bạn không thể ngăn chiếc xuồng máy gầm rú lao vào màn sương trắng xóa phía hạ lưu. Thế nhưng chiếc xe tải đông lạnh chứa đầy vách ngăn hàng lậu và nạn nhân ông Tư Điền đã được thủy thủ đoàn bảo vệ an toàn khi phà cập bến Cửu An lúc rạng sáng — tạo đầu mối trực tiếp để truy bắt gọn băng nhóm lái buôn phi pháp chỉ vài giờ sau đó.
+Vết va đập đau nhói trên mặt dốc sắt trơn trượt khiến bạn không thể ngăn chiếc xuồng đuôi tôm sơn xanh rồ máy lao khuất vào màn sương trắng xóa phía hạ lưu, mang theo kẻ chỉ huy mặc áo mưa bí ẩn.
+
+Dẫu vậy, nhờ phản ứng quả cảm của bạn tại đuôi phà, ông Tư Điền đã được cứu sống nguyên vẹn khỏi thùng lạnh, tên tài xế trực tiếp ra tay bị khống chế tại chỗ và toàn bộ chiếc xe tải 63C-881.09 cùng khoang hàng lậu 1,45 tấn trở thành đầu mối sắt đá để cơ quan điều tra lần ra đường dây rạch Mù U ngay trong ngày hôm sau.
 
 @ending: ket_3 | Dấu Vết Trên Boong Sắt
 
 == ket_troi_dat_song_tien
-Vì quá sa đà tìm kiếm chứng cứ lẻ tẻ mà bỏ qua việc kiểm tra hầm máy phụ hoặc không kịp bật lại hệ thống đèn chiếu sáng của phà *Bình Minh 09*, giữa màn sương đặc quánh lúc bốn giờ sáng, tiếng còi tàu hàng khổng lồ bỗng vang dội ngay sát mạn trái! May mắn thủy thủ đoàn kịp thả cả hai neo khẩn cấp giúp hai con tàu sượt qua nhau trong gang tấc, nhưng trong cơn hoảng loạn va chạm ấy, chiếc xe tải đông lạnh đã kịp nổ máy lao thẳng lên bờ cát cù lao khi phà dạt cạn, mang theo cả tung tích ông Tư Điền vào bóng tối.
+Vì giàn đèn pha phá sương không được khôi phục kịp thời — hoặc do mất cảnh giác để mặc phụ lái Tâm đánh lái đưa phà dạt về phía bãi cạn — giữa màn sương mù đặc quánh lúc gần bốn giờ sáng, sóng lớn từ một đoàn sà lan hàng chạy ngang luồng chính đã xô chiếc phà Bình Minh 09 trôi dạt mắc cạn lên mũi bùn bãi bồi Cồn Mây!
 
-@ending: ket_4 | Va Chạm Giữa Sương Mù
+Giữa cơn hoảng loạn chao đảo khi thủy thủ đoàn vất vả thả neo giữ thân phà khỏi lật nghiêng, ba chiếc xuồng máy từ rặng dừa nước đã áp sát đuôi phà bốc sạch số kiện hàng lậu trên xe 63C-881.09, còn phụ lái Tâm và tài xế Khanh biến mất không tăm tích trước khi tàu cứu hộ tới nơi lúc hửng sáng. May mắn ông Tư Điền được phát hiện còn thoi thóp trong thùng xe mở hé, nhưng toàn bộ băng nhóm chủ mưu đã cao chạy xa bay.
+
+@ending: ket_4 | Mắc Cạn Bãi Bồi Cồn Mây
 
 == ket_bo_lo_thung_lanh
-Tin vào lời đồn đoán của đám đông rằng ông Tư Điền đã tự ý nhảy sông vì quẫn trí, bạn cùng mọi người chỉ tập trung rọi đèn tìm kiếm ngoài mặt nước chảy xiết suốt hai tiếng đồng hồ. Tới khi phà cập bến Cửu An lúc bình minh và chiếc xe tải đông lạnh lặng lẽ lăn bánh lên đường quốc lộ mất hút, một hành khách mới nhặt được chiếc cặp da của ông Tư dưới gầm lốp xe — quá muộn để giữ chiếc xe tang vật lại bến.
+Tin rằng chiếc nón lá và chiếc dép lẻ bên lan can mạn phải là dấu vết của một vụ trượt chân rơi xuống sông đáng tiếc, bạn cùng đám đông chỉ dồn cả về mũi phà rọi đèn tìm kiếm trên mặt nước xiết suốt gần một giờ đồng hồ trong khi dưới đuôi phà tiếng xuồng máy lặng lẽ cập mạn rồi rời đi.
+
+Tới khi cậu Út tự sửa xong máy và phà Bình Minh 09 cập bến Cửu An lúc rạng sáng, chiếc xe tải đông lạnh 63C-881.09 đã nổ máy lăn bánh qua dốc sắt biến mất lên quốc lộ trước tiên. Phải mười phút sau khi một phụ xe nhặt được chiếc cặp da của ông Tư Điền kẹt sâu dưới vệt bùn cũ, mọi người mới bàng hoàng nhận ra nạn nhân chưa từng rơi xuống sông — nhưng chuyến xe tang vật đã mất hút giữa dòng xe buổi sớm.
 
 @ending: ket_5 | Chuyến Xe Rời Bến Lúc Bình Minh
 
 == ket_mat_dau_giua_dong
-Cố gắng bám đuổi chiếc xuồng máy nhưng không đủ ánh sáng và thiếu thiết bị bảo hộ trên mặt boong trơn trượt, bạn trượt chân va mạnh vào thanh sắt lan can khi sóng lớn từ tàu hàng đánh ngang mạn phà. Tỉnh dậy trên băng ghế khoang khách khi phà đã kéo vào bến sáng hôm sau, vụ việc ông Tư Điền biến mất trên chuyến phà *Bình Minh 09* chỉ còn lại như một nghi án đầy nuối tiếc bên dòng sông Tiền.
+Nóng lòng lao ra mép dốc sắt đuôi phà trơn nhẫy dầu nước mà không có đèn pin ánh vàng phá sương để nhìn rõ gờ thép giữa màn sương đặc, bạn hụt chân trượt mạnh đúng lúc đợt sóng lừng từ tàu hàng ngoài luồng đánh thốc vào đuôi phà!
+
+Cú va đập mạnh vào trụ xích nâng dốc khiến bạn bất tỉnh ngay trên sàn sắt lạnh buốt. Khi mở mắt tỉnh dậy trong trạm y tế bến Cửu An lúc mặt trời đã lên cao, bạn chỉ nghe thuyền trưởng Ba Sông thở dài kể lại rằng chiếc xe tải lạnh đã vội vã rời phà ngay lúc hỗn loạn, để lại vụ mất tích trên chuyến phà đêm Bình Minh 09 thành một nỗi day dứt khôn nguôi bên dòng sông Tiền.
 
 @ending: ket_6 | Sương Tan Trên Dòng Nước Xiết

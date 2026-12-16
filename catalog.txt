@@ -2,31 +2,31 @@
 # Tuyen bo phap ly: Cot truyen, nhan vat, cong trinh cu the va to chuc deu la hu cau 100% vi muc dich giai tri phi thuong mai.
 
 [app]
-version: 1.0.0
+version: 1.0.1
 file: truyenviet.xtapp
-notes: Bản phát hành chính thức v1.0.0 của ứng dụng Truyện Chữ Tương Tác Tiếng Việt (`truyenviet.xtapp`) dành cho máy đọc sách Xteink X4 Pro (chạy firmware gốc XTOS Licorice, không cần can thiệp firmware).
+notes: Bản cập nhật v1.0.1: Thiết kế mới biểu tượng Cuộn thư & Ngòi bút, sửa lỗi chuyển trang giới thiệu truyện Online và chuẩn hóa logic nhân quả & plot twist toàn bộ 19 bộ truyện.
 
 [story]
 id: bi-an-lang-gom-co-song-hong
 file: stories/bi-an-lang-gom-co-song-hong.truyen
-version: 0.1.0
+version: 0.2.0
 title: Men Ngọc Huyết: Bí Ẩn Làng Gốm Ven Sông
 genre: Trinh thám văn hóa - Bí ẩn làng nghề
 author: meobeoiii
 scenes: 41
 endings: 6
-about: Trên vùng bãi bồi ven sông Hồng ngoại thành Hà Nội, làng gốm Vân Giang thức trắng đêm canh mẻ lửa cuối cùng của lò bầu Cổ Long nhằm phục dựng dòng men "Ngọc Huyết" thất truyền ba thế kỷ. Đúng giờ Tý khi lửa lò đạt đỉnh nhiệt, bậc thầy giữ sổ tay công thức phối men đột ngột biến mất khỏi chòi canh lò khóa từ bên trong, chỉ để lại mảnh sành nung thử khắc mật hiệu ngũ hành và dấu bùn lạ dẫn ra bến đò sương mù. Bạn phải giải mã công thức men cổ, chặn âm mưu đánh tráo đôi độc bình tiến vua và cứu người nghệ nhân già trước giờ mở lò lúc rạng đông.
+about: Trên vùng bãi bồi ven sông Hồng ngoại thành Hà Nội, làng gốm Vân Giang thức trắng đêm canh mẻ lửa cuối cùng của lò bầu Cổ Long nhằm phục dựng dòng men "Ngọc Huyết" thất truyền ba thế kỷ. Đúng giờ Tý khi lửa lò đạt đỉnh nhiệt, bậc thầy giữ sổ tay công thức phối men đột ngột biến mất khỏi chòi canh lò khóa từ bên trong, chỉ để lại mảnh sành nung thử khắc mật hiệu ngũ hành và vệt đất trắng lạ dẫn ra triền đê sương mù. Bạn phải giải mã bí pháp giữ lửa, vạch trần cạm bẫy tráo bình tinh vi và cứu người nghệ nhân già trước giờ mở lò lúc rạng đông.
 
 [story]
 id: bi-mat-tram-rung-tram
 file: stories/bi-mat-tram-rung-tram.truyen
-version: 0.1.0
+version: 0.2.0
 title: Bí Mật Trạm Gác Rừng Tràm
 genre: Phiêu lưu - Sinh thái kỳ bí
 author: meobeoiii
 scenes: 42
 endings: 6
-about: Giữa đỉnh lũ mùa nước nổi trên vùng Đồng Tháp Mười, Trạm gác Lâm Sinh Số 4 nằm biệt lập trong vùng lõi rừng tràm Đồng Lâm đột ngột đứt liên lạc trước cơn giông nửa đêm. Một mình cầm lái chiếc vỏ lãi xuyên qua mê cung kênh rạch đom đóm, bạn vừa phải giải cứu hai nhà khảo sát mắc kẹt, vừa lần ra âm mưu của toán săn trộm đang rình rập báu vật sinh thái chỉ nở một đêm duy nhất trong năm.
+about: Giữa đỉnh lũ mùa nước nổi trên vùng Đồng Tháp Mười, Trạm gác Lâm Sinh Số 4 nằm biệt lập trong vùng lõi rừng tràm Đồng Lâm đột ngột đứt liên lạc trước cơn giông nửa đêm. Một mình cầm lái chiếc vỏ lãi xuyên qua mê cung kênh rạch đom đóm, bạn vừa phải giải cứu hai nhà khảo sát mắc kẹt, vừa lần ra bàn tay kẻ phản bội đứng sau toán săn trộm đang rình cướp báu vật sinh thái chỉ nở một đêm duy nhất trong năm.
 
 [story]
 id: bong-ma-nha-hat-sai-gon
@@ -37,18 +37,18 @@ genre: Trinh thám - Hoài cổ Sài Gòn 1930
 author: meobeoiii
 scenes: 41
 endings: 6
-about: Sài Gòn – Chợ Lớn mùa mưa năm 1934, Đại hí viện Lục Lạc Vàng mở đêm tổng duyệt phục dựng vở cải lương kinh điển "Nguyệt Cầm Oán" sau mười năm đóng cửa vì vụ hỏa hoạn bí ẩn. Ngay giữa màn hai, đối trọng dây cáp sân khấu bị cắt đứt suýt rơi trúng đào chính và bức thư cảnh cáo ký tên "Người Soạn Tuồng Trong Lửa" xuất hiện trong buồng hóa trang khóa kín. Trong vai ký giả điều tra Hoàng Vũ, bạn lần theo hầm xoay sân khấu, giàn đèn trần, tiệm cầm đồ khu Chợ Lớn để phơi bày vụ cướp bản thảo năm xưa và kẻ dàn dựng bóng ma.
+about: Sài Gòn – Chợ Lớn mùa mưa năm 1934, Đại hí viện Lục Lạc Vàng mở đêm tổng duyệt phục dựng vở cải lương kinh điển "Nguyệt Cầm Oán" đúng mười năm sau vụ hỏa hoạn bí ẩn. Ngay giữa màn hai, bao cát đối trọng sân khấu bất ngờ đứt cáp lao xuống sàn diễn, còn trong buồng hóa trang khóa kín xuất hiện bức thư cảnh cáo ký tên "Người Soạn Tuồng Trong Lửa". Trong vai ký giả điều tra Hoàng Vũ, bạn lần theo hầm bàn xoay, hệ thống ống truyền âm, vòm đèn pha lê và tiệm cầm đồ khu Chợ Lớn để giải mã thảm kịch mười năm trước cùng chân tướng bóng ma thao túng hậu trường.
 
 [story]
 id: chuyen-pha-dem-song-tien
 file: stories/chuyen-pha-dem-song-tien.truyen
-version: 0.1.0
+version: 0.2.0
 title: Chuyến Phà Đêm Sông Tiền
 genre: Trinh thám - Giật gân sông nước
 author: meobeoiii
-scenes: 28
+scenes: 39
 endings: 6
-about: Ba giờ sáng giữa mùa sương mù trắng xóa trên khúc sông Tiền mênh mông, chuyến phà sắt cuối cùng mang số hiệu Bình Minh 09 chết máy giữa dòng nước xiết ngay khi tiếng còi tàu hàng vang lên từ xa. Giữa boong xe chật kín và khoang khách đóng kín, một hành khách giữ chiếc cặp tài liệu đất đai biến mất bí ẩn, để lại vết giày cao su dính lục bình và bức điện tín viết dở.
+about: Ba giờ sáng giữa mùa sương mù tháng Chạp trắng xóa trên sông Tiền, chuyến phà sắt cuối cùng Bình Minh 09 đột ngột chết máy và mất điện pha ngay giữa luồng nước xiết ngang cù lao Mây. Giữa sáu chiếc xe tải hàng và hàng chục hành khách đi chợ sớm, một lão nông ôm cặp da biến mất cạnh lan can chỉ để lại chiếc nón lá, một chiếc dép lẻ và búi rễ lục bình tươi vừa dập nát...
 
 [story]
 id: chuyen-tau-dem-deo-hai-van
@@ -59,29 +59,29 @@ genre: Trinh thám - Giật gân trên tàu hỏa
 author: meobeoiii
 scenes: 42
 endings: 6
-about: Đúng 1 giờ sáng giữa cơn mưa bão biển dữ dội, đoàn tàu tốc hành Phương Nam Số 7 buộc phải phanh gấp sát vách vực đèo Hải Vân do đá lở chắn ngang miệng Hầm Đá Vòm Số 14. Khi nguồn điện dự phòng vừa bật sáng trên năm toa tàu bị cô lập giữa sương mù và sóng gầm, vị kỹ sư địa chất ở Khoang số 3 khóa chốt trong bỗng biến mất kỳ lạ cùng tập hồ sơ khoáng sản mật, chỉ để lại chiếc đồng hồ quả quýt vỡ mặt kính dừng lúc 00:47 và vệt bột huỳnh quang dẫn về phía toa hàng niêm phong cuối tàu.
+about: Đúng 1 giờ sáng giữa cơn mưa bão biển dữ dội, đoàn tàu tốc hành Phương Nam Số 7 buộc phải phanh gấp sát vách vực đèo Hải Vân do đá lở chắn ngang miệng Hầm Đá Vòm Số 14. Ngay sau mười giây mất điện toàn tàu, vị kỹ sư địa chất ở Khoang số 3 vẫn cài xích chốt bên trong bỗng biến mất không dấu vết cùng cặp tài liệu khảo sát, chỉ để lại chiếc đồng hồ quả quýt vỡ mặt kính dừng đúng mốc 00:47. Trong vai Thanh tra An ninh Vận tải Hoàng Minh Quân, bạn phải chạy đua với bóng tối và cơn bão trên năm toa tàu cô lập để giải mã bí ẩn căn khoang khóa kín.
 
 [story]
 id: dem-suong-do-mang-den
 file: stories/dem-suong-do-mang-den.truyen
-version: 0.1.0
+version: 0.2.0
 title: Đêm Sương Đỏ Trên Đỉnh Đại Ngàn
 genre: Kỳ bí - Trinh thám tâm lý
 author: meobeoiii
 scenes: 40
 endings: 6
-about: Giữa rừng thông già mưa lạnh vùng cao nguyên Bắc Tây Nguyên, bạn — kỹ sư phục dựng âm thanh — được mời tới khu nhà gỗ biệt lập Thông Đỏ bên hồ Nguyệt Cảnh để khôi phục cuộn băng từ của đoàn làm phim tài liệu mất tích bảy năm trước. Khi cây cầu treo độc đạo bị tháo chốt neo trong đêm sương dày và máy chiếu 16mm tự bật, bạn phải tìm ra kẻ đứng sau thảm kịch năm xưa đang ẩn mình giữa những vị khách bị cô lập.
+about: Giữa rừng thông già mưa lạnh vùng cao nguyên Bắc Tây Nguyên, bạn — kỹ sư phục dựng âm thanh — được mời tới khu nhà gỗ biệt lập Thông Đỏ bên hồ Nguyệt Cảnh để khôi phục cuộn băng từ của đoàn làm phim tài liệu mất tích bảy năm trước. Khi cây cầu treo độc đạo bị tháo chốt neo trong đêm sương dày và cầu dao điện bất ngờ bị ngắt giữa bóng tối, bạn phải bóc tách từng lớp lời khai giả dối để tìm ra chân tướng thảm kịch năm xưa.
 
 [story]
 id: kho-bau-thuyen-buom-cu-lao-cham
 file: stories/kho-bau-thuyen-buom-cu-lao-cham.truyen
-version: 0.1.0
+version: 0.2.0
 title: Hải Trình Trầm Hương: Mật Ước Thương Cảng
 genre: Cổ phong - Phiêu lưu hàng hải
 author: meobeoiii
 scenes: 37
 endings: 6
-about: Xứ Đàng Trong thế kỷ 17 bên cửa biển sông Thu Bồn rực sáng đèn lồng mùa thương thuyền cập bến, bạn là hoa tiêu trẻ giữ nửa chiếc la bàn gốm men lam hai tầng do cha để lại. Một vụ đánh cắp hải đồ trong kho tơ lụa của Thương hội Nam Hải Bạch Phụng cuốn bạn vào cuộc rượt đuổi xuyên đêm từ bến thuyền cổ, hầm tàu Thuận Phong Hào ra tận hang rạn san hô dưới đảo Ngọa Long để giải mã tọa độ kho kỳ nam chìm dưới biển.
+about: Xứ Đàng Trong thế kỷ 17 bên cửa biển sông Thu Bồn rực sáng đèn lồng mùa thương thuyền cập bến, bạn là hoa tiêu trẻ giữ nửa chiếc la bàn gốm men lam hai tầng do cha để lại. Một vụ đánh cắp hải đồ trong kho tơ lụa của Thương hội Nam Hải Bạch Phụng cuốn bạn vào cuộc truy vết xuyên đêm từ bến thuyền cổ, hầm tàu Thuận Phong Hào ra tận hang rạn san hô dưới đảo Ngọa Long — nơi ẩn giấu cả kho kỳ nam tiến cống lẫn chân tướng kẻ phản bội mười năm trước.
 
 [story]
 id: ky-an-dinh-co-xu-doai
@@ -90,7 +90,7 @@ version: 0.1.0
 title: Bóng Rối Trên Mặt Hồ Sương
 genre: Trinh thám dân gian - Làng cổ Bắc Bộ
 author: meobeoiii
-scenes: 27
+scenes: 30
 endings: 6
 about: Đêm rằm thu mở hội múa rối nước trên mặt hồ sương tại làng cổ đá ong Vân Đầm xứ Đoài, ngay khoảnh khắc con rối gỗ sung trăm tuổi Thủy Tướng Quân trồi lên giữa khói pháo, buồng điều khiển sau mành trúc bỗng lặng ngắt. Lão nghệ nhân trưởng phường rối gục ngã vì độc châm gắn trên tay sào điều khiển, còn ống đồng chạm rồng cất giấu cổ thư trong lòng con rối đã biến mất.
 
@@ -103,7 +103,7 @@ genre: Trinh thám - Hàng hải cổ điển
 author: meobeoiii
 scenes: 42
 endings: 6
-about: Ba giờ sáng giữa màn sương muối dày đặc ngoài vịnh Hải Phòng, tấm Hải Đồ Quần Đảo Ngọc Bích biến mất khỏi chiếc két sắt không một vết cạy trên con tàu buôn Hải Âu. Chỉ còn chưa đầy hai tiếng trước khi tiếng còi nhổ neo vang lên lúc bình minh, bạn phải lật mở từng lời khai ngoại phạm, giám định bản đồ mồi nhử và vạch trần kẻ chủ mưu.
+about: Ba giờ sáng giữa màn sương muối dày đặc ngoài vịnh Hải Phòng, tấm Hải Đồ Quần Đảo Ngọc Bích biến mất khỏi chiếc két sắt không một vết cạy trên con tàu buôn Hải Âu. Chỉ còn chưa đầy hai tiếng trước khi hồi còi nhổ neo vang lên theo con nước ròng lúc bình minh, bạn — điều tra viên hàng hải Đặng Vũ — phải bóc tách từng chứng cứ ngoại phạm, giám định cổ vật đáng ngờ và chặn đứng âm mưu hiểm độc ẩn sau làn sương biển.
 
 [story]
 id: mat-ma-kinh-thanh-hue
@@ -125,29 +125,29 @@ genre: Điệp báo - Trinh thám hoài cổ
 author: meobeoiii
 scenes: 37
 endings: 6
-about: Một đêm sương mù dày đặc giữa thế kỷ 20 trên cao nguyên Lâm Viên, tại buổi dạ tiệc độc tấu dương cầm trong Lữ quán Hoàng Lan, bạn vào vai người chỉnh dây đàn mang nhiệm vụ tiếp nhận cuộn vi phim mật từ liên lạc viên mang mật danh Chim Thông. Khi tiếng vỡ kính vang lên ở tầng lầu khóa kín và cả lữ quán bị phong tỏa, bạn phải giải mã hộp nhạc cơ khí 36 răng cưa rải rác qua bốn vị khách thượng lưu đầy bí ẩn.
+about: Một đêm sương mù dày đặc giữa thế kỷ 20 trên cao nguyên Lâm Viên, tại buổi dạ tiệc độc tấu dương cầm trong Lữ quán Hoàng Lan, bạn vào vai người chỉnh dây đàn mang nhiệm vụ tiếp nhận cuộn vi phim mật từ liên lạc viên mang mật danh Chim Thông. Khi tiếng vỡ kính vang lên ở tầng lầu khóa kín và cả lữ quán bị phong tỏa, bạn phải lần theo những manh mối cơ khí tinh vi ẩn sau bốn gương mặt đầy bí ẩn dưới ánh đèn phòng trà.
 
 [story]
 id: tham-hiem-hang-ngam-phong-nha
 file: stories/tham-hiem-hang-ngam-phong-nha.truyen
-version: 0.1.0
+version: 0.2.0
 title: Vực Ngầm Đá Vôi: Dòng Sông Lửa Lạnh
 genre: Sinh tồn - Thám hiểm địa chất
 author: meobeoiii
-scenes: 40
+scenes: 41
 endings: 6
-about: Giữa vùng núi đá vôi trùng điệp Quảng Bình, trận mưa lũ bất ngờ đầu nguồn dâng nước bịt kín cửa hang chính khi đội khảo sát Địa Tâm Việt đang ở độ sâu 380m dưới lòng hố sụt Thiên Uyên. Trong bóng tối vĩnh cửu chỉ được soi sáng bởi thảm vi sinh phát quang màu lam lạnh bên dòng sông ngầm, bạn phải quản lý lượng khí nén bình lặn và thể lực, giải mã nhật ký chống ẩm của đoàn trắc địa thập niên 1970, vượt vòm thạch nhũ sụp đổ và cứu đồng đội tìm đường lên giếng trời đỉnh núi.
+about: Giữa vùng núi đá vôi trùng điệp Quảng Bình, trận mưa lũ cực đoan đầu nguồn dâng nước bịt kín cửa hang chính khi đội khảo sát Địa Tâm Việt đang ở độ sâu 380m dưới lòng hố sụt Thiên Uyên. Trong bóng tối vĩnh cửu chỉ được soi sáng bởi thảm vi sinh phát quang màu lam lạnh bên dòng sông ngầm, bạn phải quản lý áp suất khí nén và thể lực, lần theo dấu vết bí ẩn của đoàn trắc địa năm 1974, hóa giải bẫy địa cơ nơi ống khói kiến tạo và đưa đồng đội thoát lên mặt đất.
 
 [story]
 id: tieng-khen-dinh-mu-suong
 file: stories/tieng-khen-dinh-mu-suong.truyen
-version: 0.1.0
+version: 0.2.0
 title: Tiếng Khèn Đỉnh Mù Sương
 genre: Kỳ bí - Phiêu lưu vùng cao
 author: meobeoiii
 scenes: 42
 endings: 6
-about: Giữa mùa sương muối đặc quánh trên cao nguyên đá Hà Giang, bạn — nhà nghiên cứu âm nhạc dân gian Lâm — tìm đến bản Mây Trắng để sưu tầm khúc khèn cổ thất truyền. Cứ đúng nửa đêm trên đỉnh đèo Vân Thạch, tiếng khèn bạc sáu ống lại ngân vang từ phế tích dinh thự đá bỏ hoang bên vách vực, dẫn lối xuống mê cung địa đạo đá tai mèo và phơi bày bí ẩn đoàn thương nhân mất tích ba mươi năm trước cùng âm mưu giả danh ma khèn để buôn lậu cổ vật.
+about: Giữa mùa sương muối đặc quánh trên cao nguyên đá Hà Giang, bạn — nhà nghiên cứu âm nhạc dân gian Lâm — tìm đến bản Mây Trắng để sưu tầm khúc khèn cổ thất truyền. Cứ đúng nửa đêm trên đỉnh đèo Vân Thạch, tiếng khèn sáu ống u uẩn lại vọng về từ phế tích dinh thự đá bên vách vực, cuốn bạn vào mê cung địa đạo đá tai mèo và bức màn bí mật đẫm sương tuyết của đoàn thương nhân Ngân Mã ba mươi năm trước.
 
 [story]
 id: tram-du-lieu-day-vinh-2110
@@ -167,6 +167,6 @@ version: 0.1.0
 title: Bão Tuyệt Đối: Trạm Khí Tượng Đảo Xa
 genre: Sinh tồn - Giật gân tâm lý
 author: meobeoiii
-scenes: 42
+scenes: 43
 endings: 6
 about: Siêu bão cấp 16 đổ bộ trực diện vào đảo đá Hòn Chớp ngoài khơi Nam Trung Bộ lúc nửa đêm, cắt đứt hoàn toàn đường tàu tiếp tế với đất liền. Giữa tiếng gió gào xé toạc mái vòm quan trắc của Trạm Khí Tượng Đông Hải 9, bạn phát hiện bộ phát đáp cảnh báo hàng hải bị tháo mất bo mạch chủ có chủ đích — trong khi dưới hầm trú bão bê tông, ba thành viên còn lại của trạm đều đang che giấu mối liên hệ với kiện hàng niêm phong trôi dạt từ một xác tàu lạ mắc cạn nơi ghềnh đá Đen.

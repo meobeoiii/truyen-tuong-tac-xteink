@@ -1,3 +1,10 @@
+# v1.0.1
+
+Bản cập nhật **v1.0.1**: Thiết kế mới biểu tượng Cuộn thư & Ngòi bút, sửa lỗi chuyển trang giới thiệu truyện Online và chuẩn hóa logic nhân quả & plot twist toàn bộ 19 bộ truyện.
+- Thiết kế mới biểu tượng ứng dụng độc quyền (Cuộn thư cổ kết hợp sơ đồ rẽ nhánh & ngòi bút mực).
+- Sửa lỗi chuyển trang (`turn_page`) khi xem phần giới thiệu truyện dài trong Kho Truyện Online.
+- Rà soát toàn diện logic trình tự nhân quả (không tiết lộ tình tiết/lời khai chưa xảy ra) và nâng cấp kịch tính plot twist cho toàn bộ kho truyện tích hợp & trực tuyến.
+
 # v1.0.0
 
 Bản phát hành chính thức **v1.0.0** của ứng dụng **Truyện Chữ Tương Tác Tiếng Việt (`truyenviet.xtapp`)** dành cho máy đọc sách **Xteink X4 Pro** (chạy firmware gốc **XTOS Licorice**, không cần can thiệp firmware).

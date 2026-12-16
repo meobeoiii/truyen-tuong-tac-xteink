@@ -1,4 +1,4 @@
-# Truyện Chữ Tương Tác Tiếng Việt — Xteink X4 Pro (`v1.0.0`)
+# Truyện Chữ Tương Tác Tiếng Việt — Xteink X4 Pro (`v1.0.1`)
 
 Ứng dụng đọc **Truyện Chữ Tương Tác (Interactive Fiction / Text Adventure)** thuần Việt dành cho máy đọc sách **Xteink X4 Pro** (chạy firmware gốc **XTOS Licorice**, không cần can thiệp firmware), đi kèm **Kho Truyện Online** tải trực tiếp qua Wi-Fi và hỗ trợ tự thêm truyện từ thẻ nhớ SD.
 
@@ -7,7 +7,7 @@
 
 ---
 
-## 1. Tải & Cài đặt Ứng dụng (`truyenviet.xtapp` — `v1.0.0`)
+## 1. Tải & Cài đặt Ứng dụng (`truyenviet.xtapp` — `v1.0.1`)
 
 1. Tải bản phát hành mới nhất: **[`truyenviet.xtapp`](./truyenviet.xtapp)**.
 2. *(Chỉ làm 1 lần nếu máy chưa mở menu Ink App)*: Trên Xteink X4 Pro, vào **Settings → About**, chạm liên tiếp **10 lần** vào dòng **Model**.
@@ -36,7 +36,7 @@
 
 ## 3. Danh mục nội dung trong kho
 
-- **[`truyenviet.xtapp`](./truyenviet.xtapp)** (`v1.0.0`): Gói cài đặt ứng dụng tích hợp sẵn 3 truyện dài nhiều hồi (*Đêm Mưa Biệt Thự Bạch Tùng*, *Bí Ẩn Cổ Tự Sương Mù*, *Trạm Hải Đăng Sao Hỏa 2094*).
+- **[`truyenviet.xtapp`](./truyenviet.xtapp)** (`v1.0.1`): Gói cài đặt ứng dụng tích hợp sẵn 3 truyện dài nhiều hồi (*Đêm Mưa Biệt Thự Bạch Tùng*, *Bí Ẩn Cổ Tự Sương Mù*, *Trạm Hải Đăng Sao Hỏa 2094*).
 - **[`catalog.txt`](./catalog.txt)** & thư mục **[`stories/`](./stories/)**: Kho truyện dài trực tuyến cập nhật thường xuyên (*Kỳ Án Đêm Sương Phố Cảng*, *Bí Mật Trạm Gác Rừng Tràm*...).
 - **[`HUONG-DAN-VIET-TRUYEN.md`](./HUONG-DAN-VIET-TRUYEN.md)**: Hướng dẫn chép truyện vào `XTApps/truyenviet/files/` và Prompt AI sáng tác truyện mới.
 - **[`DISCLAIMER.md`](./DISCLAIMER.md)**: Toàn văn tuyên bố pháp lý, bản quyền và miễn trừ trách nhiệm.

@@ -23,8 +23,8 @@ item: hop_den_hai_au | Hộp đen hành trình tàu Hải Âu Đen | Thiết b�
 clue: vet_cat_day_anten | Vết cắt ngọt trên cáp đồng trục | Vết kìm chuyên dụng cắt đứt cáp tiếp địa và vít mở tủ AIS trước khi gió bão giật mạnh.
 clue: nhat_ky_hai_au_den | Sổ hải trình ướt nước của tàu lạ | Trang nhật ký vớt từ ghềnh đá Đen ghi tàu Hải Âu Đen chở lô hóa chất độc hại giả danh hàng thương mại.
 clue: tin_nhan_vet_inh | Bản in điện tín vệ tinh bị xé | Mẩu giấy nhiệt trong sọt rác phòng vô tuyến hứa thưởng lớn nếu tắt đèn hiệu Hòn Chớp suốt đêm bão.
-clue: dau_giay_bun_den | Vết bùn san hô đen dưới gầm giường | Lớp bùn nhuyễn lẫn mảnh hà sắc lẻm chỉ có ở vũng xoáy ghềnh đá Đen in dưới đôi ủng của Hưng.
-clue: bang_ghi_am_radar | Cuộn băng ghi âm kênh nội bộ 16 | Đoạn thu âm giọng Hưng ép Lê tháo bo mạch AIS để tàu trục vớt của Nhật Tân lẻn vào lấy hàng phi pháp.
+clue: dau_giay_bun_den | Vết bùn san hô đen dưới gầm giường | Lớp bùn nhuyễn lẫn mảnh hà sắc lẻm chỉ có ở vũng xoáy ghềnh đá Đen in dưới đôi ủng đi mưa giấu dưới gầm giường hầm.
+clue: bang_ghi_am_radar | Cuộn băng ghi âm kênh nội bộ 16 | Đoạn thu âm bí mật ghi lại giọng kẻ chủ mưu dưới hầm đe dọa ép tháo bo mạch AIS để tàu kéo Nhật Tân lẻn vào lấy hàng phi pháp.
 clue: ban_do_luong_da_ngam | Hải đồ rạn đá ngầm Nam Hòn Chớp | Cảnh báo khẩn: nếu phát đáp AIS không bật lại trước 02:00 sáng, tàu khách Bình Minh 08 tránh bão sẽ đâm vào rạn đá!
 
 == vom_quan_trac
@@ -109,11 +109,21 @@ Giữa hầm, Trạm trưởng Bách ngồi trầm mặc bên sổ trực với 
 {da_tim_thay_kien_hang: Tiếng gió dội qua ống thông hơi bỗng lắng xuống kỳ lạ — mắt bão sắp đi qua đảo, và cả ông Bách, Hưng cùng Lê đều đã có mặt dưới hầm trước giờ phút đối chất!|Hơi lạnh từ nền đá đang thấm ngược qua đế ủng của bạn.} Thân Nhiệt: {than_nhiet}% | Bản Lĩnh: {ban_linh}.
 
 * Ghé vào Khu giường tầng nhân viên kiểm tra đồ đạc cá nhân -> giuong_ngu_nhan_vien
+* [1 lần] Tiến lại bàn sắt thăm dò thái độ và lời khai của thợ máy Hưng ~ ban_linh = min(10, ban_linh + 1) -> tham_do_tho_may_hung
 * Tới Bàn làm việc góc hầm trò chuyện riêng với Trạm trưởng Bách -> phong_lam_viec_bach
 * Kiểm tra cánh cửa sắt dẫn sang Kho cơ khí & Buồng máy phát dự phòng -> cua_kho_co_khi
 * Tiến lại cửa từ của Kho lạnh niêm phong cuối hành lang hầm -> kho_lanh_niem_phong
 * {da_tim_thay_kien_hang or (tin_nhan_vet_inh and dau_giay_bun_den)} Triệu tập cả ba thành viên dưới hầm để mở cuộc đối chất trực diện! -> doi_chat_ham_tru_bao
 * Mở cửa sập leo ngược lên Cầu thang xoắn ốc -> cau_thang_xoan_oc
+
+== tham_do_tho_may_hung
+Bạn bước lại gần bàn sắt nơi Hưng đang tỉ mỉ lau lưỡi dao đi biển, giả vờ hỏi xem tổ máy phát dự phòng dưới hầm và đường dây cáp lên đỉnh tháp có chịu nổi gió cấp 16 không. Gã thợ máy ngẩng lên nở nụ cười nhạt lạnh lùng:
+
+"Mới ra đảo có ba hôm thì cứ ngồi yên dưới hầm mà giữ mạng đi chú em! Suốt từ chiều qua sóng vỗ ngập bậc đá phía Nam, tôi ở lì dưới hầm bảo dưỡng van khí chứ có điên mới bén mảng ra ngoài vách đá hay xuống ghềnh đá Đen! Còn đài AIS trên mái vòm chập điện là chuyện thường tình mùa bão, sáng mai gió tan sửa sau!"
+
+{dau_giay_bun_den: Bạn lạnh lùng ghi nhớ lời nói dối trắng trợn ấy — bởi đôi ủng cao su giấu dưới gầm giường của chính Hưng vẫn đang bết đặc lớp bùn san hô đen và mảnh hà mới toanh từ vũng xoáy ghềnh đá Đen!|Ánh mắt gã liếc nhanh về phía Khu giường tầng nhân viên và cánh cửa sắt Kho cơ khí khiến bạn cảm nhận rõ Hưng đang cố giấu một hành tung mờ ám trước nửa đêm.}
+
+-> ham_tru_bao_be_tong
 
 == giuong_ngu_nhan_vien
 Khu nghỉ ngơi dưới hầm được ngăn bằng bạt nhựa xanh rêu, kê bốn giường sắt hai tầng bắt vít xuống sàn chống chấn động sóng lớn. Giường của bạn và Lê khô ráo gọn gàng đúng nếp sinh hoạt của người canh biển đảo xa.
@@ -124,7 +134,7 @@ Nhưng khi bước ngang giường tầng dưới của Hưng sát vách đá, m
 * Lùi khỏi khu giường tầng trở ra sảnh Hầm trú bão bê tông -> ham_tru_bao_be_tong
 
 == soi_vet_bun_giuong_hung
-Canh lúc Hưng quay lưng ngoài sảnh, bạn lật nhẹ mép chăn dạ sát đất. Đế đôi ủng đi mưa của Hưng bết đặc lớp bùn nhuyễn màu đen nhánh lẫn mảnh hà sắc lẻm và cát san hô — thứ trầm tích chỉ có dưới khe vũng xoáy ghềnh đá Đen phía Nam đảo, nơi Hưng vừa quả quyết trong bữa tối rằng cả tuần qua gã không hề bén mảng tới!
+Canh lúc Hưng quay lưng ngoài sảnh, bạn lật nhẹ mép chăn dạ sát đất. Đế đôi ủng đi mưa của Hưng bết đặc lớp bùn nhuyễn màu đen nhánh lẫn mảnh hà sắc lẻm và cát san hô — thứ trầm tích chỉ có dưới khe vũng xoáy ghềnh đá Đen phía Nam đảo, {tham_do_tho_may_hung: nơi Hưng vừa trơ trẽn quả quyết với bạn ngoài bàn sắt rằng từ chiều qua gã ở lì dưới hầm không hề bén mảng tới!|nơi gã thợ máy từng nói lúc chiều rằng sóng lớn không ai bén mảng xuống được!}
 
 Sâu bên trong gầm giường sau đôi ủng, tay bạn chạm phải khối thép lạnh buốt quấn giẻ dầu: chính là chiếc Cờ-lê thủy lực phá chốt rỉ mất khỏi tủ cứu hộ tầng trên! Trên ngàm cờ-lê vẫn dính vụn sơn vỏ tàu màu xanh đen mới cạy.
 
@@ -143,9 +153,9 @@ Thấy bạn tới gần, ông Bách giật mình gấp vội tờ giấy viện
 * Rời góc bàn làm việc quay ra sảnh Hầm trú bão bê tông -> ham_tru_bao_be_tong
 
 == tam_su_tram_truong_bach
-Bạn hạ giọng báo tin bộ phát đáp AIS trên mái vòm đã bị tháo mất bo mạch ngay lúc tàu khách Bình Minh 08 chở một trăm bốn mươi người đang trôi về rạn đá Nam Hòn Chớp. Nghe tới một trăm bốn mươi sinh mạng dân lành, bàn tay sẹo bỏng của ông Bách run bắn làm đổ chiếc ca sắt!
+{ban_do_luong_da_ngam: Bạn hạ giọng báo tin bộ phát đáp AIS trên mái vòm đã bị tháo mất bo mạch ngay lúc tàu khách Bình Minh 08 chở một trăm bốn mươi người đang trôi về rạn đá Nam Hòn Chớp. Nghe tới một trăm bốn mươi sinh mạng dân lành, bàn tay sẹo bỏng của ông Bách run bắn làm đổ chiếc ca sắt!|Bạn hạ giọng báo tin tủ phát đáp AIS trên mái vòm quan trắc đã bị mở khóa tháo mất bo mạch chủ giữa siêu bão cấp 16, đẩy mọi tàu thuyền tránh bão quanh rạn đá Nam Hòn Chớp vào cửa tử mù radar. Nghe tin cả đài AIS cứu nạn bị tháo mạch chứ không chỉ tắt đèn phụ, bàn tay sẹo bỏng của ông Bách run bắn làm đổ chiếc ca sắt!}
 
-"Một trăm bốn mươi mạng người ư...? Khốn nạn, thằng Hưng thề với chú chỉ tắt đèn hiệu ít giờ cho tàu tư nhân vớt thùng hàng lạc chứ không vướng tàu khách!" Ông Bách nghiến răng tái mặt vì hối hận, rồi lén rút từ cổ áo ra chiếc Thẻ từ niêm phong Kho Lạnh ấn vào tay bạn.
+{ban_do_luong_da_ngam: "Một trăm bốn mươi mạng người ư...?|"Phá cả bộ phát đáp AIS cứu nạn hàng hải ư...?} Khốn nạn, thằng Hưng thề với chú chỉ tắt đèn hiệu ít giờ cho tàu tư nhân vớt thùng hàng lạc chứ không vướng tàu khách!" Ông Bách nghiến răng tái mặt vì hối hận, rồi lén rút từ cổ áo ra chiếc Thẻ từ niêm phong Kho Lạnh ấn vào tay bạn.
 
 "Chiều qua sóng đánh dạt một xác tàu lạ vào ghềnh đá Đen. Hưng vớt lên một thùng mẫu rỉ mùi hóa chất, đem tiền của Công ty Nhật Tân ra dụ chú làm ngơ lúc chú túng tiền mổ tim cho con... Chú không nhận một xu, còn lén khóa thùng mẫu vào Kho lạnh đợi hết bão báo biên phòng, ai ngờ nó ép thằng Lê phá cả đài AIS! Cầm thẻ vào Kho lạnh kiểm tra ngay đi Kiên!"
 
@@ -225,7 +235,7 @@ Bạn lắc thử chiếc can thép vàng và thở phào: mười lít Dầu di
 
 Mở túi ni-lông đọc nhanh cuốn Sổ hải trình ướt nước của tàu Hải Âu Đen thuộc đội tàu ngầm Công ty Hàng hải Nhật Tân, bạn bàng hoàng trước trang viết vội cuối cùng: tàu lén chở hai trăm phuy chất thải dung môi độc hại đi đổ trộm ngoài khơi Nam Trung Bộ; khi gặp siêu bão, thuyền trưởng nhận lệnh bỏ mặc tàu trôi đâm vào ghềnh đá phi tang rồi lên tàu kéo rút chạy!
 
-Thảo nào Nhật Tân phải mua chuộc người tắt đài AIS Đông Hải 9 đêm nay: chúng cần đưa tàu kéo áp sát xác tàu Hải Âu Đen tháo hộp đen và thu hồi thùng mẫu trước khi Cảnh sát biển phát hiện vào sáng mai!
+{tin_nhan_vet_inh: Thảo nào trong bức điện tín vệ tinh bị xé ở phòng vô tuyến, Nhật Tân phải mua chuộc người tắt đài AIS Đông Hải 9 đêm nay|Rõ ràng Công ty Nhật Tân có động cơ cực lớn để mua chuộc người tắt đài AIS Đông Hải 9 ngay trong đêm bão này}: chúng cần đưa tàu kéo áp sát xác tàu Hải Âu Đen tháo hộp đen và thu hồi thùng mẫu trước khi Cảnh sát biển phát hiện vào sáng mai!
 
 -> lan_xuong_cuu_sinh
 
@@ -282,9 +292,9 @@ Thân Nhiệt & Sức Bền: {than_nhiet}% | Bản Lĩnh Đối Chất: {ban_lin
 * Nhắm mắt nhận lời thỏa hiệp của Hưng, giữ im lặng dưới hầm đổi lấy hai trăm triệu tiền bịt miệng -> ket_thoa_hiep_trong_bong_toi
 
 == vach_tran_am_muu
-Bạn rút máy ghi âm bấm phát tối đa âm lượng giữa căn hầm tĩnh lặng! Giọng đe dọa máu lạnh của Hưng vang dội bốn vách bê tông làm Lê thở phào nhẹ nhõm, còn mặt Hưng tái xám như tro. Bạn ném tiếp tờ điện tín Nhật Tân lên bàn, chỉ thẳng vào lớp bùn san hô đen dưới ủng gã và tuyên bố tàu Hải Âu Đen đổ chất thải độc còn tàu Bình Minh 08 sắp đâm vào rạn đá!
+Bạn rút máy ghi âm bấm phát tối đa âm lượng giữa căn hầm tĩnh lặng! Giọng đe dọa máu lạnh của Hưng vang dội bốn vách bê tông làm Lê thở phào nhẹ nhõm, còn mặt Hưng tái xám như tro. Bạn ném tiếp tờ điện tín Nhật Tân lên bàn, chỉ thẳng vào lớp bùn san hô đen dưới ủng gã và {nhat_ky_hai_au_den or hop_den_hai_au: tuyên bố tàu Hải Âu Đen lén đổ chất thải độc hại|vạch trần phi vụ tàu kéo Nhật Tân lén trục vớt thùng mẫu hóa chất phi pháp}{ban_do_luong_da_ngam: ngay lúc tàu khách Bình Minh 08 chở một trăm bốn mươi người sắp đâm vào rạn đá Nam Hòn Chớp!| bất chấp nguy cơ tàu thuyền tránh bão đâm vào rạn đá Nam Hòn Chớp!}
 
-"Một trăm bốn mươi mạng đồng bào không phải thứ đem cân với tiền bẩn của mày, Hưng!" Trạm trưởng Bách đập bàn gầm lên, vớ ngay bình chữa cháy khóa sườn trái gã thợ máy. Kỹ sư Lê cũng lao tới chặn sườn phải: "Anh Kiên lấy được mạch AIS rồi! Tôi có sẵn đoạn cáp cầu nối ăng-ten đỉnh tháp cho anh đây!"
+"{ban_do_luong_da_ngam: Một trăm bốn mươi mạng đồng bào|Sinh mạng con người trên biển đêm bão} không phải thứ đem cân với tiền bẩn của mày, Hưng!" Trạm trưởng Bách đập bàn gầm lên, vớ ngay bình chữa cháy khóa sườn trái gã thợ máy. Kỹ sư Lê cũng lao tới chặn sườn phải: "Anh Kiên lấy được mạch AIS rồi! Tôi có sẵn đoạn cáp cầu nối ăng-ten đỉnh tháp cho anh đây!"
 
 Bị lột trần trước cả ba đồng nghiệp đồng lòng, Hưng gầm lên hung tợn, vung xà beng lao tới định đập nát túi đựng bo mạch của bạn!
 

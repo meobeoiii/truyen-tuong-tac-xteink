@@ -18,10 +18,10 @@ item: moc_sat_leo_tuong | Dây móc sắt bọc vải thâm | Chùm móc bốn n
 item: an_dong_cuu_khuc | Ấn Đồng Cửu Khúc | Bảo ấn đồng xanh đúc chín khúc giao long uốn lượn dùng đóng lên biểu văn đại lễ Tế Giao, được giấu trong cơ quan đá ngầm.
 clue: can_sap_bach_lap | Cặn sáp nến Bạch Lạp pha độc | Bằng chứng trầm hương trong lư vốn tinh khiết, chỉ hóa khói mê hồn khi gặp hơi nhựa trúc đào tẩm trong đôi nến Bạch Lạp mới thay.
 clue: dich_nghia_chu_trien | Bản dịch mật mã Triện thư | Bốn chữ cổ "Thủy Để Huyền Quy - Tả Tam Hữu Nhất" tra từ Kim Thạch Lục, chỉ cách mở cơ quan rùa đá dưới hầm thoát nước.
-clue: so_cong_tao_gia | Sổ tu bổ cống ngầm tẩy xóa | Chứng từ mật tại Đông Các phơi bày việc Thị lang Phan Thế Bách biển thủ ngân lượng gia cố cống và tự giữ khóa cửa xả số 3.
+clue: so_cong_tao_gia | Sổ tu bổ cống ngầm tẩy xóa | Chứng từ mật tại Đông Các phơi bày khoản ngân lượng gia cố cống bị biển thủ và bộ bánh răng mở riêng cửa xả số 3.
 clue: vet_bun_phan_trang | Vết bùn đá vôi trắng ở Thủy Tạ | Vệt bùn pha vôi củ đặc trưng của vách cống ngầm Ám Đạo dính mới tinh trên bậc đá cẩm thạch Thủy Tạ Bích Liên.
-clue: loi_khai_tuyet_cam | Lời chứng của Nữ quan Tuyết Cầm | Tuyết Cầm xác nhận chính Thị lang Phan Thế Bách đã đích thân mang đôi nến Bạch Lạp "trừ ẩm" vào Tàng Thư Các lúc chiều muộn.
-clue: mat_uoc_hac_hai | Mật ước Hắc Hải Thương Hội | Mật thư niêm sáp ong dưới cửa xả số 3 vạch trần âm mưu mượn nước lũ sông Hương đêm canh tư để tuồn hàng cấm và tẩu tán bản đồ.
+clue: loi_khai_tuyet_cam | Lời chứng từ Ty Thượng Hương | Xác nhận nguồn gốc đôi nến Bạch Lạp "trừ ẩm" được đích thân một quan viên mang vào Tàng Thư Các lúc chiều muộn.
+clue: mat_uoc_hac_hai | Mật ước Hắc Hải Thương Hội | Mật thư niêm sáp ong dưới cửa xả số 3 hẹn "Đông Các Chủ Sự" mượn nước lũ đêm canh tư để tuồn bản đồ và đóng khống lệnh bài.
 
 == tang_thu_cac
 HỒI I: ĐÊM MƯA BÃO TẠI TÀNG THƯ CÁC VÂN LÂU
@@ -72,7 +72,7 @@ Một luồng khí ngọt lịm như mật hoa mục lập tức xộc thẳng l
 == soi_can_sap_nen
 Qua thấu kính của Kính lúp thủy tinh mài, lớp tro kỳ nam bên trong lòng lư hiện ra với màu xám bạc đồng nhất, tuyệt nhiên không lẫn bột thuốc lạ — chứng tỏ viên trầm ngự dụng tự thân nó hoàn toàn vô hại!
 
-Thế nhưng khi dịch kính lúp sang mâm đồng dưới chân đôi giá nến hạc, tim bạn đập thót: xen lẫn trong lớp sáp ong Bạch Lạp trắng muốt là hàng trăm tinh thể nhựa cây vàng lục kết tủa quanh sợi bấc! Sách *Bản Thảo Cương Yếu* từng chép về thủ pháp "Song Sinh Mê Hương": nhựa trúc đào trắng cô đặc khi đốt riêng thì không mùi, nhưng gặp khói trầm kỳ nam trong phòng kín sẽ hóa thành khói Tử Điệp Thảo làm tê liệt thần trí trong một khắc! Hung thủ đã tẩm độc vào đôi nến Bạch Lạp để vừa hạ gục Chưởng ấn, vừa đổ vấy tội danh cho Ty Thượng Hương!
+Thế nhưng khi dịch kính lúp sang mâm đồng dưới chân đôi giá nến hạc, tim bạn đập thót: xen lẫn trong lớp sáp ong Bạch Lạp trắng muốt là hàng trăm tinh thể nhựa cây vàng lục kết tủa quanh sợi bấc! Sách Bản Thảo Cương Yếu từng chép về thủ pháp "Song Sinh Mê Hương": nhựa trúc đào trắng cô đặc khi đốt riêng thì không mùi, nhưng gặp khói trầm kỳ nam trong phòng kín sẽ hóa thành khói Tử Điệp Thảo làm tê liệt thần trí trong một khắc! Hung thủ đã tẩm độc vào đôi nến Bạch Lạp để vừa hạ gục Chưởng ấn, vừa đổ vấy tội danh cho Ty Thượng Hương!
 
 -> lu_tram_cuu_long
 
@@ -107,13 +107,13 @@ Lời căn dặn của thầy xé toạc màn sương nghi hoặc! Bạn cất k
 == gac_mat_tich
 Cầu thang gỗ lim hai mươi tư bậc đưa bạn lên Tầng gác Mật Tịch sát dưới vòm mái Vân Lâu. Tiếng mưa đập trên ngói âm dương rền vang như trống trận, đối lập với không gian tĩnh mịch xếp hàng trăm giá mộc bản khắc kinh sử và những hòm sách sơn mài khóa đồng phân theo tứ khố.
 
-Trên bàn đọc sách cạnh lan can chạm mây, bộ đại tự điển *Kim Thạch Lục* chuyên đối chiếu chữ Chung Đỉnh và Đại Triện vẫn mở sẵn ở quyển thứ bảy. Tuy nhiên các nét chữ Triện cổ trên giấy bản vàng sậm mảnh như tơ nhện; nếu nhìn mắt thường dưới ánh đèn lay động sẽ rất dễ nhầm giữa các bộ thủ và số đếm Tả - Hữu.
+Trên bàn đọc sách cạnh lan can chạm mây, bộ đại tự điển Kim Thạch Lục chuyên đối chiếu chữ Chung Đỉnh và Đại Triện vẫn mở sẵn ở quyển thứ bảy. Tuy nhiên các nét chữ Triện cổ trên giấy bản vàng sậm mảnh như tơ nhện; nếu nhìn mắt thường dưới ánh đèn lay động sẽ rất dễ nhầm giữa các bộ thủ và số đếm Tả - Hữu.
 
 * [1 lần] {the_nga_chu_trien and kinh_thuy_tinh ? Cần: Thẻ ngà chữ Triện + Kính lúp thủy tinh mài} Dùng kính lúp đối chiếu bốn cổ tự trên Thẻ ngà với bộ Kim Thạch Lục ~ +dich_nghia_chu_trien; minh_man = min(10, minh_man + 2) -> giai_ma_kim_thach
 * Theo cầu thang gỗ xoắn bước xuống đại sảnh Tàng Thư Các -> tang_thu_cac
 
 == giai_ma_kim_thach
-Bạn đặt chiếc Thẻ ngà khắc mật mã chữ Triện cạnh trang giấy dó của bộ *Kim Thạch Lục*, nâng Kính lúp thủy tinh mài rọi sát từng đường cong mà thầy Trần Văn Hạc đã vạch lại. Dưới độ phóng đại trong trẻo, bốn chữ Đại Triện cổ hiện rõ từng nét móc khớp hoàn toàn với bản chú giải bia đá tiền triều!
+Bạn đặt chiếc Thẻ ngà khắc mật mã chữ Triện cạnh trang giấy dó của bộ Kim Thạch Lục, nâng Kính lúp thủy tinh mài rọi sát từng đường cong mà thầy Trần Văn Hạc đã vạch lại. Dưới độ phóng đại trong trẻo, bốn chữ Đại Triện cổ hiện rõ từng nét móc khớp hoàn toàn với bản chú giải bia đá tiền triều!
 
 Cụm cổ tự dịch ra tám chữ khẩu quyết thâm nghiêm:
 "THỦY ĐỂ HUYỀN QUY — TẢ TAM HỮU NHẤT" (Rùa đen dưới đáy nước — Xoay trái ba nấc, xoay phải một nấc)!
@@ -204,16 +204,16 @@ Thị lang Công Tào Phan Thế Bách — vị quan tứ phẩm trạc ngũ tu�
 Bạn chắp tay bước vào trà thất, mượn cớ hỏi xem rãnh thoát nước quanh Vân Lâu có chịu nổi mưa lớn đêm nay không. Thị lang Phan Thế Bách thoáng giật mình nơi khóe mắt rồi cười xòa rót trà mời bạn:
 "Lê Hiệu thư lo xa quá! Cống ngầm Ám Đạo Ngự Hà dưới chân ta đã bị bùn cát lấp kín mấy mươi năm rồi, cửa sắt rỉ chết không ai xuống nổi đâu. Kẻ trộm ấn đêm nay ắt chỉ là nội tặc trên gác sách hoặc đám cung nhân Ty Thượng Hương làm phản thôi!"
 
-Thế nhưng khi ông ta vươn tay nâng ấm trà, ánh đèn của bạn đã bắt gặp hai chi tiết đắt giá: chiếc đồng hồ cát cạnh khay trà đang được canh sát mốc canh tư, và dưới gấu quần lụa ẩn sau vạt quan phục chàm thấp thoáng một vệt bùn ẩm màu trắng phấn chưa kịp khô! Cớ sao vị quan khẳng định chưa rời Đông Các suốt tối lại dính thứ bùn vôi lạ lùng ấy?
+Thế nhưng khi ông ta vươn tay nâng ấm trà, ánh đèn của bạn đã bắt gặp hai chi tiết đắt giá: chiếc đồng hồ cát cạnh khay trà đang được canh sát mốc canh tư, và dưới gấu quần lụa ẩn sau vạt quan phục chàm thấp thoáng một vệt bùn ẩm màu trắng phấn chưa kịp khô! {vet_bun_phan_trang: Khớp hoàn toàn với dấu hài dính bùn vữa tam hợp trắng ngà bạn vừa soi thấy sau bia đá Thủy Tạ Bích Liên — lời nói dối rằng "hầm cống đã lấp kín" sụp đổ ngay trước mắt bạn!|Cớ sao vị quan khẳng định chưa rời Đông Các suốt tối lại dính thứ bùn vôi trắng lạ lùng ấy?}
 
 -> dong_cac_van_vien
 
 == mo_tu_dong_cac
 Đúng lúc toán lính tuần đi ngang hiên tây hô báo mái ngói chái phụ bị gió tốc khiến Phan Thế Bách chột dạ cầm ô bước ra hiên ngó chừng, bạn lập tức lách sau bức trướng thêu và tra Chìa khóa đồng hình chim nhạn vào ổ khóa tủ gỗ trắc!
 
-Ngăn tủ bật mở êm ru, để lộ tập *Sổ Quyết Toán Tu Bổ Thủy Đạo Kinh Kỳ* của Ty Công Tào có bút tích đánh dấu son đỏ của thầy Trần Văn Hạc! Thì ra mùa thu qua, Phan Thế Bách đã khai khống ba ngàn lạng bạc lấp cống nhưng thực chất lại bí mật rèn bộ bánh răng mở riêng cửa xả số 3 thông thẳng ra sông Hương!
+Ngăn tủ bật mở êm ru, để lộ tập Sổ Quyết Toán Tu Bổ Thủy Đạo Kinh Kỳ của Ty Công Tào có bút tích đánh dấu son đỏ của thầy Trần Văn Hạc! Thì ra mùa thu qua, Phan Thế Bách đã khai khống ba ngàn lạng bạc lấp cống nhưng thực chất lại bí mật rèn bộ bánh răng mở riêng cửa xả số 3 thông thẳng ra sông Hương!
 
-Chính vì Chưởng ấn đối chiếu *Bản Đồ Thủy Đạo* gốc và phát hiện lỗ hổng này nên Bách mới hạ độc cướp bản đồ ngay trong đêm mưa! Bạn thu quyển sổ tẩy xóa giấu vào áo ngực rồi khóa trả tủ gỗ nguyên vẹn trước khi hắn quay vào.
+Chính vì Chưởng ấn đối chiếu Bản Đồ Thủy Đạo gốc và phát hiện lỗ hổng này nên Bách mới hạ độc cướp bản đồ ngay trong đêm mưa! Bạn thu quyển sổ tẩy xóa giấu vào áo ngực rồi khóa trả tủ gỗ nguyên vẹn trước khi hắn quay vào.
 
 -> dong_cac_van_vien
 
@@ -229,7 +229,7 @@ Ngôi thủy tạ tám mái cong bốn bề để thoáng gió. Nhìn xuống s�
 == soi_vet_bun_thuy_ta
 Bạn che gió rọi đèn sát mặt đá cẩm thạch khuất mưa sau tấm bia ngự chế. In rõ trên nền đá xám là ba dấu đế hài quan viên còn ướt vừa bước từ cầu thang kè hồ lên chưa đầy một canh giờ trước!
 
-Khác hẳn bùn phù sa nâu sẫm dưới đáy hồ sen, lớp bùn theo dấu hài này có màu trắng ngà như phấn và thoảng mùi vôi củ trộn mật mía — thứ vữa tam hợp cổ truyền chỉ dùng trát vách hầm Ám Đạo Ngự Hà thuở xây Vân Lâu! Khớp với vệt bùn trắng nơi gấu quần Phan Thế Bách, lời nói dối rằng "hầm cống đã lấp kín" hoàn toàn sụp đổ!
+Khác hẳn bùn phù sa nâu sẫm dưới đáy hồ sen, lớp bùn theo dấu hài này có màu trắng ngà như phấn và thoảng mùi vôi củ trộn mật mía — thứ vữa tam hợp cổ truyền chỉ dùng trát vách hầm Ám Đạo Ngự Hà thuở xây Vân Lâu! {doi_thoai_phan_the_bach: Khớp hoàn toàn với vệt bùn trắng phấn chưa kịp khô nơi gấu quần Thị lang Phan Thế Bách ở Đông Các — lời nói dối rằng "hầm cống đã lấp kín" hoàn toàn sụp đổ!|Ai trong số các quan viên bị phong tỏa đêm nay vừa lén bước lên từ vòm hầm cổ này với gấu hài còn dính thứ bùn vữa trắng phấn đặc trưng ấy?}
 
 -> thuy_ta_bich_lien
 
@@ -300,10 +300,10 @@ Dầu Đèn Lưu Ly: {dau_den}% | Minh Mẫn Suy Luận: {minh_man}.
 == kham_ruong_cua_xa
 Bạn kéo chiếc hộp gỗ bọc vải dầu chống thấm từ sau phên gỗ ra dưới ánh đèn. Nắp hộp chỉ cài chốt tạm — dấu hiệu kẻ gian vừa mang tang vật xuống giấu đầu hôm chờ đúng canh tư mở cửa xả chuyển ra sông Hương!
 
-Trong hộp là ống đồng đựng *Bản Đồ Thủy Đạo Kinh Kỳ* vừa mất cắp, chiếc hộp ấn gấm rỗng bị cạy tung và bức mật thư niêm sáp hình cá kình của Hắc Hải Thương Hội:
-"Gửi Phan Thị lang: Ba ngàn lạng vàng đã chờ trên thuyền ngoài cống Ngự Hà lúc canh tư trước lễ Tế Giao. Ngài hãy mở cửa xả số 3 giao Bản Đồ Thủy Đạo, đồng thời đóng Ấn Đồng Cửu Khúc lên mười lệnh bài thông hành khống như đã hẹn!"
+Trong hộp là ống đồng đựng Bản Đồ Thủy Đạo Kinh Kỳ vừa mất cắp, chiếc hộp ấn gấm rỗng bị cạy tung và bức mật thư niêm sáp hình cá kình của Hắc Hải Thương Hội:
+"Gửi Đông Các Chủ Sự (người giữ khóa chim nhạn cửa xả số 3): Ba ngàn lạng vàng đã chờ trên thuyền ngoài cống Ngự Hà lúc canh tư trước lễ Tế Giao. Ngài hãy mở cửa xả số 3 giao Bản Đồ Thủy Đạo, đồng thời đóng Ấn Đồng Cửu Khúc lên mười lệnh bài thông hành khống như đã hẹn!"
 
-Mọi mảnh ghép đã khớp: Phan Thế Bách trộm hộp ấn đem xuống đây mới biết hộp rỗng nên ắt sẽ quay lại hầm trước canh tư! Bạn thu giữ tờ Mật ước Hắc Hải và ống bản đồ làm chứng cứ thép.
+{so_cong_tao_gia: Mọi mảnh ghép đã khớp hoàn toàn: kẻ giữ danh xưng "Đông Các Chủ Sự nắm khóa cửa xả số 3" chính là Thị lang Phan Thế Bách trong Sổ Quyết Toán tẩy xóa! Hắn trộm hộp ấn đem xuống đây mới biết hộp rỗng nên ắt sẽ quay lại hầm trước canh tư!|Kẻ nội gián mang mật danh "Đông Các Chủ Sự" trộm hộp ấn đem xuống đây mới biết hộp rỗng nên ắt sẽ quay lại hầm trước canh tư! Nếu tra được hồ sơ tu bổ thủy đạo tại Đông Các Văn Viện, chắc chắn sẽ lột trần danh tính thật của hắn!} Bạn thu giữ tờ Mật ước Hắc Hải và ống bản đồ làm chứng cứ thép.
 
 -> ngach_da_huyen_quy
 
@@ -319,7 +319,7 @@ Sát dưới cổ rùa là miệng ống phun đồng nối mạch nước ngầ
 * Lùi khỏi bệ đá Huyền Quy quay lại trung tâm Ngách đá -> ngach_da_huyen_quy
 
 == xoay_dung_huyen_quy
-Nhớ rõ khẩu quyết *Thủy Để Huyền Quy — Tả Tam Hữu Nhất* từ thẻ ngà của thầy, bạn đặt hai tay lên đầu rùa đá mát lạnh. Lắng nghe tiếng lẫy đồng trong cổ tượng, bạn điềm tĩnh xoay sang trái đúng ba khấc: "cạch... cạch... cạch...", dừng một nhịp rồi xoay ngược sang phải dứt khoát một khấc cuối!
+Nhớ rõ khẩu quyết Thủy Để Huyền Quy — Tả Tam Hữu Nhất từ thẻ ngà của thầy, bạn đặt hai tay lên đầu rùa đá mát lạnh. Lắng nghe tiếng lẫy đồng trong cổ tượng, bạn điềm tĩnh xoay sang trái đúng ba khấc: "cạch... cạch... cạch...", dừng một nhịp rồi xoay ngược sang phải dứt khoát một khấc cuối!
 
 Một tiếng ngân trầm hùng vang lên từ lòng bệ đá! Áp lực nước bẫy ngầm lập tức xả xuống rãnh đáy, đồng thời phiến mai đá chạm chín khúc rồng êm ái trượt lùi ba tấc, để lộ ngăn hộp đồng lót lụa vàng khô ráo. Nằm uy nghi bên trong chính là chiếc Ấn Đồng Cửu Khúc xanh biếc ánh đồng cổ với mặt ấn khắc bốn chữ Triện quốc bảo sắc lẹm nguyên vẹn! Bạn nâng bảo ấn gói kỹ vào khăn gấm cất sát ngực áo đầy xúc động.
 
@@ -366,7 +366,7 @@ Trên thềm cao, Đô thống Vũ Đình Trác đặt tay lên chuôi đao nhì
 == vach_tran_hoan_hao
 Giữa gió sớm xào xạc qua mái cổ lầu, bạn bước lên thềm đá mở khăn gấm vàng nâng cao chiếc Ấn Đồng Cửu Khúc nguyên vẹn sáng ngời dưới ánh đuốc khiến cả sân viện vỡ òa, còn Phan Thế Bách lùi phắt nửa bước trắng bệch mặt mày!
 
-Ngay sau đó, với {minh_man} điểm Minh Mẫn, bạn đệ trình lên Đô thống Vũ Đình Trác chuỗi bằng chứng thép: mẫu Cặn sáp nến Bạch Lạp pha nhựa trúc đào cùng lời chứng của Tuyết Cầm, vết bùn vôi trắng từ Thủy Tạ dính tới gấu quan phục chàm, quyển Sổ Công Tào biển thủ ba ngàn lạng bạc, và bức Mật ước Hắc Hải thu dưới cửa xả số 3! Khi Chưởng ấn Trần Văn Hạc bước ra chỉ thẳng mặt kẻ phản đồ, Phan Thế Bách sụp gối nhận tội ngay trước khi quân Vũ Lâm phóng xuống cống vây bắt trọn thuyền giặc!
+Ngay sau đó, với {minh_man} điểm Minh Mẫn, bạn đệ trình lên Đô thống Vũ Đình Trác chuỗi bằng chứng thép: mẫu Cặn sáp nến Bạch Lạp pha nhựa trúc đào cùng lời chứng của Tuyết Cầm, {vet_bun_phan_trang: vết bùn vôi trắng từ Thủy Tạ dính tới gấu quan phục chàm, |}quyển Sổ Công Tào biển thủ ba ngàn lạng bạc, và bức Mật ước Hắc Hải thu dưới cửa xả số 3! Khi Chưởng ấn Trần Văn Hạc bước ra chỉ thẳng mặt kẻ phản đồ, Phan Thế Bách sụp gối nhận tội ngay trước khi quân Vũ Lâm phóng xuống cống vây bắt trọn thuyền giặc!
 
 -> ket_binh_minh_van_lau
 
